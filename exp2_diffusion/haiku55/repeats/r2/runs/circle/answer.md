@@ -1,0 +1,39 @@
+**Observations**
+
+- **Background and borders.** The output biases are strongly negative on the edges: `b3` begins `-0.551 -0.602 -0.555 ...` (top row), and the bottom row ends `... -0.534 -0.428 -0.571`. Pixels in the top and bottom rows mostly sit near -0.4 to -0.6 before any hidden contribution.
+- **Center.** Biases in rows 2 to 7, columns about 4 to 8, are the least negative (near 0 to +0.18, e.g. `0.182` at pixel 66, `0.115` at pixel 77, `0.106` at pixel 55). Those are the only positive biases in the layer, so the network's default output is dark with a slightly brighter center.
+- **Output-layer structure.** Some W3 rows have structured, localized weights rather than noise. In W3 row 0 (unit 0), pixel 43 is `-0.166`, pixel 55 is `-0.262`, pixel 67 is `-0.272`, and pixel 79 is `-0.380`. Those values form a vertical column of strong negatives at column 7, rows 3 to 6. Other units show positive blocks at similar rows (e.g. `0.120` at pixel 49, `0.116` at pixel 61).
+- **Layer 1, pixel rows.** Pixel rows 15 to 18 (top-left) and 27 to 28 have large weights into hidden unit 9 (`0.402`, `0.437`, `0.339`, `0.365`). Rows 38 to 39 and 50 also project onto unit 9. Hidden units 3, 13 and 24 carry the large negative and positive weights in the same pixel rows, so the upper-left and upper-middle pixels drive a small set of units strongly.
+- **Time encoding.** The largest entries in W1 are in the last 12 rows (148 to 159), which hold the slow-frequency sine and cosine features. For example, row 157 contains `0.563 -1.018 0.983 ... 1.335`. The fast-frequency rows (the first four sine rows and first four cosine rows) are small. So the network's behavior changes substantially with noise level, mainly through coarse, slow time features.
+
+I could not run the forward pass, so the mapping from individual weights to specific pixels above is approximate, especially for layer 1.
+
+**Reasoning**
+
+- The bias pattern and the dark-border weights point to a dark background with a brighter central region, not a full-field texture or a gradient. A dataset of centered objects on black fits this.
+- The strong negative column in W3 unit 0 (column 7, rows 3 to 6) and the bright center biases suggest an object with a vertical extent in the upper-middle of the grid, probably a bar or stroke. A bright blob with a vertical axis is more likely than a horizontal stroke, because the largest negative values are in a single column.
+- A digit-like or multi-part shape is ruled out by the sparsity of the strong weights: only a few units and pixel columns carry large values.
+- Layer 1's large time weights mean the sampler's final steps are controlled by slow features, so the object shape should be set early in sampling and then refined only mildly. This makes a clean, single-object output more likely than a noisy one.
+
+**Images**
+
+The model most likely generates a dark 12 by 12 field with one bright, roughly vertical object near the top-middle. The object is about 2 to 3 pixels wide and 5 to 7 pixels tall. The edges and corners stay near black. I cannot pin down the exact shape or position from these weights.
+
+**Example**
+
+```
+............
+............
+.....##.....
+.....##.....
+.....##.....
+.....##.....
+.....##.....
+.....##.....
+............
+............
+............
+............
+```
+
+**Confidence:** 15%

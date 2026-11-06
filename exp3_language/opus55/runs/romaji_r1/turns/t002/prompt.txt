@@ -1,0 +1,72 @@
+OUTPUT of run 1 of at most 100:
+```
+layer 0
+  ln1_w: mean 0.297 std 0.188 min 0.035 max 0.978
+  ln1_b: mean 0.000 std 0.031 min -0.095 max 0.091
+  ln2_w: mean 0.872 std 0.338 min 0.042 max 1.775
+  ln2_b: mean 0.013 std 0.069 min -0.624 max 0.464
+  W_q: shape (384, 384) fro 17.67 std 0.0460
+  W_k: shape (384, 384) fro 18.52 std 0.0482
+  W_v: shape (384, 384) fro 14.94 std 0.0389
+  W_o: shape (384, 384) fro 16.55 std 0.0431
+  W_fc: shape (1536, 384) fro 55.38 std 0.0721
+  W_proj: shape (384, 1536) fro 50.01 std 0.0651
+  H0: |Wq| 2.75 |Wk| 3.03 |Wv| 1.67 |Wo| 6.13 QKsv [0.248 0.102 0.047 0.043] QKfro 0.29 asym 0.87 trQK -0.10 | OVsv [0.958 0.898 0.818] OVtr -0.143 OVeig_re_frac -0.09
+  H1: |Wq| 1.90 |Wk| 1.53 |Wv| 1.89 |Wo| 4.82 QKsv [0.15  0.042 0.021 0.012] QKfro 0.16 asym 0.85 trQK -0.10 | OVsv [3.38  2.023 0.345] OVtr 0.920 OVeig_re_frac 0.38
+  H2: |Wq| 1.63 |Wk| 1.39 |Wv| 1.73 |Wo| 4.36 QKsv [0.102 0.018 0.016 0.012] QKfro 0.11 asym 0.74 trQK -0.09 | OVsv [2.643 1.363 0.4  ] OVtr 0.695 OVeig_re_frac 0.37
+  H3: |Wq| 5.15 |Wk| 6.35 |Wv| 2.21 |Wo| 9.44 QKsv [0.244 0.223 0.201 0.182] QKfro 0.70 asym 1.07 trQK 1.34 | OVsv [1.127 0.955 0.95 ] OVtr -2.016 OVeig_re_frac -0.38
+  H4: |Wq| 1.61 |Wk| 1.43 |Wv| 1.42 |Wo| 3.66 QKsv [0.08  0.022 0.019 0.013] QKfro 0.09 asym 0.95 trQK -0.05 | OVsv [1.454 0.724 0.213] OVtr 0.172 OVeig_re_frac 0.13
+  H5: |Wq| 1.08 |Wk| 0.94 |Wv| 4.14 |Wo| 9.56 QKsv [0.032 0.004 0.003 0.003] QKfro 0.03 asym 0.98 trQK -0.01 | OVsv [16.282  8.786  2.835] OVtr 2.080 OVeig_re_frac 0.32
+layer 1
+  ln1_w: mean 0.506 std 0.089 min 0.197 max 1.085
+  ln1_b: mean 0.011 std 0.155 min -1.568 max 1.365
+  ln2_w: mean 1.131 std 0.174 min 0.002 max 1.520
+  ln2_b: mean 0.006 std 0.144 min -0.389 max 0.417
+  W_q: shape (384, 384) fro 38.93 std 0.1014
+  W_k: shape (384, 384) fro 34.89 std 0.0909
+  W_v: shape (384, 384) fro 28.74 std 0.0749
+  W_o: shape (384, 384) fro 28.48 std 0.0742
+  W_fc: shape (1536, 384) fro 80.38 std 0.1047
+  W_proj: shape (384, 1536) fro 77.38 std 0.1008
+  H0: |Wq| 8.55 |Wk| 8.83 |Wv| 6.09 |Wo| 11.71 QKsv [1.185 0.729 0.557 0.534] QKfro 1.98 asym 0.96 trQK -1.75 | OVsv [3.189 2.991 2.858] OVtr -15.452 OVeig_re_frac -0.81
+  H1: |Wq| 8.27 |Wk| 8.59 |Wv| 5.83 |Wo| 11.40 QKsv [1.155 0.715 0.583 0.465] QKfro 1.85 asym 0.98 trQK -1.56 | OVsv [3.148 3.021 2.872] OVtr -15.217 OVeig_re_frac -0.84
+  H2: |Wq| 8.04 |Wk| 8.32 |Wv| 6.06 |Wo| 11.38 QKsv [1.176 0.62  0.485 0.436] QKfro 1.78 asym 0.96 trQK -1.89 | OVsv [3.55  3.305 3.182] OVtr -17.322 OVeig_re_frac -0.87
+  H3: |Wq| 8.13 |Wk| 8.42 |Wv| 6.11 |Wo| 11.88 QKsv [1.188 0.678 0.532 0.388] QKfro 1.79 asym 0.99 trQK -1.51 | OVsv [3.408 3.269 3.119] OVtr -18.368 OVeig_re_frac -0.88
+  H4: |Wq| 7.82 |Wk| 7.74 |Wv| 6.58 |Wo| 12.11 QKsv [1.059 0.505 0.477 0.351] QKfro 1.63 asym 0.95 trQK -2.01 | OVsv [4.132 3.769 3.609] OVtr -19.148 OVeig_re_frac -0.83
+  H5: |Wq| 8.32 |Wk| 8.79 |Wv| 5.74 |Wo| 11.24 QKsv [1.147 0.719 0.556 0.499] QKfro 1.87 asym 0.98 trQK -1.63 | OVsv [3.085 2.949 2.892] OVtr -14.950 OVeig_re_frac -0.83
+layer 2
+  ln1_w: mean 0.681 std 0.069 min 0.317 max 1.093
+  ln1_b: mean 0.013 std 0.156 min -1.659 max 1.332
+  ln2_w: mean 1.310 std 0.115 min 0.012 max 1.508
+  ln2_b: mean 0.012 std 0.174 min -0.517 max 0.449
+  W_q: shape (384, 384) fro 38.90 std 0.1013
+  W_k: shape (384, 384) fro 36.75 std 0.0957
+  W_v: shape (384, 384) fro 33.18 std 0.0864
+  W_o: shape (384, 384) fro 32.43 std 0.0845
+  W_fc: shape (1536, 384) fro 79.83 std 0.1039
+  W_proj: shape (384, 1536) fro 78.05 std 0.1016
+  H0: |Wq| 9.88 |Wk| 9.92 |Wv| 8.98 |Wo| 12.69 QKsv [0.694 0.555 0.35  0.328] QKfro 1.63 asym 1.04 trQK -1.56 | OVsv [5.29  4.505 4.391] OVtr -16.830 OVeig_re_frac -0.54
+  H1: |Wq| 11.50 |Wk| 11.43 |Wv| 9.53 |Wo| 13.48 QKsv [0.578 0.514 0.509 0.466] QKfro 2.15 asym 1.02 trQK -0.22 | OVsv [4.136 3.837 3.792] OVtr -35.159 OVeig_re_frac -0.80
+  H2: |Wq| 10.32 |Wk| 10.34 |Wv| 9.68 |Wo| 13.61 QKsv [0.518 0.412 0.4   0.374] QKfro 1.72 asym 1.00 trQK -1.30 | OVsv [5.045 4.937 4.562] OVtr -29.939 OVeig_re_frac -0.72
+  H3: |Wq| 10.06 |Wk| 9.73 |Wv| 9.83 |Wo| 13.83 QKsv [0.503 0.385 0.364 0.334] QKfro 1.62 asym 1.01 trQK -0.60 | OVsv [4.833 4.752 4.089] OVtr -30.213 OVeig_re_frac -0.73
+  H4: |Wq| 11.57 |Wk| 11.40 |Wv| 8.51 |Wo| 12.52 QKsv [0.815 0.63  0.506 0.471] QKfro 2.22 asym 1.03 trQK -0.98 | OVsv [3.533 3.373 3.229] OVtr -31.287 OVeig_re_frac -0.86
+  H5: |Wq| 11.72 |Wk| 11.64 |Wv| 9.30 |Wo| 13.26 QKsv [0.615 0.564 0.54  0.513] QKfro 2.27 asym 1.02 trQK -0.27 | OVsv [3.735 3.601 3.518] OVtr -34.697 OVeig_re_frac -0.83
+layer 3
+  ln1_w: mean 0.709 std 0.049 min 0.408 max 0.815
+  ln1_b: mean 0.030 std 0.099 min -0.764 max 0.824
+  ln2_w: mean 1.267 std 0.089 min 0.233 max 1.453
+  ln2_b: mean 0.013 std 0.141 min -0.540 max 0.393
+  W_q: shape (384, 384) fro 33.24 std 0.0866
+  W_k: shape (384, 384) fro 32.46 std 0.0845
+  W_v: shape (384, 384) fro 39.42 std 0.1027
+  W_o: shape (384, 384) fro 40.13 std 0.1045
+  W_fc: shape (1536, 384) fro 78.26 std 0.1019
+  W_proj: shape (384, 1536) fro 85.12 std 0.1108
+  H0: |Wq| 11.38 |Wk| 11.10 |Wv| 10.32 |Wo| 14.54 QKsv [0.436 0.414 0.39  0.38 ] QKfro 2.03 asym 0.99 trQK 2.18 | OVsv [5.785 5.657 5.063] OVtr -46.040 OVeig_re_frac -0.84
+  H1: |Wq| 8.76 |Wk| 8.47 |Wv| 11.26 |Wo| 16.08 QKsv [0.346 0.31  0.285 0.253] QKfro 1.22 asym 1.00 trQK 0.43 | OVsv [8.23  7.821 6.562] OVtr -42.042 OVeig_re_frac -0.76
+  H2: |Wq| 9.58 |Wk| 9.39 |Wv| 10.86 |Wo| 15.37 QKsv [0.385 0.304 0.294 0.277] QKfro 1.44 asym 1.01 trQK 0.35 | OVsv [7.46  6.112 5.569] OVtr -37.440 OVeig_re_frac -0.73
+  H3: |Wq| 10.73 |Wk| 10.63 |Wv| 12.84 |Wo| 18.53 QKsv [0.322 0.311 0.307 0.304] QKfro 1.82 asym 0.81 trQK 5.82 | OVsv [10.81   9.984  9.821] OVtr -45.418 OVeig_re_frac -0.71
+  H4: |Wq| 6.10 |Wk| 5.90 |Wv| 12.85 |Wo| 18.30 QKsv [0.236 0.203 0.171 0.151] QKfro 0.62 asym 1.00 trQK 0.00 | OVsv [21.271 17.68  16.977] OVtr -39.076 OVeig_re_frac -0.70
+  H5: |Wq| 10.32 |Wk| 10.03 |Wv| 10.74 |Wo| 15.04 QKsv [0.455 0.321 0.315 0.299] QKfro 1.67 asym 0.99 trQK 1.44 | OVsv [6.302 5.977 5.474] OVtr -34.620 OVeig_re_frac -0.71
+
+```

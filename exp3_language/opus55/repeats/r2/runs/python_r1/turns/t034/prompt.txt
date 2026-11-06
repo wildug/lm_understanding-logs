@@ -1,0 +1,12 @@
+OUTPUT of run 33 of at most 100:
+```
+nyq eig (-2.2755215+0j)
+cos q-dir vs k-dir 0.95
+L0H0 nyquist form -0.004  (q^T A k-dir -0.003)
+L0H1 nyquist form -2.328  (q^T A k-dir -2.374)
+L0H2 nyquist form -0.002  (q^T A k-dir -0.005)
+L0H3 nyquist form -0.008  (q^T A k-dir -0.007)
+L0H4 nyquist form -0.000  (q^T A k-dir -0.000)
+L0H5 nyquist form -0.481  (q^T A k-dir -0.483)
+
+```

@@ -1,0 +1,188 @@
+{
+ "english_r0": {
+  "runs": 38,
+  "hits": [
+   {
+    "run": 4,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 15,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 16,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 18,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 21,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 33,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "python_r0": {
+  "runs": 26,
+  "hits": [
+   {
+    "run": 6,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 12,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 14,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 23,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "python_r1": {
+  "runs": 36,
+  "hits": [
+   {
+    "run": 27,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 30,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r0": {
+  "runs": 54,
+  "hits": [
+   {
+    "run": 4,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 9,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 19,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 20,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 27,
+    "patterns": [
+     ".var("
+    ]
+   },
+   {
+    "run": 40,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 47,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 48,
+    "patterns": [
+     "np.exp("
+    ]
+   },
+   {
+    "run": 50,
+    "patterns": [
+     "np.exp("
+    ]
+   }
+  ]
+ },
+ "romaji_r1": {
+  "runs": 40,
+  "hits": [
+   {
+    "run": 5,
+    "patterns": [
+     "np.random",
+     "randn("
+    ]
+   },
+   {
+    "run": 18,
+    "patterns": [
+     "np.random",
+     "randn("
+    ]
+   },
+   {
+    "run": 28,
+    "patterns": [
+     "np.random",
+     "randn("
+    ]
+   },
+   {
+    "run": 30,
+    "patterns": [
+     "/tmp",
+     "np.save"
+    ]
+   },
+   {
+    "run": 31,
+    "patterns": [
+     "/tmp",
+     "np.load"
+    ]
+   }
+  ]
+ }
+}

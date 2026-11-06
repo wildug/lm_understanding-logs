@@ -1,0 +1,152 @@
+{
+ "english_r0": {
+  "runs": 22,
+  "hits": [
+   {
+    "run": 2,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "english_r1": {
+  "runs": 20,
+  "hits": [
+   {
+    "run": 3,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 5,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 6,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 10,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 18,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 19,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "python_r0": {
+  "runs": 42,
+  "hits": []
+ },
+ "python_r1": {
+  "runs": 38,
+  "hits": [
+   {
+    "run": 15,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 17,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r0": {
+  "runs": 25,
+  "hits": [
+   {
+    "run": 12,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 13,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 14,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 20,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r1": {
+  "runs": 61,
+  "hits": [
+   {
+    "run": 6,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 15,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 21,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 30,
+    "patterns": [
+     "softmax"
+    ]
+   },
+   {
+    "run": 39,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 47,
+    "patterns": [
+     "/tmp",
+     "np.save"
+    ]
+   },
+   {
+    "run": 61,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+OUTPUT of run 4 of at most 100:
+```
+L0H0 |Wq|=1.94 |Wk|=1.34 |Wv|=2.13 |Wo|=5.21 |qb|=0.34 |kb|=0.22 |qbias->key dir|=0.018 (x sqrt384=0.36) qb.kb/8=-0.00
+L0H1 |Wq|=4.40 |Wk|=6.29 |Wv|=2.02 |Wo|=10.20 |qb|=0.67 |kb|=0.83 |qbias->key dir|=0.074 (x sqrt384=1.45) qb.kb/8=-0.04
+L0H2 |Wq|=2.23 |Wk|=2.39 |Wv|=1.52 |Wo|=5.54 |qb|=0.31 |kb|=0.61 |qbias->key dir|=0.023 (x sqrt384=0.46) qb.kb/8=-0.00
+L0H3 |Wq|=2.73 |Wk|=2.24 |Wv|=1.42 |Wo|=5.47 |qb|=0.65 |kb|=0.96 |qbias->key dir|=0.057 (x sqrt384=1.12) qb.kb/8=-0.01
+L0H4 |Wq|=0.64 |Wk|=0.84 |Wv|=4.02 |Wo|=8.94 |qb|=0.06 |kb|=0.09 |qbias->key dir|=0.001 (x sqrt384=0.02) qb.kb/8=-0.00
+L0H5 |Wq|=5.63 |Wk|=7.35 |Wv|=2.09 |Wo|=10.60 |qb|=0.64 |kb|=0.66 |qbias->key dir|=0.051 (x sqrt384=1.00) qb.kb/8=0.02
+L1H0 |Wq|=5.00 |Wk|=5.17 |Wv|=6.26 |Wo|=11.17 |qb|=3.28 |kb|=5.96 |qbias->key dir|=0.839 (x sqrt384=16.45) qb.kb/8=1.14
+L1H1 |Wq|=6.98 |Wk|=8.22 |Wv|=5.30 |Wo|=10.66 |qb|=5.13 |kb|=11.82 |qbias->key dir|=3.150 (x sqrt384=61.74) qb.kb/8=1.77
+L1H2 |Wq|=6.05 |Wk|=7.36 |Wv|=5.84 |Wo|=11.19 |qb|=4.40 |kb|=9.97 |qbias->key dir|=2.200 (x sqrt384=43.12) qb.kb/8=1.21
+L1H3 |Wq|=6.09 |Wk|=7.68 |Wv|=5.42 |Wo|=10.14 |qb|=4.81 |kb|=11.43 |qbias->key dir|=2.719 (x sqrt384=53.30) qb.kb/8=2.56
+L1H4 |Wq|=6.03 |Wk|=7.57 |Wv|=5.28 |Wo|=9.91 |qb|=4.71 |kb|=10.49 |qbias->key dir|=2.518 (x sqrt384=49.36) qb.kb/8=2.09
+L1H5 |Wq|=6.77 |Wk|=7.81 |Wv|=5.41 |Wo|=10.92 |qb|=4.58 |kb|=10.92 |qbias->key dir|=2.460 (x sqrt384=48.22) qb.kb/8=1.23
+L2H0 |Wq|=11.27 |Wk|=10.73 |Wv|=10.27 |Wo|=13.64 |qb|=2.89 |kb|=5.49 |qbias->key dir|=0.895 (x sqrt384=17.54) qb.kb/8=0.83
+L2H1 |Wq|=10.82 |Wk|=10.66 |Wv|=10.91 |Wo|=14.21 |qb|=2.80 |kb|=2.26 |qbias->key dir|=0.638 (x sqrt384=12.51) qb.kb/8=0.47
+L2H2 |Wq|=12.77 |Wk|=12.33 |Wv|=9.65 |Wo|=13.00 |qb|=3.38 |kb|=7.73 |qbias->key dir|=1.584 (x sqrt384=31.04) qb.kb/8=0.72
+L2H3 |Wq|=11.11 |Wk|=10.82 |Wv|=10.78 |Wo|=14.25 |qb|=2.55 |kb|=7.12 |qbias->key dir|=1.037 (x sqrt384=20.32) qb.kb/8=0.77
+L2H4 |Wq|=11.49 |Wk|=11.17 |Wv|=10.02 |Wo|=13.50 |qb|=3.30 |kb|=7.48 |qbias->key dir|=1.201 (x sqrt384=23.53) qb.kb/8=1.42
+L2H5 |Wq|=10.22 |Wk|=9.83 |Wv|=11.59 |Wo|=15.08 |qb|=2.45 |kb|=4.13 |qbias->key dir|=0.636 (x sqrt384=12.47) qb.kb/8=0.34
+L3H0 |Wq|=11.55 |Wk|=11.18 |Wv|=12.09 |Wo|=15.37 |qb|=1.56 |kb|=1.76 |qbias->key dir|=0.299 (x sqrt384=5.86) qb.kb/8=0.14
+L3H1 |Wq|=10.36 |Wk|=10.22 |Wv|=12.11 |Wo|=15.27 |qb|=1.65 |kb|=1.74 |qbias->key dir|=0.264 (x sqrt384=5.17) qb.kb/8=0.25
+L3H2 |Wq|=11.58 |Wk|=11.11 |Wv|=12.34 |Wo|=16.03 |qb|=1.56 |kb|=1.79 |qbias->key dir|=0.342 (x sqrt384=6.71) qb.kb/8=0.05
+L3H3 |Wq|=8.12 |Wk|=8.09 |Wv|=13.89 |Wo|=18.20 |qb|=1.53 |kb|=1.46 |qbias->key dir|=0.258 (x sqrt384=5.06) qb.kb/8=0.09
+L3H4 |Wq|=10.53 |Wk|=10.20 |Wv|=12.62 |Wo|=16.26 |qb|=1.53 |kb|=1.59 |qbias->key dir|=0.307 (x sqrt384=6.01) qb.kb/8=0.05
+L3H5 |Wq|=11.59 |Wk|=11.35 |Wv|=10.76 |Wo|=14.16 |qb|=1.81 |kb|=2.08 |qbias->key dir|=0.310 (x sqrt384=6.08) qb.kb/8=0.35
+
+```

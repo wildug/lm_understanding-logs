@@ -1,0 +1,41 @@
+OUTPUT of run 6 of at most 100:
+```
+L0H 3
+ mod [0.191 0.191 0.141 0.141 0.136 0.136 0.134 0.134 0.131 0.131 0.118 0.118
+ 0.118 0.118 0.111 0.089 0.089 0.089 0.089 0.076 0.076 0.063 0.063 0.048
+ 0.048 0.048 0.048 0.027 0.027 0.024]
+ phase(deg) [  44.  -44.  -39.   39.  -46.   46.  -51.   51.  -61.   61.  -35.   35.
+   84.  -84.    0.   32.  -32.   51.  -51.   80.  -80.  123. -123.  159.
+ -159.   86.  -86.  116. -116.  180.]
+L0H 0
+ mod [0.079 0.049 0.025 0.025 0.023 0.022 0.022 0.02  0.018 0.018 0.014 0.014
+ 0.014 0.012 0.012 0.011 0.011 0.009 0.009 0.006 0.006 0.006 0.006 0.006
+ 0.004 0.004 0.004 0.004 0.004 0.003]
+ phase(deg) [   0.    0. -167.  167.  180.   37.  -37.  180. -139.  139. -168.  168.
+  180.  160. -160.  169. -169.  134. -134.  180. -156.  156.  121. -121.
+ -175.  175.  180. -136.  136.  -86.]
+L0H 1
+ mod [0.062 0.01  0.009 0.004 0.004 0.004 0.004 0.002 0.002 0.002 0.002 0.001
+ 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001
+ 0.001 0.001 0.001 0.001 0.001 0.001]
+ phase(deg) [ 180.  180.  180.    0.  180.  153. -153.  170. -170.  155. -155.  163.
+ -163.  134. -134.    0.  180.   60.  -60.  146. -146.  125. -125.  104.
+ -104.   89.  -89.  -27.   27.   38.]
+L0H 0 out-dir top1 massive coords [ 0.01  0.04 -0.07 -0.03 -0.06 -0.09] | norm frac in massive 0.02 sv [1.  0.9 0.8]
+   in-dir top1 top coords [373 225 134 158   7  51] [-0.17 -0.16 -0.16 -0.15 -0.15 -0.15]
+L0H 1 out-dir top1 massive coords [-0.21  0.69 -0.51  0.36  0.2   0.03] | norm frac in massive 0.95 sv [3.4 2.  0.3]
+   in-dir top1 top coords [184 180  99  39  56 317] [-0.35 -0.32 -0.27 -0.27 -0.25 -0.24]
+L0H 2 out-dir top1 massive coords [ 0.37 -0.66  0.49 -0.36 -0.16 -0.03] | norm frac in massive 0.97 sv [2.6 1.4 0.4]
+   in-dir top1 top coords [184 180  99 317  56  39] [-0.37 -0.3  -0.3  -0.25 -0.23 -0.23]
+L0H 3 out-dir top1 massive coords [ 0.02 -0.06  0.01  0.02 -0.11 -0.05] | norm frac in massive 0.02 sv [1.1 1.  0.9]
+   in-dir top1 top coords [223  26 200  48 359 124] [-0.23 -0.2  -0.17 -0.17 -0.14 -0.14]
+L0H 4 out-dir top1 massive coords [-0.18 -0.7   0.51 -0.32 -0.23 -0.04] | norm frac in massive 0.93 sv [1.5 0.7 0.2]
+   in-dir top1 top coords [184 180 256  56 100  69] [-0.41 -0.29 -0.28 -0.24 -0.24 -0.23]
+L0H 5 out-dir top1 massive coords [-0.86 -0.23  0.24 -0.36  0.02  0.01] | norm frac in massive 0.98 sv [16.3  8.8  2.8]
+   in-dir top1 top coords [162 211 223  65 354 173] [-0.33 -0.31 -0.28 -0.24 -0.2  -0.2 ]
+0 0 frac OV energy in massive dims 0.20  row21 0.02 | 0 1 frac OV energy in massive dims 0.97  row21 0.52 | 0 2 frac OV energy in massive dims 0.97  row21 0.52 | 0 3 frac OV energy in massive dims 0.12  row21 0.02 | 0 4 frac OV energy in massive dims 0.94  row21 0.43 | 0 5 frac OV energy in massive dims 0.98  row21 0.78 | 
+1 0 frac OV energy in massive dims 0.17  row21 0.01 | 1 1 frac OV energy in massive dims 0.15  row21 0.01 | 1 2 frac OV energy in massive dims 0.19  row21 0.01 | 1 3 frac OV energy in massive dims 0.15  row21 0.01 | 1 4 frac OV energy in massive dims 0.15  row21 0.02 | 1 5 frac OV energy in massive dims 0.15  row21 0.01 | 
+2 0 frac OV energy in massive dims 0.20  row21 0.03 | 2 1 frac OV energy in massive dims 0.17  row21 0.02 | 2 2 frac OV energy in massive dims 0.17  row21 0.02 | 2 3 frac OV energy in massive dims 0.18  row21 0.04 | 2 4 frac OV energy in massive dims 0.17  row21 0.02 | 2 5 frac OV energy in massive dims 0.16  row21 0.02 | 
+3 0 frac OV energy in massive dims 0.32  row21 0.24 | 3 1 frac OV energy in massive dims 0.36  row21 0.27 | 3 2 frac OV energy in massive dims 0.32  row21 0.19 | 3 3 frac OV energy in massive dims 0.24  row21 0.15 | 3 4 frac OV energy in massive dims 0.40  row21 0.28 | 3 5 frac OV energy in massive dims 0.31  row21 0.20 | 
+
+```

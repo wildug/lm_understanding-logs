@@ -1,0 +1,26 @@
+OUTPUT of run 25 of at most 100:
+```
+ind33 sym/asym 1.72 cond 978.2
+pm33 sym/asym 1.52 cond 1056.5
+dup10 sym/asym 1.99 cond 2480.5
+dup11 sym/asym 1.65 cond 711.7
+dup12 sym/asym 1.51 cond 710.5
+dup13 sym/asym 1.55 cond 306.0
+dup14 sym/asym 1.56 cond 1720.6
+dup15 sym/asym 1.71 cond 651.2
+pm10 sym/asym 1.01 cond 46638.6
+pm11 sym/asym 1.22 cond 66808.2
+pm12 sym/asym 1.75 cond 28922.9
+pm13 sym/asym 1.05 cond 426488.6
+pm14 sym/asym 2.02 cond 49189.8
+pm15 sym/asym 1.01 cond 88437.3
+('ind33', 'dup11') imag eig frac 0.72  best match cos per dir [0.91 0.69 0.68 0.68 0.62 0.62 0.6  0.6  0.57 0.55 0.55 0.55 0.54 0.52
+ 0.52 0.52 0.52 0.52 0.5  0.49 0.45 0.45 0.45 0.45 0.39]
+('ind33', 'dup15') imag eig frac 0.8  best match cos per dir [0.96 0.95 0.94 0.94 0.83 0.81 0.79 0.72 0.72 0.67 0.62 0.62 0.6  0.6
+ 0.55 0.55 0.46 0.46 0.43 0.43 0.41 0.38 0.27 0.27 0.26]
+('pm33', 'dup10') imag eig frac 0.8  best match cos per dir [0.92 0.89 0.89 0.87 0.86 0.8  0.8  0.77 0.77 0.75 0.75 0.75 0.74 0.73
+ 0.73 0.7  0.7  0.63 0.63 0.62 0.54 0.53 0.52 0.45 0.45]
+('ind33', 'pm33') imag eig frac 0.56  best match cos per dir [0.98 0.94 0.94 0.89 0.86 0.86 0.85 0.84 0.84 0.78 0.74 0.7  0.68 0.68
+ 0.68 0.57 0.57 0.56 0.56 0.41 0.41 0.39 0.31 0.31 0.28]
+
+```

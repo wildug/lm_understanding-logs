@@ -1,0 +1,49 @@
+OUTPUT of run 1 of at most 100:
+```
+['W_fc.0', 'W_fc.1', 'W_fc.2', 'W_fc.3', 'W_k.0', 'W_k.1', 'W_k.2', 'W_k.3', 'W_o.0', 'W_o.1', 'W_o.2', 'W_o.3', 'W_proj.0', 'W_proj.1', 'W_proj.2', 'W_proj.3', 'W_q.0', 'W_q.1', 'W_q.2', 'W_q.3', 'W_v.0', 'W_v.1', 'W_v.2', 'W_v.3', 'ln1_b.0', 'ln1_b.1', 'ln1_b.2', 'ln1_b.3', 'ln1_w.0', 'ln1_w.1', 'ln1_w.2', 'ln1_w.3', 'ln2_b.0', 'ln2_b.1', 'ln2_b.2', 'ln2_b.3', 'ln2_w.0', 'ln2_w.1', 'ln2_w.2', 'ln2_w.3']
+--- layer 0
+  ln1_w: mean=0.268 std=0.215 min=0.017 max=1.013 absmax_idx=211
+  ln1_b: mean=0.001 std=0.037 min=-0.121 max=0.142 absmax_idx=153
+  ln2_w: mean=0.817 std=0.331 min=0.047 max=1.641 absmax_idx=150
+  ln2_b: mean=0.018 std=0.067 min=-0.554 max=0.166 absmax_idx=123
+  W_q shape=(384, 384) std=0.0591 fro=22.70 sv[:6]=[5.039 4.999 4.703 4.377 4.343 4.294] sv_med=0.336 sv_min=0.0006
+  W_k shape=(384, 384) std=0.0605 fro=23.21 sv[:6]=[6.204 5.052 4.572 4.537 4.391 4.289] sv_med=0.347 sv_min=0.0001
+  W_v shape=(384, 384) std=0.0474 fro=18.20 sv[:6]=[4.553 4.024 3.738 3.497 3.465 3.367] sv_med=0.312 sv_min=0.0002
+  W_o shape=(384, 384) std=0.0510 fro=19.60 sv[:6]=[6.678 5.237 2.835 2.679 2.62  2.581] sv_med=0.222 sv_min=0.0003
+  W_fc shape=(1536, 384) std=0.0672 fro=51.65 sv[:6]=[18.11  12.28   8.473  7.902  7.779  7.442] sv_med=0.936 sv_min=0.4206
+  W_proj shape=(384, 1536) std=0.0596 fro=45.81 sv[:6]=[10.932  7.576  6.628  6.293  6.166  5.924] sv_med=1.166 sv_min=0.2442
+--- layer 1
+  ln1_w: mean=0.475 std=0.096 min=0.198 max=1.210 absmax_idx=273
+  ln1_b: mean=0.022 std=0.153 min=-1.050 max=0.910 absmax_idx=123
+  ln2_w: mean=1.011 std=0.158 min=0.014 max=1.471 absmax_idx=186
+  ln2_b: mean=0.028 std=0.144 min=-0.374 max=0.365 absmax_idx=123
+  W_q shape=(384, 384) std=0.0825 fro=31.68 sv[:6]=[8.984 7.137 6.079 5.874 5.19  5.102] sv_med=0.414 sv_min=0.0009
+  W_k shape=(384, 384) std=0.0745 fro=28.60 sv[:6]=[10.967  9.448  5.438  4.842  4.539  4.481] sv_med=0.401 sv_min=0.0025
+  W_v shape=(384, 384) std=0.0741 fro=28.47 sv[:6]=[5.35  5.064 4.979 4.819 4.69  4.585] sv_med=0.474 sv_min=0.0006
+  W_o shape=(384, 384) std=0.0681 fro=26.15 sv[:6]=[4.19  3.651 3.385 3.352 3.24  3.216] sv_med=0.551 sv_min=0.0004
+  W_fc shape=(1536, 384) std=0.1045 fro=80.26 sv[:6]=[20.796 14.143 13.826 13.428 13.122 12.883] sv_med=1.408 sv_min=0.4014
+  W_proj shape=(384, 1536) std=0.0978 fro=75.12 sv[:6]=[7.625 7.359 6.908 6.489 6.344 6.223] sv_med=3.576 sv_min=0.3416
+--- layer 2
+  ln1_w: mean=0.734 std=0.071 min=0.344 max=0.905 absmax_idx=273
+  ln1_b: mean=0.024 std=0.132 min=-0.942 max=0.733 absmax_idx=21
+  ln2_w: mean=1.275 std=0.113 min=0.078 max=1.502 absmax_idx=7
+  ln2_b: mean=0.019 std=0.147 min=-0.416 max=0.364 absmax_idx=7
+  W_q shape=(384, 384) std=0.0976 fro=37.48 sv[:6]=[5.067 4.742 4.456 4.39  4.314 4.26 ] sv_med=1.312 sv_min=0.0012
+  W_k shape=(384, 384) std=0.0947 fro=36.36 sv[:6]=[8.293 7.348 5.059 4.467 4.306 3.912] sv_med=1.260 sv_min=0.0043
+  W_v shape=(384, 384) std=0.0905 fro=34.75 sv[:6]=[3.89  3.824 3.791 3.654 3.644 3.628] sv_med=1.270 sv_min=0.0023
+  W_o shape=(384, 384) std=0.0891 fro=34.21 sv[:6]=[4.442 4.073 3.768 3.455 3.44  3.365] sv_med=1.388 sv_min=0.0041
+  W_fc shape=(1536, 384) std=0.1035 fro=79.45 sv[:6]=[14.829  8.048  7.921  7.76   7.66   7.586] sv_med=3.411 sv_min=0.4996
+  W_proj shape=(384, 1536) std=0.1009 fro=77.48 sv[:6]=[10.095  8.985  8.075  7.909  7.791  7.656] sv_med=3.488 sv_min=0.3586
+--- layer 3
+  ln1_w: mean=0.769 std=0.047 min=0.451 max=0.878 absmax_idx=270
+  ln1_b: mean=0.010 std=0.094 min=-0.514 max=0.629 absmax_idx=146
+  ln2_w: mean=1.255 std=0.089 min=0.262 max=1.457 absmax_idx=197
+  ln2_b: mean=0.014 std=0.127 min=-0.511 max=0.381 absmax_idx=123
+  W_q shape=(384, 384) std=0.0884 fro=33.94 sv[:6]=[4.154 3.946 3.875 3.601 3.521 3.428] sv_med=1.308 sv_min=0.0032
+  W_k shape=(384, 384) std=0.0865 fro=33.22 sv[:6]=[4.888 3.928 3.62  3.437 3.381 3.287] sv_med=1.309 sv_min=0.0043
+  W_v shape=(384, 384) std=0.1014 fro=38.94 sv[:6]=[4.697 4.356 4.255 4.208 4.171 4.131] sv_med=1.452 sv_min=0.0063
+  W_o shape=(384, 384) std=0.1016 fro=39.02 sv[:6]=[9.175 6.63  4.442 4.111 4.054 4.04 ] sv_med=1.355 sv_min=0.0020
+  W_fc shape=(1536, 384) std=0.1018 fro=78.19 sv[:6]=[14.373  8.176  7.973  7.83   7.036  6.757] sv_med=3.599 sv_min=0.7082
+  W_proj shape=(384, 1536) std=0.1108 fro=85.09 sv[:6]=[28.175 20.293 19.292 19.135 18.708 18.57 ] sv_med=0.830 sv_min=0.3244
+
+```

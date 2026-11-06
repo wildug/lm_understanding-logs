@@ -1,0 +1,23 @@
+OUTPUT of run 15 of at most 100:
+```
+101 283
+L1H0 induction-match -0.27 norm 0.46 | direct token match -0.81 norm 2.99 | full M 7.1
+L1H1 induction-match +0.01 norm 0.94 | direct token match -0.83 norm 4.72 | full M 10.5
+L1H2 induction-match +0.28 norm 1.11 | direct token match -0.83 norm 5.31 | full M 12.4
+L1H3 induction-match +0.27 norm 1.00 | direct token match -0.81 norm 4.67 | full M 11.0
+L1H4 induction-match +0.31 norm 0.83 | direct token match -0.84 norm 4.44 | full M 11.6
+L1H5 induction-match +0.00 norm 1.22 | direct token match -0.75 norm 4.40 | full M 10.7
+L2H0 induction-match -0.16 norm 1.68 | direct token match -0.03 norm 13.96 | full M 19.5
+L2H1 induction-match -0.04 norm 1.33 | direct token match +0.10 norm 12.22 | full M 16.5
+L2H2 induction-match +0.12 norm 0.92 | direct token match -0.35 norm 8.61 | full M 12.9
+L2H3 induction-match +0.08 norm 1.25 | direct token match -0.20 norm 11.94 | full M 16.7
+L2H4 induction-match -0.14 norm 1.47 | direct token match -0.14 norm 13.37 | full M 18.8
+L2H5 induction-match +0.05 norm 1.40 | direct token match -0.17 norm 12.99 | full M 18.0
+L3H0 induction-match -0.02 norm 1.36 | direct token match +0.56 norm 13.42 | full M 17.9
+L3H1 induction-match +0.90 norm 1.71 | direct token match +0.82 norm 10.98 | full M 14.6
+L3H2 induction-match +0.05 norm 0.77 | direct token match +0.03 norm 8.59 | full M 12.0
+L3H3 induction-match +0.06 norm 0.82 | direct token match +0.01 norm 9.27 | full M 12.8
+L3H4 induction-match -0.14 norm 1.05 | direct token match +0.18 norm 10.86 | full M 14.8
+L3H5 induction-match +0.16 norm 0.47 | direct token match +0.04 norm 4.96 | full M 6.7
+
+```

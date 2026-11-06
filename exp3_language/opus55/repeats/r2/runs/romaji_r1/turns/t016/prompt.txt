@@ -1,0 +1,13 @@
+OUTPUT of run 15 of at most 100:
+```
+principal cos P vs T: [0.53 0.48 0.36 0.36 0.34 0.32 0.29 0.28 0.26 0.23 0.22 0.2  0.18 0.17 0.15 0.13 0.12 0.09]
+P cols (384, 48)
+L0H0: QK blocks (q-side/k-side) PP 0.81 PT 0.27 TP 0.24 TT 0.09 | keypref r: |r| 0.344 inP 0.73 inT 0.51 | OV reads P 0.39 T 0.68
+L0H1: QK blocks (q-side/k-side) PP 0.62 PT 0.25 TP 0.13 TT 0.04 | keypref r: |r| 0.100 inP 0.64 inT 0.38 | OV reads P 0.89 T 0.19
+L0H2: QK blocks (q-side/k-side) PP 0.66 PT 0.37 TP 0.14 TT 0.07 | keypref r: |r| 0.057 inP 0.72 inT 0.44 | OV reads P 0.91 T 0.18
+L0H3: QK blocks (q-side/k-side) PP 0.99 PT 0.17 TP 0.16 TT 0.04 | keypref r: |r| 0.343 inP 0.96 inT 0.27 | OV reads P 0.38 T 0.94
+L0H4: QK blocks (q-side/k-side) PP 0.58 PT 0.34 TP 0.15 TT 0.09 | keypref r: |r| 0.134 inP 0.71 inT 0.45 | OV reads P 0.88 T 0.18
+L0H5: QK blocks (q-side/k-side) PP 0.52 PT 0.66 TP 0.11 TT 0.13 | keypref r: |r| 0.042 inP 0.56 inT 0.72 | OV reads P 0.97 T 0.18
+baselines P 0.35 T 0.22
+
+```

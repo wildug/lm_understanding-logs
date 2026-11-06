@@ -1,0 +1,22 @@
+OUTPUT of run 14 of at most 100:
+```
+L1H0 | sv0.60 q-spec 0.33 k-spec 0.95 | sv0.48 q-spec 0.33 k-spec 0.97 | sv0.25 q-spec 0.21 k-spec 0.31 || frac q-rows special 0.09, k-cols special 0.70
+L1H1 | sv0.88 q-spec 0.35 k-spec 0.93 | sv0.67 q-spec 0.33 k-spec 0.97 | sv0.41 q-spec 0.30 k-spec 0.43 || frac q-rows special 0.09, k-cols special 0.65
+L1H2 | sv0.99 q-spec 0.34 k-spec 0.97 | sv0.86 q-spec 0.34 k-spec 0.97 | sv0.38 q-spec 0.27 k-spec 0.32 || frac q-rows special 0.09, k-cols special 0.69
+L1H3 | sv0.92 q-spec 0.32 k-spec 0.94 | sv0.74 q-spec 0.34 k-spec 0.97 | sv0.41 q-spec 0.26 k-spec 0.41 || frac q-rows special 0.09, k-cols special 0.69
+L1H4 | sv0.95 q-spec 0.32 k-spec 0.96 | sv0.87 q-spec 0.28 k-spec 0.97 | sv0.36 q-spec 0.29 k-spec 0.30 || frac q-rows special 0.08, k-cols special 0.75
+L1H5 | sv0.89 q-spec 0.38 k-spec 0.93 | sv0.74 q-spec 0.37 k-spec 0.95 | sv0.37 q-spec 0.33 k-spec 0.42 || frac q-rows special 0.11, k-cols special 0.68
+L2H0 | sv0.69 q-spec 0.42 k-spec 0.76 | sv0.63 q-spec 0.18 k-spec 0.24 | sv0.60 q-spec 0.37 k-spec 0.82 || frac q-rows special 0.04, k-cols special 0.12
+L2H1 | sv0.53 q-spec 0.13 k-spec 0.38 | sv0.45 q-spec 0.21 k-spec 0.42 | sv0.43 q-spec 0.12 k-spec 0.18 || frac q-rows special 0.02, k-cols special 0.06
+L2H2 | sv0.61 q-spec 0.30 k-spec 0.95 | sv0.50 q-spec 0.37 k-spec 0.92 | sv0.40 q-spec 0.29 k-spec 0.22 || frac q-rows special 0.04, k-cols special 0.22
+L2H3 | sv0.56 q-spec 0.51 k-spec 0.78 | sv0.53 q-spec 0.24 k-spec 0.44 | sv0.49 q-spec 0.50 k-spec 0.85 || frac q-rows special 0.05, k-cols special 0.12
+L2H4 | sv0.63 q-spec 0.50 k-spec 0.83 | sv0.60 q-spec 0.43 k-spec 0.88 | sv0.53 q-spec 0.14 k-spec 0.16 || frac q-rows special 0.05, k-cols special 0.12
+L2H5 | sv0.64 q-spec 0.41 k-spec 0.68 | sv0.54 q-spec 0.45 k-spec 0.90 | sv0.49 q-spec 0.27 k-spec 0.26 || frac q-rows special 0.04, k-cols special 0.12
+L3H0 | sv0.45 q-spec 0.13 k-spec 0.22 | sv0.42 q-spec 0.05 k-spec 0.13 | sv0.42 q-spec 0.09 k-spec 0.19 || frac q-rows special 0.01, k-cols special 0.03
+L3H1 | sv0.33 q-spec 0.12 k-spec 0.13 | sv0.32 q-spec 0.13 k-spec 0.14 | sv0.31 q-spec 0.18 k-spec 0.20 || frac q-rows special 0.02, k-cols special 0.02
+L3H2 | sv0.47 q-spec 0.24 k-spec 0.78 | sv0.41 q-spec 0.12 k-spec 0.14 | sv0.36 q-spec 0.14 k-spec 0.17 || frac q-rows special 0.03, k-cols special 0.09
+L3H3 | sv0.50 q-spec 0.25 k-spec 0.71 | sv0.40 q-spec 0.15 k-spec 0.15 | sv0.34 q-spec 0.09 k-spec 0.14 || frac q-rows special 0.03, k-cols special 0.09
+L3H4 | sv0.53 q-spec 0.19 k-spec 0.56 | sv0.41 q-spec 0.17 k-spec 0.24 | sv0.40 q-spec 0.16 k-spec 0.44 || frac q-rows special 0.02, k-cols special 0.06
+L3H5 | sv0.26 q-spec 0.15 k-spec 0.19 | sv0.23 q-spec 0.10 k-spec 0.17 | sv0.21 q-spec 0.20 k-spec 0.24 || frac q-rows special 0.02, k-cols special 0.03
+
+```

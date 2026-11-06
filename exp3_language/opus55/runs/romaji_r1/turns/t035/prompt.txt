@@ -1,0 +1,15 @@
+OUTPUT of run 34 of at most 100:
+```
+norm quantiles [0.16 0.25 1.77 2.5 ]
+median max-cos to another neuron: 0.78959644
+random median max-cos: 0.586692834562467
+16 597.7
+20 569.9
+22 557.0
+24 536.9
+26 528.9
+28 514.4
+30 506.6
+34 489.0
+
+```

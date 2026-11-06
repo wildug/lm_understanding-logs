@@ -1,0 +1,74 @@
+OUTPUT of run 2 of at most 100:
+```
+== per-head QK / OV structure ==
+L0H0 QKfro=    0.4 sQK=[0.41 0.09 0.06] symQK=0.51 evS(max,min)=(0.2,-0.2) | OVfro= 12.90 sOV=[10.25  5.6   3.47] symOV=0.50 tr/fro=-0.014
+L0H1 QKfro=    0.2 sQK=[0.2  0.08 0.04] symQK=0.52 evS(max,min)=(0.1,-0.1) | OVfro= 10.15 sOV=[7.66 5.17 2.58] symOV=0.51 tr/fro=-0.074
+L0H2 QKfro=   32.6 sQK=[11.32 10.2   9.72] symQK=0.48 evS(max,min)=(7.5,-8.7) | OVfro= 13.22 sOV=[4.   3.85 3.74] symOV=0.50 tr/fro=-0.351
+L0H3 QKfro=    3.2 sQK=[2.87 0.95 0.62] symQK=0.74 evS(max,min)=(2.5,-0.5) | OVfro=  7.31 sOV=[4.3  4.05 2.49] symOV=0.51 tr/fro=-0.280
+L0H4 QKfro=    0.9 sQK=[0.71 0.43 0.13] symQK=0.50 evS(max,min)=(0.2,-0.5) | OVfro=  7.31 sOV=[4.88 3.24 2.55] symOV=0.50 tr/fro=-0.132
+L0H5 QKfro=    0.6 sQK=[0.61 0.09 0.04] symQK=0.58 evS(max,min)=(0.2,-0.4) | OVfro= 13.04 sOV=[10.31  5.47  3.15] symOV=0.50 tr/fro=-0.007
+L1H0 QKfro=    7.1 sQK=[4.78 3.86 1.98] symQK=0.50 evS(max,min)=(2.2,-2.5) | OVfro= 21.71 sOV=[8.1  7.58 6.4 ] symOV=0.54 tr/fro=-0.995
+L1H1 QKfro=   10.5 sQK=[7.05 5.33 3.29] symQK=0.51 evS(max,min)=(3.4,-3.7) | OVfro= 22.23 sOV=[6.58 6.01 5.74] symOV=0.53 tr/fro=-1.281
+L1H2 QKfro=   12.4 sQK=[7.96 6.88 3.07] symQK=0.51 evS(max,min)=(4.3,-3.7) | OVfro= 19.52 sOV=[6.13 5.79 5.25] symOV=0.52 tr/fro=-1.122
+L1H3 QKfro=   11.0 sQK=[7.36 5.91 3.26] symQK=0.51 evS(max,min)=(3.9,-3.5) | OVfro= 21.41 sOV=[7.77 6.86 6.53] symOV=0.52 tr/fro=-0.947
+L1H4 QKfro=   11.6 sQK=[7.58 6.95 2.88] symQK=0.51 evS(max,min)=(4.0,-3.7) | OVfro= 22.07 sOV=[6.5  6.25 5.9 ] symOV=0.53 tr/fro=-1.204
+L1H5 QKfro=   10.7 sQK=[7.15 5.91 2.98] symQK=0.50 evS(max,min)=(3.8,-3.3) | OVfro= 22.46 sOV=[6.21 6.02 5.8 ] symOV=0.53 tr/fro=-1.304
+L2H0 QKfro=   19.5 sQK=[5.56 5.04 4.82] symQK=0.48 evS(max,min)=(3.0,-2.8) | OVfro= 22.81 sOV=[4.9  4.63 4.55] symOV=0.56 tr/fro=-2.379
+L2H1 QKfro=   16.5 sQK=[4.21 3.6  3.46] symQK=0.51 evS(max,min)=(2.3,-2.1) | OVfro= 24.84 sOV=[5.47 5.16 4.97] symOV=0.54 tr/fro=-2.018
+L2H2 QKfro=   12.9 sQK=[4.86 4.02 3.21] symQK=0.50 evS(max,min)=(2.7,-2.2) | OVfro= 28.71 sOV=[7.86 7.18 6.9 ] symOV=0.54 tr/fro=-1.629
+L2H3 QKfro=   16.7 sQK=[4.5  4.21 3.93] symQK=0.49 evS(max,min)=(2.3,-2.4) | OVfro= 24.51 sOV=[6.18 5.8  5.54] symOV=0.55 tr/fro=-2.032
+L2H4 QKfro=   18.8 sQK=[5.02 4.83 4.26] symQK=0.49 evS(max,min)=(2.9,-2.6) | OVfro= 23.28 sOV=[5.07 4.77 4.66] symOV=0.54 tr/fro=-1.956
+L2H5 QKfro=   18.0 sQK=[5.11 4.32 3.95] symQK=0.49 evS(max,min)=(2.6,-2.7) | OVfro= 23.34 sOV=[4.84 4.69 4.49] symOV=0.55 tr/fro=-2.174
+L3H0 QKfro=   17.9 sQK=[3.61 3.36 3.35] symQK=0.53 evS(max,min)=(2.3,-1.7) | OVfro= 29.68 sOV=[8.38 7.58 6.42] symOV=0.56 tr/fro=-2.455
+L3H1 QKfro=   14.6 sQK=[2.62 2.54 2.47] symQK=0.61 evS(max,min)=(2.1,-1.8) | OVfro= 53.40 sOV=[13.85 13.61 13.38] symOV=0.53 tr/fro=-1.312
+L3H2 QKfro=   12.0 sQK=[3.77 3.29 2.85] symQK=0.50 evS(max,min)=(2.1,-1.8) | OVfro= 35.24 sOV=[11.89  9.93  8.46] symOV=0.52 tr/fro=-1.280
+L3H3 QKfro=   12.8 sQK=[3.98 3.22 2.69] symQK=0.49 evS(max,min)=(2.3,-1.7) | OVfro= 35.99 sOV=[12.43 10.4   9.01] symOV=0.52 tr/fro=-1.448
+L3H4 QKfro=   14.8 sQK=[4.23 3.3  3.18] symQK=0.50 evS(max,min)=(2.3,-2.2) | OVfro= 31.78 sOV=[9.53 8.96 7.01] symOV=0.52 tr/fro=-1.389
+L3H5 QKfro=    6.7 sQK=[2.08 1.88 1.7 ] symQK=0.51 evS(max,min)=(1.3,-1.0) | OVfro= 59.29 sOV=[21.98 19.2  17.42] symOV=0.53 tr/fro=-1.012
+
+== gain diagnostics: LN gains below 0.1 (count of residual dims) ==
+L0: ln1_w<0.1 -> 125   ln2_w<0.1 ->   2
+L1: ln1_w<0.1 ->   0   ln2_w<0.1 ->   5
+L2: ln1_w<0.1 ->   0   ln2_w<0.1 ->   2
+L3: ln1_w<0.1 ->   0   ln2_w<0.1 ->   0
+
+== MLP neurons near init scale (init row norm ~0.39 for fc, col norm ~0.14 for proj) ==
+L0: fc rows <0.6: 1094 of 1536   proj cols <0.3:  982 of 1536
+L1: fc rows <0.6:    6 of 1536   proj cols <0.3:    6 of 1536
+L2: fc rows <0.6:    0 of 1536   proj cols <0.3:    0 of 1536
+L3: fc rows <0.6:    0 of 1536   proj cols <0.3:    0 of 1536
+
+random rank-64 baseline K-comp score: mean 0.050 max 0.053
+
+top K-composition pairs (earlier OV -> later QK, key side):
+  L0H5->L1H4     Kcomp=0.523 Qcomp=0.168
+  L0H5->L1H3     Kcomp=0.515 Qcomp=0.166
+  L0H5->L1H5     Kcomp=0.511 Qcomp=0.186
+  L0H5->L1H0     Kcomp=0.510 Qcomp=0.164
+  L0H5->L1H1     Kcomp=0.509 Qcomp=0.172
+  L0H5->L1H2     Kcomp=0.506 Qcomp=0.169
+  L0H0->L1H0     Kcomp=0.490 Qcomp=0.152
+  L0H0->L1H4     Kcomp=0.485 Qcomp=0.144
+  L0H1->L1H4     Kcomp=0.483 Qcomp=0.169
+  L0H1->L1H0     Kcomp=0.480 Qcomp=0.174
+  L0H1->L1H3     Kcomp=0.460 Qcomp=0.170
+  L0H0->L1H3     Kcomp=0.459 Qcomp=0.148
+  L0H1->L1H2     Kcomp=0.458 Qcomp=0.173
+  L0H1->L1H5     Kcomp=0.457 Qcomp=0.182
+top Q-composition pairs (earlier OV -> later QK, query side):
+  L0H5->L1H5     Kcomp=0.511 Qcomp=0.186
+  L0H1->L1H5     Kcomp=0.457 Qcomp=0.182
+  L0H1->L1H1     Kcomp=0.456 Qcomp=0.175
+  L0H1->L1H0     Kcomp=0.480 Qcomp=0.174
+  L0H1->L1H2     Kcomp=0.458 Qcomp=0.173
+  L0H5->L1H1     Kcomp=0.509 Qcomp=0.172
+  L0H1->L1H3     Kcomp=0.460 Qcomp=0.170
+  L0H5->L1H2     Kcomp=0.506 Qcomp=0.169
+  L0H1->L1H4     Kcomp=0.483 Qcomp=0.169
+  L0H5->L1H4     Kcomp=0.523 Qcomp=0.168
+  L0H5->L1H3     Kcomp=0.515 Qcomp=0.166
+  L0H5->L1H0     Kcomp=0.510 Qcomp=0.164
+  L0H0->L1H5     Kcomp=0.452 Qcomp=0.157
+  L0H0->L1H1     Kcomp=0.448 Qcomp=0.156
+
+```

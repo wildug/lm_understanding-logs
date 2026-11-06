@@ -1,0 +1,23 @@
+OUTPUT of run 16 of at most 100:
+```
+L1H0 QK block E(q)xA5(k) frac=0.010  q-in-E=0.10 k-in-A5=0.12 v-in-E=0.17 o-out-in-R=0.06 eigpos=-0.11
+L1H1 QK block E(q)xA5(k) frac=0.009  q-in-E=0.19 k-in-A5=0.08 v-in-E=0.17 o-out-in-R=0.05 eigpos=+0.34
+L1H2 QK block E(q)xA5(k) frac=0.006  q-in-E=0.16 k-in-A5=0.07 v-in-E=0.21 o-out-in-R=0.06 eigpos=-0.10
+L1H3 QK block E(q)xA5(k) frac=0.007  q-in-E=0.18 k-in-A5=0.08 v-in-E=0.15 o-out-in-R=0.06 eigpos=+0.29
+L1H4 QK block E(q)xA5(k) frac=0.007  q-in-E=0.17 k-in-A5=0.08 v-in-E=0.17 o-out-in-R=0.05 eigpos=+0.21
+L1H5 QK block E(q)xA5(k) frac=0.009  q-in-E=0.16 k-in-A5=0.09 v-in-E=0.20 o-out-in-R=0.06 eigpos=+0.28
+L2H0 QK block E(q)xA5(k) frac=0.007  q-in-E=0.08 k-in-A5=0.08 v-in-E=0.09 o-out-in-R=0.06 eigpos=-0.14
+L2H1 QK block E(q)xA5(k) frac=0.017  q-in-E=0.09 k-in-A5=0.13 v-in-E=0.09 o-out-in-R=0.09 eigpos=+0.88
+L2H2 QK block E(q)xA5(k) frac=0.010  q-in-E=0.10 k-in-A5=0.10 v-in-E=0.09 o-out-in-R=0.05 eigpos=-0.64
+L2H3 QK block E(q)xA5(k) frac=0.006  q-in-E=0.08 k-in-A5=0.08 v-in-E=0.09 o-out-in-R=0.06 eigpos=-0.03
+L2H4 QK block E(q)xA5(k) frac=0.007  q-in-E=0.08 k-in-A5=0.09 v-in-E=0.13 o-out-in-R=0.06 eigpos=+0.04
+L2H5 QK block E(q)xA5(k) frac=0.005  q-in-E=0.07 k-in-A5=0.07 v-in-E=0.09 o-out-in-R=0.07 eigpos=+0.19
+L3H0 QK block E(q)xA5(k) frac=0.007  q-in-E=0.08 k-in-A5=0.08 v-in-E=0.09 o-out-in-R=0.12 eigpos=+0.48
+L3H1 QK block E(q)xA5(k) frac=0.014  q-in-E=0.09 k-in-A5=0.11 v-in-E=0.12 o-out-in-R=0.27 eigpos=+0.84
+L3H2 QK block E(q)xA5(k) frac=0.006  q-in-E=0.08 k-in-A5=0.07 v-in-E=0.08 o-out-in-R=0.10 eigpos=-0.02
+L3H3 QK block E(q)xA5(k) frac=0.005  q-in-E=0.07 k-in-A5=0.06 v-in-E=0.08 o-out-in-R=0.12 eigpos=+0.03
+L3H4 QK block E(q)xA5(k) frac=0.005  q-in-E=0.08 k-in-A5=0.06 v-in-E=0.08 o-out-in-R=0.11 eigpos=+0.32
+L3H5 QK block E(q)xA5(k) frac=0.015  q-in-E=0.08 k-in-A5=0.13 v-in-E=0.14 o-out-in-R=0.27 eigpos=+0.89
+random expectations: E 0.07291666666666667 A5 0.06510416666666667 R 0.0703125
+
+```

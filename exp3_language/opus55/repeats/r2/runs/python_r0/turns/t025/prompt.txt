@@ -1,0 +1,16 @@
+OUTPUT of run 24 of at most 100:
+```
+L2H0 2-gram via L1H0..5: +0.16 +0.14 +0.14 +0.33 +0.15 +0.24 | ind1 -0.08 | prevprev-match -0.21
+L2H1 2-gram via L1H0..5: -0.63 +0.71 +0.53 +0.92 +0.78 +0.57 | ind1 +0.78 | prevprev-match +0.76
+L2H2 2-gram via L1H0..5: +0.02 -0.04 -0.04 +0.52 +0.40 +0.18 | ind1 -0.54 | prevprev-match +0.85
+L2H3 2-gram via L1H0..5: -0.06 +0.18 -0.09 +0.27 +0.08 +0.24 | ind1 -0.05 | prevprev-match -0.30
+L2H4 2-gram via L1H0..5: +0.46 -0.02 +0.29 +0.04 +0.29 -0.23 | ind1 +0.03 | prevprev-match -0.27
+L2H5 2-gram via L1H0..5: +0.23 +0.20 +0.09 +0.14 +0.09 +0.29 | ind1 +0.13 | prevprev-match -0.18
+L3H0 2-gram via L1H0..5: -0.37 +0.05 -0.23 +0.07 -0.04 -0.18 | ind1 +0.32 | prevprev-match +0.38
+L3H1 2-gram via L1H0..5: -0.34 +0.31 -0.24 +0.88 +0.62 +0.31 | ind1 +0.70 | prevprev-match +0.70
+L3H2 2-gram via L1H0..5: +0.02 +0.16 +0.08 +0.00 -0.20 +0.09 | ind1 -0.02 | prevprev-match +0.12
+L3H3 2-gram via L1H0..5: -0.12 +0.02 +0.26 +0.05 +0.20 -0.01 | ind1 +0.02 | prevprev-match -0.24
+L3H4 2-gram via L1H0..5: -0.08 +0.20 +0.02 -0.04 +0.09 +0.01 | ind1 +0.21 | prevprev-match -0.17
+L3H5 2-gram via L1H0..5: -0.22 +0.65 +0.48 +0.94 +0.83 +0.33 | ind1 +0.75 | prevprev-match +0.95
+
+```

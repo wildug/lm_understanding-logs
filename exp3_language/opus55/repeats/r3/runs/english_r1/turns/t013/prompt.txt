@@ -1,0 +1,41 @@
+OUTPUT of run 12 of at most 100:
+```
+0 sv 26.3 top dims [103 249 226 124] [-0.63  0.38  0.37 -0.29] mass on outlier dims 0.77 max|u| 0.63
+1 sv 20.7 top dims [327  90 308  95] [ 0.15  0.13  0.13 -0.12] mass on outlier dims 0.05 max|u| 0.15
+2 sv 19.7 top dims [327 157 284 184] [-0.15  0.14  0.14 -0.13] mass on outlier dims 0.03 max|u| 0.15
+3 sv 19.3 top dims [321 296  45 365] [ 0.14  0.14 -0.13  0.13] mass on outlier dims 0.04 max|u| 0.14
+4 sv 18.6 top dims [164  82  84 146] [ 0.14 -0.13 -0.13 -0.13] mass on outlier dims 0.04 max|u| 0.14
+5 sv 18.2 top dims [343 247  34  41] [-0.13  0.13  0.13  0.13] mass on outlier dims 0.04 max|u| 0.13
+6 sv 17.9 top dims [267 215 380 162] [ 0.15 -0.13  0.13 -0.12] mass on outlier dims 0.03 max|u| 0.15
+7 sv 17.7 top dims [370 303 126 203] [-0.16 -0.15  0.15  0.14] mass on outlier dims 0.02 max|u| 0.16
+8 sv 17.0 top dims [251 144 156 200] [ 0.13  0.13 -0.12  0.12] mass on outlier dims 0.02 max|u| 0.13
+9 sv 16.7 top dims [ 14  77 118 176] [-0.13  0.13 -0.12  0.12] mass on outlier dims 0.02 max|u| 0.13
+10 sv 16.0 top dims [ 78  30 187 214] [-0.15 -0.14 -0.14 -0.13] mass on outlier dims 0.06 max|u| 0.15
+11 sv 15.2 top dims [ 18  58 205 294] [-0.16 -0.13  0.13 -0.12] mass on outlier dims 0.03 max|u| 0.16
+12 sv 14.8 top dims [190 268 376 309] [-0.16  0.16  0.15 -0.14] mass on outlier dims 0.03 max|u| 0.16
+13 sv 14.3 top dims [260  65 192 329] [-0.22  0.17 -0.16  0.15] mass on outlier dims 0.03 max|u| 0.22
+14 sv 14.1 top dims [352 368 112   0] [ 0.16 -0.14  0.13  0.13] mass on outlier dims 0.03 max|u| 0.16
+15 sv 13.5 top dims [349 294 263 134] [ 0.19  0.15  0.14 -0.14] mass on outlier dims 0.04 max|u| 0.19
+16 sv 13.3 top dims [196 166 200 211] [ 0.2  -0.16  0.15  0.14] mass on outlier dims 0.02 max|u| 0.20
+17 sv 12.5 top dims [ 94 238 114 105] [0.18 0.16 0.14 0.13] mass on outlier dims 0.03 max|u| 0.18
+18 sv 12.4 top dims [ 92  55   9 133] [0.16 0.15 0.15 0.15] mass on outlier dims 0.04 max|u| 0.16
+19 sv 12.0 top dims [ 26 291 345 289] [0.15 0.15 0.14 0.14] mass on outlier dims 0.01 max|u| 0.15
+20 sv 11.7 top dims [160 228 334  99] [-0.17  0.17 -0.14 -0.14] mass on outlier dims 0.04 max|u| 0.17
+21 sv 11.6 top dims [ 17 341 301 108] [ 0.2  -0.15  0.13 -0.13] mass on outlier dims 0.03 max|u| 0.20
+22 sv 10.4 top dims [ 76 225 381 138] [-0.14 -0.14  0.14  0.13] mass on outlier dims 0.03 max|u| 0.14
+23 sv 8.4 top dims [381  88 178 151] [-0.18 -0.17 -0.15  0.15] mass on outlier dims 0.02 max|u| 0.18
+24 sv 8.1 top dims [226 341 202  46] [ 0.14  0.14  0.13 -0.12] mass on outlier dims 0.06 max|u| 0.14
+25 sv 7.9 top dims [152 336   0 212] [-0.16  0.16  0.16  0.15] mass on outlier dims 0.05 max|u| 0.16
+26 sv 7.5 top dims [212 303 371 281] [ 0.18 -0.15  0.15  0.15] mass on outlier dims 0.01 max|u| 0.18
+27 sv 7.2 top dims [341 148 119 232] [-0.19  0.14 -0.14  0.13] mass on outlier dims 0.05 max|u| 0.19
+28 sv 5.8 top dims [327 249 222 226] [-0.51 -0.35  0.29  0.28] mass on outlier dims 0.32 max|u| 0.51
+29 sv 4.1 top dims [ 78 222 360  72] [ 0.55  0.43  0.36 -0.18] mass on outlier dims 0.68 max|u| 0.55
+30 sv 3.2 top dims [222  78 249 103] [ 0.47 -0.34  0.33  0.33] mass on outlier dims 0.66 max|u| 0.47
+31 sv 3.1 top dims [103 327 222  90] [ 0.36 -0.3  -0.27 -0.25] mass on outlier dims 0.26 max|u| 0.36
+32 sv 2.8 top dims [124  78 360 292] [-0.27  0.26 -0.16 -0.15] mass on outlier dims 0.18 max|u| 0.27
+33 sv 2.8 top dims [249  78 360 184] [ 0.34  0.33 -0.21  0.16] mass on outlier dims 0.33 max|u| 0.34
+W_proj.2 energy in proj3 top30 subspace: 0.116 (random 0.078)
+W_proj.1 energy in proj3 top30 subspace: 0.083 (random 0.078)
+W_o.3 energy in proj3 top30 subspace: 0.203 (random 0.078)
+
+```

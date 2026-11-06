@@ -1,0 +1,2 @@
+[2026-11-03T01:04:10+01:00] waiting for the Exp 3 driver
+[2026-11-03T10:19:43+01:00] stopped: the wait loop matched its own launcher's command line (pgrep -f); the steps below were run by hand

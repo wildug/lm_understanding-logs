@@ -1,0 +1,9 @@
+OUTPUT of run 22 of at most 100:
+```
+L3H5 cur>cur: tr+2.43 max0.44 min-0.20 | cur>prev5: tr+4.39 max0.58 min-0.15 | prev5>prev5: tr+4.88 max0.63 min-0.01 | prev5>cur: tr-1.87 max0.21 min-0.49 | cur>prev1: tr-0.62 max0.23 min-0.29
+L2H1 cur>cur: tr-0.97 max0.32 min-0.42 | cur>prev5: tr+4.32 max0.57 min-0.08 | prev5>prev5: tr+2.36 max0.38 min-0.08 | prev5>cur: tr-2.06 max0.16 min-0.41 | cur>prev1: tr+0.03 max0.24 min-0.29
+L3H1 cur>cur: tr-0.43 max0.28 min-0.27 | cur>prev5: tr+2.93 max0.46 min-0.14 | prev5>prev5: tr+1.46 max0.22 min-0.08 | prev5>cur: tr-0.93 max0.15 min-0.22 | cur>prev1: tr+0.30 max0.18 min-0.18
+L3H0 cur>cur: tr+0.29 max0.36 min-0.36 | cur>prev5: tr+1.01 max0.36 min-0.17 | prev5>prev5: tr+0.75 max0.24 min-0.12 | prev5>cur: tr+0.27 max0.25 min-0.25 | cur>prev1: tr-0.23 max0.18 min-0.21
+L3H4 cur>cur: tr+0.13 max0.27 min-0.27 | cur>prev5: tr+0.46 max0.22 min-0.13 | prev5>prev5: tr-0.19 max0.09 min-0.17 | prev5>cur: tr-0.10 max0.15 min-0.16 | cur>prev1: tr-0.24 max0.16 min-0.19
+
+```

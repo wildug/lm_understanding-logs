@@ -1,0 +1,23 @@
+OUTPUT of run 6 of at most 100:
+```
+B sv [16.481  9.761  1.425  0.528  0.183]
+L1H0 |qb|=6.69 |kb|=13.79 |r|=31.80 r-in-B=0.92 B@r=[-23.319 -17.639   2.352] | QK keyside-in-B 0.64 queryside-in-B 0.25 | top sv 9.5: key dir in B 0.91 query dir vs b-dir cos 0.48
+L1H1 |qb|=6.08 |kb|=13.93 |r|=29.51 r-in-B=0.92 B@r=[-21.281 -16.822   2.54 ] | QK keyside-in-B 0.66 queryside-in-B 0.27 | top sv 9.2: key dir in B 0.90 query dir vs b-dir cos 0.45
+L1H2 |qb|=5.56 |kb|=13.16 |r|=24.41 r-in-B=0.92 B@r=[-17.759 -13.803   1.036] | QK keyside-in-B 0.68 queryside-in-B 0.21 | top sv 9.4: key dir in B 0.92 query dir vs b-dir cos 0.37
+L1H3 |qb|=5.67 |kb|=13.74 |r|=27.13 r-in-B=0.92 B@r=[-19.134 -15.989   2.458] | QK keyside-in-B 0.69 queryside-in-B 0.27 | top sv 9.5: key dir in B 0.90 query dir vs b-dir cos 0.40
+L1H4 |qb|=5.35 |kb|=10.99 |r|=18.63 r-in-B=0.89 B@r=[-11.714 -11.697   1.653] | QK keyside-in-B 0.66 queryside-in-B 0.19 | top sv 8.5: key dir in B 0.92 query dir vs b-dir cos 0.30
+L1H5 |qb|=6.22 |kb|=14.15 |r|=31.17 r-in-B=0.93 B@r=[-22.256 -18.044   3.501] | QK keyside-in-B 0.66 queryside-in-B 0.28 | top sv 9.2: key dir in B 0.91 query dir vs b-dir cos 0.47
+L2H0 |qb|=4.27 |kb|=10.64 |r|=16.17 r-in-B=0.91 B@r=[-11.323  -9.388   0.679] | QK keyside-in-B 0.49 queryside-in-B 0.28 | top sv 5.6: key dir in B 0.92 query dir vs b-dir cos 0.52
+L2H1 |qb|=3.79 |kb|=10.12 |r|=15.05 r-in-B=0.90 B@r=[-10.248  -8.799   1.629] | QK keyside-in-B 0.30 queryside-in-B 0.19 | top sv 4.6: key dir in B 0.72 query dir vs b-dir cos 0.55
+L2H2 |qb|=3.78 |kb|=9.89 |r|=12.87 r-in-B=0.88 B@r=[-8.462 -7.473  1.43 ] | QK keyside-in-B 0.35 queryside-in-B 0.20 | top sv 4.1: key dir in B 0.89 query dir vs b-dir cos 0.57
+L2H3 |qb|=3.08 |kb|=7.45 |r|=8.48 r-in-B=0.78 B@r=[-4.632 -4.748  0.34 ] | QK keyside-in-B 0.30 queryside-in-B 0.13 | top sv 4.0: key dir in B 0.82 query dir vs b-dir cos 0.31
+L2H4 |qb|=4.32 |kb|=11.04 |r|=18.46 r-in-B=0.91 B@r=[-13.151 -10.416   0.375] | QK keyside-in-B 0.40 queryside-in-B 0.22 | top sv 6.5: key dir in B 0.81 query dir vs b-dir cos 0.50
+L2H5 |qb|=3.75 |kb|=10.38 |r|=16.19 r-in-B=0.92 B@r=[-11.888  -8.958   1.372] | QK keyside-in-B 0.32 queryside-in-B 0.19 | top sv 4.9: key dir in B 0.83 query dir vs b-dir cos 0.58
+L3H0 |qb|=1.76 |kb|=3.66 |r|=4.00 r-in-B=0.83 B@r=[-2.399 -2.292  0.216] | QK keyside-in-B 0.21 queryside-in-B 0.10 | top sv 3.5: key dir in B 0.71 query dir vs b-dir cos 0.25
+L3H1 |qb|=1.46 |kb|=3.02 |r|=2.24 r-in-B=0.69 B@r=[-0.945 -1.227 -0.046] | QK keyside-in-B 0.25 queryside-in-B 0.11 | top sv 2.8: key dir in B 0.69 query dir vs b-dir cos 0.11
+L3H2 |qb|=1.94 |kb|=3.36 |r|=3.96 r-in-B=0.79 B@r=[-2.169 -2.228  0.29 ] | QK keyside-in-B 0.25 queryside-in-B 0.14 | top sv 3.1: key dir in B 0.80 query dir vs b-dir cos 0.34
+L3H3 |qb|=1.30 |kb|=1.12 |r|=1.76 r-in-B=0.10 B@r=[ 0.147 -0.056 -0.093] | QK keyside-in-B 0.05 queryside-in-B 0.05 | top sv 2.6: key dir in B 0.05 query dir vs b-dir cos 0.05
+L3H4 |qb|=1.23 |kb|=1.27 |r|=1.15 r-in-B=0.20 B@r=[-0.193 -0.113 -0.058] | QK keyside-in-B 0.11 queryside-in-B 0.10 | top sv 1.9: key dir in B 0.07 query dir vs b-dir cos 0.05
+L3H5 |qb|=1.80 |kb|=3.33 |r|=3.95 r-in-B=0.85 B@r=[-2.583 -2.149  0.041] | QK keyside-in-B 0.25 queryside-in-B 0.11 | top sv 3.6: key dir in B 0.80 query dir vs b-dir cos 0.29
+
+```

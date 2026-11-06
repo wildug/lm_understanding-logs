@@ -1,0 +1,14 @@
+OUTPUT of run 2 of at most 100:
+```
+== k-readers: n=252 median=0.999 p95=7.369 max=10.043
+   [('H05->k15', np.float64(10.04)), ('H05->k13', np.float64(9.86)), ('H05->k11', np.float64(9.81)), ('H05->k10', np.float64(9.47)), ('H05->k12', np.float64(9.39)), ('H05->k14', np.float64(8.24)), ('H05->k20', np.float64(7.78)), ('H02->k15', np.float64(7.72)), ('H02->k13', np.float64(7.71)), ('H02->k11', np.float64(7.64)), ('H01->k15', np.float64(7.47)), ('H01->k13', np.float64(7.43)), ('H02->k12', np.float64(7.37)), ('H01->k11', np.float64(7.36))]
+== q-readers: n=252 median=1.062 p95=1.472 max=2.146
+   [('H03->q14', np.float64(2.15)), ('H03->q12', np.float64(2.05)), ('H03->q15', np.float64(1.99)), ('H03->q13', np.float64(1.95)), ('H03->q11', np.float64(1.92)), ('H03->q10', np.float64(1.89)), ('M0->q10', np.float64(1.54)), ('M0->q12', np.float64(1.54)), ('M0->q15', np.float64(1.54)), ('M0->q13', np.float64(1.53)), ('M0->q11', np.float64(1.52)), ('H05->q15', np.float64(1.51)), ('M0->q14', np.float64(1.49)), ('H00->q34', np.float64(1.46))]
+== v-readers: n=252 median=0.955 p95=1.320 max=2.202
+   [('H03->v11', np.float64(2.2)), ('H03->v15', np.float64(2.15)), ('H03->v10', np.float64(2.08)), ('H03->v13', np.float64(2.05)), ('H03->v12', np.float64(2.05)), ('H03->v14', np.float64(1.86)), ('M0->v11', np.float64(1.61)), ('M0->v15', np.float64(1.61)), ('M0->v13', np.float64(1.6)), ('M0->v10', np.float64(1.56)), ('M0->v12', np.float64(1.54)), ('M0->v14', np.float64(1.52)), ('M2->v34', np.float64(1.39)), ('H03->v24', np.float64(1.27))]
+== f-readers: n=66 median=1.023 p95=1.477 max=2.138
+   [('H03->f0', np.float64(2.14)), ('H03->f1', np.float64(1.56)), ('H13->f1', np.float64(1.54)), ('H11->f1', np.float64(1.48)), ('H15->f1', np.float64(1.46)), ('H12->f1', np.float64(1.41)), ('H04->f0', np.float64(1.4)), ('M0->f1', np.float64(1.36)), ('H10->f1', np.float64(1.3)), ('H22->f2', np.float64(1.29)), ('H20->f2', np.float64(1.25)), ('H24->f2', np.float64(1.24)), ('H23->f2', np.float64(1.21)), ('H34->f3', np.float64(1.21))]
+== writer strength (sum of top-3 scores to any later attention reader)
+H00:1.39  H01:7.42  H02:7.69  H03:2.17  H04:6.41  H05:9.90  M0:1.77  H10:1.23  H11:1.18  H12:1.22  H13:1.18  H14:1.29  H15:1.17  M1:1.22  H20:1.32  H21:1.09  H22:1.24  H23:1.22  H24:1.15  H25:1.09  M2:1.29  
+
+```

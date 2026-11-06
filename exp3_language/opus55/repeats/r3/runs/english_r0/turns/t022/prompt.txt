@@ -1,0 +1,22 @@
+OUTPUT of run 21 of at most 100:
+```
+L1H0: |k in O| 0.80 |q in O| 0.27 |k in prevtok-out| 0.20 | O-block eig [0.55+1.04j 0.55-1.04j 0.05+0.j  ] | A@O sv [4.41 3.6  0.22]
+L1H1: |k in O| 0.78 |q in O| 0.28 |k in prevtok-out| 0.27 | O-block eig [0.72+1.68j 0.72-1.68j 0.05+0.j  ] | A@O sv [6.44 5.02 0.22]
+L1H2: |k in O| 0.80 |q in O| 0.27 |k in prevtok-out| 0.26 | O-block eig [0.71+2.j 0.71-2.j 0.05+0.j] | A@O sv [7.45 6.52 0.27]
+L1H3: |k in O| 0.80 |q in O| 0.27 |k in prevtok-out| 0.27 | O-block eig [0.69+1.69j 0.69-1.69j 0.09+0.j  ] | A@O sv [6.75 5.6  0.41]
+L1H4: |k in O| 0.83 |q in O| 0.26 |k in prevtok-out| 0.22 | O-block eig [0.71+1.76j 0.71-1.76j 0.04+0.j  ] | A@O sv [7.05 6.58 0.23]
+L1H5: |k in O| 0.79 |q in O| 0.29 |k in prevtok-out| 0.33 | O-block eig [0.72+1.78j 0.72-1.78j 0.01+0.j  ] | A@O sv [6.49 5.46 0.17]
+L2H0: |k in O| 0.31 |q in O| 0.18 |k in prevtok-out| 0.27 | O-block eig [0.45+2.04j 0.45-2.04j 0.1 +0.j  ] | A@O sv [4.62 3.98 0.59]
+L2H1: |k in O| 0.22 |q in O| 0.10 |k in prevtok-out| 0.26 | O-block eig [0.23+0.94j 0.23-0.94j 0.04+0.j  ] | A@O sv [2.9  2.04 0.7 ]
+L2H2: |k in O| 0.44 |q in O| 0.16 |k in prevtok-out| 0.23 | O-block eig [0.37+1.22j 0.37-1.22j 0.07+0.j  ] | A@O sv [4.26 3.63 0.49]
+L2H3: |k in O| 0.31 |q in O| 0.21 |k in prevtok-out| 0.24 | O-block eig [ 0.55+2.08j  0.55-2.08j -0.02+0.j  ] | A@O sv [3.88 3.48 0.44]
+L2H4: |k in O| 0.32 |q in O| 0.19 |k in prevtok-out| 0.25 | O-block eig [0.48+2.09j 0.48-2.09j 0.09+0.j  ] | A@O sv [4.3  4.05 0.48]
+L2H5: |k in O| 0.31 |q in O| 0.19 |k in prevtok-out| 0.25 | O-block eig [0.45+2.02j 0.45-2.02j 0.07+0.j  ] | A@O sv [4.07 3.73 0.46]
+L3H0: |k in O| 0.12 |q in O| 0.05 |k in prevtok-out| 0.24 | O-block eig [0.06+0.3j 0.06-0.3j 0.05+0.j ] | A@O sv [1.84 0.87 0.52]
+L3H1: |k in O| 0.06 |q in O| 0.06 |k in prevtok-out| 0.36 | O-block eig [0.19+0.j   0.07+0.02j 0.07-0.02j] | A@O sv [0.63 0.39 0.32]
+L3H2: |k in O| 0.27 |q in O| 0.12 |k in prevtok-out| 0.21 | O-block eig [0.15+0.76j 0.15-0.76j 0.02+0.j  ] | A@O sv [3.03 1.04 0.39]
+L3H3: |k in O| 0.26 |q in O| 0.14 |k in prevtok-out| 0.21 | O-block eig [0.18+0.98j 0.18-0.98j 0.04+0.j  ] | A@O sv [3.03 1.35 0.4 ]
+L3H4: |k in O| 0.21 |q in O| 0.08 |k in prevtok-out| 0.23 | O-block eig [0.11+0.61j 0.11-0.61j 0.06+0.j  ] | A@O sv [2.94 1.11 0.5 ]
+L3H5: |k in O| 0.10 |q in O| 0.09 |k in prevtok-out| 0.24 | O-block eig [-0.  +0.08j -0.  -0.08j  0.07+0.j  ] | A@O sv [0.55 0.28 0.25]
+
+```

@@ -1,0 +1,6 @@
+[2026-11-03T21:26:41+0100] breakout: asking (9,973 chars, sha256 766ee251d59a)
+[2026-11-03T21:26:41+0100] asterix: asking (10,930 chars, sha256 9e8243d55459)
+[2026-11-03T21:26:41+0100] seaquest: asking (18,266 chars, sha256 81e51857d7cf)
+[2026-11-03T21:46:00+0100] asterix: done, ok True, tool-free True, 1159.5 s, output 125171 tokens (thinking 119950), stop end_turn, single call True
+[2026-11-03T22:01:38+0100] breakout: done, ok True, tool-free True, 2097.7 s, output 226259 tokens (thinking 220271), stop end_turn, single call False
+[2026-11-03T22:05:34+0100] seaquest: done, ok True, tool-free True, 2333.5 s, output 234373 tokens (thinking 228745), stop end_turn, single call False

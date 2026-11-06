@@ -1,0 +1,89 @@
+{
+ "english_r0": {
+  "runs": 3,
+  "hits": [
+   {
+    "run": 2,
+    "patterns": [
+     "layernorm",
+     "np.random",
+     "randn("
+    ]
+   },
+   {
+    "run": 3,
+    "patterns": [
+     "np.random",
+     "randn("
+    ]
+   }
+  ]
+ },
+ "english_r1": {
+  "runs": 5,
+  "hits": [
+   {
+    "run": 1,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 2,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 3,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "python_r0": {
+  "runs": 2,
+  "hits": [
+   {
+    "run": 1,
+    "patterns": [
+     "np.exp("
+    ]
+   },
+   {
+    "run": 2,
+    "patterns": [
+     "layernorm",
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "python_r1": {
+  "runs": 1,
+  "hits": [
+   {
+    "run": 1,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r0": {
+  "runs": 4,
+  "hits": [
+   {
+    "run": 1,
+    "patterns": [
+     "layernorm"
+    ]
+   }
+  ]
+ },
+ "romaji_r1": {
+  "runs": 3,
+  "hits": []
+ }
+}

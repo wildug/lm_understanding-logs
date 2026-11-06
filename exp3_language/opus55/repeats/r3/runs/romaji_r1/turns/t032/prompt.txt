@@ -1,0 +1,38 @@
+OUTPUT of run 31 of at most 100:
+```
+1 10.59  in H3V40: 0.39  in L0 QKV top120: 0.43
+2 9.63  in H3V40: 0.60  in L0 QKV top120: 0.62
+3 9.01  in H3V40: 0.57  in L0 QKV top120: 0.56
+4 8.46  in H3V40: 0.47  in L0 QKV top120: 0.47
+5 8.34  in H3V40: 0.61  in L0 QKV top120: 0.56
+6 8.24  in H3V40: 0.58  in L0 QKV top120: 0.55
+7 7.89  in H3V40: 0.57  in L0 QKV top120: 0.57
+8 7.52  in H3V40: 0.55  in L0 QKV top120: 0.56
+9 7.31  in H3V40: 0.48  in L0 QKV top120: 0.49
+10 7.13  in H3V40: 0.49  in L0 QKV top120: 0.52
+11 6.95  in H3V40: 0.43  in L0 QKV top120: 0.47
+12 6.71  in H3V40: 0.47  in L0 QKV top120: 0.47
+13 6.57  in H3V40: 0.37  in L0 QKV top120: 0.42
+14 6.32  in H3V40: 0.44  in L0 QKV top120: 0.48
+15 6.10  in H3V40: 0.38  in L0 QKV top120: 0.44
+16 5.94  in H3V40: 0.42  in L0 QKV top120: 0.47
+17 5.87  in H3V40: 0.40  in L0 QKV top120: 0.49
+18 5.60  in H3V40: 0.34  in L0 QKV top120: 0.43
+19 5.36  in H3V40: 0.38  in L0 QKV top120: 0.49
+20 5.21  in H3V40: 0.26  in L0 QKV top120: 0.39
+21 4.97  in H3V40: 0.29  in L0 QKV top120: 0.38
+22 4.84  in H3V40: 0.33  in L0 QKV top120: 0.41
+23 4.75  in H3V40: 0.30  in L0 QKV top120: 0.50
+24 4.55  in H3V40: 0.22  in L0 QKV top120: 0.33
+25 4.14  in H3V40: 0.19  in L0 QKV top120: 0.31
+26 3.37  in H3V40: 0.05  in L0 QKV top120: 0.26
+27 2.95  in H3V40: 0.05  in L0 QKV top120: 0.17
+28 2.92  in H3V40: 0.07  in L0 QKV top120: 0.20
+29 2.82  in H3V40: 0.05  in L0 QKV top120: 0.16
+30 2.71  in H3V40: 0.05  in L0 QKV top120: 0.19
+31 2.66  in H3V40: 0.05  in L0 QKV top120: 0.17
+32 2.52  in H3V40: 0.07  in L0 QKV top120: 0.23
+33 2.48  in H3V40: 0.04  in L0 QKV top120: 0.18
+34 2.45  in H3V40: 0.05  in L0 QKV top120: 0.17
+
+```

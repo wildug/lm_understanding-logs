@@ -1,0 +1,29 @@
+OUTPUT of run 49 of at most 100:
+```
+L1H0 nonmassive keybias norm 1.51 L0H3out:0.16 MLP0out:0.64 L0read(tok+pos):0.06
+L1H1 nonmassive keybias norm 1.38 L0H3out:0.12 MLP0out:0.62 L0read(tok+pos):0.26
+L1H2 nonmassive keybias norm 1.15 L0H3out:0.17 MLP0out:0.50 L0read(tok+pos):0.20
+L1H3 nonmassive keybias norm 1.26 L0H3out:0.16 MLP0out:0.68 L0read(tok+pos):0.32
+L1H4 nonmassive keybias norm 1.00 L0H3out:0.13 MLP0out:0.51 L0read(tok+pos):0.14
+L1H5 nonmassive keybias norm 1.43 L0H3out:0.09 MLP0out:0.55 L0read(tok+pos):0.38
+L2H0 nonmassive keybias norm 0.80 L0H3out:0.03 MLP0out:0.15 L0read(tok+pos):0.31
+L2H1 nonmassive keybias norm 0.76 L0H3out:0.07 MLP0out:0.27 L0read(tok+pos):0.13
+L2H2 nonmassive keybias norm 0.69 L0H3out:0.10 MLP0out:0.13 L0read(tok+pos):0.11
+L2H3 nonmassive keybias norm 0.64 L0H3out:0.09 MLP0out:0.18 L0read(tok+pos):0.08
+L2H4 nonmassive keybias norm 0.92 L0H3out:0.06 MLP0out:0.20 L0read(tok+pos):0.19
+L2H5 nonmassive keybias norm 0.74 L0H3out:0.05 MLP0out:0.18 L0read(tok+pos):0.08
+cosine between keybias dirs:
+ [[ 1.   -0.19 -0.01 -0.23  0.01  0.01  0.17 -0.05  0.1   0.05 -0.02 -0.14]
+ [-0.19  1.   -0.05  0.05 -0.05  0.01 -0.19  0.26 -0.05  0.06 -0.06  0.01]
+ [-0.01 -0.05  1.   -0.18  0.05 -0.17  0.02  0.1   0.07 -0.14  0.18 -0.03]
+ [-0.23  0.05 -0.18  1.   -0.    0.08 -0.27  0.06  0.14  0.02 -0.03 -0.02]
+ [ 0.01 -0.05  0.05 -0.    1.   -0.02  0.29 -0.05 -0.2   0.15 -0.02 -0.1 ]
+ [ 0.01  0.01 -0.17  0.08 -0.02  1.   -0.03  0.06 -0.11  0.03 -0.2   0.05]
+ [ 0.17 -0.19  0.02 -0.27  0.29 -0.03  1.   -0.16 -0.28 -0.09 -0.12 -0.11]
+ [-0.05  0.26  0.1   0.06 -0.05  0.06 -0.16  1.   -0.06  0.   -0.02 -0.05]
+ [ 0.1  -0.05  0.07  0.14 -0.2  -0.11 -0.28 -0.06  1.   -0.01  0.12 -0.01]
+ [ 0.05  0.06 -0.14  0.02  0.15  0.03 -0.09  0.   -0.01  1.    0.01  0.02]
+ [-0.02 -0.06  0.18 -0.03 -0.02 -0.2  -0.12 -0.02  0.12  0.01  1.   -0.02]
+ [-0.14  0.01 -0.03 -0.02 -0.1   0.05 -0.11 -0.05 -0.01  0.02 -0.02  1.  ]]
+
+```

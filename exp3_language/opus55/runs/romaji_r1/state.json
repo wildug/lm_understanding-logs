@@ -1,0 +1,7 @@
+{
+ "turn": 50,
+ "runs": 49,
+ "session": "11dfaee3-aebf-43bd-b1ba-962dbf2983f7",
+ "done": true,
+ "next": "OUTPUT of run 49 of at most 100:\n```\nL3H3: query O3 (tok i-1) vs key OV_L1h OV3 (tok j-2 if L1h attends j-1):\n[2.31, 1.3, 1.51, 0.56, -0.29, 1.72]\nL3H3: query T (tok i) vs key OV_L1h T (tok at L1h's attended pos):\n[1.08, 0.62, 0.29, -0.01, -0.04, 0.99]\nL3H3: query T vs key OV_L2h T: [0.15, 1.02, 0.19, 0.61, 0.48, 0.86]\nL3H3: query O3 vs key OV_L2h OV3: [1.04, 1.61, 0.75, 0.48, 1.16, 1.8]\nL2H4: query T vs key OV_L1h T: [0.2, 0.51, -0.34, -0.6, 0.2, 0.62]\nL2H2: query T vs key OV_L1h T: [0.24, 0.17, -0.15, 0.07, -0.4, 0.22]\nL2H0: query T vs key OV_L1h T: [-0.2, 0.25, -0.15, 0.2, -0.32, 0.21]\n\n```"
+}

@@ -1,0 +1,60 @@
+OUTPUT of run 10 of at most 100:
+```
+pair (a -> b): copy-score = sum Re(eig)/sum|eig| of M_b @ OV_a ; maxRe ; fro   [random ~0]
+top 25 by copy-score:
+L0H4 -> L1H4  cs=0.970 maxRe=0.413 fro=3.02
+L0H4 -> L1H3  cs=0.955 maxRe=0.311 fro=2.73
+L0H1 -> L1H4  cs=0.951 maxRe=0.711 fro=5.35
+L0H4 -> L1H1  cs=0.918 maxRe=0.192 fro=2.58
+L0H0 -> L1H4  cs=0.884 maxRe=1.069 fro=7.07
+L0H5 -> L1H4  cs=0.881 maxRe=0.591 fro=7.69
+L0H4 -> L1H2  cs=0.865 maxRe=0.347 fro=3.02
+L0H0 -> L2H4  cs=0.855 maxRe=0.585 fro=4.35
+L0H4 -> L1H0  cs=0.844 maxRe=0.108 fro=1.87
+L0H2 -> L3H1  cs=0.842 maxRe=0.050 fro=0.38
+L0H0 -> L2H5  cs=0.830 maxRe=0.356 fro=4.08
+L0H0 -> L2H3  cs=0.830 maxRe=0.368 fro=3.91
+L0H5 -> L3H4  cs=0.828 maxRe=0.454 fro=2.97
+L0H5 -> L3H2  cs=0.825 maxRe=0.273 fro=3.05
+L0H0 -> L2H2  cs=0.794 maxRe=0.434 fro=3.94
+L0H0 -> L3H4  cs=0.794 maxRe=0.304 fro=2.47
+L0H4 -> L2H4  cs=0.776 maxRe=0.224 fro=1.87
+L0H1 -> L3H4  cs=0.774 maxRe=0.234 fro=1.88
+L0H4 -> L2H2  cs=0.771 maxRe=0.182 fro=1.71
+L0H1 -> L2H2  cs=0.765 maxRe=0.131 fro=3.13
+L0H1 -> L2H3  cs=0.738 maxRe=0.179 fro=3.02
+L0H5 -> L3H3  cs=0.731 maxRe=0.106 fro=3.09
+L0H0 -> L3H2  cs=0.730 maxRe=0.186 fro=2.54
+L0H4 -> L3H4  cs=0.728 maxRe=0.146 fro=1.07
+L1H3 -> L3H1  cs=0.725 maxRe=0.160 fro=1.36
+bottom 8:
+L0H3 -> L2H4  cs=-0.478 maxRe=0.005 fro=0.41
+L1H0 -> L2H0  cs=-0.482 maxRe=0.069 fro=1.60
+L0H3 -> L2H5  cs=-0.519 maxRe=0.003 fro=0.37
+L0H3 -> L1H3  cs=-0.524 maxRe=0.002 fro=0.36
+L0H3 -> L2H0  cs=-0.534 maxRe=0.005 fro=0.41
+L0H3 -> L1H1  cs=-0.558 maxRe=0.002 fro=0.34
+L0H3 -> L1H5  cs=-0.559 maxRe=0.005 fro=0.36
+L0H3 -> L1H0  cs=-0.686 maxRe=0.002 fro=0.24
+
+From L0H2 to every later head:
+L0H2 -> L1H0 cs=-0.200 maxRe=0.003 fro=0.107
+L0H2 -> L1H1 cs=-0.003 maxRe=0.015 fro=0.213
+L0H2 -> L1H2 cs=0.297 maxRe=0.021 fro=0.227
+L0H2 -> L1H3 cs=0.332 maxRe=0.021 fro=0.220
+L0H2 -> L1H4 cs=0.331 maxRe=0.017 fro=0.196
+L0H2 -> L1H5 cs=0.145 maxRe=0.019 fro=0.267
+L0H2 -> L2H0 cs=-0.099 maxRe=0.013 fro=0.389
+L0H2 -> L2H1 cs=-0.114 maxRe=0.014 fro=0.305
+L0H2 -> L2H2 cs=0.023 maxRe=0.008 fro=0.208
+L0H2 -> L2H3 cs=0.062 maxRe=0.017 fro=0.286
+L0H2 -> L2H4 cs=-0.172 maxRe=0.010 fro=0.334
+L0H2 -> L2H5 cs=0.008 maxRe=0.012 fro=0.317
+L0H2 -> L3H0 cs=-0.045 maxRe=0.012 fro=0.309
+L0H2 -> L3H1 cs=0.842 maxRe=0.050 fro=0.376
+L0H2 -> L3H2 cs=0.069 maxRe=0.008 fro=0.180
+L0H2 -> L3H3 cs=0.029 maxRe=0.007 fro=0.195
+L0H2 -> L3H4 cs=-0.107 maxRe=0.011 fro=0.238
+L0H2 -> L3H5 cs=0.059 maxRe=0.004 fro=0.113
+
+```

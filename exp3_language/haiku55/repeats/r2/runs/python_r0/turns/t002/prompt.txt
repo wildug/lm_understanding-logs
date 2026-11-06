@@ -1,0 +1,48 @@
+OUTPUT of run 1 of at most 100:
+```
+== LayerNorm params ==
+ln1_w.0: mean=0.268 std=0.215 min=0.017 max=1.013 argmax_absmax=211
+ln1_b.0: mean=0.001 std=0.037 min=-0.121 max=0.142 argmax_absmax=153
+ln2_w.0: mean=0.817 std=0.331 min=0.047 max=1.641 argmax_absmax=150
+ln2_b.0: mean=0.018 std=0.067 min=-0.554 max=0.166 argmax_absmax=123
+ln1_w.1: mean=0.475 std=0.096 min=0.198 max=1.210 argmax_absmax=273
+ln1_b.1: mean=0.022 std=0.153 min=-1.050 max=0.910 argmax_absmax=123
+ln2_w.1: mean=1.011 std=0.158 min=0.014 max=1.471 argmax_absmax=186
+ln2_b.1: mean=0.028 std=0.144 min=-0.374 max=0.365 argmax_absmax=123
+ln1_w.2: mean=0.734 std=0.071 min=0.344 max=0.905 argmax_absmax=273
+ln1_b.2: mean=0.024 std=0.132 min=-0.942 max=0.733 argmax_absmax=21
+ln2_w.2: mean=1.275 std=0.113 min=0.078 max=1.502 argmax_absmax=7
+ln2_b.2: mean=0.019 std=0.147 min=-0.416 max=0.364 argmax_absmax=7
+ln1_w.3: mean=0.769 std=0.047 min=0.451 max=0.878 argmax_absmax=270
+ln1_b.3: mean=0.010 std=0.094 min=-0.514 max=0.629 argmax_absmax=146
+ln2_w.3: mean=1.255 std=0.089 min=0.262 max=1.457 argmax_absmax=197
+ln2_b.3: mean=0.014 std=0.127 min=-0.511 max=0.381 argmax_absmax=123
+== Matrices ==
+W_q.0 shape=(384, 384) fro=22.70 std=0.0591 top_sv=[5.04 5.   4.7  4.38] sv1/sv10=1.28 rank90=61
+W_k.0 shape=(384, 384) fro=23.21 std=0.0605 top_sv=[6.2  5.05 4.57 4.54] sv1/sv10=1.52 rank90=60
+W_v.0 shape=(384, 384) fro=18.20 std=0.0474 top_sv=[4.55 4.02 3.74 3.5 ] sv1/sv10=1.46 rank90=66
+W_o.0 shape=(384, 384) fro=19.60 std=0.0510 top_sv=[6.68 5.24 2.83 2.68] sv1/sv10=2.70 rank90=75
+W_fc.0 shape=(1536, 384) fro=51.65 std=0.0672 top_sv=[18.11 12.28  8.47  7.9 ] sv1/sv10=2.66 rank90=87
+W_proj.0 shape=(384, 1536) fro=45.81 std=0.0596 top_sv=[10.93  7.58  6.63  6.29] sv1/sv10=1.95 rank90=135
+W_q.1 shape=(384, 384) fro=31.68 std=0.0825 top_sv=[8.98 7.14 6.08 5.87] sv1/sv10=1.90 rank90=66
+W_k.1 shape=(384, 384) fro=28.60 std=0.0745 top_sv=[10.97  9.45  5.44  4.84] sv1/sv10=2.76 rank90=68
+W_v.1 shape=(384, 384) fro=28.47 std=0.0741 top_sv=[5.35 5.06 4.98 4.82] sv1/sv10=1.29 rank90=84
+W_o.1 shape=(384, 384) fro=26.15 std=0.0681 top_sv=[4.19 3.65 3.38 3.35] sv1/sv10=1.36 rank90=119
+W_fc.1 shape=(1536, 384) fro=80.26 std=0.1045 top_sv=[20.8  14.14 13.83 13.43] sv1/sv10=1.75 rank90=93
+W_proj.1 shape=(384, 1536) fro=75.12 std=0.0978 top_sv=[7.62 7.36 6.91 6.49] sv1/sv10=1.29 rank90=280
+W_q.2 shape=(384, 384) fro=37.48 std=0.0976 top_sv=[5.07 4.74 4.46 4.39] sv1/sv10=1.26 rank90=170
+W_k.2 shape=(384, 384) fro=36.36 std=0.0947 top_sv=[8.29 7.35 5.06 4.47] sv1/sv10=2.23 rank90=169
+W_v.2 shape=(384, 384) fro=34.75 std=0.0905 top_sv=[3.89 3.82 3.79 3.65] sv1/sv10=1.10 rank90=176
+W_o.2 shape=(384, 384) fro=34.21 std=0.0891 top_sv=[4.44 4.07 3.77 3.46] sv1/sv10=1.37 rank90=190
+W_fc.2 shape=(1536, 384) fro=79.45 std=0.1035 top_sv=[14.83  8.05  7.92  7.76] sv1/sv10=2.01 rank90=252
+W_proj.2 shape=(384, 1536) fro=77.48 std=0.1009 top_sv=[10.09  8.98  8.07  7.91] sv1/sv10=1.41 rank90=272
+W_q.3 shape=(384, 384) fro=33.94 std=0.0884 top_sv=[4.15 3.95 3.87 3.6 ] sv1/sv10=1.24 rank90=186
+W_k.3 shape=(384, 384) fro=33.22 std=0.0865 top_sv=[4.89 3.93 3.62 3.44] sv1/sv10=1.52 rank90=190
+W_v.3 shape=(384, 384) fro=38.94 std=0.1014 top_sv=[4.7  4.36 4.25 4.21] sv1/sv10=1.17 rank90=179
+W_o.3 shape=(384, 384) fro=39.02 std=0.1016 top_sv=[9.18 6.63 4.44 4.11] sv1/sv10=2.33 rank90=172
+W_fc.3 shape=(1536, 384) fro=78.19 std=0.1018 top_sv=[14.37  8.18  7.97  7.83] sv1/sv10=2.25 rank90=279
+W_proj.3 shape=(384, 1536) fro=85.09 std=0.1108 top_sv=[28.18 20.29 19.29 19.13] sv1/sv10=1.70 rank90=25
+== Other ==
+keys: 40 ['W_fc.0', 'W_fc.1', 'W_fc.2', 'W_fc.3', 'W_k.0'] ...
+
+```

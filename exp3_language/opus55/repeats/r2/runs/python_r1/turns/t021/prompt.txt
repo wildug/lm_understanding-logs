@@ -1,0 +1,6 @@
+OUTPUT of run 20 of at most 100:
+```
+MLP0 input energy fractions: P:0.012(base 0.042) T:0.179(base 0.070) avg:0.022(base 0.008) o0:0.023(base 0.016) o1:0.090(base 0.070) o2:0.065(base 0.070) o3:0.019(base 0.016) o4:0.042(base 0.016) o5:0.108(base 0.070)
+MLP1 input energy fractions: P:0.031 T:0.126 avg:0.006 o0:0.014 o1:0.103 o2:0.058 o3:0.011 o4:0.018 o5:0.216
+
+```

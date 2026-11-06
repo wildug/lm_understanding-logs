@@ -1,0 +1,17 @@
+OUTPUT of run 9 of at most 100:
+```
+0 QK sv1 1.98 a.b=0.49  |P a|=0.82 |P b|=0.89
+   energy of Q,K,V rows in plane P: 0.209 0.303 0.003 (random 0.005)
+1 QK sv1 1.20 a.b=-0.41  |P a|=0.34 |P b|=0.35
+   energy of Q,K,V rows in plane P: 0.198 0.059 0.461 (random 0.005)
+2 QK sv1 0.82 a.b=-0.54  |P a|=0.67 |P b|=0.46
+   energy of Q,K,V rows in plane P: 0.243 0.077 0.471 (random 0.005)
+3 QK sv1 1.95 a.b=0.66  |P a|=0.82 |P b|=0.89
+   energy of Q,K,V rows in plane P: 0.044 0.208 0.003 (random 0.005)
+4 QK sv1 0.64 a.b=-0.17  |P a|=0.37 |P b|=0.47
+   energy of Q,K,V rows in plane P: 0.087 0.047 0.280 (random 0.005)
+5 QK sv1 0.26 a.b=-0.14  |P a|=0.91 |P b|=0.16
+   energy of Q,K,V rows in plane P: 0.453 0.007 0.723 (random 0.005)
+top coords of P plane [(np.int64(162), 0.4, 0.97), (np.int64(99), 0.37, 0.92), (np.int64(211), 0.35, 0.9), (np.int64(184), 0.32, 0.97), (np.int64(180), 0.32, 0.98), (np.int64(223), 0.29, 0.8), (np.int64(228), 0.26, 0.79), (np.int64(354), 0.25, 0.75), (np.int64(39), 0.25, 0.8), (np.int64(65), 0.24, 0.75), (np.int64(240), 0.23, 0.65), (np.int64(173), 0.22, 0.79)]
+
+```

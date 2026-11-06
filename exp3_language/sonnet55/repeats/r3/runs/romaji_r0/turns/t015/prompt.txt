@@ -1,0 +1,19 @@
+OUTPUT of run 14 of at most 100:
+```
+dim S_pos 40  overlap between P and S_pos (frac of P energy in S_pos): 0.16
+Layer-0 heads: top singular dirs of QK (q-side u, k-side v): fraction of unit vector inside S_pos / inside P (chance .10 / .07)
+L0H0: r0 s=0.248 q:pos 0.79 tok 0.24 | k:pos 0.87 tok 0.11 || r1 s=0.102 q:pos 0.67 tok 0.15 | k:pos 0.45 tok 0.44 || r2 s=0.047 q:pos 0.60 tok 0.24 | k:pos 0.58 tok 0.39
+L0H1: r0 s=0.150 q:pos 0.66 tok 0.17 | k:pos 0.51 tok 0.12 || r1 s=0.042 q:pos 0.83 tok 0.08 | k:pos 0.32 tok 0.50 || r2 s=0.021 q:pos 0.33 tok 0.13 | k:pos 0.40 tok 0.08
+L0H2: r0 s=0.102 q:pos 0.78 tok 0.10 | k:pos 0.53 tok 0.28 || r1 s=0.018 q:pos 0.41 tok 0.17 | k:pos 0.57 tok 0.10 || r2 s=0.016 q:pos 0.35 tok 0.12 | k:pos 0.39 tok 0.18
+L0H3: r0 s=0.244 q:pos 1.00 tok 0.12 | k:pos 1.00 tok 0.08 || r1 s=0.223 q:pos 1.00 tok 0.07 | k:pos 1.00 tok 0.06 || r2 s=0.201 q:pos 1.00 tok 0.10 | k:pos 1.00 tok 0.08
+L0H4: r0 s=0.080 q:pos 0.66 tok 0.18 | k:pos 0.40 tok 0.26 || r1 s=0.022 q:pos 0.51 tok 0.12 | k:pos 0.57 tok 0.18 || r2 s=0.019 q:pos 0.52 tok 0.14 | k:pos 0.51 tok 0.13
+L0H5: r0 s=0.032 q:pos 0.81 tok 0.10 | k:pos 0.24 tok 0.65 || r1 s=0.004 q:pos 0.23 tok 0.13 | k:pos 0.26 tok 0.09 || r2 s=0.003 q:pos 0.36 tok 0.20 | k:pos 0.37 tok 0.11
+fraction of Wq,Wk energy in S_pos and P (L0):
+L0H0: q pos 0.61 tok 0.18 | k pos 0.68 tok 0.18 | v pos 0.15 tok 0.65
+L0H1: q pos 0.54 tok 0.13 | k pos 0.37 tok 0.13 | v pos 0.62 tok 0.12
+L0H2: q pos 0.52 tok 0.11 | k pos 0.36 tok 0.15 | v pos 0.62 tok 0.11
+L0H3: q pos 0.83 tok 0.13 | k pos 0.91 tok 0.12 | v pos 0.21 tok 0.76
+L0H4: q pos 0.46 tok 0.13 | k pos 0.36 tok 0.15 | v pos 0.51 tok 0.11
+L0H5: q pos 0.53 tok 0.09 | k pos 0.24 tok 0.16 | v pos 0.79 tok 0.12
+
+```

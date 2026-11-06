@@ -1,0 +1,20 @@
+OUTPUT of run 16 of at most 100:
+```
+H0 OV sv [0.96 0.9  0.82 0.64 0.56 0.48 0.44 0.41 0.37 0.35 0.33 0.31 0.26 0.24 0.21 0.2  0.17 0.14 0.13 0.11]
+--- P_est dim 8
+L0 H0: frac 14.5x tr -0.01 fro 0.02 cplx 0.57 | H1: frac 10.9x tr -0.01 fro 0.01 cplx 0.03 | H2: frac 15.1x tr -0.01 fro 0.01 cplx 0.04 | H3: frac 2.1x tr +0.03 fro 0.02 cplx 0.20 | H4: frac 5.1x tr -0.00 fro 0.00 cplx 0.20 | H5: frac 31.7x tr -0.00 fro 0.00 cplx 0.07
+L1 H0: frac 5.8x tr -0.12 fro 0.10 cplx 0.13 | H1: frac 14.6x tr -0.14 fro 0.15 cplx 0.13 | H2: frac 4.0x tr -0.06 fro 0.07 cplx 0.64 | H3: frac 7.6x tr -0.05 fro 0.10 cplx 0.18 | H4: frac 3.3x tr -0.08 fro 0.06 cplx 0.29 | H5: frac 5.9x tr -0.13 fro 0.09 cplx 0.14
+L2 H0: frac 1.3x tr -0.02 fro 0.04 cplx 0.22 | H1: frac 1.0x tr +0.01 fro 0.04 cplx 0.59 | H2: frac 1.6x tr -0.03 fro 0.05 cplx 0.38 | H3: frac 1.0x tr -0.00 fro 0.03 cplx 0.54 | H4: frac 1.0x tr +0.00 fro 0.05 cplx 0.25 | H5: frac 1.3x tr -0.03 fro 0.05 cplx 0.48
+L3 H0: frac 1.0x tr +0.03 fro 0.04 cplx 0.64 | H1: frac 0.8x tr +0.02 fro 0.02 cplx 0.33 | H2: frac 0.8x tr -0.00 fro 0.03 cplx 0.63 | H3: frac 1.8x tr +0.09 fro 0.05 cplx 0.11 | H4: frac 1.5x tr +0.01 fro 0.02 cplx 0.24 | H5: frac 0.8x tr +0.00 fro 0.03 cplx 0.37
+--- P_est dim 12
+L0 H0: frac 8.3x tr -0.01 fro 0.03 cplx 0.57 | H1: frac 6.0x tr -0.01 fro 0.01 cplx 0.11 | H2: frac 8.3x tr -0.01 fro 0.01 cplx 0.06 | H3: frac 1.2x tr +0.03 fro 0.02 cplx 0.28 | H4: frac 4.9x tr -0.00 fro 0.01 cplx 0.17 | H5: frac 16.3x tr -0.00 fro 0.00 cplx 0.09
+L1 H0: frac 4.0x tr -0.17 fro 0.12 cplx 0.24 | H1: frac 8.7x tr -0.20 fro 0.17 cplx 0.11 | H2: frac 3.4x tr -0.09 fro 0.10 cplx 0.44 | H3: frac 5.8x tr -0.13 fro 0.14 cplx 0.25 | H4: frac 2.9x tr -0.13 fro 0.09 cplx 0.27 | H5: frac 5.7x tr -0.23 fro 0.14 cplx 0.27
+L2 H0: frac 1.3x tr -0.05 fro 0.06 cplx 0.42 | H1: frac 1.2x tr +0.00 fro 0.07 cplx 0.52 | H2: frac 1.1x tr -0.05 fro 0.06 cplx 0.47 | H3: frac 0.9x tr -0.01 fro 0.05 cplx 0.58 | H4: frac 1.0x tr -0.02 fro 0.07 cplx 0.43 | H5: frac 1.3x tr -0.06 fro 0.08 cplx 0.49
+L3 H0: frac 1.0x tr +0.05 fro 0.06 cplx 0.51 | H1: frac 0.9x tr +0.02 fro 0.04 cplx 0.63 | H2: frac 1.0x tr -0.00 fro 0.04 cplx 0.72 | H3: frac 1.4x tr +0.12 fro 0.07 cplx 0.25 | H4: frac 1.1x tr +0.01 fro 0.02 cplx 0.49 | H5: frac 1.1x tr +0.00 fro 0.05 cplx 0.41
+--- P_est dim 16
+L0 H0: frac 5.9x tr -0.01 fro 0.03 cplx 0.55 | H1: frac 4.5x tr -0.01 fro 0.01 cplx 0.12 | H2: frac 5.7x tr -0.01 fro 0.01 cplx 0.11 | H3: frac 1.1x tr +0.04 fro 0.03 cplx 0.37 | H4: frac 3.6x tr -0.00 fro 0.01 cplx 0.24 | H5: frac 11.0x tr -0.00 fro 0.00 cplx 0.16
+L1 H0: frac 3.4x tr -0.23 fro 0.15 cplx 0.22 | H1: frac 6.1x tr -0.27 fro 0.19 cplx 0.18 | H2: frac 3.1x tr -0.15 fro 0.13 cplx 0.46 | H3: frac 4.5x tr -0.19 fro 0.16 cplx 0.24 | H4: frac 3.0x tr -0.19 fro 0.12 cplx 0.22 | H5: frac 4.9x tr -0.33 fro 0.17 cplx 0.27
+L2 H0: frac 1.3x tr -0.09 fro 0.08 cplx 0.50 | H1: frac 1.3x tr -0.01 fro 0.10 cplx 0.63 | H2: frac 1.3x tr -0.08 fro 0.08 cplx 0.50 | H3: frac 1.0x tr -0.03 fro 0.07 cplx 0.59 | H4: frac 1.2x tr -0.05 fro 0.10 cplx 0.49 | H5: frac 1.3x tr -0.09 fro 0.11 cplx 0.51
+L3 H0: frac 1.0x tr +0.06 fro 0.08 cplx 0.56 | H1: frac 0.8x tr +0.02 fro 0.05 cplx 0.56 | H2: frac 0.9x tr -0.00 fro 0.06 cplx 0.63 | H3: frac 1.4x tr +0.16 fro 0.09 cplx 0.42 | H4: frac 1.1x tr +0.02 fro 0.03 cplx 0.56 | H5: frac 1.1x tr +0.02 fro 0.07 cplx 0.52
+
+```

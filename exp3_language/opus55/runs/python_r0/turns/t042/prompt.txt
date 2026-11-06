@@ -1,0 +1,9 @@
+OUTPUT of run 41 of at most 100:
+```
+neurons with both strong: 338
+cos(prev functional, 2back functional) histogram: [ 0  0  6 22 42 61 96 75 34  2]
+null (shuffled pairing) histogram       : [  0   0  14  48 110 104  54   7   1   0]
+aligned neurons 36  mean pairwise |cos| among their directions 0.19
+second-moment eig of aligned directions [5.9 4.4 3.7 3.7 3.1 2.5 2.3 1.9]
+
+```

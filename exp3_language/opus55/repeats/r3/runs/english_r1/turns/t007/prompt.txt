@@ -1,0 +1,25 @@
+OUTPUT of run 6 of at most 100:
+```
+overlap T vs pos(q) 0.12 vs pos(k) 0.16
+overlap Pq vs Pk 0.78
+head : tok->prevtok(K-ind)  tok->tok  prevtok->prevtok | rand baseline for K-ind
+L1H0: Kind  -0.40 (|M| 0.11)  tt  -1.44 (|M| 0.96)  pp  -1.07   rand -0.14+-0.18
+L1H1: Kind  -0.03 (|M| 0.26)  tt  -1.81 (|M| 1.70)  pp  -0.45   rand -0.03+-0.28
+L1H2: Kind   0.62 (|M| 0.28)  tt  -2.47 (|M| 1.84)  pp  -0.91   rand  0.46+-0.23
+L1H3: Kind   0.73 (|M| 0.22)  tt  -1.85 (|M| 1.45)  pp  -1.33   rand  0.30+-0.08
+L1H4: Kind   0.71 (|M| 0.21)  tt  -2.00 (|M| 1.65)  pp  -1.12   rand  0.22+-0.15
+L1H5: Kind   0.23 (|M| 0.27)  tt  -1.57 (|M| 1.46)  pp  -1.26   rand  0.19+-0.32
+L2H0: Kind  -0.37 (|M| 0.34)  tt  -0.47 (|M| 1.62)  pp  -0.63   rand  0.02+-0.24
+L2H1: Kind  -0.42 (|M| 0.24)  tt  -0.49 (|M| 1.29)  pp  -0.15   rand -0.11+-0.16
+L2H2: Kind   0.09 (|M| 0.16)  tt  -0.48 (|M| 1.08)  pp  -1.64   rand  0.05+-0.20
+L2H3: Kind   0.31 (|M| 0.22)  tt  -1.02 (|M| 1.29)  pp  -1.32   rand  0.02+-0.14
+L2H4: Kind  -0.61 (|M| 0.26)  tt  -0.78 (|M| 1.53)  pp  -0.97   rand -0.22+-0.31
+L2H5: Kind   0.06 (|M| 0.27)  tt  -0.83 (|M| 1.53)  pp  -1.06   rand  0.11+-0.19
+L3H0: Kind  -0.17 (|M| 0.26)  tt   1.00 (|M| 1.27)  pp   1.08   rand  0.13+-0.22
+L3H1: Kind   3.05 (|M| 0.46)  tt   0.86 (|M| 1.11)  pp   1.64   rand  1.03+-0.15
+L3H2: Kind   0.25 (|M| 0.14)  tt   0.15 (|M| 0.86)  pp   0.16   rand -0.22+-0.09
+L3H3: Kind   0.08 (|M| 0.14)  tt  -0.22 (|M| 0.87)  pp   0.04   rand  0.02+-0.14
+L3H4: Kind  -0.35 (|M| 0.18)  tt   0.31 (|M| 0.90)  pp   0.16   rand -0.07+-0.17
+L3H5: Kind   0.21 (|M| 0.08)  tt   0.26 (|M| 0.37)  pp  -0.06   rand -0.01+-0.19
+
+```

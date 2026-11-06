@@ -1,0 +1,20 @@
+OUTPUT of run 28 of at most 100:
+```
+ev 1.53@44   H3: |1.53| ang +44 aniso 0.09 | H0: |0.59| ang +37 aniso 0.64
+ev 1.13@39   H3: |1.14| ang -39 aniso 0.16 | H0: |0.08| ang -176 aniso 0.02
+ev 1.09@46   H3: |1.10| ang +46 aniso 0.15 | H0: |0.07| ang +178 aniso 0.02
+ev 1.07@51   H3: |1.07| ang +51 aniso 0.08 | H0: |0.07| ang +179 aniso 0.01
+ev 1.05@61   H3: |1.05| ang -61 aniso 0.07 | H0: |0.04| ang +178 aniso 0.01
+ev 0.95@35   H3: |0.95| ang +36 aniso 0.11 | H0: |0.11| ang +177 aniso 0.02
+ev 0.94@84   H3: |0.94| ang -84 aniso 0.00 | H0: |0.00| ang -178 aniso 0.01
+ev 0.89@0   H3: |0.45| ang -1 aniso 0.62 | H0: |0.06| ang +179 aniso 0.08
+ev 0.71@32   H3: |0.72| ang +33 aniso 0.09 | H0: |0.11| ang +180 aniso 0.01
+ev 0.71@51   H3: |0.72| ang -51 aniso 0.10 | H0: |0.08| ang +163 aniso 0.02
+ev 0.61@80   H3: |0.61| ang +80 aniso 0.09 | H0: |0.02| ang +177 aniso 0.01
+ev 0.50@123   H3: |0.51| ang -123 aniso 0.10 | H0: |0.02| ang +175 aniso 0.01
+ev 0.39@159   H3: |0.40| ang -155 aniso 0.14 | H0: |0.03| ang +167 aniso 0.02
+ev 0.38@86   H3: |0.39| ang -86 aniso 0.07 | H0: |0.02| ang +169 aniso 0.03
+ev 0.21@116   H3: |0.22| ang +115 aniso 0.06 | H0: |0.03| ang +153 aniso 0.02
+ev 0.20@180   H3: |0.09| ang -178 aniso 0.14 | H0: |0.01| ang -173 aniso 0.01
+
+```

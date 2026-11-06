@@ -1,0 +1,49 @@
+OUTPUT of run 21 of at most 100:
+```
+kdim 12
+  L1H1 ind tr/|A| -0.23  null mean +0.06 sd 0.28  z -1.0
+  L1H2 ind tr/|A| +0.72  null mean +0.09 sd 0.28  z 2.3
+  L2H0 ind tr/|A| -0.34  null mean -0.02 sd 0.26  z -1.2
+  L2H1 ind tr/|A| -0.69  null mean -0.00 sd 0.27  z -2.5
+  L2H2 ind tr/|A| -0.19  null mean +0.05 sd 0.29  z -0.8
+  L2H3 ind tr/|A| +0.64  null mean +0.05 sd 0.27  z 2.2
+  L2H4 ind tr/|A| -0.89  null mean +0.03 sd 0.26  z -3.5
+  L2H5 ind tr/|A| +0.12  null mean +0.00 sd 0.28  z 0.4
+  L3H0 ind tr/|A| -0.45  null mean -0.02 sd 0.26  z -1.7
+  L3H1 ind tr/|A| +2.89  null mean +0.07 sd 0.29  z 9.8
+  L3H2 ind tr/|A| +0.42  null mean -0.03 sd 0.31  z 1.4
+  L3H3 ind tr/|A| -0.12  null mean -0.01 sd 0.26  z -0.4
+  L3H4 ind tr/|A| -0.43  null mean -0.03 sd 0.27  z -1.5
+  L3H5 ind tr/|A| +0.69  null mean +0.02 sd 0.30  z 2.2
+kdim 20
+  L1H1 ind tr/|A| -0.01  null mean +0.02 sd 0.21  z -0.2
+  L1H2 ind tr/|A| +0.64  null mean +0.09 sd 0.22  z 2.5
+  L2H0 ind tr/|A| -0.40  null mean +0.02 sd 0.23  z -1.8
+  L2H1 ind tr/|A| -0.39  null mean -0.00 sd 0.22  z -1.8
+  L2H2 ind tr/|A| +0.05  null mean +0.05 sd 0.23  z 0.0
+  L2H3 ind tr/|A| +0.32  null mean +0.05 sd 0.20  z 1.4
+  L2H4 ind tr/|A| -0.66  null mean +0.01 sd 0.22  z -3.0
+  L2H5 ind tr/|A| +0.13  null mean +0.04 sd 0.22  z 0.4
+  L3H0 ind tr/|A| -0.25  null mean -0.02 sd 0.22  z -1.0
+  L3H1 ind tr/|A| +3.15  null mean -0.00 sd 0.24  z 13.0
+  L3H2 ind tr/|A| +0.26  null mean +0.00 sd 0.22  z 1.2
+  L3H3 ind tr/|A| -0.09  null mean +0.02 sd 0.22  z -0.5
+  L3H4 ind tr/|A| -0.46  null mean -0.01 sd 0.26  z -1.7
+  L3H5 ind tr/|A| +0.29  null mean -0.06 sd 0.24  z 1.5
+kdim 28
+  L1H1 ind tr/|A| -0.02  null mean +0.07 sd 0.19  z -0.5
+  L1H2 ind tr/|A| +0.61  null mean +0.06 sd 0.18  z 3.1
+  L2H0 ind tr/|A| -0.31  null mean +0.02 sd 0.18  z -1.8
+  L2H1 ind tr/|A| -0.39  null mean +0.03 sd 0.17  z -2.5
+  L2H2 ind tr/|A| +0.07  null mean +0.04 sd 0.19  z 0.2
+  L2H3 ind tr/|A| +0.24  null mean +0.02 sd 0.18  z 1.2
+  L2H4 ind tr/|A| -0.55  null mean -0.00 sd 0.19  z -2.9
+  L2H5 ind tr/|A| +0.05  null mean +0.02 sd 0.19  z 0.2
+  L3H0 ind tr/|A| -0.12  null mean +0.02 sd 0.17  z -0.8
+  L3H1 ind tr/|A| +2.99  null mean -0.01 sd 0.19  z 15.8
+  L3H2 ind tr/|A| +0.23  null mean +0.00 sd 0.20  z 1.2
+  L3H3 ind tr/|A| +0.10  null mean -0.01 sd 0.19  z 0.5
+  L3H4 ind tr/|A| -0.33  null mean +0.01 sd 0.19  z -1.8
+  L3H5 ind tr/|A| +0.20  null mean -0.03 sd 0.16  z 1.4
+
+```

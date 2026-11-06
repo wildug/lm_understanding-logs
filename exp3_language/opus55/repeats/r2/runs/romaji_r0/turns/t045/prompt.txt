@@ -1,0 +1,11 @@
+OUTPUT of run 44 of at most 100:
+```
+L3H0 V-in energy: L0H3out:0.05 MLP0out:0.13 MLP1out:0.12 MLP2out:0.29 L1out:0.09 L2out:0.12 massive10:0.01 | out massive10 0.11
+L3H1 V-in energy: L0H3out:0.07 MLP0out:0.12 MLP1out:0.12 MLP2out:0.18 L1out:0.09 L2out:0.09 massive10:0.01 | out massive10 0.14
+L3H2 V-in energy: L0H3out:0.05 MLP0out:0.12 MLP1out:0.13 MLP2out:0.30 L1out:0.09 L2out:0.11 massive10:0.01 | out massive10 0.11
+L3H3 V-in energy: L0H3out:0.04 MLP0out:0.13 MLP1out:0.07 MLP2out:0.06 L1out:0.05 L2out:0.05 massive10:0.01 | out massive10 0.07
+L3H4 V-in energy: L0H3out:0.05 MLP0out:0.09 MLP1out:0.15 MLP2out:0.50 L1out:0.08 L2out:0.10 massive10:0.00 | out massive10 0.17
+L3H5 V-in energy: L0H3out:0.06 MLP0out:0.12 MLP1out:0.13 MLP2out:0.31 L1out:0.09 L2out:0.11 massive10:0.01 | out massive10 0.11
+random expectation for 40-dim: 0.10416666666666667 10-dim 0.026041666666666668
+
+```

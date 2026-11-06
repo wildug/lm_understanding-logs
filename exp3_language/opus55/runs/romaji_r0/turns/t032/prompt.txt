@@ -1,0 +1,10 @@
+OUTPUT of run 31 of at most 100:
+```
+principal cos Tc(24) vs Tok(32): [0.8  0.77 0.74 0.72 0.69 0.68 0.64 0.62 0.6  0.56 0.56 0.53 0.5  0.5  0.46 0.4  0.4  0.35 0.34 0.3  0.27 0.2  0.19 0.14]
+principal cos Tc(24) vs Pos(40): [0.7  0.67 0.6  0.58 0.55 0.53 0.52 0.48 0.46 0.43]
+residual dirs of Tok outside Tc, norms [1.   1.   1.   1.   1.   1.   1.   1.   0.99 0.98 0.98 0.96]
+their overlap with Pos [0.35 0.36 0.46 0.32 0.5  0.34 0.56 0.37 0.43 0.45]
+L0H0 OV energy on Tc 0.19  on extra 0.17
+L0H3 OV energy on Tc 0.27  on extra 0.15
+
+```

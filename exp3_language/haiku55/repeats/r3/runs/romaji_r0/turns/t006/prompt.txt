@@ -1,0 +1,14 @@
+OUTPUT of run 5 of at most 100:
+```
+random baseline for a 2-dim subspace: 0.0052
+L0H0 query-energy-in-avg-input=0.2407 key=0.2616 | 2x2 sym-norm=1.254 asym-norm=0.807 | Bg-total-fro=2.35
+L0H1 query-energy-in-avg-input=0.2666 key=0.0458 | 2x2 sym-norm=0.162 asym-norm=0.110 | Bg-total-fro=1.27
+L0H2 query-energy-in-avg-input=0.3107 key=0.0785 | 2x2 sym-norm=0.280 asym-norm=0.059 | Bg-total-fro=0.86
+L0H3 query-energy-in-avg-input=0.0455 key=0.1654 | 2x2 sym-norm=1.195 asym-norm=1.218 | Bg-total-fro=5.59
+L0H4 query-energy-in-avg-input=0.1670 key=0.0326 | 2x2 sym-norm=0.108 asym-norm=0.073 | Bg-total-fro=0.71
+L0H5 query-energy-in-avg-input=0.4722 key=0.0103 | 2x2 sym-norm=0.026 asym-norm=0.016 | Bg-total-fro=0.27
+MLP0 read energy in averager input dirs: 0.0038
+L0H0 top-16 read-subspace energy in averager input dirs: 0.1114
+L0H3 top-16 read-subspace energy in averager input dirs: 0.0833
+
+```

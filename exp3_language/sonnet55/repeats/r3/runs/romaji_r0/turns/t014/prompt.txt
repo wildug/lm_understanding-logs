@@ -1,0 +1,35 @@
+OUTPUT of run 13 of at most 100:
+```
+2x2 normalized traces: (Q raw,K raw) (Q raw,K prev) (Q prev,K raw) (Q prev,K prev);  plus Fro mass of P^T M P1 etc relative to ||M||
+L1H0: nt -0.43 0.05 -0.03 -0.05 | energy share 0.030 0.005 0.015 0.006
+L1H1: nt -0.39 0.11 0.09 -0.19 | energy share 0.032 0.007 0.020 0.007
+L1H2: nt -0.31 0.09 -0.08 -0.37 | energy share 0.024 0.007 0.019 0.012
+L1H3: nt -0.35 0.03 0.02 -0.17 | energy share 0.020 0.006 0.016 0.007
+L1H4: nt -0.34 0.01 -0.36 -0.49 | energy share 0.017 0.005 0.021 0.010
+L1H5: nt -0.45 0.09 0.09 -0.07 | energy share 0.032 0.006 0.021 0.005
+L2H0: nt -0.22 0.04 -0.10 -0.38 | energy share 0.008 0.002 0.003 0.001
+L2H1: nt -0.11 0.00 0.05 -0.20 | energy share 0.007 0.003 0.004 0.002
+L2H2: nt -0.18 0.05 -0.12 -0.35 | energy share 0.006 0.002 0.003 0.002
+L2H3: nt -0.09 0.05 0.07 -0.22 | energy share 0.006 0.002 0.002 0.001
+L2H4: nt -0.09 0.12 -0.02 -0.32 | energy share 0.008 0.003 0.004 0.002
+L2H5: nt -0.19 -0.01 0.12 -0.18 | energy share 0.008 0.003 0.005 0.001
+L3H0: nt 0.05 -0.10 0.10 -0.11 | energy share 0.006 0.003 0.003 0.002
+L3H1: nt 0.08 -0.01 0.05 0.06 | energy share 0.005 0.002 0.002 0.001
+L3H2: nt -0.01 0.02 -0.01 -0.09 | energy share 0.006 0.002 0.003 0.001
+L3H3: nt 0.22 0.50 -0.26 0.44 | energy share 0.006 0.008 0.003 0.003
+L3H4: nt 0.05 0.09 -0.02 0.04 | energy share 0.007 0.002 0.002 0.001
+L3H5: nt 0.03 -0.03 0.15 -0.08 | energy share 0.006 0.002 0.002 0.001
+
+OV value-input overlap with token subspace P (ratio to chance 28/384):
+L0: [12.4, 1.2, 1.1, 12.7, 1.4, 0.9]
+L1: [1.9, 2.4, 2.1, 2.8, 1.8, 2.2]
+L2: [1.0, 1.1, 1.1, 1.1, 1.0, 1.1]
+L3: [1.1, 1.1, 1.0, 2.1, 0.9, 1.0]
+
+OV output overlap with logit-like subspace (top28 left sv of [Wo3|Wproj3]):
+L0: [1.0, 9.8, 9.8, 1.0, 8.9, 10.9]
+L1: [0.8, 0.9, 1.0, 0.9, 0.8, 1.0]
+L2: [1.0, 1.0, 0.9, 1.0, 1.0, 0.9]
+L3: [2.3, 2.9, 2.3, 5.2, 4.9, 2.1]
+
+```

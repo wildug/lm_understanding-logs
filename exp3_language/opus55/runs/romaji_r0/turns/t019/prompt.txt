@@ -1,0 +1,18 @@
+OUTPUT of run 18 of at most 100:
+```
+L0H0 q in Pin 0.99, k in Pin 1.00, v1 0.97
+L0H1 q in Pin 1.00, k in Pin 0.99, v1 0.99
+L0H2 q in Pin 0.99, k in Pin 0.98, v1 0.99
+L0H3 q in Pin 0.99, k in Pin 1.00, v1 0.98
+L0H4 q in Pin 0.99, k in Pin 0.98, v1 0.98
+L0H5 q in Pin 0.99, k in Pin 0.96, v1 1.00
+0 kurtosis q 15.0 k 14.8 v1 3.8 v2 3.3  top coords k: [211 256  65 173 223]  q: [317 184  39 239 180]  v1: [373 225 134 158   7]
+1 kurtosis q 17.8 k 15.8 v1 20.1 v2 16.3  top coords k: [100 349 317 235 271]  q: [256 184 354 173   4]  v1: [184 180  99  39  56]
+2 kurtosis q 18.6 k 10.8 v1 20.8 v2 14.7  top coords k: [100 349 256 317  56]  q: [256 173 211 184   4]  v1: [184 180  99 317  56]
+3 kurtosis q 14.4 k 51.0 v1 5.0 v2 5.4  top coords k: [162 184 354  99  65]  q: [354 162  65 223 256]  v1: [223  26 200  48 359]
+4 kurtosis q 22.3 k 6.4 v1 23.4 v2 15.7  top coords k: [100 260 258 160 175]  q: [256 184 173 228  56]  v1: [184 180 256  56 100]
+5 kurtosis q 19.3 k 4.6 v1 17.2 v2 21.5  top coords k: [240 301 171 225 200]  q: [184  39 211 317 239]  v1: [162 211 223  65 354]
+gaussian kurtosis ~3
+ln1_w.0 at top coords [0.98 0.97 0.97 0.92 0.9  0.89 0.8  0.8  0.8  0.8 ] [180 184 162  99 211 256 300 317 223  39]
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of run 12 of at most 100:
+```
+0 [0.93 0.87 0.8  0.62 0.54 0.46 0.43 0.39 0.36 0.34 0.32 0.3  0.25 0.24 0.19 0.19 0.16 0.13 0.12 0.09 0.08 0.08 0.07 0.07 0.06 0.06 0.06 0.05 0.05 0.05]
+3 [1.11 0.95 0.94 0.88 0.85 0.84 0.83 0.77 0.74 0.71 0.7  0.66 0.66 0.64 0.62 0.61 0.55 0.5  0.39 0.35 0.26 0.24 0.2  0.19 0.18 0.18 0.16 0.16 0.15 0.15]
+union sv [1.39 1.38 1.38 1.37 1.37 1.37 1.36 1.35 1.35 1.34 1.32 1.32 1.3  1.27 1.18 1.12 1.05 1.05 1.03 1.01 0.99 0.97 0.95 0.94 0.87 0.79 0.62 0.56 0.52 0.5  0.45 0.42 0.41 0.4  0.37 0.36 0.35 0.31 0.29 0.27]
+source L0H0
+ L 1 ['tr/nuc 0.02 imag 0.61', 'tr/nuc -0.14 imag 0.21', 'tr/nuc 0.00 imag 0.35', 'tr/nuc -0.08 imag 0.50', 'tr/nuc 0.11 imag 0.41', 'tr/nuc -0.13 imag 0.40']
+ L 2 ['tr/nuc 0.05 imag 0.72', 'tr/nuc 0.10 imag 0.58', 'tr/nuc 0.08 imag 0.53', 'tr/nuc 0.08 imag 0.35', 'tr/nuc 0.04 imag 0.65', 'tr/nuc 0.02 imag 0.53']
+ L 3 ['tr/nuc -0.16 imag 0.46', 'tr/nuc 0.04 imag 0.60', 'tr/nuc -0.03 imag 0.56', 'tr/nuc 0.01 imag 0.53', 'tr/nuc -0.05 imag 0.41', 'tr/nuc 0.08 imag 0.52']
+source L0H3
+ L 1 ['tr/nuc -0.05 imag 0.58', 'tr/nuc 0.17 imag 0.56', 'tr/nuc -0.16 imag 0.55', 'tr/nuc 0.01 imag 0.63', 'tr/nuc -0.63 imag 0.28', 'tr/nuc 0.18 imag 0.60']
+ L 2 ['tr/nuc -0.21 imag 0.48', 'tr/nuc 0.10 imag 0.56', 'tr/nuc -0.21 imag 0.58', 'tr/nuc 0.11 imag 0.48', 'tr/nuc -0.04 imag 0.58', 'tr/nuc 0.18 imag 0.42']
+ L 3 ['tr/nuc 0.15 imag 0.47', 'tr/nuc 0.07 imag 0.55', 'tr/nuc 0.01 imag 0.62', 'tr/nuc -0.37 imag 0.50', 'tr/nuc -0.03 imag 0.44', 'tr/nuc 0.26 imag 0.48']
+control random subspace L1 ['tr/nuc 0.03 imag 0.52', 'tr/nuc 0.18 imag 0.50', 'tr/nuc 0.02 imag 0.64', 'tr/nuc -0.03 imag 0.66', 'tr/nuc -0.34 imag 0.49', 'tr/nuc 0.10 imag 0.53']
+
+```

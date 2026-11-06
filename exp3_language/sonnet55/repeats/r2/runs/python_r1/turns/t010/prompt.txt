@@ -1,0 +1,23 @@
+OUTPUT of run 9 of at most 100:
+```
+top-plane subspace dim 8 baseline 0.020833333333333332
+wide subspace dim 48 baseline 0.125
+== top
+ L0 query [np.float64(0.684), np.float64(0.661), np.float64(0.652), np.float64(0.548), np.float64(0.048), np.float64(0.344)]  key [np.float64(0.236), np.float64(0.555), np.float64(0.526), np.float64(0.482), np.float64(0.105), np.float64(0.309)]
+ L1 query [np.float64(0.041), np.float64(0.058), np.float64(0.058), np.float64(0.055), np.float64(0.083), np.float64(0.049)]  key [np.float64(0.102), np.float64(0.174), np.float64(0.177), np.float64(0.193), np.float64(0.185), np.float64(0.15)]
+ L2 query [np.float64(0.022), np.float64(0.019), np.float64(0.022), np.float64(0.024), np.float64(0.027), np.float64(0.019)]  key [np.float64(0.028), np.float64(0.02), np.float64(0.037), np.float64(0.041), np.float64(0.04), np.float64(0.025)]
+ L3 query [np.float64(0.02), np.float64(0.019), np.float64(0.019), np.float64(0.02), np.float64(0.02), np.float64(0.02)]  key [np.float64(0.022), np.float64(0.022), np.float64(0.024), np.float64(0.024), np.float64(0.022), np.float64(0.021)]
+== wide
+ L0 query [np.float64(0.909), np.float64(0.979), np.float64(0.803), np.float64(0.965), np.float64(0.285), np.float64(0.886)]  key [np.float64(0.499), np.float64(0.895), np.float64(0.711), np.float64(0.626), np.float64(0.306), np.float64(0.786)]
+ L1 query [np.float64(0.157), np.float64(0.169), np.float64(0.16), np.float64(0.183), np.float64(0.178), np.float64(0.157)]  key [np.float64(0.356), np.float64(0.52), np.float64(0.556), np.float64(0.574), np.float64(0.547), np.float64(0.469)]
+ L2 query [np.float64(0.122), np.float64(0.117), np.float64(0.127), np.float64(0.129), np.float64(0.122), np.float64(0.119)]  key [np.float64(0.141), np.float64(0.12), np.float64(0.155), np.float64(0.177), np.float64(0.173), np.float64(0.139)]
+ L3 query [np.float64(0.119), np.float64(0.113), np.float64(0.117), np.float64(0.123), np.float64(0.121), np.float64(0.12)]  key [np.float64(0.129), np.float64(0.126), np.float64(0.129), np.float64(0.129), np.float64(0.133), np.float64(0.12)]
+L0H 0 V reads P_wide frac 0.693 P_top 0.54
+L0H 1 V reads P_wide frac 0.202 P_top 0.032
+L0H 2 V reads P_wide frac 0.261 P_top 0.081
+L0H 3 V reads P_wide frac 0.373 P_top 0.187
+L0H 4 V reads P_wide frac 0.823 P_top 0.686
+L0H 5 V reads P_wide frac 0.253 P_top 0.044
+MLP0 fc reads P_wide 0.107 P_top 0.031
+
+```

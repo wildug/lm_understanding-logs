@@ -1,0 +1,22 @@
+OUTPUT of run 12 of at most 100:
+```
+L1H0 induction-like |A|  0.97 (rand  0.22) pos +0.13 tr +0.30 | same-char |B|  2.37 pos -0.87
+L1H1 induction-like |A|  1.13 (rand  0.17) pos +0.27 tr +0.71 | same-char |B|  2.21 pos -0.81
+L1H2 induction-like |A|  1.07 (rand  0.17) pos +0.26 tr +0.59 | same-char |B|  1.94 pos -0.78
+L1H3 induction-like |A|  1.00 (rand  0.20) pos +0.10 tr +0.22 | same-char |B|  1.63 pos -0.79
+L1H4 induction-like |A|  0.75 (rand  0.15) pos +0.03 tr +0.04 | same-char |B|  1.40 pos -0.74
+L1H5 induction-like |A|  1.07 (rand  0.15) pos +0.24 tr +0.54 | same-char |B|  2.40 pos -0.91
+L2H0 induction-like |A|  0.50 (rand  0.11) pos +0.11 tr +0.14 | same-char |B|  0.96 pos -0.48
+L2H1 induction-like |A|  0.76 (rand  0.17) pos +0.01 tr +0.01 | same-char |B|  1.11 pos -0.28
+L2H2 induction-like |A|  0.50 (rand  0.13) pos +0.12 tr +0.17 | same-char |B|  0.81 pos -0.38
+L2H3 induction-like |A|  0.53 (rand  0.15) pos +0.14 tr +0.20 | same-char |B|  0.69 pos -0.17
+L2H4 induction-like |A|  0.74 (rand  0.19) pos +0.27 tr +0.55 | same-char |B|  1.17 pos -0.20
+L2H5 induction-like |A|  0.78 (rand  0.16) pos -0.00 tr -0.00 | same-char |B|  1.24 pos -0.41
+L3H0 induction-like |A|  0.78 (rand  0.18) pos -0.23 tr -0.47 | same-char |B|  0.95 pos +0.05
+L3H1 induction-like |A|  0.38 (rand  0.09) pos -0.05 tr -0.05 | same-char |B|  0.53 pos +0.11
+L3H2 induction-like |A|  0.41 (rand  0.11) pos +0.09 tr +0.10 | same-char |B|  0.63 pos -0.03
+L3H3 induction-like |A|  1.17 (rand  0.19) pos +0.92 tr +3.34 | same-char |B|  0.83 pos +0.18
+L3H4 induction-like |A|  0.18 (rand  0.04) pos +0.26 tr +0.12 | same-char |B|  0.29 pos +0.03
+L3H5 induction-like |A|  0.50 (rand  0.12) pos -0.06 tr -0.08 | same-char |B|  0.74 pos -0.00
+
+```

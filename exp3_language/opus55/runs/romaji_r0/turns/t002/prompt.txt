@@ -1,0 +1,44 @@
+OUTPUT of run 1 of at most 100:
+```
+W_fc.0 (1536, 384) float32 mean 0.0008 std 0.0721 absmax 1.1226
+W_fc.1 (1536, 384) float32 mean 0.0014 std 0.1047 absmax 0.6542
+W_fc.2 (1536, 384) float32 mean 0.0004 std 0.1039 absmax 0.5953
+W_fc.3 (1536, 384) float32 mean 0.0003 std 0.1019 absmax 0.5500
+W_k.0 (384, 384) float32 mean 0.0000 std 0.0482 absmax 0.5163
+W_k.1 (384, 384) float32 mean 0.0001 std 0.0909 absmax 1.2757
+W_k.2 (384, 384) float32 mean 0.0000 std 0.0957 absmax 1.2235
+W_k.3 (384, 384) float32 mean -0.0000 std 0.0845 absmax 0.9735
+W_o.0 (384, 384) float32 mean -0.0001 std 0.0431 absmax 1.1239
+W_o.1 (384, 384) float32 mean 0.0000 std 0.0742 absmax 0.4550
+W_o.2 (384, 384) float32 mean -0.0000 std 0.0845 absmax 0.5312
+W_o.3 (384, 384) float32 mean 0.0000 std 0.1045 absmax 1.5269
+W_proj.0 (384, 1536) float32 mean -0.0000 std 0.0651 absmax 1.4636
+W_proj.1 (384, 1536) float32 mean -0.0001 std 0.1008 absmax 2.6601
+W_proj.2 (384, 1536) float32 mean -0.0001 std 0.1016 absmax 0.8014
+W_proj.3 (384, 1536) float32 mean 0.0003 std 0.1108 absmax 1.4766
+W_q.0 (384, 384) float32 mean 0.0001 std 0.0460 absmax 0.4639
+W_q.1 (384, 384) float32 mean -0.0003 std 0.1014 absmax 0.4642
+W_q.2 (384, 384) float32 mean 0.0001 std 0.1013 absmax 0.4916
+W_q.3 (384, 384) float32 mean -0.0001 std 0.0866 absmax 0.4595
+W_v.0 (384, 384) float32 mean 0.0000 std 0.0389 absmax 0.3922
+W_v.1 (384, 384) float32 mean 0.0000 std 0.0749 absmax 0.3539
+W_v.2 (384, 384) float32 mean -0.0000 std 0.0864 absmax 0.4009
+W_v.3 (384, 384) float32 mean 0.0000 std 0.1027 absmax 0.5939
+ln1_b.0 (384,) float32 mean 0.0004 std 0.0311 absmax 0.0954
+ln1_b.1 (384,) float32 mean 0.0110 std 0.1546 absmax 1.5676
+ln1_b.2 (384,) float32 mean 0.0131 std 0.1565 absmax 1.6589
+ln1_b.3 (384,) float32 mean 0.0296 std 0.0994 absmax 0.8241
+ln1_w.0 (384,) float32 mean 0.2965 std 0.1884 absmax 0.9785
+ln1_w.1 (384,) float32 mean 0.5058 std 0.0892 absmax 1.0846
+ln1_w.2 (384,) float32 mean 0.6809 std 0.0687 absmax 1.0927
+ln1_w.3 (384,) float32 mean 0.7087 std 0.0494 absmax 0.8155
+ln2_b.0 (384,) float32 mean 0.0134 std 0.0691 absmax 0.6236
+ln2_b.1 (384,) float32 mean 0.0065 std 0.1435 absmax 0.4170
+ln2_b.2 (384,) float32 mean 0.0123 std 0.1737 absmax 0.5170
+ln2_b.3 (384,) float32 mean 0.0128 std 0.1413 absmax 0.5402
+ln2_w.0 (384,) float32 mean 0.8718 std 0.3382 absmax 1.7750
+ln2_w.1 (384,) float32 mean 1.1315 std 0.1741 absmax 1.5196
+ln2_w.2 (384,) float32 mean 1.3104 std 0.1148 absmax 1.5078
+ln2_w.3 (384,) float32 mean 1.2668 std 0.0894 absmax 1.4532
+
+```

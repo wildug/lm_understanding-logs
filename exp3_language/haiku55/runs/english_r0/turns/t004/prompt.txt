@@ -1,0 +1,23 @@
+OUTPUT of run 3 of at most 100:
+```
+random baseline (pos, neg): [np.float64(0.3146), np.float64(0.3454)]
+L1H0 <- L0H0:pos0.512/neg0.448  L0H4:pos0.475/neg0.454  L0H5:pos0.450/neg0.485
+L1H1 <- L0H0:pos0.512/neg0.440  L0H4:pos0.477/neg0.436  L0H5:pos0.463/neg0.483
+L1H2 <- L0H0:pos0.511/neg0.433  L0H3:pos0.485/neg0.488  L0H4:pos0.470/neg0.427
+L1H3 <- L0H0:pos0.521/neg0.430  L0H4:pos0.482/neg0.428  L0H5:pos0.458/neg0.483
+L1H4 <- L0H0:pos0.538/neg0.412  L0H4:pos0.503/neg0.405  L0H3:pos0.480/neg0.489
+L1H5 <- L0H0:pos0.509/neg0.444  L0H4:pos0.462/neg0.446  L0H3:pos0.462/neg0.507
+L2H0 <- L0H0:pos0.499/neg0.421  L0H5:pos0.486/neg0.449  L0H4:pos0.462/neg0.407
+L2H1 <- L0H5:pos0.499/neg0.454  L0H0:pos0.493/neg0.436  L0H4:pos0.459/neg0.432
+L2H2 <- L0H0:pos0.514/neg0.399  L0H4:pos0.482/neg0.381  L0H5:pos0.456/neg0.471
+L2H3 <- L0H0:pos0.515/neg0.421  L0H5:pos0.497/neg0.435  L0H4:pos0.480/neg0.416
+L2H4 <- L0H0:pos0.534/neg0.395  L0H4:pos0.498/neg0.387  L0H5:pos0.478/neg0.433
+L2H5 <- L0H0:pos0.516/neg0.414  L0H5:pos0.482/neg0.446  L0H4:pos0.480/neg0.407
+L3H0 <- L0H5:pos0.513/neg0.459  L0H0:pos0.502/neg0.464  L0H4:pos0.500/neg0.441
+L3H1 <- L0H0:pos0.445/neg0.495  L0H1:pos0.428/neg0.496  L0H4:pos0.407/neg0.485
+L3H2 <- L0H5:pos0.538/neg0.449  L0H0:pos0.526/neg0.452  L0H4:pos0.508/neg0.456
+L3H3 <- L0H5:pos0.518/neg0.462  L0H0:pos0.513/neg0.455  L0H4:pos0.495/neg0.456
+L3H4 <- L0H5:pos0.568/neg0.417  L0H0:pos0.550/neg0.423  L0H4:pos0.547/neg0.413
+L3H5 <- L0H5:pos0.456/neg0.504  L0H0:pos0.449/neg0.512  L0H4:pos0.435/neg0.496
+
+```

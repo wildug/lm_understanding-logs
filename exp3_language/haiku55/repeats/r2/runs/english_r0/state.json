@@ -1,0 +1,7 @@
+{
+ "turn": 5,
+ "runs": 4,
+ "session": "4edee56f-68eb-4643-bd93-61768dd19c18",
+ "done": true,
+ "next": "OUTPUT of run 4 of at most 100:\n```\n== attention head output -> MLP input composition (rows=head A, cols=MLP l reading layers<=l); baseline~0.05\n        MLP0   MLP1   MLP2   MLP3   |OV|\nL0H0    0.038  0.028  0.024  0.027   9.0\nL0H1    0.040  0.028  0.027  0.029   7.0\nL0H2    0.076  0.082  0.059  0.054   2.5\nL0H3    0.073  0.048  0.045  0.047   1.8\nL0H4    0.040  0.030  0.025  0.029   4.0\nL0H5    0.027  0.021  0.020  0.026   9.3\nL1H0      .    0.074  0.056  0.049   10.1\nL1H1      .    0.062  0.052  0.049   10.3\nL1H2      .    0.072  0.052  0.049   9.2\nL1H3      .    0.087  0.055  0.050   10.1\nL1H4      .    0.084  0.055  0.051   10.4\nL1H5      .    0.083  0.055  0.052   10.6\nL2H0      .      .    0.056  0.051   16.3\nL2H1      .      .    0.057  0.049   17.7\nL2H2      .      .    0.057  0.049   20.6\nL2H3      .      .    0.062  0.049   17.5\nL2H4      .      .    0.058  0.050   16.6\nL2H5      .      .    0.056  0.050   16.7\nL3H0      .      .      .    0.053   22.6\nL3H1      .      .      .    0.036   40.9\nL3H2      .      .      .    0.053   26.9\nL3H3      .      .      .    0.057   27.4\nL3H4      .      .      .    0.053   24.2\nL3H5      .      .      .    0.062   45.4\n== MLP output -> later MLP input composition (rows=MLP l, cols=MLP m>l)\nMLP0      .    0.081  0.058  0.054\nMLP1      .      .    0.052  0.052\nMLP2      .      .      .    0.054\n\n```"
+}

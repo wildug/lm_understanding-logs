@@ -1,0 +1,39 @@
+OUTPUT of run 27 of at most 100:
+```
+0 sv 12.61  inP 0.28 inT(OV3) 0.50 inT0 0.26 inX0(100) 0.64
+1 sv 10.36  inP 0.20 inT(OV3) 0.52 inT0 0.25 inX0(100) 0.63
+2 sv 10.01  inP 0.11 inT(OV3) 0.77 inT0 0.31 inX0(100) 0.74
+3 sv 8.93  inP 0.11 inT(OV3) 0.79 inT0 0.32 inX0(100) 0.73
+4 sv 8.85  inP 0.10 inT(OV3) 0.69 inT0 0.43 inX0(100) 0.65
+5 sv 8.73  inP 0.07 inT(OV3) 0.79 inT0 0.46 inX0(100) 0.76
+6 sv 8.41  inP 0.10 inT(OV3) 0.79 inT0 0.33 inX0(100) 0.73
+7 sv 8.22  inP 0.13 inT(OV3) 0.74 inT0 0.47 inX0(100) 0.71
+8 sv 7.88  inP 0.11 inT(OV3) 0.77 inT0 0.55 inX0(100) 0.73
+9 sv 7.66  inP 0.21 inT(OV3) 0.75 inT0 0.52 inX0(100) 0.73
+10 sv 7.53  inP 0.18 inT(OV3) 0.68 inT0 0.47 inX0(100) 0.69
+11 sv 7.27  inP 0.13 inT(OV3) 0.70 inT0 0.52 inX0(100) 0.71
+12 sv 6.96  inP 0.09 inT(OV3) 0.70 inT0 0.56 inX0(100) 0.68
+13 sv 6.78  inP 0.12 inT(OV3) 0.67 inT0 0.55 inX0(100) 0.67
+14 sv 6.66  inP 0.09 inT(OV3) 0.66 inT0 0.55 inX0(100) 0.66
+15 sv 6.54  inP 0.15 inT(OV3) 0.58 inT0 0.47 inX0(100) 0.66
+16 sv 6.35  inP 0.11 inT(OV3) 0.60 inT0 0.47 inX0(100) 0.61
+17 sv 6.19  inP 0.09 inT(OV3) 0.73 inT0 0.62 inX0(100) 0.72
+18 sv 6.11  inP 0.09 inT(OV3) 0.62 inT0 0.57 inX0(100) 0.65
+19 sv 5.67  inP 0.14 inT(OV3) 0.62 inT0 0.49 inX0(100) 0.62
+20 sv 5.56  inP 0.13 inT(OV3) 0.56 inT0 0.59 inX0(100) 0.67
+21 sv 5.44  inP 0.11 inT(OV3) 0.63 inT0 0.59 inX0(100) 0.67
+22 sv 5.22  inP 0.14 inT(OV3) 0.54 inT0 0.59 inX0(100) 0.65
+23 sv 5.09  inP 0.20 inT(OV3) 0.51 inT0 0.60 inX0(100) 0.68
+24 sv 4.73  inP 0.16 inT(OV3) 0.50 inT0 0.54 inX0(100) 0.61
+25 sv 4.54  inP 0.30 inT(OV3) 0.33 inT0 0.37 inX0(100) 0.60
+26 sv 3.43  inP 0.22 inT(OV3) 0.17 inT0 0.16 inX0(100) 0.43
+27 sv 3.33  inP 0.24 inT(OV3) 0.16 inT0 0.22 inX0(100) 0.42
+28 sv 3.23  inP 0.17 inT(OV3) 0.18 inT0 0.22 inX0(100) 0.35
+29 sv 3.04  inP 0.24 inT(OV3) 0.18 inT0 0.19 inX0(100) 0.40
+30 sv 2.95  inP 0.21 inT(OV3) 0.21 inT0 0.20 inX0(100) 0.38
+31 sv 2.92  inP 0.17 inT(OV3) 0.16 inT0 0.28 inX0(100) 0.42
+32 sv 2.87  inP 0.20 inT(OV3) 0.23 inT0 0.34 inX0(100) 0.47
+33 sv 2.83  inP 0.20 inT(OV3) 0.21 inT0 0.27 inX0(100) 0.44
+baselines: P 0.29 T 0.25 X0 0.51
+
+```

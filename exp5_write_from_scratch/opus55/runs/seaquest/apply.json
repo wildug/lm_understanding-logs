@@ -1,0 +1,36 @@
+{
+ "edit_report": {
+  "block": true,
+  "statements": 196,
+  "applied": 196,
+  "entries_written": 2210,
+  "errors": [],
+  "cut_off": false,
+  "tensors_touched": [
+   "W1",
+   "W2",
+   "W3",
+   "b1",
+   "b2",
+   "b3"
+  ]
+ },
+ "nonzero": {
+  "W1": 2134,
+  "b1": 5,
+  "W2": 31,
+  "b2": 11,
+  "W3": 23,
+  "b3": 5
+ },
+ "nonzero_total": 2209,
+ "parameters": 20486,
+ "max_abs": {
+  "W1": 262144.0,
+  "b1": 10.0,
+  "W2": 3.0,
+  "b2": 6.0,
+  "W3": 20.0,
+  "b3": 57.0
+ }
+}

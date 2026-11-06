@@ -1,0 +1,10 @@
+OUTPUT of run 14 of at most 100:
+```
+L0H0 PP0.37 PqTk0.46 TqPk0.08 TT0.07 | TT sv 0.06 0.03 0.01 | keypref |kp| 0.15 inT 0.32 inP 0.27
+L0H1 PP6.54 PqTk0.44 TqPk1.01 TT0.28 | TT sv 0.16 0.13 0.09 | keypref |kp| 0.59 inT 0.18 inP 0.77
+L0H2 PP0.98 PqTk0.48 TqPk0.22 TT0.29 | TT sv 0.15 0.13 0.12 | keypref |kp| 0.19 inT 0.17 inP 0.69
+L0H3 PP1.06 PqTk0.75 TqPk0.36 TT0.28 | TT sv 0.18 0.16 0.09 | keypref |kp| 0.46 inT 0.30 inP 0.30
+L0H4 PP0.01 PqTk0.01 TqPk0.01 TT0.01 | TT sv 0.01 0.00 0.00 | keypref |kp| 0.01 inT 0.11 inP 0.23
+L0H5 PP6.97 PqTk0.63 TqPk1.07 TT0.23 | TT sv 0.12 0.09 0.08 | keypref |kp| 0.41 inT 0.09 inP 0.82
+
+```

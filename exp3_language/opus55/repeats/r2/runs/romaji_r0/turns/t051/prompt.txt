@@ -1,0 +1,13 @@
+OUTPUT of run 50 of at most 100:
+```
+eng: copy alpha 0.328 rmse 0.0588; read alpha 0.304 rmse 0.0482
+   copy pred top5 [7.48 6.14 5.49 5.44 5.24]  read pred top5 [25.9 22.  20.1 19.8 19.3]  read pred last3 [10.7  9.8  8.3]
+rom_sp: copy alpha 0.234 rmse 0.0506; read alpha 0.235 rmse 0.0488
+   copy pred top5 [6.92 5.83 5.72 5.72 5.59]  read pred top5 [24.9 21.6 21.3 21.  20.4]  read pred last3 [10.9  9.3  9.1]
+rom_nosp: copy alpha 0.258 rmse 0.0422; read alpha 0.257 rmse 0.0320
+   copy pred top5 [6.12 5.99 5.99 5.84 5.51]  read pred top5 [22.6 22.2 21.9 21.  19.9]  read pred last3 [10.6  9.   8.8]
+py: copy alpha 0.360 rmse 0.0659; read alpha 0.350 rmse 0.0742
+   copy pred top5 [7.72 6.14 5.46 5.31 5.14]  read pred top5 [27.  22.2 20.1 19.5 19.1]  read pred last3 [10.5 10.2  9.8]
+obs copy top5 [6.32 6.25 6.12 5.92 5.52]  obs read top5 [22.4 21.7 20.9 19.7 19.5]  last3 [10.9  8.7  8.2]
+
+```

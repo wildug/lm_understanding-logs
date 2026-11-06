@@ -1,0 +1,28 @@
+OUTPUT of run 24 of at most 100:
+```
+L0H0 |qb|=0.34 |kpref|=0.018 topQKsv=0.089 kpref inE=0.37 inP=0.13 kurt=5.6 top dims [56, 200, 12, 335]
+L0H1 |qb|=0.67 |kpref|=0.074 topQKsv=0.601 kpref inE=0.29 inP=0.77 kurt=25.6 top dims [211, 273, 223, 60]
+L0H2 |qb|=0.31 |kpref|=0.023 topQKsv=0.132 kpref inE=0.31 inP=0.68 kurt=20.4 top dims [223, 48, 211, 162]
+L0H3 |qb|=0.65 |kpref|=0.057 topQKsv=0.165 kpref inE=0.30 inP=0.26 kurt=13.9 top dims [356, 353, 345, 317]
+L0H4 |qb|=0.06 |kpref|=0.001 topQKsv=0.004 kpref inE=0.11 inP=0.06 kurt=9.0 top dims [207, 314, 317, 125]
+L0H5 |qb|=0.64 |kpref|=0.051 topQKsv=0.410 kpref inE=0.15 inP=0.81 kurt=16.0 top dims [273, 180, 300, 15]
+L1H0 |qb|=3.28 |kpref|=0.839 topQKsv=0.354 kpref inE=0.21 inP=0.20 kurt=164.9 top dims [273, 21, 87, 51]
+L1H1 |qb|=5.13 |kpref|=3.150 topQKsv=1.147 kpref inE=0.20 inP=0.27 kurt=228.8 top dims [273, 21, 301, 321]
+L1H2 |qb|=4.40 |kpref|=2.200 topQKsv=0.809 kpref inE=0.19 inP=0.25 kurt=220.5 top dims [273, 21, 200, 267]
+L1H3 |qb|=4.81 |kpref|=2.719 topQKsv=0.914 kpref inE=0.14 inP=0.26 kurt=243.6 top dims [273, 21, 267, 125]
+L1H4 |qb|=4.71 |kpref|=2.518 topQKsv=0.852 kpref inE=0.19 inP=0.27 kurt=231.7 top dims [273, 21, 123, 35]
+L1H5 |qb|=4.58 |kpref|=2.460 topQKsv=1.010 kpref inE=0.23 inP=0.24 kurt=192.5 top dims [273, 21, 12, 150]
+L2H0 |qb|=2.89 |kpref|=0.895 topQKsv=0.518 kpref inE=0.10 inP=0.16 kurt=72.2 top dims [273, 21, 381, 333]
+L2H1 |qb|=2.80 |kpref|=0.638 topQKsv=0.460 kpref inE=0.06 inP=0.03 kurt=2.7 top dims [70, 273, 51, 25]
+L2H2 |qb|=3.38 |kpref|=1.584 topQKsv=0.709 kpref inE=0.14 inP=0.29 kurt=260.4 top dims [273, 21, 120, 302]
+L2H3 |qb|=2.55 |kpref|=1.037 topQKsv=0.571 kpref inE=0.16 inP=0.27 kurt=232.0 top dims [273, 21, 382, 343]
+L2H4 |qb|=3.30 |kpref|=1.201 topQKsv=0.783 kpref inE=0.13 inP=0.21 kurt=165.8 top dims [273, 21, 321, 123]
+L2H5 |qb|=2.45 |kpref|=0.636 topQKsv=0.421 kpref inE=0.13 inP=0.06 kurt=23.6 top dims [273, 21, 300, 381]
+L3H0 |qb|=1.56 |kpref|=0.299 topQKsv=0.405 kpref inE=0.13 inP=0.04 kurt=5.0 top dims [273, 175, 146, 278]
+L3H1 |qb|=1.65 |kpref|=0.264 topQKsv=0.323 kpref inE=0.13 inP=0.05 kurt=5.4 top dims [146, 307, 123, 150]
+L3H2 |qb|=1.56 |kpref|=0.342 topQKsv=0.434 kpref inE=0.07 inP=0.12 kurt=22.3 top dims [273, 105, 370, 102]
+L3H3 |qb|=1.53 |kpref|=0.258 topQKsv=0.263 kpref inE=0.05 inP=0.05 kurt=3.0 top dims [273, 183, 299, 301]
+L3H4 |qb|=1.53 |kpref|=0.307 topQKsv=0.401 kpref inE=0.11 inP=0.05 kurt=10.5 top dims [273, 168, 21, 142]
+L3H5 |qb|=1.81 |kpref|=0.310 topQKsv=0.404 kpref inE=0.08 inP=0.05 kurt=12.6 top dims [146, 123, 307, 315]
+
+```

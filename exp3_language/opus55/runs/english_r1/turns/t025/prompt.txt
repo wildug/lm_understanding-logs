@@ -1,0 +1,22 @@
+OUTPUT of run 24 of at most 100:
+```
+L1H0 formB(q via L0H2, k direct) match -0.83 ratio 2.48 | formA(q direct,k via L0H2) -0.27 ratio 1.92
+L1H1 formB(q via L0H2, k direct) match -0.41 ratio 2.13 | formA(q direct,k via L0H2) +0.01 ratio 2.50
+L1H2 formB(q via L0H2, k direct) match +0.25 ratio 2.67 | formA(q direct,k via L0H2) +0.28 ratio 2.62
+L1H3 formB(q via L0H2, k direct) match +0.42 ratio 2.65 | formA(q direct,k via L0H2) +0.27 ratio 2.68
+L1H4 formB(q via L0H2, k direct) match -0.16 ratio 2.49 | formA(q direct,k via L0H2) +0.31 ratio 2.32
+L1H5 formB(q via L0H2, k direct) match -0.37 ratio 2.72 | formA(q direct,k via L0H2) +0.00 ratio 3.45
+L2H0 formB(q via L0H2, k direct) match +0.08 ratio 1.36 | formA(q direct,k via L0H2) -0.16 ratio 1.51
+L2H1 formB(q via L0H2, k direct) match +0.48 ratio 1.41 | formA(q direct,k via L0H2) -0.04 ratio 1.35
+L2H2 formB(q via L0H2, k direct) match -0.21 ratio 1.23 | formA(q direct,k via L0H2) +0.12 ratio 1.34
+L2H3 formB(q via L0H2, k direct) match +0.13 ratio 1.28 | formA(q direct,k via L0H2) +0.08 ratio 1.30
+L2H4 formB(q via L0H2, k direct) match -0.03 ratio 1.32 | formA(q direct,k via L0H2) -0.14 ratio 1.37
+L2H5 formB(q via L0H2, k direct) match +0.14 ratio 1.30 | formA(q direct,k via L0H2) +0.05 ratio 1.34
+L3H0 formB(q via L0H2, k direct) match +0.41 ratio 1.20 | formA(q direct,k via L0H2) -0.02 ratio 1.27
+L3H1 formB(q via L0H2, k direct) match -0.50 ratio 1.47 | formA(q direct,k via L0H2) +0.90 ratio 1.94
+L3H2 formB(q via L0H2, k direct) match +0.12 ratio 1.01 | formA(q direct,k via L0H2) +0.05 ratio 1.12
+L3H3 formB(q via L0H2, k direct) match +0.01 ratio 1.04 | formA(q direct,k via L0H2) +0.06 ratio 1.10
+L3H4 formB(q via L0H2, k direct) match +0.11 ratio 1.05 | formA(q direct,k via L0H2) -0.14 ratio 1.21
+L3H5 formB(q via L0H2, k direct) match +0.05 ratio 1.00 | formA(q direct,k via L0H2) +0.16 ratio 1.20
+
+```

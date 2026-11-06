@@ -1,0 +1,7 @@
+{
+ "turn": 37,
+ "runs": 36,
+ "session": "5b0ed5ff-38d8-448d-9b16-0b720ff1b4b0",
+ "done": true,
+ "next": "OUTPUT of run 36 of at most 100:\n```\nL0 V-on-P (x baseline): 12.1 2.0 2.5 5.2 15.7 3.1\nL1 V-on-P (x baseline): 0.8 0.8 0.6 0.9 0.9 0.8\nL2 V-on-P (x baseline): 0.9 0.8 0.9 0.9 0.8 0.8\nL3 V-on-P (x baseline): 0.9 0.8 1.0 0.9 0.9 0.8\n\n```"
+}

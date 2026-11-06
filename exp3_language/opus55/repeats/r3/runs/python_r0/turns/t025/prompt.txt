@@ -1,0 +1,24 @@
+OUTPUT of run 24 of at most 100:
+```
+L0H0 sv0 34.1: q-dir T=0.02 P=0.74 Ain=0.72 w1-weighted=0.73 | k-dir T=0.33 P=0.31 Ain=0.16 | cos(u,v)=-0.41
+L0H0 sv1 26.0: q-dir T=0.03 P=0.83 Ain=0.73 w1-weighted=0.81 | k-dir T=0.40 P=0.37 Ain=0.19 | cos(u,v)=-0.04
+L0H0 sv2 5.1: q-dir T=0.05 P=0.86 Ain=0.64 w1-weighted=0.76 | k-dir T=0.22 P=0.30 Ain=0.13 | cos(u,v)=0.06
+   OV in-dir0 3.43: T=0.04 P=0.80 Ain=1.00
+   OV in-dir1 2.47: T=0.05 P=0.93 Ain=0.97
+L0H2 sv0 50.7: q-dir T=0.02 P=0.86 Ain=0.90 w1-weighted=0.78 | k-dir T=0.18 P=0.79 Ain=0.67 | cos(u,v)=0.75
+L0H2 sv1 30.7: q-dir T=0.05 P=0.74 Ain=0.69 w1-weighted=0.72 | k-dir T=0.09 P=0.74 Ain=0.56 | cos(u,v)=0.59
+L0H2 sv2 16.8: q-dir T=0.09 P=0.62 Ain=0.30 w1-weighted=0.66 | k-dir T=0.49 P=0.26 Ain=0.09 | cos(u,v)=-0.15
+   OV in-dir0 1.06: T=0.66 P=0.20 Ain=0.14
+   OV in-dir1 0.90: T=0.57 P=0.25 Ain=0.14
+L0H3 sv0 63.2: q-dir T=0.03 P=0.70 Ain=0.64 w1-weighted=0.71 | k-dir T=0.21 P=0.59 Ain=0.47 | cos(u,v)=-0.25
+L0H3 sv1 53.8: q-dir T=0.07 P=0.68 Ain=0.63 w1-weighted=0.73 | k-dir T=0.25 P=0.59 Ain=0.53 | cos(u,v)=-0.54
+L0H3 sv2 31.2: q-dir T=0.09 P=0.74 Ain=0.57 w1-weighted=0.68 | k-dir T=0.18 P=0.46 Ain=0.37 | cos(u,v)=-0.31
+   OV in-dir0 1.03: T=0.03 P=0.76 Ain=0.87
+   OV in-dir1 0.56: T=0.21 P=0.18 Ain=0.12
+L0H4 sv0 1.7: q-dir T=0.08 P=0.28 Ain=0.01 w1-weighted=0.64 | k-dir T=0.05 P=0.40 Ain=0.24 | cos(u,v)=-0.20
+L0H4 sv1 1.1: q-dir T=0.06 P=0.17 Ain=0.01 w1-weighted=0.57 | k-dir T=0.10 P=0.40 Ain=0.02 | cos(u,v)=-0.30
+L0H4 sv2 0.9: q-dir T=0.03 P=0.27 Ain=0.02 w1-weighted=0.64 | k-dir T=0.04 P=0.36 Ain=0.00 | cos(u,v)=-0.12
+   OV in-dir0 13.88: T=0.03 P=0.96 Ain=0.99
+   OV in-dir1 9.65: T=0.02 P=0.93 Ain=0.99
+
+```

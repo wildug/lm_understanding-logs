@@ -1,0 +1,22 @@
+OUTPUT of run 11 of at most 100:
+```
+L1H0 same -0.21 ind1 +0.01 rev1 -0.13 ind5 -0.04 rev5 -0.27 ind2 -0.05 rev2 +0.00 ind3 -0.02 rev3 -0.05
+L1H1 same -0.41 ind1 +0.11 rev1 +0.07 ind5 +0.14 rev5 +0.05 ind2 +0.02 rev2 -0.05 ind3 +0.01 rev3 -0.02
+L1H2 same -0.39 ind1 +0.00 rev1 -0.01 ind5 -0.04 rev5 -0.19 ind2 -0.06 rev2 +0.04 ind3 -0.05 rev3 +0.05
+L1H3 same -0.38 ind1 -0.04 rev1 +0.03 ind5 +0.12 rev5 +0.08 ind2 +0.02 rev2 +0.05 ind3 -0.02 rev3 +0.06
+L1H4 same -0.42 ind1 +0.04 rev1 +0.01 ind5 +0.09 rev5 -0.14 ind2 -0.01 rev2 +0.06 ind3 -0.04 rev3 +0.07
+L1H5 same -0.39 ind1 +0.05 rev1 -0.00 ind5 +0.11 rev5 -0.06 ind2 +0.02 rev2 -0.05 ind3 -0.04 rev3 +0.01
+L2H0 same -0.19 ind1 -0.01 rev1 +0.03 ind5 -0.06 rev5 +0.03 ind2 +0.00 rev2 +0.07 ind3 +0.01 rev3 +0.00
+L2H1 same -0.15 ind1 +0.01 rev1 -0.21 ind5 +0.53 rev5 -0.36 ind2 +0.13 rev2 +0.01 ind3 -0.01 rev3 -0.06
+L2H2 same -0.37 ind1 -0.22 rev1 +0.13 ind5 -0.34 rev5 +0.46 ind2 -0.04 rev2 +0.04 ind3 -0.04 rev3 +0.02
+L2H3 same -0.16 ind1 +0.01 rev1 +0.10 ind5 -0.02 rev5 +0.16 ind2 -0.05 rev2 -0.03 ind3 -0.02 rev3 +0.02
+L2H4 same -0.12 ind1 -0.07 rev1 +0.08 ind5 +0.03 rev5 -0.02 ind2 -0.00 rev2 -0.04 ind3 +0.00 rev3 +0.01
+L2H5 same -0.13 ind1 +0.00 rev1 +0.01 ind5 +0.10 rev5 -0.12 ind2 +0.04 rev2 +0.03 ind3 -0.01 rev3 -0.05
+L3H0 same +0.02 ind1 -0.05 rev1 +0.02 ind5 +0.22 rev5 +0.06 ind2 +0.10 rev2 +0.01 ind3 +0.08 rev3 +0.00
+L3H1 same -0.10 ind1 +0.10 rev1 -0.17 ind5 +0.48 rev5 -0.25 ind2 +0.08 rev2 -0.05 ind3 +0.00 rev3 -0.08
+L3H2 same +0.08 ind1 -0.04 rev1 -0.01 ind5 -0.01 rev5 +0.12 ind2 +0.02 rev2 +0.02 ind3 -0.00 rev3 -0.05
+L3H3 same -0.06 ind1 +0.04 rev1 -0.06 ind5 +0.01 rev5 +0.07 ind2 +0.10 rev2 +0.01 ind3 +0.02 rev3 -0.04
+L3H4 same -0.03 ind1 -0.07 rev1 -0.05 ind5 +0.15 rev5 -0.04 ind2 +0.09 rev2 -0.02 ind3 +0.02 rev3 +0.01
+L3H5 same +0.35 ind1 -0.11 rev1 -0.17 ind5 +0.52 rev5 -0.31 ind2 -0.00 rev2 +0.00 ind3 -0.04 rev3 +0.04
+
+```

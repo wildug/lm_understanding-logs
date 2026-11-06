@@ -1,0 +1,23 @@
+OUTPUT of run 13 of at most 100:
+```
+L1H0 prevtok-match via L0H0 +0.07  via L0H3 +0.12  same-token(direct) -0.83
+L1H1 prevtok-match via L0H0 +0.10  via L0H3 +0.26  same-token(direct) -0.75
+L1H2 prevtok-match via L0H0 -0.13  via L0H3 +0.23  same-token(direct) -0.71
+L1H3 prevtok-match via L0H0 +0.06  via L0H3 +0.09  same-token(direct) -0.66
+L1H4 prevtok-match via L0H0 +0.02  via L0H3 +0.02  same-token(direct) -0.70
+L1H5 prevtok-match via L0H0 -0.09  via L0H3 +0.25  same-token(direct) -0.85
+L2H0 prevtok-match via L0H0 -0.03  via L0H3 +0.08  same-token(direct) -0.42
+L2H1 prevtok-match via L0H0 +0.07  via L0H3 +0.01  same-token(direct) -0.14
+L2H2 prevtok-match via L0H0 +0.15  via L0H3 +0.10  same-token(direct) -0.33
+L2H3 prevtok-match via L0H0 +0.16  via L0H3 +0.13  same-token(direct) -0.17
+L2H4 prevtok-match via L0H0 -0.07  via L0H3 +0.23  same-token(direct) -0.18
+L2H5 prevtok-match via L0H0 +0.02  via L0H3 -0.02  same-token(direct) -0.35
+L3H0 prevtok-match via L0H0 -0.07  via L0H3 -0.21  same-token(direct) +0.11
+L3H1 prevtok-match via L0H0 +0.12  via L0H3 -0.03  same-token(direct) +0.10
+L3H2 prevtok-match via L0H0 -0.04  via L0H3 +0.08  same-token(direct) -0.03
+L3H3 prevtok-match via L0H0 -0.31  via L0H3 +0.90  same-token(direct) +0.36
+L3H4 prevtok-match via L0H0 +0.20  via L0H3 +0.20  same-token(direct) +0.09
+L3H5 prevtok-match via L0H0 -0.02  via L0H3 -0.07  same-token(direct) +0.06
+rand 0.015387076171680239
+
+```

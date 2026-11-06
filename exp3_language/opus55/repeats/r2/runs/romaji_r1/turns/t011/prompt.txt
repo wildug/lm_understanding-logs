@@ -1,0 +1,11 @@
+OUTPUT of run 10 of at most 100:
+```
+L0H0: |r|=0.344 r in A 0.54 r in T 0.57; QKsv0=1.98 qdir inA 0.84 inT 0.37; kdir inA 0.88 inT 0.24; r.kdir 0.69; |o vb|=0.52
+L0H1: |r|=0.100 r in A 0.26 r in T 0.40; QKsv0=1.20 qdir inA 0.36 inT 0.18; kdir inA 0.35 inT 0.24; r.kdir 0.61; |o vb|=0.54
+L0H2: |r|=0.057 r in A 0.40 r in T 0.45; QKsv0=0.82 qdir inA 0.68 inT 0.18; kdir inA 0.46 inT 0.42; r.kdir 0.88; |o vb|=0.34
+L0H3: |r|=0.343 r in A 0.57 r in T 0.29; QKsv0=1.95 qdir inA 0.83 inT 0.23; kdir inA 0.89 inT 0.22; r.kdir 0.15; |o vb|=1.69
+L0H4: |r|=0.134 r in A 0.42 r in T 0.52; QKsv0=0.64 qdir inA 0.39 inT 0.24; kdir inA 0.46 inT 0.51; r.kdir 0.94; |o vb|=0.21
+L0H5: |r|=0.042 r in A 0.15 r in T 0.72; QKsv0=0.26 qdir inA 0.93 inT 0.21; kdir inA 0.16 inT 0.75; r.kdir 0.97; |o vb|=2.81
+ln1_b.0 direction in A: [-0.17  -0.115] |b| 0.61
+
+```

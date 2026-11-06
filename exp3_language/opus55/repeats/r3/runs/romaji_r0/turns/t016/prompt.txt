@@ -1,0 +1,14 @@
+OUTPUT of run 15 of at most 100:
+```
+L0H1 key dir v: |cos| with MLP0 top-6 input dirs [0.2  0.19 0.02 0.02 0.05 0.05]  with L0H3 V-read top-6 [0.02 0.02 0.01 0.12 0.07 0.02]  in L0H3 V-read top20 0.06
+L0H2 key dir v: |cos| with MLP0 top-6 input dirs [0.17 0.22 0.   0.05 0.15 0.04]  with L0H3 V-read top-6 [0.12 0.14 0.06 0.14 0.06 0.09]  in L0H3 V-read top20 0.18
+L0H4 key dir v: |cos| with MLP0 top-6 input dirs [0.03 0.28 0.05 0.1  0.12 0.07]  with L0H3 V-read top-6 [0.13 0.13 0.01 0.27 0.   0.06]  in L0H3 V-read top20 0.26
+L0H5 key dir v: |cos| with MLP0 top-6 input dirs [0.12 0.2  0.04 0.1  0.27 0.03]  with L0H3 V-read top-6 [0.22 0.23 0.07 0.33 0.07 0.08]  in L0H3 V-read top20 0.56
+broad key dirs sv [1.64 0.86 0.64 0.38]
+q0 read of v5 1.78x, v1 3.45x, MLP0-top1 1.47x
+k0 read of v5 2.28x, v1 3.47x, MLP0-top1 1.06x
+v0 read of v5 2.29x, v1 3.23x, MLP0-top1 1.60x
+fc0 read of v5 2.13x, v1 1.87x, MLP0-top1 6.22x
+MLP0 top input dir: in Pb-ish? L0H3 V-read top20 frac 0.26
+
+```

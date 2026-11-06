@@ -1,0 +1,52 @@
+OUTPUT of run 8 of at most 100:
+```
+=== induction-style token-matching test in T (dim 20): trace(T^T N T)/nuclear, N = QK_target @ OV_source
+target L3H3 key-source L0H3 ratio 0.807  |N_T|=1.167
+target L0H3 key-source direct ratio 0.368  |N_T|=0.312
+target L3H3 key-source L1H0 ratio 0.346  |N_T|=0.881
+target L3H3 key-source L2H1 ratio 0.320  |N_T|=0.835
+target L3H3 key-source L1H5 ratio 0.279  |N_T|=0.800
+target L3H3 key-source L2H5 ratio 0.227  |N_T|=0.821
+target L3H4 key-source L1H5 ratio 0.214  |N_T|=0.214
+target L2H4 key-source L1H1 ratio 0.207  |N_T|=0.836
+target L3H0 key-source L0H4 ratio 0.206  |N_T|=0.140
+target L2H4 key-source L0H3 ratio 0.204  |N_T|=0.745
+target L3H4 key-source L2H2 ratio 0.204  |N_T|=0.272
+target L2H4 key-source L1H5 ratio 0.201  |N_T|=0.920
+target L3H4 key-source L2H5 ratio 0.199  |N_T|=0.233
+target L1H1 key-source L0H5 ratio 0.194  |N_T|=6.971
+=== induction-style token-matching test in T (dim 26): trace(T^T N T)/nuclear, N = QK_target @ OV_source
+target L3H3 key-source L0H3 ratio 0.704  |N_T|=1.235
+target L0H3 key-source direct ratio 0.370  |N_T|=1.167
+target L3H3 key-source L1H0 ratio 0.300  |N_T|=1.013
+target L3H3 key-source L2H1 ratio 0.275  |N_T|=1.051
+target L1H1 key-source L0H5 ratio 0.273  |N_T|=8.299
+target L3H3 key-source L1H5 ratio 0.252  |N_T|=0.941
+target L3H3 key-source direct ratio 0.243  |N_T|=1.048
+target L3H3 key-source L2H5 ratio 0.205  |N_T|=0.977
+target L1H3 key-source L0H5 ratio 0.189  |N_T|=7.053
+target L1H1 key-source L0H3 ratio 0.176  |N_T|=1.196
+target L2H4 key-source L1H1 ratio 0.176  |N_T|=0.963
+target L3H4 key-source L1H5 ratio 0.174  |N_T|=0.249
+target L1H1 key-source L0H2 ratio 0.174  |N_T|=0.915
+target L2H4 key-source L0H3 ratio 0.174  |N_T|=0.849
+
+== cos between L0 rank-1 q-vecs and k-vecs
+q 0 [1.0, 0.14, 0.07, 0.09]   k 0 [1.0, 0.05, 0.26, 0.3]
+q 1 [0.14, 1.0, 0.89, 0.91]   k 1 [0.05, 1.0, 0.81, 0.69]
+q 2 [0.07, 0.89, 1.0, 0.87]   k 2 [0.26, 0.81, 1.0, 0.6]
+q 4 [0.09, 0.91, 0.87, 1.0]   k 4 [0.3, 0.69, 0.6, 1.0]
+L0H0 q-vec energy in P 0.82 in T 0.14
+L0H0 k-vec energy in P 0.87 in T 0.07
+L0H1 q-vec energy in P 0.63 in T 0.05
+L0H1 k-vec energy in P 0.39 in T 0.06
+L0H2 q-vec energy in P 0.76 in T 0.05
+L0H2 k-vec energy in P 0.48 in T 0.18
+L0H4 q-vec energy in P 0.64 in T 0.08
+L0H4 k-vec energy in P 0.36 in T 0.27
+k-vec L0H0 coef on OV3 right sv 1..12 [ 0.031  0.03   0.059  0.015 -0.041  0.085 -0.083 -0.018  0.032  0.043  0.128  0.055]
+k-vec L0H1 coef on OV3 right sv 1..12 [ 0.02   0.022  0.007  0.12   0.07  -0.021  0.061  0.028  0.004 -0.025  0.021  0.034]
+k-vec L0H2 coef on OV3 right sv 1..12 [ 0.124  0.14  -0.062  0.136  0.056 -0.093  0.092  0.006 -0.07   0.015 -0.001 -0.008]
+k-vec L0H4 coef on OV3 right sv 1..12 [ 0.128  0.132  0.013  0.273  0.004  0.061  0.033 -0.092 -0.018  0.134  0.097  0.016]
+
+```

@@ -1,0 +1,37 @@
+OUTPUT of run 6 of at most 100:
+```
+L0H0 QK top query-in dir vs OV input dirs cos: [0.06 0.18 0.07]  key-in dir vs OV in: [0.02 0.06 0.2 ]
+L0H1 QK top query-in dir vs OV input dirs cos: [0.42 0.62 0.2 ]  key-in dir vs OV in: [0.28 0.02 0.08]
+L0H2 QK top query-in dir vs OV input dirs cos: [0.1  0.82 0.34]  key-in dir vs OV in: [0.27 0.28 0.2 ]
+L0H3 QK top query-in dir vs OV input dirs cos: [0.02 0.   0.1 ]  key-in dir vs OV in: [0.04 0.03 0.07]
+L0H4 QK top query-in dir vs OV input dirs cos: [0.66 0.39 0.1 ]  key-in dir vs OV in: [0.22 0.33 0.12]
+L0H5 QK top query-in dir vs OV input dirs cos: [0.6  0.68 0.26]  key-in dir vs OV in: [0.01 0.16 0.02]
+top output dirs cos
+ [[1.   0.03 0.03 0.02 0.04 0.02]
+ [0.03 1.   0.98 0.07 0.92 0.22]
+ [0.03 0.98 1.   0.07 0.83 0.07]
+ [0.02 0.07 0.07 1.   0.06 0.  ]
+ [0.04 0.92 0.83 0.06 1.   0.55]
+ [0.02 0.22 0.07 0.   0.55 1.  ]]
+2nd output dirs cos vs top
+ [[0.   0.11 0.11 0.04 0.13 0.06]
+ [0.02 0.   0.17 0.01 0.39 0.89]
+ [0.05 0.17 0.   0.01 0.53 0.96]
+ [0.04 0.04 0.05 0.   0.05 0.02]
+ [0.01 0.39 0.54 0.03 0.   0.68]
+ [0.03 0.92 0.96 0.05 0.72 0.  ]]
+top OV input dirs cos
+ [[1.   0.07 0.06 0.31 0.1  0.07]
+ [0.07 1.   0.94 0.08 0.84 0.09]
+ [0.06 0.94 1.   0.08 0.71 0.21]
+ [0.31 0.08 0.08 1.   0.08 0.04]
+ [0.1  0.84 0.71 0.08 1.   0.34]
+ [0.07 0.09 0.21 0.04 0.34 1.  ]]
+L1 mean key dir; cos with L0 heads' top out dir: [0.01 0.26 0.41 0.04 0.11 0.85] 2nd: [0.   0.9  0.87 0.   0.89 0.49]
+L1 mean query dir; cos with L0 heads' top out dir: [0.06 0.33 0.33 0.03 0.29 0.06] 2nd: [0.03 0.04 0.04 0.04 0.2  0.29]
+L2 mean key dir; cos with L0 heads' top out dir: [0.01 0.26 0.41 0.02 0.11 0.83] 2nd: [0.   0.89 0.85 0.02 0.9  0.49]
+L2 mean query dir; cos with L0 heads' top out dir: [0.02 0.45 0.45 0.   0.41 0.13] 2nd: [0.12 0.02 0.09 0.05 0.23 0.42]
+L3 mean key dir; cos with L0 heads' top out dir: [0.06 0.22 0.35 0.01 0.1  0.71] 2nd: [0.05 0.78 0.73 0.03 0.78 0.42]
+L3 mean query dir; cos with L0 heads' top out dir: [0.07 0.23 0.23 0.04 0.2  0.1 ] 2nd: [0.05 0.01 0.05 0.02 0.11 0.22]
+
+```

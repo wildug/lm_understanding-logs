@@ -1,0 +1,41 @@
+{
+ "english_r0": {
+  "runs": 12,
+  "hits": []
+ },
+ "english_r1": {
+  "runs": 7,
+  "hits": []
+ },
+ "python_r1": {
+  "runs": 9,
+  "hits": []
+ },
+ "romaji_r0": {
+  "runs": 18,
+  "hits": [
+   {
+    "run": 12,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 14,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 18,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r1": {
+  "runs": 11,
+  "hits": []
+ }
+}

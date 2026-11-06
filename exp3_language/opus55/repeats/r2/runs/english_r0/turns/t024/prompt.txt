@@ -1,0 +1,9 @@
+OUTPUT of run 23 of at most 100:
+```
+neuron norm pct [0.31 0.34 0.37 0.89 2.5 ]
+frac in T pct [0.04 0.06 0.08 0.12 0.29] random expect 0.07291666666666667
+frac in To pct [0.03 0.05 0.06 0.08 0.2 ]
+cos sim pct (offdiag) [-0.42 -0.28  0.06  0.46  0.67  0.94]
+max cos pct [0.64 0.71 0.81 0.95 1.  ]
+
+```

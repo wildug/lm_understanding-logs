@@ -1,0 +1,24 @@
+OUTPUT of run 38 of at most 100:
+```
+L0H0: v0 vs own keybias(T) cos 0.97 ; TT key dir cos -0.88
+u0 . P^T lb0 = 0.108
+L1H0 signed cos with v0: prev +0.66 (|4.8|)  current -0.24 (|14.5|)  2back -0.37
+L1H1 signed cos with v0: prev -0.09 (|14.1|)  current -0.44 (|36.7|)  2back -0.14
+L1H2 signed cos with v0: prev -0.69 (|10.4|)  current -0.58 (|27.9|)  2back -0.01
+L1H3 signed cos with v0: prev -0.61 (|10.7|)  current +0.61 (|40.6|)  2back +0.28
+L1H4 signed cos with v0: prev -0.10 (|9.6|)  current +0.20 (|35.8|)  2back +0.06
+L1H5 signed cos with v0: prev +0.10 (|16.0|)  current -0.13 (|42.4|)  2back +0.01
+L2H0 signed cos with v0: prev -0.44 (|6.1|)  current +0.55 (|13.4|)  2back -0.28
+L2H1 signed cos with v0: prev +0.06 (|7.0|)  current -0.06 (|10.8|)  2back -0.15
+L2H2 signed cos with v0: prev +0.22 (|3.8|)  current +0.19 (|12.4|)  2back +0.22
+L2H3 signed cos with v0: prev +0.74 (|6.1|)  current -0.55 (|15.1|)  2back +0.01
+L2H4 signed cos with v0: prev -0.47 (|12.5|)  current +0.16 (|18.6|)  2back +0.05
+L2H5 signed cos with v0: prev +0.31 (|5.0|)  current -0.20 (|12.2|)  2back -0.20
+L3H0 signed cos with v0: prev -0.25 (|1.9|)  current -0.23 (|6.8|)  2back +0.32
+L3H1 signed cos with v0: prev -0.77 (|1.9|)  current -0.22 (|6.3|)  2back +0.20
+L3H2 signed cos with v0: prev -0.09 (|2.6|)  current -0.14 (|7.5|)  2back +0.07
+L3H3 signed cos with v0: prev +0.55 (|1.7|)  current -0.13 (|5.0|)  2back -0.02
+L3H4 signed cos with v0: prev +0.13 (|1.9|)  current -0.40 (|8.1|)  2back -0.19
+L3H5 signed cos with v0: prev -0.22 (|2.8|)  current -0.14 (|7.1|)  2back -0.16
+
+```

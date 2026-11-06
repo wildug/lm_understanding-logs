@@ -1,0 +1,6 @@
+[2026-11-03T15:33:22+0100] circle: asking (157,889 chars, sha256 f02e93fcdb15)
+[2026-11-03T15:33:51+0100] circle: done, ok True, tool-free True, 29.5 s, output 3439 tokens (thinking 2290), stop end_turn, single call True
+[2026-11-03T15:33:51+0100] square: asking (158,187 chars, sha256 fbb9f8b4b1b6)
+[2026-11-03T15:34:20+0100] square: done, ok True, tool-free True, 28.6 s, output 3556 tokens (thinking 2472), stop end_turn, single call True
+[2026-11-03T15:34:20+0100] triangle: asking (158,457 chars, sha256 d8533653617a)
+[2026-11-03T15:35:11+0100] triangle: done, ok True, tool-free True, 51.4 s, output 5236 tokens (thinking 4219), stop end_turn, single call True

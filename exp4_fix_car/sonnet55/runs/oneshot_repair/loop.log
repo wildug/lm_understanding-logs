@@ -1,0 +1,2 @@
+[2026-11-03T15:33:22+0100] one-shot: asking (577,774 chars, sha256 2ed66051f4fa)
+[2026-11-03T15:35:24+0100] one-shot: done, ok True, tool-free True, 122.4 s, output 14759 tokens (thinking 13598), stop end_turn, single call True

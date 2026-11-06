@@ -1,0 +1,28 @@
+OUTPUT of run 15 of at most 100:
+```
+L0H0 top|ev| [0.08 0.05 0.02 0.02 0.02 0.02 0.02 0.02] complexness 0.25 sum Re+ 0.16 Re- -0.24 trace -0.10 fro 0.29
+L0H1 top|ev| [0.06 0.01 0.01 0.   0.   0.   0.   0.  ] complexness 0.11 sum Re+ 0.01 Re- -0.11 trace -0.10 fro 0.16
+L0H2 top|ev| [0.06 0.01 0.01 0.   0.   0.   0.   0.  ] complexness 0.20 sum Re+ 0.00 Re- -0.09 trace -0.09 fro 0.11
+L0H3 top|ev| [0.19 0.19 0.14 0.14 0.14 0.14 0.13 0.13] complexness 0.72 sum Re+ 1.60 Re- -0.11 trace 1.34 fro 0.70
+L0H4 top|ev| [0.02 0.01 0.01 0.   0.   0.   0.   0.  ] complexness 0.28 sum Re+ 0.00 Re- -0.05 trace -0.05 fro 0.09
+L0H5 top|ev| [0. 0. 0. 0. 0. 0. 0. 0.] complexness 0.38 sum Re+ 0.00 Re- -0.01 trace -0.01 fro 0.03
+L1H0 top|ev| [0.26 0.26 0.26 0.22 0.21 0.21 0.16 0.16] complexness 0.43 sum Re+ 0.33 Re- -2.07 trace -1.75 fro 1.98
+L1H1 top|ev| [0.26 0.26 0.2  0.16 0.16 0.14 0.14 0.14] complexness 0.45 sum Re+ 0.25 Re- -1.79 trace -1.56 fro 1.85
+L1H2 top|ev| [0.25 0.2  0.19 0.19 0.17 0.15 0.15 0.14] complexness 0.45 sum Re+ 0.15 Re- -1.90 trace -1.89 fro 1.78
+L1H3 top|ev| [0.24 0.24 0.2  0.15 0.14 0.14 0.13 0.13] complexness 0.53 sum Re+ 0.17 Re- -1.60 trace -1.51 fro 1.79
+L1H4 top|ev| [0.17 0.15 0.15 0.15 0.14 0.14 0.13 0.12] complexness 0.44 sum Re+ 0.16 Re- -1.92 trace -2.01 fro 1.63
+L1H5 top|ev| [0.27 0.27 0.26 0.18 0.18 0.16 0.16 0.14] complexness 0.52 sum Re+ 0.20 Re- -1.83 trace -1.63 fro 1.87
+L2H0 top|ev| [0.31 0.31 0.1  0.1  0.1  0.09 0.09 0.09] complexness 0.59 sum Re+ 0.25 Re- -1.29 trace -1.56 fro 1.63
+L2H1 top|ev| [0.28 0.28 0.13 0.12 0.12 0.12 0.11 0.1 ] complexness 0.60 sum Re+ 0.93 Re- -0.74 trace -0.22 fro 2.15
+L2H2 top|ev| [0.22 0.22 0.11 0.11 0.1  0.1  0.09 0.09] complexness 0.54 sum Re+ 0.21 Re- -1.36 trace -1.30 fro 1.72
+L2H3 top|ev| [0.12 0.12 0.09 0.09 0.09 0.09 0.08 0.08] complexness 0.69 sum Re+ 0.15 Re- -0.96 trace -0.60 fro 1.62
+L2H4 top|ev| [0.33 0.33 0.13 0.13 0.13 0.13 0.12 0.12] complexness 0.63 sum Re+ 0.47 Re- -1.34 trace -0.98 fro 2.22
+L2H5 top|ev| [0.28 0.28 0.14 0.14 0.13 0.13 0.11 0.11] complexness 0.68 sum Re+ 0.71 Re- -0.95 trace -0.27 fro 2.27
+L3H0 top|ev| [0.18 0.18 0.13 0.13 0.13 0.13 0.13 0.13] complexness 0.57 sum Re+ 1.97 Re- 0.00 trace 2.18 fro 2.03
+L3H1 top|ev| [0.1  0.1  0.08 0.08 0.08 0.07 0.06 0.06] complexness 0.57 sum Re+ 0.64 Re- -0.32 trace 0.43 fro 1.22
+L3H2 top|ev| [0.16 0.16 0.08 0.08 0.08 0.07 0.07 0.07] complexness 0.58 sum Re+ 0.81 Re- -0.36 trace 0.35 fro 1.44
+L3H3 top|ev| [0.19 0.19 0.18 0.18 0.17 0.17 0.17 0.17] complexness 0.15 sum Re+ 3.76 Re- 0.00 trace 5.82 fro 1.82
+L3H4 top|ev| [0.04 0.04 0.04 0.04 0.03 0.03 0.03 0.03] complexness 0.61 sum Re+ 0.23 Re- -0.22 trace 0.00 fro 0.62
+L3H5 top|ev| [0.15 0.15 0.1  0.1  0.1  0.09 0.09 0.09] complexness 0.52 sum Re+ 1.45 Re- 0.00 trace 1.44 fro 1.67
+
+```

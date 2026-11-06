@@ -1,0 +1,20 @@
+OUTPUT of run 12 of at most 100:
+```
+eig |0.191| phase   44.2 dim2:  vin1 0.76 vin2 0.91 vin4 0.68 vin5 1.01 q1 0.44 q5 0.55 k1 0.05 k5 0.09
+eig |0.141| phase  -39.1 dim2:  vin1 0.03 vin2 0.05 vin4 0.03 vin5 0.05 q1 0.04 q5 0.01 k1 0.01 k5 0.00
+eig |0.136| phase  -45.8 dim2:  vin1 0.01 vin2 0.02 vin4 0.02 vin5 0.02 q1 0.01 q5 0.02 k1 0.02 k5 0.00
+eig |0.134| phase  -51.2 dim2:  vin1 0.02 vin2 0.04 vin4 0.03 vin5 0.04 q1 0.03 q5 0.02 k1 0.00 k5 0.00
+eig |0.131| phase  -60.6 dim2:  vin1 0.02 vin2 0.03 vin4 0.03 vin5 0.03 q1 0.02 q5 0.01 k1 0.00 k5 0.00
+eig |0.118| phase  -35.4 dim2:  vin1 0.01 vin2 0.01 vin4 0.02 vin5 0.01 q1 0.01 q5 0.01 k1 0.02 k5 0.00
+eig |0.118| phase   84.5 dim2:  vin1 0.01 vin2 0.01 vin4 0.01 vin5 0.01 q1 0.01 q5 0.00 k1 0.00 k5 0.00
+eig |0.111| phase    0.0 dim1:  vin1 0.01 vin2 0.00 vin4 0.00 vin5 0.00 q1 0.00 q5 0.00 k1 0.00 k5 0.00
+eig |0.089| phase   32.3 dim2:  vin1 0.03 vin2 0.02 vin4 0.02 vin5 0.01 q1 0.02 q5 0.02 k1 0.01 k5 0.00
+eig |0.089| phase   51.2 dim2:  vin1 0.04 vin2 0.03 vin4 0.05 vin5 0.01 q1 0.02 q5 0.02 k1 0.00 k5 0.01
+eig |0.076| phase   79.7 dim2:  vin1 0.05 vin2 0.04 vin4 0.05 vin5 0.01 q1 0.03 q5 0.02 k1 0.00 k5 0.00
+eig |0.063| phase  123.5 dim2:  vin1 0.01 vin2 0.01 vin4 0.01 vin5 0.01 q1 0.02 q5 0.00 k1 0.01 k5 0.01
+eig |0.048| phase  159.0 dim2:  vin1 0.01 vin2 0.01 vin4 0.01 vin5 0.00 q1 0.01 q5 0.01 k1 0.01 k5 0.00
+eig |0.048| phase   85.8 dim2:  vin1 0.03 vin2 0.02 vin4 0.03 vin5 0.00 q1 0.01 q5 0.02 k1 0.01 k5 0.01
+eig |0.027| phase  116.0 dim2:  vin1 0.03 vin2 0.02 vin4 0.04 vin5 0.00 q1 0.04 q5 0.07 k1 0.02 k5 0.02
+eig |0.024| phase  180.0 dim1:  vin1 0.00 vin2 0.00 vin4 0.01 vin5 0.00 q1 0.00 q5 0.01 k1 0.00 k5 0.00
+
+```

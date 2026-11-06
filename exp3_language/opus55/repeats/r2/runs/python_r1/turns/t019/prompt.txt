@@ -1,0 +1,8 @@
+OUTPUT of run 18 of at most 100:
+```
+L0 H0 p0 0.09@+113 avgavg -0.04 | H1 p0 3.40@+59 avgavg +0.34 | H2 p0 0.55@-10 avgavg +0.08 | H3 p0 0.66@+178 avgavg -0.12 | H4 p0 0.00@-49 avgavg -0.00 | H5 p0 2.40@+53 avgavg +0.36
+L1 H0 p0 0.06@+69 avgavg +0.90 | H1 p0 0.13@+93 avgavg +1.74 | H2 p0 0.15@+85 avgavg +1.59 | H3 p0 0.12@+81 avgavg +1.66 | H4 p0 0.18@+78 avgavg +1.66 | H5 p0 0.12@+107 avgavg +1.26
+L2 H0 p0 0.12@+118 avgavg +0.56 | H1 p0 0.13@+23 avgavg +0.36 | H2 p0 0.11@+35 avgavg +0.91 | H3 p0 0.10@+55 avgavg +0.89 | H4 p0 0.10@+96 avgavg +1.14 | H5 p0 0.00@+120 avgavg +0.28
+L3 H0 p0 0.06@-4 avgavg +0.25 | H1 p0 0.07@+26 avgavg +0.27 | H2 p0 0.02@-4 avgavg +0.19 | H3 p0 0.03@+93 avgavg +0.04 | H4 p0 0.02@+44 avgavg +0.17 | H5 p0 0.23@+9 avgavg +0.50
+
+```

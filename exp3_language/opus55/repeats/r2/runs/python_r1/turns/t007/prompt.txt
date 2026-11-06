@@ -1,0 +1,18 @@
+OUTPUT of run 6 of at most 100:
+```
+P sv 5.24 3.86 2.61 2.54 2.50 2.31 2.30 2.17 2.13 2.12 2.04 2.01 1.97 1.91 1.83 1.79
+L0H0 V top sv 1.33 1.08 0.45 0.37  overlap with P per dir 0.91 0.30 0.55 0.20
+L0H1 V top sv 0.48 0.45 0.45 0.43  overlap with P per dir 0.04 0.03 0.07 0.04
+L0H2 V top sv 0.50 0.48 0.46 0.40  overlap with P per dir 0.07 0.15 0.03 0.08
+L0H3 V top sv 0.59 0.39 0.34 0.31  overlap with P per dir 0.53 0.60 0.06 0.05
+L0H4 V top sv 2.90 2.03 1.10 0.58  overlap with P per dir 0.95 0.73 0.29 0.25
+L0H5 V top sv 0.49 0.47 0.45 0.44  overlap with P per dir 0.04 0.03 0.04 0.05
+L0H0 Q dirs inP 0.77 0.22 0.71  K dirs inP 0.10 0.15 0.27
+L0H1 Q dirs inP 0.95 0.83 0.93  K dirs inP 1.00 0.99 0.97
+L0H2 Q dirs inP 0.73 0.31 0.55  K dirs inP 0.88 0.67 0.04
+L0H3 Q dirs inP 0.45 0.27 0.46  K dirs inP 0.54 0.73 0.32
+L0H4 Q dirs inP 0.12 0.04 0.10  K dirs inP 0.10 0.14 0.12
+L0H5 Q dirs inP 0.91 0.93 0.90  K dirs inP 1.00 0.99 0.98
+V4 vs V0 cos [0.97 0.94]
+
+```

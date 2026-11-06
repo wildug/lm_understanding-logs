@@ -1,0 +1,20 @@
+OUTPUT of run 31 of at most 100:
+```
+1.0 374 cut 0.1 clusters 298
+1.0 374 cut 0.2 clusters 260
+1.0 374 cut 0.3 clusters 214
+1.0 374 cut 0.4 clusters 164
+1.5 295 cut 0.1 clusters 239
+1.5 295 cut 0.2 clusters 213
+1.5 295 cut 0.3 clusters 179
+1.5 295 cut 0.4 clusters 138
+2.0 179 cut 0.1 clusters 139
+2.0 179 cut 0.2 clusters 124
+2.0 179 cut 0.3 clusters 105
+2.0 179 cut 0.4 clusters 93
+0 fc norm q [0.36 0.42 2.69] proj col norm q [0.16 0.19 0.24 1.27 2.15] count proj>0.5 438
+1 fc norm q [1.79 2.   2.28] proj col norm q [1.73 1.85 1.92 2.01 2.16] count proj>0.5 1530
+2 fc norm q [1.9  2.01 2.13] proj col norm q [1.78 1.89 1.96 2.03 2.13] count proj>0.5 1536
+3 fc norm q [1.88 1.98 2.1 ] proj col norm q [1.73 1.92 2.06 2.22 2.49] count proj>0.5 1536
+
+```

@@ -1,0 +1,21 @@
+OUTPUT of run 17 of at most 100:
+```
+dir 0 sv 26.31 top coords [np.int64(103), np.int64(249), np.int64(226), np.int64(124), np.int64(184), np.int64(327)] [-0.63  0.38  0.37 -0.29 -0.24 -0.19] part 4.7
+dir 1 sv 20.68 top coords [np.int64(327), np.int64(90), np.int64(308), np.int64(95), np.int64(120), np.int64(281)] [ 0.15  0.13  0.13 -0.12  0.12  0.12] part 148.3
+dir 22 sv 10.37 top coords [np.int64(76), np.int64(225), np.int64(381), np.int64(138), np.int64(124), np.int64(238)] [-0.14 -0.14  0.14  0.13  0.13 -0.12] part 136.3
+dir 23 sv 8.35 top coords [np.int64(381), np.int64(88), np.int64(178), np.int64(151), np.int64(175), np.int64(303)] [-0.18 -0.17 -0.15  0.15  0.13 -0.13] part 113.4
+dir 24 sv 8.06 top coords [np.int64(226), np.int64(341), np.int64(202), np.int64(46), np.int64(307), np.int64(63)] [ 0.14  0.14  0.13 -0.12  0.12 -0.12] part 142.2
+dir 25 sv 7.91 top coords [np.int64(152), np.int64(336), np.int64(0), np.int64(212), np.int64(249), np.int64(345)] [-0.16  0.16  0.16  0.15  0.15  0.15] part 108.8
+dir 26 sv 7.46 top coords [np.int64(212), np.int64(303), np.int64(371), np.int64(281), np.int64(92), np.int64(76)] [ 0.18 -0.15  0.15  0.15  0.15 -0.14] part 108.3
+dir 27 sv 7.17 top coords [np.int64(341), np.int64(148), np.int64(119), np.int64(232), np.int64(192), np.int64(364)] [-0.19  0.14 -0.14  0.13 -0.13 -0.13] part 117.1
+dir 28 sv 5.83 top coords [np.int64(327), np.int64(249), np.int64(222), np.int64(226), np.int64(157), np.int64(90)] [-0.51 -0.35  0.29  0.28  0.17 -0.14] part 10.0
+dir 29 sv 4.07 top coords [np.int64(78), np.int64(222), np.int64(360), np.int64(72), np.int64(184), np.int64(302)] [ 0.55  0.43  0.36 -0.18 -0.14  0.11] part 6.9
+dir 30 sv 3.22 top coords [np.int64(222), np.int64(78), np.int64(249), np.int64(103), np.int64(184), np.int64(124)] [ 0.47 -0.34  0.33  0.33 -0.23 -0.18] part 10.5
+dir 31 sv 3.14 top coords [np.int64(103), np.int64(327), np.int64(222), np.int64(90), np.int64(157), np.int64(249)] [ 0.36 -0.3  -0.27 -0.25  0.17  0.16] part 25.4
+dir 0 top neuron outputs [ 2.9  -2.29 -2.2  -2.17  2.13  2.11 -2.1  -2.06]  total norm 26.31
+dir 24 top neuron outputs [ 2.51 -1.86  1.4  -1.38  1.17 -0.92  0.9   0.89]  total norm 8.06
+dir 28 top neuron outputs [-0.78 -0.77 -0.72 -0.71 -0.7  -0.64 -0.63 -0.63]  total norm 5.83
+dir 29 top neuron outputs [ 0.73 -0.69  0.43  0.38  0.38  0.37  0.36  0.34]  total norm 4.07
+dir 30 top neuron outputs [-0.67 -0.42 -0.38 -0.37 -0.36 -0.33 -0.32 -0.31]  total norm 3.22
+
+```

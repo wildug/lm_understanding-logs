@@ -1,0 +1,18 @@
+**Observations:**
+- **Obstacle channel (ch 3).** The border cells have the same weak but consistent pattern in every hidden unit, e.g. input 3 (row 0, col 0) = `-0.180 -0.080 0.191 0.275 ...`, input 8 = `0.027 -0.142 0.224 0.277 ...`, and input 53 (row 1, col 0) = `0.038 -0.104 0.336 0.197 ...`. The input is constant, so these act as bias terms. Interior ch3 weights are small, so there are no interior obstacles.
+- **Reward channel (ch 2).** Interior ch2 weights are all near zero, so interior cells are never targets. The right column (col 9, rows 1–8) shows the same wall-like pattern as ch3, e.g. input 97 = `0.028 -0.052 0.203 0.316 ...` and input 147 = `-0.057 -0.102 0.176 0.299 ...`. So ch2 is always 1 along the right edge, and that edge is the scoring side.
+- **Agent channel (ch 0).** Large weights appear only in column 1, e.g. input 55 (1,1) = `-0.694 -1.615 -1.207 ... 2.697 ...`, input 105 (2,1) = `0.563 -3.588 ...`, input 155 (3,1) = `1.463 0.513 ...`, input 205 (4,1) = `0.408 0.387 0.781 1.190 ...`. Ch0 at every other column is about 0.05. The agent is therefore a vertical paddle confined to column 1, spanning rows 1–8.
+- **Moving-object channel (ch 1).** Large weights cover columns 2–8 across all rows, e.g. (1,2) = `-1.683 -3.169 2.039 ...`, (1,5) = `2.305 3.278 ...`, (3,3) = `-1.293 -2.796 ...`, (3,4) = `3.882`-scale values, (4,2) = `-1.636 -1.751 ...`, (4,5) = `-1.757 3.316 ...`. Column 1 ch1 is near zero, so the object never enters the paddle column. It is a small object roaming the whole field, i.e. a ball.
+- **Previous-frame channel (ch 4).** It has equally large weights in the same places, e.g. (1,1) = `-0.439 0.412 ...`, (1,4) = `0.554 0.593 1.808 ...`, (1,5) = `0.825 1.770 ...`. The network uses the previous frame together with the current one to read the ball's direction of travel.
+- **Outputs.** The biases are `0.931 1.261 1.065 0.861 0.855` for no-op/up/down/left/right. In W3, the no-op, left and right columns are nearly identical in almost every row (e.g. `0.001 ... 0.023 -0.054`, `0.133 ... 0.059 0.046`, `0.775 ... 0.715 0.801`). Only up and down differ strongly, e.g. `0.133 1.003 1.898` and `-1.399 -1.370 1.587`. So left, right and no-op are interchangeable, and the policy chooses only between up, down and stay. This matches a paddle that can only move vertically.
+
+**Reasoning:**
+- The agent cannot move horizontally, which rules out crossing and navigation games such as Freeway, Frogger, maze/collect or grid-reach games. In those the agent channel would carry weights across many columns, and left/right would be distinct actions.
+- There are no interior reward targets or obstacles, so there are no bricks (Breakout), no collectibles and no enemy formations (Space Invaders). Those would produce interior ch2/ch3 structure, and Space Invaders would also need a separate fire action.
+- What remains is a vertical paddle on the left, a ball roaming a bounded field, and a scoring wall on the right. The policy has to track the ball's row using the current and previous frame and move the paddle to meet it. This is Pong, or its single-player variant against a wall.
+
+**Game:** Pong (single-player or wall-opponent variant). A left-side vertical paddle returns a bouncing ball.
+
+**Description:** The agent moves a paddle up or down along column 1 to intercept a ball that bounces around the field. Reward comes from returning the ball and sending it to the right-hand scoring edge. Missing the ball, so that it passes the paddle into the left wall, ends the episode.
+
+**Confidence:** 60%

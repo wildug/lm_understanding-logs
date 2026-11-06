@@ -1,0 +1,8 @@
+OUTPUT of run 23 of at most 100:
+```
+0 fc row norm quantiles [0.32 0.35 0.39 1.71 2.52]  proj col norm q [0.16 0.2  0.26 1.71 2.25]  frac fc<0.6: 0.64  frac proj<0.3: 0.56 hist fc [1002   24   50  168  166   79   35   11    0    1]
+1 fc row norm quantiles [1.86 2.   2.08 2.18 2.36]  proj col norm q [1.73 1.84 1.91 1.98 2.13]  frac fc<0.6: 0.00  frac proj<0.3: 0.00 hist fc [  5 953 576   1   0   0   0   0   0   1]
+2 fc row norm quantiles [2.44 2.54 2.6  2.66 2.76]  proj col norm q [1.8  1.9  1.96 2.05 2.17]  frac fc<0.6: 0.00  frac proj<0.3: 0.00 hist fc [  2  47 493 770 210  13   0   0   0   1]
+3 fc row norm quantiles [2.36 2.46 2.52 2.57 2.64]  proj col norm q [1.68 1.96 2.13 2.33 2.65]  frac fc<0.6: 0.00  frac proj<0.3: 0.00 hist fc [ 51 378 958 136   7   2   1   1   1   1]
+
+```

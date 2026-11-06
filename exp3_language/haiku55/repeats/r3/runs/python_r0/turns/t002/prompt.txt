@@ -1,0 +1,45 @@
+OUTPUT of run 1 of at most 100:
+```
+40
+W_fc.0         (1536, 384)    std=0.0672 absmax=0.761 fro=51.65
+W_fc.1         (1536, 384)    std=0.1045 absmax=1.367 fro=80.26
+W_fc.2         (1536, 384)    std=0.1035 absmax=0.492 fro=79.45
+W_fc.3         (1536, 384)    std=0.1018 absmax=0.577 fro=78.19
+W_k.0          (384, 384)     std=0.0605 absmax=0.649 fro=23.21
+W_k.1          (384, 384)     std=0.0745 absmax=1.004 fro=28.60
+W_k.2          (384, 384)     std=0.0947 absmax=1.357 fro=36.36
+W_k.3          (384, 384)     std=0.0865 absmax=0.738 fro=33.22
+W_o.0          (384, 384)     std=0.0510 absmax=0.988 fro=19.60
+W_o.1          (384, 384)     std=0.0681 absmax=0.646 fro=26.15
+W_o.2          (384, 384)     std=0.0891 absmax=0.633 fro=34.21
+W_o.3          (384, 384)     std=0.1016 absmax=1.338 fro=39.02
+W_proj.0       (384, 1536)    std=0.0596 absmax=0.992 fro=45.81
+W_proj.1       (384, 1536)    std=0.0978 absmax=2.309 fro=75.12
+W_proj.2       (384, 1536)    std=0.1009 absmax=0.592 fro=77.48
+W_proj.3       (384, 1536)    std=0.1108 absmax=1.366 fro=85.09
+W_q.0          (384, 384)     std=0.0591 absmax=0.754 fro=22.70
+W_q.1          (384, 384)     std=0.0825 absmax=0.513 fro=31.68
+W_q.2          (384, 384)     std=0.0976 absmax=0.447 fro=37.48
+W_q.3          (384, 384)     std=0.0884 absmax=0.402 fro=33.94
+W_v.0          (384, 384)     std=0.0474 absmax=0.437 fro=18.20
+W_v.1          (384, 384)     std=0.0741 absmax=0.409 fro=28.47
+W_v.2          (384, 384)     std=0.0905 absmax=0.397 fro=34.75
+W_v.3          (384, 384)     std=0.1014 absmax=0.481 fro=38.94
+ln1_b.0        (384,)         std=0.0366 absmax=0.142 fro=0.72
+ln1_b.1        (384,)         std=0.1532 absmax=1.050 fro=3.03
+ln1_b.2        (384,)         std=0.1315 absmax=0.942 fro=2.62
+ln1_b.3        (384,)         std=0.0945 absmax=0.629 fro=1.86
+ln1_w.0        (384,)         std=0.2147 absmax=1.013 fro=6.72
+ln1_w.1        (384,)         std=0.0964 absmax=1.210 fro=9.50
+ln1_w.2        (384,)         std=0.0712 absmax=0.905 fro=14.46
+ln1_w.3        (384,)         std=0.0469 absmax=0.878 fro=15.10
+ln2_b.0        (384,)         std=0.0667 absmax=0.554 fro=1.35
+ln2_b.1        (384,)         std=0.1442 absmax=0.374 fro=2.88
+ln2_b.2        (384,)         std=0.1474 absmax=0.416 fro=2.91
+ln2_b.3        (384,)         std=0.1267 absmax=0.511 fro=2.50
+ln2_w.0        (384,)         std=0.3312 absmax=1.641 fro=17.27
+ln2_w.1        (384,)         std=0.1582 absmax=1.471 fro=20.05
+ln2_w.2        (384,)         std=0.1126 absmax=1.502 fro=25.08
+ln2_w.3        (384,)         std=0.0888 absmax=1.457 fro=24.66
+
+```

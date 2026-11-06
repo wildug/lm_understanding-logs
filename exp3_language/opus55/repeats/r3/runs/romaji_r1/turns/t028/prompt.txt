@@ -1,0 +1,23 @@
+OUTPUT of run 27 of at most 100:
+```
+blocks: q-side x k-side, cur=token, p3=via L0H3, p0=via L0H0
+L1H0 cur-cur:-0.50 cur-p3:+0.09 cur-p0:+0.03 p3-cur:-0.06 p3-p3:-0.05 p3-p0:-0.00 p0-cur:+0.03 p0-p3:-0.03 p0-p0:-0.21
+L1H1 cur-cur:-0.46 cur-p3:+0.07 cur-p0:-0.03 p3-cur:+0.14 p3-p3:-0.20 p3-p0:+0.03 p0-cur:-0.06 p0-p3:+0.07 p0-p0:-0.05
+L1H2 cur-cur:-0.41 cur-p3:+0.06 cur-p0:-0.02 p3-cur:-0.10 p3-p3:-0.38 p3-p0:+0.13 p0-cur:-0.00 p0-p3:+0.11 p0-p0:-0.12
+L1H3 cur-cur:-0.46 cur-p3:+0.00 cur-p0:-0.00 p3-cur:-0.04 p3-p3:-0.17 p3-p0:-0.06 p0-cur:-0.08 p0-p3:+0.09 p0-p0:+0.05
+L1H4 cur-cur:-0.47 cur-p3:-0.05 cur-p0:-0.01 p3-cur:-0.43 p3-p3:-0.51 p3-p0:+0.07 p0-cur:+0.09 p0-p3:+0.17 p0-p0:-0.19
+L1H5 cur-cur:-0.50 cur-p3:+0.09 cur-p0:-0.01 p3-cur:+0.11 p3-p3:-0.09 p3-p0:+0.08 p0-cur:-0.07 p0-p3:-0.02 p0-p0:-0.05
+L2H0 cur-cur:-0.24 cur-p3:-0.02 cur-p0:-0.00 p3-cur:-0.17 p3-p3:-0.41 p3-p0:+0.07 p0-cur:+0.04 p0-p3:+0.10 p0-p0:-0.06
+L2H1 cur-cur:-0.10 cur-p3:-0.02 cur-p0:-0.02 p3-cur:+0.09 p3-p3:-0.22 p3-p0:-0.03 p0-cur:+0.06 p0-p3:+0.10 p0-p0:+0.14
+L2H2 cur-cur:-0.21 cur-p3:+0.04 cur-p0:+0.08 p3-cur:-0.17 p3-p3:-0.38 p3-p0:-0.01 p0-cur:+0.06 p0-p3:+0.15 p0-p0:-0.12
+L2H3 cur-cur:-0.07 cur-p3:+0.00 cur-p0:-0.00 p3-cur:+0.04 p3-p3:-0.25 p3-p0:+0.02 p0-cur:+0.05 p0-p3:-0.02 p0-p0:+0.01
+L2H4 cur-cur:-0.13 cur-p3:+0.06 cur-p0:-0.02 p3-cur:-0.05 p3-p3:-0.35 p3-p0:+0.02 p0-cur:+0.05 p0-p3:+0.05 p0-p0:-0.15
+L2H5 cur-cur:-0.15 cur-p3:-0.01 cur-p0:-0.06 p3-cur:+0.11 p3-p3:-0.17 p3-p0:-0.03 p0-cur:+0.01 p0-p3:+0.14 p0-p0:+0.03
+L3H0 cur-cur:+0.12 cur-p3:-0.10 cur-p0:+0.03 p3-cur:+0.03 p3-p3:-0.14 p3-p0:-0.07 p0-cur:-0.07 p0-p3:+0.16 p0-p0:+0.27
+L3H1 cur-cur:+0.10 cur-p3:-0.03 cur-p0:+0.04 p3-cur:+0.00 p3-p3:+0.04 p3-p0:-0.02 p0-cur:+0.04 p0-p3:+0.05 p0-p0:+0.07
+L3H2 cur-cur:+0.03 cur-p3:-0.01 cur-p0:+0.01 p3-cur:+0.01 p3-p3:-0.12 p3-p0:+0.01 p0-cur:+0.01 p0-p3:+0.04 p0-p0:+0.17
+L3H3 cur-cur:+0.38 cur-p3:+0.50 cur-p0:-0.04 p3-cur:-0.22 p3-p3:+0.45 p3-p0:+0.09 p0-cur:+0.02 p0-p3:-0.15 p0-p0:+0.44
+L3H4 cur-cur:-0.01 cur-p3:+0.14 cur-p0:+0.04 p3-cur:-0.03 p3-p3:+0.00 p3-p0:-0.01 p0-cur:+0.02 p0-p3:+0.00 p0-p0:+0.01
+L3H5 cur-cur:+0.06 cur-p3:-0.03 cur-p0:+0.04 p3-cur:+0.16 p3-p3:-0.10 p3-p0:-0.04 p0-cur:-0.02 p0-p3:+0.10 p0-p0:+0.26
+
+```

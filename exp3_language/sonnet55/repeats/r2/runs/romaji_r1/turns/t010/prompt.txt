@@ -1,0 +1,58 @@
+OUTPUT of run 9 of at most 100:
+```
+eig of induction circuit N=QK(L3H3) OV(L0H3): real parts sorted
+[ 0.434  0.311  0.311  0.296  0.296  0.267  0.257  0.219  0.209  0.209  0.174  0.135  0.079  0.079  0.071  0.071  0.038  0.017  0.017  0.016  0.016  0.015  0.015  0.011  0.006  0.005  0.004  0.004
+  0.003  0.002  0.002  0.002  0.002  0.     0.     0.     0.    -0.    -0.    -0.   ]
+imag max abs among top 40 0.14467135
+bottom [-0.016 -0.016 -0.022 -0.025 -0.025 -0.03  -0.03  -0.043 -0.054 -0.068]
+singular values N: [1.399 1.171 1.06  0.938 0.918 0.892 0.847 0.792 0.739 0.728 0.669 0.627 0.615 0.541 0.474 0.441 0.39  0.346 0.29  0.266 0.245 0.215 0.201 0.183 0.173 0.16  0.145 0.138 0.129 0.125 0.106 0.102 0.091
+ 0.087 0.079 0.07  0.068 0.058 0.056 0.047]
+
+L1H0 via L0H3: sum real 0.325, sum |eig| 2.668, max real 0.263, #real>0.1: 6
+L1H1 via L0H3: sum real 0.729, sum |eig| 2.838, max real 0.382, #real>0.1: 4
+L1H2 via L0H3: sum real 0.608, sum |eig| 2.575, max real 0.232, #real>0.1: 5
+L1H3 via L0H3: sum real 0.259, sum |eig| 2.533, max real 0.225, #real>0.1: 4
+L1H4 via L0H3: sum real 0.044, sum |eig| 1.981, max real 0.122, #real>0.1: 2
+L1H5 via L0H3: sum real 0.587, sum |eig| 2.523, max real 0.289, #real>0.1: 4
+L2H0 via L0H3: sum real 0.176, sum |eig| 2.038, max real 0.113, #real>0.1: 2
+L2H1 via L0H3: sum real 0.032, sum |eig| 2.930, max real 0.127, #real>0.1: 4
+L2H2 via L0H3: sum real 0.255, sum |eig| 2.361, max real 0.106, #real>0.1: 2
+L2H3 via L0H3: sum real 0.216, sum |eig| 2.157, max real 0.136, #real>0.1: 3
+L2H4 via L0H3: sum real 0.546, sum |eig| 3.069, max real 0.208, #real>0.1: 6
+L2H5 via L0H3: sum real 0.035, sum |eig| 3.001, max real 0.189, #real>0.1: 3
+L3H0 via L0H3: sum real -0.596, sum |eig| 3.060, max real 0.160, #real>0.1: 1
+L3H1 via L0H3: sum real -0.061, sum |eig| 1.678, max real 0.074, #real>0.1: 0
+L3H2 via L0H3: sum real 0.068, sum |eig| 1.976, max real 0.115, #real>0.1: 1
+L3H3 via L0H3: sum real 3.209, sum |eig| 4.550, max real 0.434, #real>0.1: 12
+L3H4 via L0H3: sum real 0.107, sum |eig| 0.760, max real 0.038, #real>0.1: 0
+L3H5 via L0H3: sum real -0.154, sum |eig| 2.342, max real 0.112, #real>0.1: 1
+
+top eigenvalues full N (384x384): [0.434 0.311 0.311 0.296 0.296 0.267 0.257 0.219 0.209 0.209 0.174 0.135 0.079 0.079 0.071 0.071 0.038 0.017 0.017 0.016 0.016 0.015 0.015 0.011 0.006 0.005 0.004 0.004]
+eigvec norm [1.    0.761 0.761 0.689 0.689]
+L3H3 OV restricted to induction-token subspace: trace/nuclear -0.363
+L0H0 OV on that subspace: trace/nuc -0.097 norm 0.126
+L0H1 OV on that subspace: trace/nuc 0.063 norm 0.088
+L0H2 OV on that subspace: trace/nuc 0.079 norm 0.067
+L0H3 OV on that subspace: trace/nuc 0.194 norm 0.290
+L0H4 OV on that subspace: trace/nuc 0.035 norm 0.042
+L0H5 OV on that subspace: trace/nuc 0.050 norm 0.414
+L1H0 OV on that subspace: trace/nuc -0.264 norm 0.857
+L1H1 OV on that subspace: trace/nuc -0.347 norm 0.832
+L1H2 OV on that subspace: trace/nuc -0.346 norm 0.969
+L1H3 OV on that subspace: trace/nuc -0.384 norm 1.138
+L1H4 OV on that subspace: trace/nuc -0.396 norm 0.992
+L1H5 OV on that subspace: trace/nuc -0.407 norm 0.805
+L2H0 OV on that subspace: trace/nuc -0.154 norm 1.053
+L2H1 OV on that subspace: trace/nuc -0.401 norm 1.085
+L2H2 OV on that subspace: trace/nuc -0.266 norm 1.293
+L2H3 OV on that subspace: trace/nuc -0.305 norm 1.225
+L2H4 OV on that subspace: trace/nuc -0.387 norm 1.052
+L2H5 OV on that subspace: trace/nuc -0.293 norm 1.117
+L3H0 OV on that subspace: trace/nuc -0.626 norm 1.334
+L3H1 OV on that subspace: trace/nuc -0.461 norm 1.679
+L3H2 OV on that subspace: trace/nuc -0.474 norm 1.406
+L3H3 OV on that subspace: trace/nuc -0.363 norm 4.216
+L3H4 OV on that subspace: trace/nuc -0.246 norm 2.255
+L3H5 OV on that subspace: trace/nuc -0.346 norm 1.350
+
+```

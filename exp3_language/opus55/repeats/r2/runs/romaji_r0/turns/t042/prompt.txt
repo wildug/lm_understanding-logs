@@ -1,0 +1,24 @@
+OUTPUT of run 41 of at most 100:
+```
+L0H1 q0: in L0H3-V top20 0.03 top40 0.18 top64 0.27 | L0H0-V top20 0.08 | L0H3-QK top20 0.28 top40 0.80 | allL0 top40 0.96 top80 0.99
+L0H1 k0: in L0H3-V top20 0.07 top40 0.18 top64 0.28 | L0H0-V top20 0.12 | L0H3-QK top20 0.09 top40 0.47 | allL0 top40 0.94 top80 0.99
+L0H1 q1: in L0H3-V top20 0.03 top40 0.09 top64 0.19 | L0H0-V top20 0.06 | L0H3-QK top20 0.75 top40 0.85 | allL0 top40 0.94 top80 0.98
+L0H1 k1: in L0H3-V top20 0.42 top40 0.51 top64 0.62 | L0H0-V top20 0.37 | L0H3-QK top20 0.10 top40 0.42 | allL0 top40 0.76 top80 0.93
+L0H2 q0: in L0H3-V top20 0.03 top40 0.11 top64 0.18 | L0H0-V top20 0.04 | L0H3-QK top20 0.58 top40 0.86 | allL0 top40 0.98 top80 0.99
+L0H2 k0: in L0H3-V top20 0.18 top40 0.27 top64 0.33 | L0H0-V top20 0.24 | L0H3-QK top20 0.21 top40 0.54 | allL0 top40 0.92 top80 0.98
+L0H2 q1: in L0H3-V top20 0.11 top40 0.20 top64 0.30 | L0H0-V top20 0.08 | L0H3-QK top20 0.27 top40 0.52 | allL0 top40 0.70 top80 0.90
+L0H2 k1: in L0H3-V top20 0.08 top40 0.21 top64 0.28 | L0H0-V top20 0.07 | L0H3-QK top20 0.36 top40 0.59 | allL0 top40 0.70 top80 0.86
+L0H4 q0: in L0H3-V top20 0.05 top40 0.20 top64 0.29 | L0H0-V top20 0.05 | L0H3-QK top20 0.31 top40 0.85 | allL0 top40 0.96 top80 0.99
+L0H4 k0: in L0H3-V top20 0.23 top40 0.34 top64 0.41 | L0H0-V top20 0.14 | L0H3-QK top20 0.19 top40 0.48 | allL0 top40 0.88 top80 0.97
+L0H4 q1: in L0H3-V top20 0.06 top40 0.19 top64 0.37 | L0H0-V top20 0.06 | L0H3-QK top20 0.21 top40 0.40 | allL0 top40 0.68 top80 0.89
+L0H4 k1: in L0H3-V top20 0.08 top40 0.26 top64 0.40 | L0H0-V top20 0.14 | L0H3-QK top20 0.21 top40 0.42 | allL0 top40 0.54 top80 0.89
+L0H5 q0: in L0H3-V top20 0.03 top40 0.06 top64 0.09 | L0H0-V top20 0.05 | L0H3-QK top20 0.59 top40 0.93 | allL0 top40 0.98 top80 0.99
+L0H5 k0: in L0H3-V top20 0.54 top40 0.63 top64 0.72 | L0H0-V top20 0.45 | L0H3-QK top20 0.06 top40 0.34 | allL0 top40 0.80 top80 0.95
+L0H5 q1: in L0H3-V top20 0.08 top40 0.17 top64 0.31 | L0H0-V top20 0.11 | L0H3-QK top20 0.04 top40 0.30 | allL0 top40 0.48 top80 0.75
+L0H5 k1: in L0H3-V top20 0.08 top40 0.17 top64 0.29 | L0H0-V top20 0.13 | L0H3-QK top20 0.07 top40 0.19 | allL0 top40 0.25 top80 0.72
+L0H0 q0: in L0H3-V top20 0.11 top40 0.17 top64 0.21 | L0H0-V top20 0.16 | L0H3-QK top20 0.48 top40 0.86 | allL0 top40 0.97 top80 0.99
+L0H0 k0: in L0H3-V top20 0.06 top40 0.11 top64 0.14 | L0H0-V top20 0.07 | L0H3-QK top20 0.84 top40 0.93 | allL0 top40 0.98 top80 0.99
+L0H0 q1: in L0H3-V top20 0.04 top40 0.15 top64 0.23 | L0H0-V top20 0.10 | L0H3-QK top20 0.41 top40 0.78 | allL0 top40 0.95 top80 0.98
+L0H0 k1: in L0H3-V top20 0.38 top40 0.53 top64 0.66 | L0H0-V top20 0.13 | L0H3-QK top20 0.41 top40 0.52 | allL0 top40 0.86 top80 0.98
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of run 44 of at most 100:
+```
+cos T25 vs T27 [1.   1.   1.   1.   1.   1.   1.   1.   0.99 0.99 0.99 0.99 0.99 0.99
+ 0.98 0.98 0.98 0.97 0.97 0.96 0.95 0.94 0.92 0.9  0.63]
+extra dir 0 resid sv 1.00  in C2 (removed attn space): 0.56  H3V 1.0 H0V 1.3
+extra dir 1 resid sv 1.00  in C2 (removed attn space): 0.85  H3V 0.8 H0V 1.0
+extra dir 2 resid sv 0.78  in C2 (removed attn space): 0.98  H3V 0.9 H0V 1.1
+extra dir 3 resid sv 0.44  in C2 (removed attn space): 0.98  H3V 0.9 H0V 0.9
+
+```

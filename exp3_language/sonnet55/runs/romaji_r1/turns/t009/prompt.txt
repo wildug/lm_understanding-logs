@@ -1,0 +1,30 @@
+OUTPUT of run 8 of at most 100:
+```
+H3 OV on T: sv [1.13 0.96 0.95 0.89 0.86]
+score tr(A)/|A|_F for A = T^T QK OV3 T (Q reads current token, K reads H3-output of key token) and A' = (OV3T)^T QK T (Q reads H3 output, K reads current token)
+1 0 ind 0.29 (|A|=1.08)  rev -0.17 (|A|=1.91)  same-token QK -2.16 (|A|=2.67)  sym eig pos frac same-token 0.14
+1 1 ind 0.58 (|A|=1.23)  rev 0.51 (|A|=2.05)  same-token QK -1.96 (|A|=2.51)  sym eig pos frac same-token 0.16
+1 2 ind 0.52 (|A|=1.19)  rev -0.40 (|A|=1.93)  same-token QK -1.58 (|A|=2.17)  sym eig pos frac same-token 0.20
+1 3 ind 0.21 (|A|=1.09)  rev 0.14 (|A|=1.77)  same-token QK -1.86 (|A|=1.90)  sym eig pos frac same-token 0.20
+1 4 ind 0.04 (|A|=0.85)  rev -1.92 (|A|=1.86)  same-token QK -1.67 (|A|=1.63)  sym eig pos frac same-token 0.20
+1 5 ind 0.49 (|A|=1.16)  rev 0.45 (|A|=2.13)  same-token QK -2.19 (|A|=2.71)  sym eig pos frac same-token 0.13
+2 0 ind 0.26 (|A|=0.59)  rev -0.51 (|A|=0.74)  same-token QK -1.17 (|A|=1.22)  sym eig pos frac same-token 0.30
+2 1 ind 0.02 (|A|=0.90)  rev 0.24 (|A|=1.12)  same-token QK -0.61 (|A|=1.50)  sym eig pos frac same-token 0.40
+2 2 ind 0.38 (|A|=0.65)  rev -0.66 (|A|=0.80)  same-token QK -0.84 (|A|=1.13)  sym eig pos frac same-token 0.37
+2 3 ind 0.30 (|A|=0.64)  rev 0.34 (|A|=0.62)  same-token QK -0.43 (|A|=0.95)  sym eig pos frac same-token 0.43
+2 4 ind 0.64 (|A|=0.88)  rev -0.05 (|A|=1.10)  same-token QK -0.47 (|A|=1.54)  sym eig pos frac same-token 0.42
+2 5 ind 0.06 (|A|=0.89)  rev 0.61 (|A|=1.29)  same-token QK -0.85 (|A|=1.63)  sym eig pos frac same-token 0.36
+3 0 ind -0.59 (|A|=0.92)  rev 0.52 (|A|=0.89)  same-token QK 0.30 (|A|=1.24)  sym eig pos frac same-token 0.55
+3 1 ind -0.11 (|A|=0.45)  rev 0.23 (|A|=0.43)  same-token QK 0.28 (|A|=0.70)  sym eig pos frac same-token 0.55
+3 2 ind 0.12 (|A|=0.51)  rev -0.05 (|A|=0.59)  same-token QK 0.04 (|A|=0.90)  sym eig pos frac same-token 0.51
+3 3 ind 2.60 (|A|=1.26)  rev -1.42 (|A|=0.81)  same-token QK 1.13 (|A|=1.16)  sym eig pos frac same-token 0.67
+3 4 ind 0.51 (|A|=0.22)  rev -0.11 (|A|=0.20)  same-token QK 0.13 (|A|=0.38)  sym eig pos frac same-token 0.52
+3 5 ind -0.17 (|A|=0.63)  rev 0.77 (|A|=0.66)  same-token QK 0.16 (|A|=1.05)  sym eig pos frac same-token 0.53
+L0H0 same-token tr/|A| -1.11 |A|=0.36 total|QK|=2.35
+L0H1 same-token tr/|A| -0.63 |A|=0.10 total|QK|=1.27
+L0H2 same-token tr/|A| -0.62 |A|=0.09 total|QK|=0.86
+L0H3 same-token tr/|A| 1.22 |A|=1.49 total|QK|=5.59
+L0H4 same-token tr/|A| -0.28 |A|=0.12 total|QK|=0.71
+L0H5 same-token tr/|A| 0.14 |A|=0.04 total|QK|=0.27
+
+```

@@ -25,6 +25,23 @@ number comes from.
 
 Only the runs the post reports are here. Trial runs of earlier prompt versions are left out.
 
+## Reruns with Claude models
+
+Experiments 1-5 were run again with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 in place of Astra, with the same
+methodology: the same prompts (byte for byte), the same reasoning effort per experiment, one CLI call per turn, no
+tools of the model's own, the same sandbox rules and the same scoring. Each model's runs are in the experiment's
+`opus55/`, `sonnet55/` or `haiku55/` folder, in the same layout as Astra's; the `opus55/README.md` files describe the
+setup, which is the same for all three models. **[`COMPARISON.md`](COMPARISON.md)** puts the four models side by side
+and lists every way the reruns differ from the original runs. Experiments 6-8 have not been rerun.
+
+- **Harness:** [`harness/claude_exec.py`](harness/claude_exec.py) is the counterpart of one `codex exec` call
+  (`claude -p --model <model> --effort <effort> --system-prompt "<harness/instructions.md>" --tools ""`, continued
+  with `--resume <session>`); every turn is audited and the request Claude Code sent is recorded in its `run.json`.
+  [`harness/run_model.sh`](harness/run_model.sh) runs Experiments 1-5 with one model and scores them.
+- **Evaluation:** where the original evaluation code is not in this release, the `opus55/code/` folders hold
+  re-implementations, each checked against Astra's recorded results; Astra's released networks were scored again
+  with the same code, so all models are compared under one evaluator.
+
 ## How the model was run
 
 "Astra" in the post is OpenAI's `gpt-6-astra`.

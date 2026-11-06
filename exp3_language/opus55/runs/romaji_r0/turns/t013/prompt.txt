@@ -1,0 +1,22 @@
+OUTPUT of run 12 of at most 100:
+```
+L1H0 |qb|=6.69 |r|=31.80 r in F frac=0.92  topQKsv=9.48
+L1H1 |qb|=6.08 |r|=29.51 r in F frac=0.92  topQKsv=9.24
+L1H2 |qb|=5.56 |r|=24.41 r in F frac=0.92  topQKsv=9.41
+L1H3 |qb|=5.67 |r|=27.13 r in F frac=0.92  topQKsv=9.51
+L1H4 |qb|=5.35 |r|=18.63 r in F frac=0.89  topQKsv=8.47
+L1H5 |qb|=6.22 |r|=31.17 r in F frac=0.92  topQKsv=9.18
+L2H0 |qb|=4.27 |r|=16.17 r in F frac=0.91  topQKsv=5.55
+L2H1 |qb|=3.79 |r|=15.05 r in F frac=0.91  topQKsv=4.62
+L2H2 |qb|=3.78 |r|=12.87 r in F frac=0.89  topQKsv=4.15
+L2H3 |qb|=3.08 |r|=8.48 r in F frac=0.79  topQKsv=4.02
+L2H4 |qb|=4.32 |r|=18.46 r in F frac=0.91  topQKsv=6.52
+L2H5 |qb|=3.75 |r|=16.19 r in F frac=0.92  topQKsv=4.92
+L3H0 |qb|=1.76 |r|=4.00 r in F frac=0.84  topQKsv=3.48
+L3H1 |qb|=1.46 |r|=2.24 r in F frac=0.71  topQKsv=2.77
+L3H2 |qb|=1.94 |r|=3.96 r in F frac=0.80  topQKsv=3.08
+L3H3 |qb|=1.30 |r|=1.76 r in F frac=0.10  topQKsv=2.57
+L3H4 |qb|=1.23 |r|=1.15 r in F frac=0.21  topQKsv=1.89
+L3H5 |qb|=1.80 |r|=3.95 r in F frac=0.86  topQKsv=3.64
+
+```

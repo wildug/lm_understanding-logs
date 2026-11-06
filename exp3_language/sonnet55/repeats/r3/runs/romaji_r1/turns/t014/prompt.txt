@@ -1,0 +1,17 @@
+OUTPUT of run 13 of at most 100:
+```
+dims 8 27 349
+L1H0 (rows q-side: sink,tok,rest; cols k-side): [[0.09, 0.0, 0.03], [0.02, 0.0, 0.03], [0.32, 0.03, 0.48]]
+L1H1 (rows q-side: sink,tok,rest; cols k-side): [[0.09, 0.0, 0.04], [0.02, 0.0, 0.03], [0.35, 0.03, 0.44]]
+L1H2 (rows q-side: sink,tok,rest; cols k-side): [[0.09, 0.0, 0.02], [0.03, 0.0, 0.03], [0.38, 0.03, 0.42]]
+L1H3 (rows q-side: sink,tok,rest; cols k-side): [[0.09, 0.0, 0.04], [0.03, 0.0, 0.03], [0.37, 0.02, 0.41]]
+L1H4 (rows q-side: sink,tok,rest; cols k-side): [[0.05, 0.0, 0.02], [0.02, 0.0, 0.03], [0.38, 0.03, 0.46]]
+L1H5 (rows q-side: sink,tok,rest; cols k-side): [[0.1, 0.0, 0.03], [0.03, 0.0, 0.04], [0.32, 0.03, 0.44]]
+L2H0 (rows q-side: sink,tok,rest; cols k-side): [[0.07, 0.0, 0.02], [0.02, 0.0, 0.05], [0.17, 0.05, 0.61]]
+L2H1 (rows q-side: sink,tok,rest; cols k-side): [[0.03, 0.0, 0.02], [0.01, 0.0, 0.05], [0.07, 0.06, 0.76]]
+L2H2 (rows q-side: sink,tok,rest; cols k-side): [[0.04, 0.0, 0.02], [0.01, 0.0, 0.05], [0.09, 0.05, 0.74]]
+L2H3 (rows q-side: sink,tok,rest; cols k-side): [[0.01, 0.0, 0.02], [0.01, 0.0, 0.05], [0.08, 0.05, 0.77]]
+L2H4 (rows q-side: sink,tok,rest; cols k-side): [[0.05, 0.0, 0.02], [0.01, 0.0, 0.05], [0.12, 0.05, 0.7]]
+L2H5 (rows q-side: sink,tok,rest; cols k-side): [[0.04, 0.0, 0.02], [0.01, 0.0, 0.05], [0.08, 0.06, 0.75]]
+
+```

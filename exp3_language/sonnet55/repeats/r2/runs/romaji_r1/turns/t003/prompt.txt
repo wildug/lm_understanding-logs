@@ -1,0 +1,85 @@
+OUTPUT of run 2 of at most 100:
+```
+== OV eigen / QK eigen stats (ln1-scaled)
+L0H0 OV: trace/abs -0.09  #posreal 30/64 maxeig 0.09 | QK: trace/abs -0.21  sym/total 0.76  maxeig 0.63
+L0H1 OV: trace/abs 0.38  #posreal 27/64 maxeig 1.39 | QK: trace/abs -0.74  sym/total 0.76  maxeig 0.50
+L0H2 OV: trace/abs 0.37  #posreal 28/64 maxeig 0.95 | QK: trace/abs -0.74  sym/total 0.80  maxeig 0.45
+L0H3 OV: trace/abs -0.38  #posreal 21/64 maxeig 0.21 | QK: trace/abs 0.43  sym/total 0.68  maxeig 1.53
+L0H4 OV: trace/abs 0.13  #posreal 24/64 maxeig 0.50 | QK: trace/abs -0.54  sym/total 0.72  maxeig 0.12
+L0H5 OV: trace/abs 0.32  #posreal 32/64 maxeig 1.63 | QK: trace/abs -0.27  sym/total 0.72  maxeig 0.04
+L1H0 OV: trace/abs -0.81  #posreal 11/64 maxeig 1.07 | QK: trace/abs -0.54  sym/total 0.72  maxeig 2.11
+L1H1 OV: trace/abs -0.84  #posreal 13/64 maxeig 1.06 | QK: trace/abs -0.54  sym/total 0.71  maxeig 2.10
+L1H2 OV: trace/abs -0.87  #posreal 13/64 maxeig 1.31 | QK: trace/abs -0.62  sym/total 0.72  maxeig 1.99
+L1H3 OV: trace/abs -0.88  #posreal 11/64 maxeig 1.24 | QK: trace/abs -0.54  sym/total 0.71  maxeig 1.91
+L1H4 OV: trace/abs -0.83  #posreal 10/64 maxeig 1.50 | QK: trace/abs -0.69  sym/total 0.72  maxeig 1.38
+L1H5 OV: trace/abs -0.83  #posreal 9/64 maxeig 1.11 | QK: trace/abs -0.56  sym/total 0.71  maxeig 2.18
+L2H0 OV: trace/abs -0.54  #posreal 20/64 maxeig 1.79 | QK: trace/abs -0.42  sym/total 0.69  maxeig 2.48
+L2H1 OV: trace/abs -0.80  #posreal 8/64 maxeig 1.76 | QK: trace/abs -0.05  sym/total 0.70  maxeig 2.23
+L2H2 OV: trace/abs -0.72  #posreal 11/64 maxeig 2.37 | QK: trace/abs -0.34  sym/total 0.71  maxeig 1.77
+L2H3 OV: trace/abs -0.73  #posreal 14/64 maxeig 1.95 | QK: trace/abs -0.18  sym/total 0.70  maxeig 0.97
+L2H4 OV: trace/abs -0.86  #posreal 8/64 maxeig 1.61 | QK: trace/abs -0.20  sym/total 0.70  maxeig 2.67
+L2H5 OV: trace/abs -0.83  #posreal 9/64 maxeig 1.57 | QK: trace/abs -0.05  sym/total 0.70  maxeig 2.28
+L3H0 OV: trace/abs -0.84  #posreal 7/64 maxeig 2.39 | QK: trace/abs 0.45  sym/total 0.71  maxeig 1.45
+L3H1 OV: trace/abs -0.76  #posreal 9/64 maxeig 2.62 | QK: trace/abs 0.16  sym/total 0.71  maxeig 0.84
+L3H2 OV: trace/abs -0.73  #posreal 14/64 maxeig 2.36 | QK: trace/abs 0.11  sym/total 0.70  maxeig 1.29
+L3H3 OV: trace/abs -0.71  #posreal 10/64 maxeig 3.05 | QK: trace/abs 0.84  sym/total 0.78  maxeig 1.50
+L3H4 OV: trace/abs -0.70  #posreal 18/64 maxeig 5.49 | QK: trace/abs 0.00  sym/total 0.71  maxeig 0.32
+L3H5 OV: trace/abs -0.71  #posreal 14/64 maxeig 1.88 | QK: trace/abs 0.38  sym/total 0.71  maxeig 1.17
+
+== composition scores (random baseline ~0.051); top per target head
+L1H0 Q-comp top: L0H3=0.091 L0H5=0.066 L0H1=0.063
+L1H0 K-comp top: L0H5=0.371 L0H2=0.284 L0H1=0.279
+L1H0 V-comp top: L0H3=0.097 L0H0=0.046 L0H4=0.032
+L1H1 Q-comp top: L0H3=0.091 L0H5=0.069 L0H1=0.066
+L1H1 K-comp top: L0H5=0.385 L0H2=0.296 L0H1=0.291
+L1H1 V-comp top: L0H3=0.102 L0H0=0.042 L0H4=0.033
+L1H2 Q-comp top: L0H3=0.098 L0H5=0.063 L0H1=0.061
+L1H2 K-comp top: L0H5=0.370 L0H2=0.286 L0H1=0.280
+L1H2 V-comp top: L0H3=0.095 L0H0=0.046 L0H4=0.032
+L1H3 Q-comp top: L0H3=0.092 L0H5=0.070 L0H1=0.067
+L1H3 K-comp top: L0H5=0.387 L0H2=0.298 L0H1=0.293
+L1H3 V-comp top: L0H3=0.095 L0H0=0.042 L0H4=0.032
+L1H4 Q-comp top: L0H3=0.100 L0H1=0.063 L0H5=0.062
+L1H4 K-comp top: L0H5=0.326 L0H2=0.254 L0H1=0.250
+L1H4 V-comp top: L0H3=0.087 L0H0=0.056 L0H5=0.035
+L1H5 Q-comp top: L0H3=0.094 L0H5=0.071 L0H1=0.066
+L1H5 K-comp top: L0H5=0.392 L0H2=0.299 L0H1=0.295
+L1H5 V-comp top: L0H3=0.099 L0H0=0.041 L0H4=0.033
+L2H0 Q-comp top: L0H5=0.068 L1H4=0.063 L1H3=0.057
+L2H0 K-comp top: L0H5=0.305 L0H2=0.234 L0H1=0.232
+L2H0 V-comp top: L0H3=0.054 L0H0=0.053 L1H4=0.052
+L2H1 Q-comp top: L1H0=0.061 L1H2=0.060 L1H3=0.060
+L2H1 K-comp top: L0H5=0.254 L0H1=0.196 L0H2=0.196
+L2H1 V-comp top: L0H3=0.058 L1H1=0.053 L1H2=0.053
+L2H2 Q-comp top: L1H0=0.064 L1H4=0.062 L1H2=0.061
+L2H2 K-comp top: L0H5=0.252 L0H1=0.199 L0H2=0.198
+L2H2 V-comp top: L0H3=0.053 L1H3=0.051 L1H4=0.050
+L2H3 Q-comp top: L1H4=0.067 L1H0=0.061 L1H2=0.061
+L2H3 K-comp top: L0H5=0.201 L0H2=0.162 L0H1=0.160
+L2H3 V-comp top: L0H3=0.059 L1H4=0.052 L1H3=0.051
+L2H4 Q-comp top: L1H5=0.060 L1H2=0.060 L1H3=0.060
+L2H4 K-comp top: L0H5=0.277 L0H2=0.213 L0H1=0.210
+L2H4 V-comp top: L0H3=0.061 L1H1=0.053 L1H3=0.052
+L2H5 Q-comp top: L1H0=0.063 L1H1=0.061 L1H3=0.059
+L2H5 K-comp top: L0H5=0.254 L0H2=0.196 L0H1=0.195
+L2H5 V-comp top: L0H3=0.057 L1H1=0.054 L1H3=0.052
+L3H0 Q-comp top: L2H4=0.060 L1H2=0.057 L1H0=0.057
+L3H0 K-comp top: L0H5=0.167 L0H1=0.134 L0H2=0.132
+L3H0 V-comp top: L2H0=0.055 L2H5=0.053 L2H2=0.052
+L3H1 Q-comp top: L2H3=0.065 L2H0=0.063 L0H0=0.056
+L3H1 K-comp top: L0H5=0.150 L0H1=0.128 L0H2=0.126
+L3H1 V-comp top: L0H3=0.056 L2H4=0.052 L0H0=0.051
+L3H2 Q-comp top: L2H0=0.064 L2H2=0.060 L2H3=0.058
+L3H2 K-comp top: L0H5=0.180 L0H1=0.148 L0H2=0.145
+L3H2 V-comp top: L2H0=0.054 L0H3=0.051 L2H2=0.051
+L3H3 Q-comp top: L0H3=0.059 L2H2=0.055 L2H0=0.055
+L3H3 K-comp top: L0H3=0.064 L2H2=0.063 L2H0=0.063
+L3H3 V-comp top: L0H3=0.048 L0H0=0.045 L1H5=0.044
+L3H4 Q-comp top: L0H0=0.067 L2H0=0.057 L2H3=0.056
+L3H4 K-comp top: L0H0=0.067 L0H5=0.067 L0H2=0.059
+L3H4 V-comp top: L2H2=0.055 L2H0=0.053 L2H1=0.053
+L3H5 Q-comp top: L2H0=0.063 L2H2=0.057 L1H4=0.056
+L3H5 K-comp top: L0H5=0.162 L0H1=0.132 L0H2=0.130
+L3H5 V-comp top: L2H1=0.053 L2H5=0.053 L0H3=0.052
+
+```

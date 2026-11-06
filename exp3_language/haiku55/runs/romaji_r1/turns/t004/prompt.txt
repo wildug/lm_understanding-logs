@@ -1,0 +1,35 @@
+OUTPUT of run 3 of at most 100:
+```
+rq = |Wq_j b| / |Wq_j diag(g)|_F (constant query part vs token part); rk likewise for keys
+keyonly_std = |diag(g) Wk_j^T Wq_j b|/8 : std of query-independent score term from the LN bias
+tokstd = |diag(g) QK_j diag(g)|_F/8 : std of token-token score term; ratio = keyonly/tokstd
+layer 0: |b|=0.61 |g|=6.88 |b|/|g|=0.09
+L0H0 rq=0.18 rk=0.24 keyonly_std=0.043 tokstd=0.294 ratio=0.15
+L0H1 rq=0.12 rk=0.17 keyonly_std=0.013 tokstd=0.159 ratio=0.08
+L0H2 rq=0.09 rk=0.23 keyonly_std=0.007 tokstd=0.107 ratio=0.07
+L0H3 rq=0.09 rk=0.09 keyonly_std=0.043 tokstd=0.699 ratio=0.06
+L0H4 rq=0.17 rk=0.38 keyonly_std=0.017 tokstd=0.089 ratio=0.19
+L0H5 rq=0.13 rk=0.18 keyonly_std=0.005 tokstd=0.034 ratio=0.15
+layer 1: |b|=3.04 |g|=10.07 |b|/|g|=0.30
+L1H0 rq=0.78 rk=1.56 keyonly_std=3.975 tokstd=1.981 ratio=2.01
+L1H1 rq=0.74 rk=1.62 keyonly_std=3.689 tokstd=1.846 ratio=2.00
+L1H2 rq=0.69 rk=1.58 keyonly_std=3.052 tokstd=1.783 ratio=1.71
+L1H3 rq=0.70 rk=1.63 keyonly_std=3.391 tokstd=1.791 ratio=1.89
+L1H4 rq=0.68 rk=1.42 keyonly_std=2.329 tokstd=1.630 ratio=1.43
+L1H5 rq=0.75 rk=1.61 keyonly_std=3.896 tokstd=1.867 ratio=2.09
+layer 2: |b|=3.08 |g|=13.41 |b|/|g|=0.23
+L2H0 rq=0.43 rk=1.07 keyonly_std=2.021 tokstd=1.635 ratio=1.24
+L2H1 rq=0.33 rk=0.89 keyonly_std=1.881 tokstd=2.155 ratio=0.87
+L2H2 rq=0.37 rk=0.96 keyonly_std=1.609 tokstd=1.721 ratio=0.93
+L2H3 rq=0.31 rk=0.77 keyonly_std=1.060 tokstd=1.624 ratio=0.65
+L2H4 rq=0.37 rk=0.97 keyonly_std=2.307 tokstd=2.217 ratio=1.04
+L2H5 rq=0.32 rk=0.89 keyonly_std=2.024 tokstd=2.265 ratio=0.89
+layer 3: |b|=2.03 |g|=13.92 |b|/|g|=0.15
+L3H0 rq=0.15 rk=0.33 keyonly_std=0.501 tokstd=2.029 ratio=0.25
+L3H1 rq=0.17 rk=0.36 keyonly_std=0.280 tokstd=1.217 ratio=0.23
+L3H2 rq=0.20 rk=0.36 keyonly_std=0.495 tokstd=1.438 ratio=0.34
+L3H3 rq=0.12 rk=0.11 keyonly_std=0.221 tokstd=1.819 ratio=0.12
+L3H4 rq=0.20 rk=0.21 keyonly_std=0.144 tokstd=0.625 ratio=0.23
+L3H5 rq=0.17 rk=0.33 keyonly_std=0.493 tokstd=1.666 ratio=0.30
+
+```

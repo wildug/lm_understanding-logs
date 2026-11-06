@@ -1,0 +1,9 @@
+OUTPUT of run 15 of at most 100:
+```
+(0, 1) tr(E^T OV E)/n -0.94 cos angles out-subspace vs E [0.36 0.33 0.29 0.29 0.27 0.25]
+(0, 5) tr(E^T OV E)/n -2.01 cos angles out-subspace vs E [0.37 0.34 0.33 0.32 0.28 0.26]
+null random subspace: mean 0.09 sd 0.33 max 1.25
+null2 (random query subspace): mean -0.03 sd 0.20 max 0.79
+null3 (rotated token basis on key side): mean -0.09 sd 0.24 max 0.70
+
+```

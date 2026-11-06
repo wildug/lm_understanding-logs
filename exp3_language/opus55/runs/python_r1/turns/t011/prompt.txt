@@ -1,0 +1,18 @@
+OUTPUT of run 10 of at most 100:
+```
+T vs T5 overlap (per T5 dim) 0.67
+L0H0: out-space(k=2) in T: 0.14, in P: 0.07; trace(T^T OV T)/sum|eig| = 0.13; |T^T OV T|/|OV| = 0.07
+L0H1: out-space(k=20) in T: 0.05, in P: 0.01; trace(T^T OV T)/sum|eig| = -0.03; |T^T OV T|/|OV| = 0.22
+L0H2: out-space(k=20) in T: 0.06, in P: 0.01; trace(T^T OV T)/sum|eig| = 0.05; |T^T OV T|/|OV| = 0.17
+L0H3: out-space(k=2) in T: 0.09, in P: 0.04; trace(T^T OV T)/sum|eig| = 0.21; |T^T OV T|/|OV| = 0.13
+L0H4: out-space(k=2) in T: 0.16, in P: 0.07; trace(T^T OV T)/sum|eig| = 0.31; |T^T OV T|/|OV| = 0.06
+L0H5: out-space(k=20) in T: 0.05, in P: 0.00; trace(T^T OV T)/sum|eig| = -0.64; |T^T OV T|/|OV| = 0.19
+L1: H0[T-OVpos -0.54 |TOVT|/|OV| 0.10 outinT 0.05 V-inT 0.16 V-out-ov 0.11] H1[T-OVpos -0.37 |TOVT|/|OV| 0.10 outinT 0.06 V-inT 0.17 V-out-ov 0.07] H2[T-OVpos -0.54 |TOVT|/|OV| 0.12 outinT 0.06 V-inT 0.23 V-out-ov 0.12] H3[T-OVpos -0.52 |TOVT|/|OV| 0.11 outinT 0.06 V-inT 0.15 V-out-ov 0.10] H4[T-OVpos -0.33 |TOVT|/|OV| 0.10 outinT 0.05 V-inT 0.17 V-out-ov 0.11] H5[T-OVpos -0.52 |TOVT|/|OV| 0.11 outinT 0.06 V-inT 0.20 V-out-ov 0.09]
+L2: H0[T-OVpos -0.62 |TOVT|/|OV| 0.08 outinT 0.05 V-inT 0.10 V-out-ov 0.12] H1[T-OVpos -0.52 |TOVT|/|OV| 0.08 outinT 0.06 V-inT 0.09 V-out-ov 0.10] H2[T-OVpos -0.48 |TOVT|/|OV| 0.08 outinT 0.06 V-inT 0.10 V-out-ov 0.11] H3[T-OVpos -0.53 |TOVT|/|OV| 0.08 outinT 0.06 V-inT 0.08 V-out-ov 0.12] H4[T-OVpos -0.61 |TOVT|/|OV| 0.10 outinT 0.06 V-inT 0.13 V-out-ov 0.12] H5[T-OVpos -0.47 |TOVT|/|OV| 0.08 outinT 0.06 V-inT 0.08 V-out-ov 0.08]
+L3: H0[T-OVpos -0.63 |TOVT|/|OV| 0.08 outinT 0.07 V-inT 0.08 V-out-ov 0.12] H1[T-OVpos -0.61 |TOVT|/|OV| 0.09 outinT 0.07 V-inT 0.14 V-out-ov 0.11] H2[T-OVpos -0.55 |TOVT|/|OV| 0.08 outinT 0.08 V-inT 0.08 V-out-ov 0.12] H3[T-OVpos -0.45 |TOVT|/|OV| 0.08 outinT 0.06 V-inT 0.08 V-out-ov 0.11] H4[T-OVpos -0.34 |TOVT|/|OV| 0.08 outinT 0.07 V-inT 0.08 V-out-ov 0.08] H5[T-OVpos -0.76 |TOVT|/|OV| 0.11 outinT 0.08 V-inT 0.15 V-out-ov 0.27]
+MLP0 out(top32) in T 0.11 (rand 0.07); fc reads T ratio 2.51
+MLP1 out(top32) in T 0.07 (rand 0.07); fc reads T ratio 1.76
+MLP2 out(top32) in T 0.07 (rand 0.07); fc reads T ratio 1.18
+MLP3 out(top32) in T 0.08 (rand 0.07); fc reads T ratio 1.12
+
+```

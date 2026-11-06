@@ -1,0 +1,20 @@
+OUTPUT of run 20 of at most 100:
+```
+L0H4 unfolded OV sv [18.81 15.37  5.59  3.99  2.5   2.32]
+   read dir 0: T 0.05  P 0.88  ln1_b proj +0.08  w-weighted? corr(|r|,w)=0.65
+   read dir 1: T 0.05  P 0.85  ln1_b proj +0.11  w-weighted? corr(|r|,w)=0.57
+   read dir 2: T 0.13  P 0.67  ln1_b proj +0.04  w-weighted? corr(|r|,w)=0.33
+   read dir 3: T 0.73  P 0.16  ln1_b proj -0.22  w-weighted? corr(|r|,w)=-0.18
+L0H0 unfolded OV sv [6.9  3.9  1.94 1.64 1.47 0.9 ]
+   read dir 0: T 0.06  P 0.61  ln1_b proj -0.00  w-weighted? corr(|r|,w)=0.37
+   read dir 1: T 0.18  P 0.71  ln1_b proj -0.02  w-weighted? corr(|r|,w)=0.50
+   read dir 2: T 0.73  P 0.13  ln1_b proj -0.42  w-weighted? corr(|r|,w)=-0.22
+   read dir 3: T 0.69  P 0.14  ln1_b proj -0.07  w-weighted? corr(|r|,w)=-0.20
+L0H0 |OV b|=0.646
+L0H1 |OV b|=1.551
+L0H2 |OV b|=0.757
+L0H3 |OV b|=0.266
+L0H4 |OV b|=2.025
+L0H5 |OV b|=1.947
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of run 44 of at most 100:
+```
+k* in P: 0.4036518  in O: 0.20109877  in Pi: 0.08973336
+20 k* in MLP0-token space: 0.016  k5: 0.296 random exp 0.052
+24 k* in MLP0-token space: 0.018  k5: 0.355 random exp 0.062
+26 k* in MLP0-token space: 0.022  k5: 0.355 random exp 0.068
+30 k* in MLP0-token space: 0.05  k5: 0.365 random exp 0.078
+big neurons |cos with k*| quantiles: [0.036 0.169 0.251] max 0.291 n>0.3: 0 sign of those: []
+big neurons |cos with k5| quantiles: [0.075 0.175 0.263] n>0.3: 1
+
+```

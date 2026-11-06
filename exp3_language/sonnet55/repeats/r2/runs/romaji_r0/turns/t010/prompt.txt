@@ -1,0 +1,18 @@
+OUTPUT of run 9 of at most 100:
+```
+union basis sv [1.412 1.411 1.411 1.411 1.41 ] [1.352 1.302 0.974 0.503 0.382 0.272 0.224 0.182 0.143 0.113 0.092]
+H0: TT 0.58 TN 0.15 NT 0.18 NN 0.09 | NN sv [0.055 0.048 0.026 0.016 0.015] | TT sv [0.205 0.056 0.029]
+     OV input energy in T: 0.08  Wq in T 0.55 Wk in T 0.63
+H1: TT 0.17 TN 0.39 NT 0.12 NN 0.33 | NN sv [0.086 0.019 0.013 0.009 0.007] | TT sv [0.063 0.013 0.004]
+     OV input energy in T: 0.69  Wq in T 0.45 Wk in T 0.23
+H2: TT 0.28 TN 0.39 NT 0.11 NN 0.21 | NN sv [0.043 0.013 0.01  0.009 0.006] | TT sv [0.057 0.008 0.004]
+     OV input energy in T: 0.77  Wq in T 0.44 Wk in T 0.26
+H3: TT 0.94 TN 0.03 NT 0.02 NN 0.01 | NN sv [0.03  0.029 0.029 0.025 0.024] | TT sv [0.238 0.218 0.197]
+     OV input energy in T: 0.10  Wq in T 0.84 Wk in T 0.90
+H4: TT 0.14 TN 0.36 NT 0.14 NN 0.36 | NN sv [0.045 0.016 0.012 0.008 0.008] | TT sv [0.031 0.007 0.006]
+     OV input energy in T: 0.67  Wq in T 0.35 Wk in T 0.26
+H5: TT 0.12 TN 0.61 NT 0.04 NN 0.23 | NN sv [0.013 0.004 0.002 0.002 0.002] | TT sv [0.012 0.001 0.001]
+     OV input energy in T: 0.90  Wq in T 0.48 Wk in T 0.16
+baseline 0.078125
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of run 5 of at most 100:
+```
+content-heads V sv [0.67 0.63 0.59 0.58 0.55 0.54 0.51 0.51 0.51 0.5  0.48 0.46 0.43 0.42 0.41 0.4  0.39 0.38 0.37 0.35 0.34 0.34 0.32 0.31 0.3  0.3  0.29 0.29 0.28 0.27 0.26 0.26 0.25 0.25 0.24 0.24 0.23 0.23 0.23 0.22]
+broad-heads V sv [3.34 2.3  1.5  0.71 0.66 0.6  0.56 0.49]
+10 MLP0 read frac of C 0.098 (rand 0.026)
+20 MLP0 read frac of C 0.226 (rand 0.052)
+30 MLP0 read frac of C 0.282 (rand 0.078)
+MLP0 read frac of Pb 0.007 (rand 0.008)
+L0H0 CC 0.01 CP 0.06 PC 0.08 PP 0.52 rest-rest 0.13 C->rest 0.02 rest->C 0.03 P->rest 0.09 rest->P 0.06
+L0H1 CC 0.00 CP 0.00 PC 0.09 PP 0.11 rest-rest 0.19 C->rest 0.01 rest->C 0.02 P->rest 0.54 rest->P 0.03
+L0H2 CC 0.00 CP 0.00 PC 0.17 PP 0.19 rest-rest 0.14 C->rest 0.01 rest->C 0.04 P->rest 0.40 rest->P 0.04
+L0H3 CC 0.00 CP 0.01 PC 0.00 PP 0.14 rest-rest 0.73 C->rest 0.03 rest->C 0.03 P->rest 0.02 rest->P 0.03
+L0H4 CC 0.01 CP 0.01 PC 0.15 PP 0.12 rest-rest 0.26 C->rest 0.02 rest->C 0.06 P->rest 0.33 rest->P 0.04
+L0H5 CC 0.01 CP 0.00 PC 0.50 PP 0.02 rest-rest 0.11 C->rest 0.01 rest->C 0.04 P->rest 0.32 rest->P 0.00
+Pb top dims: [(211, 0.35), (223, -0.28), (228, -0.25), (65, 0.25), (173, -0.22)] lw there [0.9  0.8  0.79 0.75 0.79]
+
+```

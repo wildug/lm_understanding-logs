@@ -1,0 +1,31 @@
+OUTPUT of run 45 of at most 100:
+```
+|0.191| phase    44.2: k* frac 0.047
+|0.141| phase   -39.1: k* frac 0.008
+|0.136| phase   -45.8: k* frac 0.016
+|0.134| phase   -51.2: k* frac 0.004
+|0.131| phase   -60.6: k* frac 0.004
+|0.118| phase   -35.4: k* frac 0.020
+|0.118| phase    84.5: k* frac 0.001
+|0.111| phase     0.0: k* frac 0.001
+|0.089| phase    32.3: k* frac 0.009
+|0.089| phase    51.2: k* frac 0.003
+|0.076| phase    79.7: k* frac 0.003
+|0.063| phase   123.5: k* frac 0.012
+|0.048| phase   159.0: k* frac 0.006
+|0.048| phase    85.8: k* frac 0.006
+|0.027| phase   116.0: k* frac 0.020
+|0.024| phase   180.0: k* frac 0.002
+|0.015| phase     0.0: k* frac 0.086
+|0.015| phase  -159.8: k* frac 0.010
+|0.011| phase     0.0: k* frac 0.003
+|0.011| phase   180.0: k* frac 0.002
+|0.009| phase  -141.4: k* frac 0.001
+L0H0 eig (0.079+0j) k* frac 0.181
+L0H0 eig (0.049+0j) k* frac 0.174
+L0H0 eig (-0.024-0.006j) k* frac 0.051
+L0H0 eig (-0.024+0.006j) k* frac 0.051
+L0H0 eig (-0.023+0j) k* frac 0.105
+L0H0 eig (0.018+0.013j) k* frac 0.191
+
+```

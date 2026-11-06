@@ -1,0 +1,25 @@
+OUTPUT of run 4 of at most 100:
+```
+L0H4 OV read vs write overlap [0.372 0.17 ]
+L0H0 OV read vs write overlap [0.439 0.203]
+H4 read vs H0 read [0.966 0.82 ]  H4 write vs H0 write [0.969 0.921]
+H1 QK q-side vs k-side overlap [0.972 0.967 0.955 0.925 0.921 0.907 0.819 0.077]
+   H1 q-side vs H4 read [0.95  0.889]  k-side vs H4 read [0.979 0.819]
+   H1 q-side vs H5 q-side [0.944 0.901 0.658 0.413 0.23  0.192 0.137 0.057]
+H5 QK q-side vs k-side overlap [0.954 0.927 0.919 0.871 0.793 0.726 0.682 0.455]
+   H5 q-side vs H4 read [0.856 0.806]  k-side vs H4 read [0.956 0.778]
+   H5 q-side vs H5 q-side [1. 1. 1. 1. 1. 1. 1. 1.]
+H2 QK q-side vs k-side overlap [0.902 0.842 0.694 0.65  0.393 0.289 0.21  0.12 ]
+   H2 q-side vs H4 read [0.958 0.838]  k-side vs H4 read [0.908 0.633]
+   H2 q-side vs H5 q-side [0.923 0.895 0.271 0.19  0.164 0.07  0.046 0.007]
+H3 QK q-side vs k-side overlap [0.851 0.825 0.662 0.447 0.405 0.31  0.228 0.073]
+   H3 q-side vs H4 read [0.901 0.841]  k-side vs H4 read [0.877 0.798]
+   H3 q-side vs H5 q-side [0.872 0.804 0.426 0.312 0.21  0.149 0.077 0.047]
+H4read0 top coords [211 273 223 162 132 359  60  48] [0.367 0.363 0.326 0.246 0.23  0.222 0.216 0.19 ] participation 15.107812
+H4read1 top coords [180  50 228 169 184 307 317  60] [0.316 0.307 0.245 0.222 0.219 0.218 0.202 0.199] participation 24.026712
+H4write0 top coords [273  21 123 307  51 125  35 360] [0.708 0.51  0.4   0.205 0.109 0.081 0.065 0.054] participation 2.8876445
+H4write1 top coords [273 123 307  51 125  35 360  87] [0.598 0.542 0.37  0.231 0.212 0.168 0.142 0.131] participation 4.166249
+H0read0 top coords [307 180 184 125  12 320  50  56] [0.273 0.269 0.247 0.241 0.211 0.211 0.201 0.2  ] participation 29.854523
+ln1_b.0 norm 0.7172278
+
+```

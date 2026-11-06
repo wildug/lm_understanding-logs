@@ -1,0 +1,19 @@
+OUTPUT of run 13 of at most 100:
+```
+T vs L0H1 Wq-read16 [0.83 0.74 0.42 0.39 0.32 0.28 0.25 0.22 0.2  0.18]  Wk-read16 [0.9  0.42 0.35 0.33 0.32 0.29 0.24 0.21 0.21 0.16]
+T vs L0H5 Wq-read16 [0.32 0.3  0.29 0.26 0.23 0.2  0.18 0.16 0.14 0.14]  Wk-read16 [0.31 0.29 0.26 0.22 0.2  0.19 0.16 0.15 0.13 0.13]
+T vs L0H2 Wq-read16 [0.91 0.88 0.88 0.86 0.85 0.8  0.77 0.72 0.69 0.61]  Wk-read16 [0.91 0.9  0.88 0.86 0.85 0.84 0.82 0.8  0.75 0.73]
+T vs L0H3 Wq-read16 [0.87 0.84 0.82 0.78 0.73 0.68 0.67 0.58 0.48 0.41]  Wk-read16 [0.91 0.9  0.88 0.83 0.83 0.78 0.76 0.75 0.71 0.69]
+T vs H4 plane [0.07 0.03]
+L0H0 W_q energy frac in T: 0.06; L0H0 W_k energy frac in T: 0.29; L0H0 W_v energy frac in T: 0.32; 
+L0H1 W_q energy frac in T: 0.15; L0H1 W_k energy frac in T: 0.12; L0H1 W_v energy frac in T: 0.89; 
+L0H2 W_q energy frac in T: 0.38; L0H2 W_k energy frac in T: 0.48; L0H2 W_v energy frac in T: 0.65; 
+L0H3 W_q energy frac in T: 0.23; L0H3 W_k energy frac in T: 0.42; L0H3 W_v energy frac in T: 0.51; 
+L0H4 W_q energy frac in T: 0.04; L0H4 W_k energy frac in T: 0.09; L0H4 W_v energy frac in T: 0.33; 
+L0H5 W_q energy frac in T: 0.09; L0H5 W_k energy frac in T: 0.06; L0H5 W_v energy frac in T: 0.84; 
+random frac 0.0703125
+L1 H0:q0.11/k0.12/v0.18 H1:q0.22/k0.12/v0.21 H2:q0.18/k0.10/v0.24 H3:q0.20/k0.10/v0.16 H4:q0.18/k0.10/v0.19 H5:q0.20/k0.14/v0.23
+L2 H0:q0.08/k0.08/v0.09 H1:q0.10/k0.08/v0.09 H2:q0.10/k0.09/v0.10 H3:q0.07/k0.08/v0.09 H4:q0.08/k0.08/v0.14 H5:q0.07/k0.08/v0.10
+L3 H0:q0.09/k0.07/v0.09 H1:q0.09/k0.07/v0.13 H2:q0.07/k0.07/v0.08 H3:q0.07/k0.07/v0.08 H4:q0.07/k0.07/v0.08 H5:q0.09/k0.06/v0.15
+
+```

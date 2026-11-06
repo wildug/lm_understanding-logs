@@ -1,0 +1,10 @@
+OUTPUT of run 21 of at most 100:
+```
+A5 neuron norm quantiles [0.23 0.34 3.08 4.82]
+  max cos to another neuron quantiles [0.64 0.76 0.89]  (random 27-dim baseline ~ 0.7 )
+  second moment eig [122.9  83.3  60.   58.   53.1  47.9  45.   38.5  37.   33.8] ... [0.4 0.3 0.2]
+A1 neuron norm quantiles [0.2  0.28 2.55 3.92]
+  max cos to another neuron quantiles [0.62 0.71 0.86]  (random 27-dim baseline ~ 0.7 )
+  second moment eig [106.5  66.1  64.1  52.6  51.1  46.5  43.5  42.1  32.8  30.7] ... [3.3 2.  1.3]
+
+```

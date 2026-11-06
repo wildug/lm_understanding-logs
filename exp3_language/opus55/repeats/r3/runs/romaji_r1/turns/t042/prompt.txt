@@ -1,0 +1,46 @@
+OUTPUT of run 41 of at most 100:
+```
+L0H0 key-token block sv [0.5  0.32 0.12 0.08]  biaspref |0.02|  cos(top keytok, biaspref)=0.85
+L0H1 key-token block sv [0.23 0.14 0.02 0.01]  biaspref |0.00|  cos(top keytok, biaspref)=0.29
+L0H2 key-token block sv [0.26 0.04 0.03 0.02]  biaspref |0.00|  cos(top keytok, biaspref)=0.96
+L0H3 key-token block sv [0.4  0.21 0.2  0.18]  biaspref |0.01|  cos(top keytok, biaspref)=0.35
+L0H4 key-token block sv [0.19 0.04 0.03 0.02]  biaspref |0.00|  cos(top keytok, biaspref)=0.94
+L0H5 key-token block sv [0.15 0.01 0.01 0.  ]  biaspref |0.00|  cos(top keytok, biaspref)=1.00
+L1H0 key-token block sv [2.83 1.96 1.93 1.67]  biaspref |0.75|  cos(top keytok, biaspref)=0.95
+L1H1 key-token block sv [3.2  1.78 1.66 1.44]  biaspref |0.79|  cos(top keytok, biaspref)=0.97
+L1H2 key-token block sv [2.36 1.6  1.44 1.26]  biaspref |0.56|  cos(top keytok, biaspref)=0.97
+L1H3 key-token block sv [2.87 1.5  1.26 1.12]  biaspref |0.71|  cos(top keytok, biaspref)=0.98
+L1H4 key-token block sv [2.08 1.45 1.3  1.13]  biaspref |0.52|  cos(top keytok, biaspref)=0.98
+L1H5 key-token block sv [3.16 2.02 1.78 1.38]  biaspref |0.88|  cos(top keytok, biaspref)=0.97
+L2H0 key-token block sv [1.5  0.98 0.94 0.88]  biaspref |0.38|  cos(top keytok, biaspref)=0.95
+L2H1 key-token block sv [1.82 1.61 1.48 1.38]  biaspref |0.30|  cos(top keytok, biaspref)=0.68
+L2H2 key-token block sv [1.36 1.18 1.13 1.03]  biaspref |0.26|  cos(top keytok, biaspref)=0.50
+L2H3 key-token block sv [1.18 1.04 0.95 0.92]  biaspref |0.18|  cos(top keytok, biaspref)=0.62
+L2H4 key-token block sv [2.12 1.56 1.42 1.21]  biaspref |0.36|  cos(top keytok, biaspref)=0.90
+L2H5 key-token block sv [1.98 1.62 1.48 1.33]  biaspref |0.24|  cos(top keytok, biaspref)=0.31
+L3H0 key-token block sv [1.39 1.34 1.22 1.18]  biaspref |0.07|  cos(top keytok, biaspref)=0.08
+L3H1 key-token block sv [0.98 0.86 0.74 0.7 ]  biaspref |0.05|  cos(top keytok, biaspref)=0.55
+L3H2 key-token block sv [0.93 0.91 0.84 0.79]  biaspref |0.08|  cos(top keytok, biaspref)=0.30
+L3H3 key-token block sv [1.21 1.12 1.   0.96]  biaspref |0.06|  cos(top keytok, biaspref)=0.41
+L3H4 key-token block sv [0.59 0.46 0.41 0.39]  biaspref |0.03|  cos(top keytok, biaspref)=0.18
+L3H5 key-token block sv [1.16 1.06 1.   0.91]  biaspref |0.06|  cos(top keytok, biaspref)=0.33
+[[1.   0.34 0.07 0.13 0.2  0.01 0.04 0.07 0.23 0.06 0.09 0.45 0.25 0.21 0.11 0.15 0.07 0.31]
+ [0.34 1.   0.11 0.14 0.15 0.25 0.15 0.2  0.03 0.   0.19 0.47 0.23 0.25 0.55 0.02 0.1  0.24]
+ [0.07 0.11 1.   0.21 0.09 0.25 0.16 0.24 0.18 0.38 0.23 0.16 0.15 0.   0.21 0.02 0.21 0.13]
+ [0.13 0.14 0.21 1.   0.05 0.16 0.24 0.01 0.35 0.3  0.06 0.2  0.   0.13 0.11 0.17 0.42 0.02]
+ [0.2  0.15 0.09 0.05 1.   0.14 0.51 0.3  0.33 0.03 0.16 0.02 0.05 0.51 0.28 0.02 0.25 0.1 ]
+ [0.01 0.25 0.25 0.16 0.14 1.   0.02 0.17 0.06 0.04 0.21 0.1  0.12 0.04 0.07 0.12 0.24 0.27]
+ [0.04 0.15 0.16 0.24 0.51 0.02 1.   0.06 0.1  0.08 0.56 0.03 0.02 0.45 0.3  0.18 0.67 0.5 ]
+ [0.07 0.2  0.24 0.01 0.3  0.17 0.06 1.   0.02 0.19 0.19 0.37 0.26 0.11 0.08 0.12 0.2  0.18]
+ [0.23 0.03 0.18 0.35 0.33 0.06 0.1  0.02 1.   0.17 0.1  0.32 0.4  0.35 0.02 0.13 0.14 0.22]
+ [0.06 0.   0.38 0.3  0.03 0.04 0.08 0.19 0.17 1.   0.23 0.18 0.23 0.19 0.03 0.27 0.06 0.18]
+ [0.09 0.19 0.23 0.06 0.16 0.21 0.56 0.19 0.1  0.23 1.   0.15 0.07 0.14 0.08 0.11 0.26 0.41]
+ [0.45 0.47 0.16 0.2  0.02 0.1  0.03 0.37 0.32 0.18 0.15 1.   0.05 0.28 0.26 0.18 0.03 0.41]
+ [0.25 0.23 0.15 0.   0.05 0.12 0.02 0.26 0.4  0.23 0.07 0.05 1.   0.   0.52 0.08 0.35 0.11]
+ [0.21 0.25 0.   0.13 0.51 0.04 0.45 0.11 0.35 0.19 0.14 0.28 0.   1.   0.32 0.05 0.18 0.17]
+ [0.11 0.55 0.21 0.11 0.28 0.07 0.3  0.08 0.02 0.03 0.08 0.26 0.52 0.32 1.   0.07 0.43 0.48]
+ [0.15 0.02 0.02 0.17 0.02 0.12 0.18 0.12 0.13 0.27 0.11 0.18 0.08 0.05 0.07 1.   0.11 0.2 ]
+ [0.07 0.1  0.21 0.42 0.25 0.24 0.67 0.2  0.14 0.06 0.26 0.03 0.35 0.18 0.43 0.11 1.   0.38]
+ [0.31 0.24 0.13 0.02 0.1  0.27 0.5  0.18 0.22 0.18 0.41 0.41 0.11 0.17 0.48 0.2  0.38 1.  ]]
+
+```

@@ -1,0 +1,51 @@
+OUTPUT of run 7 of at most 100:
+```
+P dim 36
+head: QK frac PP | TT | outlier-key-energy frac | outlier-query frac | V-read in P | V-read in T | OVout in P | OVout in T
+L0H0  PP 0.609 TT 0.017 | key-outl 0.055 q-outl 0.048 | Vread P 0.141 T 0.383 | Wo-out P 0.131 T 0.037
+L0H1  PP 0.243 TT 0.003 | key-outl 0.019 q-outl 0.056 | Vread P 0.621 T 0.092 | Wo-out P 0.321 T 0.072
+L0H2  PP 0.343 TT 0.009 | key-outl 0.018 q-outl 0.047 | Vread P 0.616 T 0.085 | Wo-out P 0.306 T 0.073
+L0H3  PP 0.935 TT 0.019 | key-outl 0.069 q-outl 0.031 | Vread P 0.196 T 0.762 | Wo-out P 0.257 T 0.059
+L0H4  PP 0.217 TT 0.020 | key-outl 0.022 q-outl 0.061 | Vread P 0.498 T 0.081 | Wo-out P 0.306 T 0.069
+L0H5  PP 0.184 TT 0.025 | key-outl 0.028 q-outl 0.103 | Vread P 0.777 T 0.093 | Wo-out P 0.306 T 0.095
+L1H0  PP 0.024 TT 0.026 | key-outl 0.452 q-outl 0.009 | Vread P 0.075 T 0.119 | Wo-out P 0.105 T 0.048
+L1H1  PP 0.027 TT 0.026 | key-outl 0.493 q-outl 0.010 | Vread P 0.068 T 0.143 | Wo-out P 0.099 T 0.056
+L1H2  PP 0.022 TT 0.021 | key-outl 0.452 q-outl 0.008 | Vread P 0.078 T 0.122 | Wo-out P 0.107 T 0.054
+L1H3  PP 0.031 TT 0.015 | key-outl 0.499 q-outl 0.010 | Vread P 0.064 T 0.162 | Wo-out P 0.101 T 0.049
+L1H4  PP 0.018 TT 0.014 | key-outl 0.355 q-outl 0.008 | Vread P 0.073 T 0.125 | Wo-out P 0.095 T 0.048
+L1H5  PP 0.031 TT 0.029 | key-outl 0.510 q-outl 0.011 | Vread P 0.069 T 0.140 | Wo-out P 0.106 T 0.055
+L2H0  PP 0.028 TT 0.007 | key-outl 0.301 q-outl 0.011 | Vread P 0.083 T 0.066 | Wo-out P 0.109 T 0.055
+L2H1  PP 0.015 TT 0.005 | key-outl 0.214 q-outl 0.007 | Vread P 0.084 T 0.066 | Wo-out P 0.100 T 0.056
+L2H2  PP 0.018 TT 0.005 | key-outl 0.212 q-outl 0.007 | Vread P 0.084 T 0.072 | Wo-out P 0.100 T 0.053
+L2H3  PP 0.010 TT 0.004 | key-outl 0.134 q-outl 0.004 | Vread P 0.080 T 0.070 | Wo-out P 0.103 T 0.058
+L2H4  PP 0.018 TT 0.006 | key-outl 0.250 q-outl 0.008 | Vread P 0.081 T 0.067 | Wo-out P 0.096 T 0.055
+L2H5  PP 0.016 TT 0.007 | key-outl 0.213 q-outl 0.007 | Vread P 0.081 T 0.069 | Wo-out P 0.101 T 0.056
+L3H0  PP 0.009 TT 0.005 | key-outl 0.088 q-outl 0.006 | Vread P 0.083 T 0.066 | Wo-out P 0.115 T 0.066
+L3H1  PP 0.010 TT 0.004 | key-outl 0.071 q-outl 0.008 | Vread P 0.089 T 0.067 | Wo-out P 0.132 T 0.069
+L3H2  PP 0.010 TT 0.005 | key-outl 0.103 q-outl 0.008 | Vread P 0.085 T 0.068 | Wo-out P 0.119 T 0.064
+L3H3  PP 0.009 TT 0.004 | key-outl 0.005 q-outl 0.003 | Vread P 0.080 T 0.123 | Wo-out P 0.107 T 0.060
+L3H4  PP 0.010 TT 0.005 | key-outl 0.014 q-outl 0.008 | Vread P 0.086 T 0.059 | Wo-out P 0.131 T 0.065
+L3H5  PP 0.010 TT 0.005 | key-outl 0.081 q-outl 0.007 | Vread P 0.087 T 0.063 | Wo-out P 0.120 T 0.069
+baselines: P frac 0.094 T frac 0.062
+
+QK top sv after removing outlier dims 21,39,58,99 from the key side
+L1H0 full [9.483 5.831 4.457 4.273] no-outl [5.475 4.353 3.798 3.472]
+L1H1 full [9.239 5.717 4.66  3.721] no-outl [5.71  3.733 3.298 2.947]
+L1H2 full [9.409 4.956 3.881 3.488] no-outl [4.649 3.787 3.168 2.902]
+L1H3 full [9.507 5.426 4.256 3.105] no-outl [5.642 3.129 3.011 2.657]
+L1H4 full [8.474 4.038 3.813 2.809] no-outl [4.117 3.348 2.775 2.588]
+L1H5 full [9.179 5.749 4.45  3.995] no-outl [5.519 4.037 3.476 3.078]
+L2H0 full [5.555 4.444 2.8   2.62 ] no-outl [3.187 2.775 2.539 2.438]
+L2H1 full [4.62  4.109 4.074 3.731] no-outl [4.222 3.949 3.823 3.639]
+L2H2 full [4.146 3.292 3.198 2.994] no-outl [3.254 3.122 2.866 2.681]
+L2H3 full [4.022 3.077 2.916 2.672] no-outl [3.133 2.939 2.877 2.638]
+L2H4 full [6.524 5.04  4.046 3.768] no-outl [4.741 3.955 3.777 3.422]
+L2H5 full [4.923 4.512 4.316 4.103] no-outl [4.486 4.295 4.012 3.877]
+L3H0 full [3.484 3.309 3.118 3.037] no-outl [3.292 3.153 3.039 3.03 ]
+L3H1 full [2.766 2.483 2.281 2.025] no-outl [2.54  2.33  2.029 1.965]
+L3H2 full [3.078 2.43  2.353 2.212] no-outl [2.442 2.378 2.285 2.147]
+L3H3 full [2.573 2.489 2.46  2.433] no-outl [2.571 2.483 2.456 2.433]
+L3H4 full [1.887 1.624 1.366 1.206] no-outl [1.882 1.612 1.352 1.204]
+L3H5 full [3.637 2.568 2.52  2.393] no-outl [2.664 2.551 2.451 2.39 ]
+
+```

@@ -1,0 +1,24 @@
+OUTPUT of run 40 of at most 100:
+```
+eig 1.53@44: f-overlap 0.90
+eig 1.13@39: f-overlap 0.04
+eig 1.07@51: f-overlap 0.03
+eig 0.71@51: f-overlap 0.03
+eig 0.61@80: f-overlap 0.04
+eig 0.12@0: f-overlap 0.05
+eig 0.07@85: f-overlap 0.25
+eig 0.07@0: f-overlap 0.08
+eig 0.04@150: f-overlap 0.03
+eig 0.04@48: f-overlap 0.08
+eig 0.03@158: f-overlap 0.06
+eig 0.02@126: f-overlap 0.06
+eig 0.01@176: f-overlap 0.06
+total f captured by these eig-planes (sum, can exceed due to nonorth): 2.06
+L0H0 eig 0.63+0.00j: f-overlap 0.66
+L0H0 eig 0.39+0.00j: f-overlap 0.59
+L0H0 eig -0.19-0.05j: f-overlap 0.04
+L0H0 eig -0.19+0.05j: f-overlap 0.04
+L0H0 eig -0.18+0.00j: f-overlap 0.13
+L0H0 eig 0.14+0.11j: f-overlap 0.18
+
+```

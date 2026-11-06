@@ -1,0 +1,15 @@
+OUTPUT of run 33 of at most 100:
+```
+layer 0 proj col norm hist [380 598  31  50 266 206   5   0]  fc row norm pct [0.37 0.44 2.39]
+layer 1 proj col norm hist [   0    4    0    2 1224  306    0    0]  fc row norm pct [1.87 2.02 2.21]
+layer 2 proj col norm hist [  0   0   0   0 945 591   0   0]  fc row norm pct [1.93 2.02 2.12]
+layer 3 proj col norm hist [   0    0    0   14  443 1067   12    0]  fc row norm pct [1.9  2.   2.07]
+L0H 0 cos of group input with head output top dirs [0.029999999329447746, 0.029999999329447746, 0.07999999821186066, 0.05000000074505806, 0.05999999865889549] frac 0.01
+L0H 1 cos of group input with head output top dirs [0.009999999776482582, 0.0, 0.009999999776482582, 0.019999999552965164, 0.009999999776482582] frac 0.0
+L0H 2 cos of group input with head output top dirs [0.029999999329447746, 0.03999999910593033, 0.029999999329447746, 0.07000000029802322, 0.009999999776482582] frac 0.01
+L0H 3 cos of group input with head output top dirs [0.029999999329447746, 0.029999999329447746, 0.029999999329447746, 0.019999999552965164, 0.029999999329447746] frac 0.0
+L0H 4 cos of group input with head output top dirs [0.0, 0.019999999552965164, 0.05000000074505806, 0.03999999910593033, 0.019999999552965164] frac 0.0
+L0H 5 cos of group input with head output top dirs [0.029999999329447746, 0.0, 0.029999999329447746, 0.0, 0.029999999329447746] frac 0.0
+neurons with cos>0.8 to group input: 7  <-0.8: 0
+
+```

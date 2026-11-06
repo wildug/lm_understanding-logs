@@ -1,0 +1,10 @@
+OUTPUT of run 26 of at most 100:
+```
+X.Y 0.72
+L2H1 ind-match: X +0.183  Y +0.091  mean +0.160  max 0.575 min -0.103
+L3H1 ind-match: X +0.233  Y +0.122  mean +0.110  max 0.465 min -0.132
+L3H5 ind-match: X +0.242  Y +0.138  mean +0.166  max 0.601 min -0.139
+L0H1 V gain X 0.317 Y 0.332 mean 0.330
+L0H5 V gain X 0.372 Y 0.327 mean 0.325
+
+```

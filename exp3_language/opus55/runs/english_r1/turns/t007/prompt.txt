@@ -1,0 +1,28 @@
+OUTPUT of run 6 of at most 100:
+```
+L0H0 |M|=0.4 asym/sym=0.98 sym+/-=0.93 QKeig 0.1@0 0.0@180 0.0@180 0.0@108 0.0@-108 | OV Re-sum/abs-sum 0.01 |OV| 9.04
+L0H1 |M|=0.2 asym/sym=0.95 sym+/-=0.76 QKeig 0.0@166 0.0@-166 0.0@0 0.0@155 0.0@-155 | OV Re-sum/abs-sum -0.07 |OV| 6.97
+L0H2 |M|=32.6 asym/sym=1.05 sym+/-=1.20 QKeig 8.2@-52 8.2@52 7.7@-104 7.7@104 7.5@69 | OV Re-sum/abs-sum -0.2 |OV| 2.54
+L0H3 |M|=3.2 asym/sym=0.59 sym+/-=1.60 QKeig 2.1@0 0.6@0 0.3@72 0.3@-72 0.1@163 | OV Re-sum/abs-sum -0.19 |OV| 1.77
+L0H4 |M|=0.9 asym/sym=0.99 sym+/-=0.51 QKeig 0.3@135 0.3@-135 0.1@180 0.0@180 0.0@128 | OV Re-sum/abs-sum -0.2 |OV| 4.03
+L0H5 |M|=0.6 asym/sym=0.85 sym+/-=0.62 QKeig 0.2@180 0.0@68 0.0@-68 0.0@166 0.0@-166 | OV Re-sum/abs-sum 0.02 |OV| 9.31
+L1H0 |M|=7.1 asym/sym=0.99 sym+/-=0.64 QKeig 0.9@75 0.9@-75 0.6@180 0.6@157 0.6@-157 | OV Re-sum/abs-sum -0.71 |OV| 10.12
+L1H1 |M|=10.5 asym/sym=0.98 sym+/-=0.58 QKeig 1.6@70 1.6@-70 1.2@180 0.9@167 0.9@-167 | OV Re-sum/abs-sum -0.79 |OV| 10.33
+L1H2 |M|=12.4 asym/sym=0.98 sym+/-=0.52 QKeig 2.1@69 2.1@-69 1.3@180 1.2@155 1.2@-155 | OV Re-sum/abs-sum -0.79 |OV| 9.18
+L1H3 |M|=11.0 asym/sym=0.98 sym+/-=0.59 QKeig 1.8@65 1.8@-65 1.4@180 0.9@176 0.9@-176 | OV Re-sum/abs-sum -0.78 |OV| 10.05
+L1H4 |M|=11.6 asym/sym=0.99 sym+/-=0.57 QKeig 1.8@74 1.8@-74 1.1@176 1.1@-176 1.0@180 | OV Re-sum/abs-sum -0.85 |OV| 10.4
+L1H5 |M|=10.7 asym/sym=1.00 sym+/-=0.62 QKeig 1.9@68 1.9@-68 1.0@174 1.0@-174 0.8@178 | OV Re-sum/abs-sum -0.88 |OV| 10.62
+L2H0 |M|=19.5 asym/sym=1.03 sym+/-=1.00 QKeig 2.5@80 2.5@-80 1.5@79 1.5@-79 1.1@34 | OV Re-sum/abs-sum -0.87 |OV| 16.31
+L2H1 |M|=16.5 asym/sym=0.99 sym+/-=1.08 QKeig 1.2@79 1.2@-79 1.0@5 1.0@-5 0.9@-19 | OV Re-sum/abs-sum -0.79 |OV| 17.72
+L2H2 |M|=12.9 asym/sym=1.00 sym+/-=0.81 QKeig 1.4@78 1.4@-78 0.8@180 0.7@39 0.7@-39 | OV Re-sum/abs-sum -0.73 |OV| 20.58
+L2H3 |M|=16.7 asym/sym=1.03 sym+/-=0.90 QKeig 2.5@77 2.5@-77 0.9@132 0.9@-132 0.9@158 | OV Re-sum/abs-sum -0.82 |OV| 17.51
+L2H4 |M|=18.8 asym/sym=1.03 sym+/-=0.94 QKeig 2.5@79 2.5@-79 1.0@53 1.0@-53 1.0@132 | OV Re-sum/abs-sum -0.81 |OV| 16.62
+L2H5 |M|=18.0 asym/sym=1.03 sym+/-=0.91 QKeig 2.4@81 2.4@-81 1.1@180 1.0@123 1.0@-123 | OV Re-sum/abs-sum -0.83 |OV| 16.68
+L3H0 |M|=17.9 asym/sym=0.95 sym+/-=1.53 QKeig 1.5@0 1.3@29 1.3@-29 1.3@7 1.3@-7 | OV Re-sum/abs-sum -0.86 |OV| 22.6
+L3H1 |M|=14.6 asym/sym=0.81 sym+/-=2.81 QKeig 1.5@21 1.5@-21 1.5@19 1.5@-19 1.4@-29 | OV Re-sum/abs-sum -0.78 |OV| 40.87
+L3H2 |M|=12.0 asym/sym=1.00 sym+/-=1.04 QKeig 1.1@77 1.1@-77 0.7@-26 0.7@26 0.7@-113 | OV Re-sum/abs-sum -0.65 |OV| 26.88
+L3H3 |M|=12.8 asym/sym=1.02 sym+/-=1.02 QKeig 1.3@82 1.3@-82 0.8@0 0.8@104 0.8@-104 | OV Re-sum/abs-sum -0.7 |OV| 27.43
+L3H4 |M|=14.8 asym/sym=1.00 sym+/-=1.15 QKeig 0.9@-54 0.9@54 0.9@-89 0.9@89 0.8@-22 | OV Re-sum/abs-sum -0.65 |OV| 24.2
+L3H5 |M|=6.7 asym/sym=0.98 sym+/-=1.04 QKeig 0.7@25 0.7@-25 0.6@0 0.4@66 0.4@-66 | OV Re-sum/abs-sum -0.68 |OV| 45.4
+
+```

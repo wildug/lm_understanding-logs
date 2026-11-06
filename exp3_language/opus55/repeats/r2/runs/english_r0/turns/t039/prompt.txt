@@ -1,0 +1,22 @@
+OUTPUT of run 38 of at most 100:
+```
+L1H0 key-token sv [0.27 0.19 0.11 0.08 0.07 0.06] top share 0.49 | query-token sv [0.22 0.11 0.09 0.07] share 0.57
+L1H1 key-token sv [0.5  0.28 0.14 0.1  0.1  0.09] top share 0.62 | query-token sv [0.31 0.15 0.13 0.1 ] share 0.51
+L1H2 key-token sv [0.44 0.37 0.19 0.17 0.13 0.12] top share 0.40 | query-token sv [0.27 0.21 0.14 0.14] share 0.31
+L1H3 key-token sv [0.42 0.3  0.21 0.12 0.1  0.09] top share 0.46 | query-token sv [0.25 0.2  0.11 0.11] share 0.38
+L1H4 key-token sv [0.49 0.36 0.18 0.12 0.09 0.09] top share 0.52 | query-token sv [0.27 0.23 0.11 0.1 ] share 0.37
+L1H5 key-token sv [0.46 0.29 0.17 0.11 0.1  0.09] top share 0.55 | query-token sv [0.28 0.19 0.11 0.1 ] share 0.45
+L2H0 key-token sv [0.31 0.27 0.24 0.22 0.2  0.18] top share 0.16 | query-token sv [0.27 0.24 0.22 0.21] share 0.14
+L2H1 key-token sv [0.23 0.22 0.18 0.18 0.17 0.16] top share 0.13 | query-token sv [0.19 0.18 0.16 0.15] share 0.11
+L2H2 key-token sv [0.27 0.24 0.17 0.13 0.12 0.11] top share 0.24 | query-token sv [0.21 0.14 0.13 0.12] share 0.24
+L2H3 key-token sv [0.29 0.23 0.19 0.18 0.17 0.15] top share 0.19 | query-token sv [0.19 0.17 0.17 0.15] share 0.12
+L2H4 key-token sv [0.34 0.28 0.22 0.21 0.18 0.17] top share 0.20 | query-token sv [0.24 0.21 0.19 0.18] share 0.13
+L2H5 key-token sv [0.32 0.24 0.22 0.2  0.18 0.17] top share 0.20 | query-token sv [0.23 0.22 0.19 0.18] share 0.12
+L3H0 key-token sv [0.2  0.19 0.17 0.16 0.16 0.16] top share 0.10 | query-token sv [0.2  0.19 0.17 0.16] share 0.11
+L3H1 key-token sv [0.15 0.14 0.13 0.13 0.12 0.12] top share 0.10 | query-token sv [0.17 0.16 0.15 0.15] share 0.09
+L3H2 key-token sv [0.22 0.14 0.13 0.11 0.11 0.1 ] top share 0.23 | query-token sv [0.15 0.14 0.11 0.1 ] share 0.14
+L3H3 key-token sv [0.2  0.14 0.13 0.12 0.11 0.11] top share 0.19 | query-token sv [0.16 0.15 0.12 0.11] share 0.16
+L3H4 key-token sv [0.21 0.16 0.15 0.13 0.13 0.12] top share 0.16 | query-token sv [0.18 0.15 0.14 0.13] share 0.14
+L3H5 key-token sv [0.09 0.08 0.06 0.06 0.05 0.05] top share 0.16 | query-token sv [0.08 0.07 0.06 0.06] share 0.13
+
+```

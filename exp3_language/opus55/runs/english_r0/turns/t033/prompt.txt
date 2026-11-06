@@ -1,0 +1,26 @@
+OUTPUT of run 32 of at most 100:
+```
+18 shared dims 7.19 marginal 7.19
+19 shared dims 7.91 marginal 0.72
+20 shared dims 8.36 marginal 0.46
+21 shared dims 9.1 marginal 0.73
+22 shared dims 9.97 marginal 0.87
+23 shared dims 10.79 marginal 0.82
+24 shared dims 11.39 marginal 0.6
+25 shared dims 12.1 marginal 0.72
+26 shared dims 12.33 marginal 0.23
+27 shared dims 13.24 marginal 0.91
+28 shared dims 14.18 marginal 0.95
+29 shared dims 14.94 marginal 0.76
+30 shared dims 15.41 marginal 0.47
+31 shared dims 15.87 marginal 0.46
+32 shared dims 16.11 marginal 0.24
+33 shared dims 16.31 marginal 0.2
+34 shared dims 16.59 marginal 0.28
+35 shared dims 16.79 marginal 0.21
+36 shared dims 16.92 marginal 0.13
+37 shared dims 17.17 marginal 0.25
+38 shared dims 17.46 marginal 0.29
+39 shared dims 17.68 marginal 0.22
+
+```

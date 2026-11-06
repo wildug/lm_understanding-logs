@@ -1,0 +1,8 @@
+[2026-11-03T15:33:22+0100] breakout: asking (115,478 chars, sha256 ba1d97cfcb58)
+[2026-11-03T15:33:22+0100] pong: asking (115,269 chars, sha256 1b143ac2f46a)
+[2026-11-03T15:34:34+0100] pong: done, ok True, tool-free True, 72.3 s, output 9953 tokens (thinking 8736), stop end_turn, single call True
+[2026-11-03T15:34:34+0100] pacman: asking (115,394 chars, sha256 1c75e66aab1e)
+[2026-11-03T15:35:45+0100] pacman: done, ok True, tool-free True, 70.6 s, output 9286 tokens (thinking 7970), stop end_turn, single call True
+[2026-11-03T15:35:45+0100] freeway: asking (115,259 chars, sha256 76f30db2c459)
+[2026-11-03T15:36:04+0100] breakout: done, ok True, tool-free True, 162.2 s, output 25175 tokens (thinking 23663), stop end_turn, single call True
+[2026-11-03T15:39:48+0100] freeway: done, ok True, tool-free True, 243.3 s, output 35504 tokens (thinking 34439), stop end_turn, single call True

@@ -1,0 +1,53 @@
+{
+ "breakout": {
+  "hand": {
+   "mean": 7.673,
+   "se": 0.26666304614659336,
+   "episodes": 1000,
+   "max": 62.0,
+   "mean_length": 90.016,
+   "cut_at_max_steps": 0,
+   "statements": 32,
+   "errors": 0,
+   "nonzero_weights": 174
+  },
+  "first_call": {
+   "mean": 0.556,
+   "se": 0.023138699172585295,
+   "episodes": 1000,
+   "max": 5.0,
+   "mean_length": 11.668,
+   "cut_at_max_steps": 0,
+   "statements": 0,
+   "errors": 0,
+   "nonzero_weights": 0
+  }
+ },
+ "seaquest": {
+  "hand": {
+   "mean": 2.039,
+   "se": 0.07353152987586949,
+   "episodes": 1000,
+   "max": 16.0,
+   "mean_length": 73.857,
+   "cut_at_max_steps": 0,
+   "statements": 130,
+   "errors": 0,
+   "nonzero_weights": 1021
+  }
+ },
+ "asterix": {
+  "hand": {
+   "mean": 1.808,
+   "se": 0.06142400922203719,
+   "episodes": 1000,
+   "max": 15.0,
+   "mean_length": 180.137,
+   "cut_at_max_steps": 0,
+   "statements": 73,
+   "errors": 0,
+   "nonzero_weights": 627
+  }
+ },
+ "_about": "Mean score over 1,000 episodes (MinAtar 1.0.15, sticky actions 0.1, actions sampled, cut at 10,000 steps), scored with exp5_write_from_scratch/opus55/code/evaluate.py (episode i = seed i). hand: the network from the full reply; first_call: the strict one-call reading, present when Claude Code made more than one call (an all-zero network plays at random)."
+}

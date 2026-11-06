@@ -1,0 +1,253 @@
+{
+ "english_r0": {
+  "runs": 35,
+  "hits": [
+   {
+    "run": 9,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "english_r1": {
+  "runs": 36,
+  "hits": [
+   {
+    "run": 4,
+    "patterns": [
+     "np.random",
+     "randn("
+    ]
+   },
+   {
+    "run": 16,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 17,
+    "patterns": [
+     "np.random",
+     "randn("
+    ]
+   }
+  ]
+ },
+ "python_r0": {
+  "runs": 49,
+  "hits": [
+   {
+    "run": 4,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 13,
+    "patterns": [
+     "/tmp",
+     "np.save"
+    ]
+   },
+   {
+    "run": 14,
+    "patterns": [
+     "/tmp",
+     "np.load",
+     "np.random"
+    ]
+   },
+   {
+    "run": 15,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 19,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 20,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 28,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 29,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 41,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 42,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 43,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 44,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 49,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "python_r1": {
+  "runs": 17,
+  "hits": [
+   {
+    "run": 1,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 11,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 13,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 17,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r0": {
+  "runs": 46,
+  "hits": [
+   {
+    "run": 5,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 13,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 45,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r1": {
+  "runs": 49,
+  "hits": [
+   {
+    "run": 2,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 8,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 14,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 15,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 20,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 21,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 23,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 26,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 28,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 34,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 41,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 48,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ }
+}

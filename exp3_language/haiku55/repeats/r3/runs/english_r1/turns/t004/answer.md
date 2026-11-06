@@ -1,0 +1,1 @@
+Next I'll measure composition between heads and MLPs. For each later head I'll score how strongly its Q, K and V reads align with each earlier head's or MLP's output. This is a linear-algebra check on the weights, not a forward pass.

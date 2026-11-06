@@ -1,0 +1,24 @@
+OUTPUT of run 11 of at most 100:
+```
+overlaps: Ppos-Ptok 0.10, F-Ppos 0.37, O3-Ppos 0.26, O3-Ptok 0.06 O0-Ptok 0.05
+baseline per dim 1/384 -> F 0.008 Ppos 0.078 Ptok 0.073 O3 0.073 O0 0.052
+L1H0 key: F=0.42 Ppos=0.15 Ptok=0.21 O3=0.07 O0=0.03  | query: F=0.07 Ppos=0.09 Ptok=0.12 O3=0.14 O0=0.05
+L1H1 key: F=0.45 Ppos=0.16 Ptok=0.23 O3=0.09 O0=0.02  | query: F=0.08 Ppos=0.09 Ptok=0.13 O3=0.16 O0=0.05
+L1H2 key: F=0.47 Ppos=0.15 Ptok=0.21 O3=0.11 O0=0.02  | query: F=0.05 Ppos=0.08 Ptok=0.11 O3=0.20 O0=0.05
+L1H3 key: F=0.48 Ppos=0.15 Ptok=0.20 O3=0.09 O0=0.02  | query: F=0.08 Ppos=0.10 Ptok=0.10 O3=0.16 O0=0.05
+L1H4 key: F=0.43 Ppos=0.14 Ptok=0.18 O3=0.09 O0=0.03  | query: F=0.04 Ppos=0.07 Ptok=0.10 O3=0.22 O0=0.05
+L1H5 key: F=0.44 Ppos=0.15 Ptok=0.22 O3=0.07 O0=0.02  | query: F=0.08 Ppos=0.11 Ptok=0.13 O3=0.18 O0=0.04
+L2H0 key: F=0.25 Ppos=0.14 Ptok=0.12 O3=0.06 O0=0.04  | query: F=0.08 Ppos=0.10 Ptok=0.07 O3=0.08 O0=0.06
+L2H1 key: F=0.10 Ppos=0.09 Ptok=0.10 O3=0.08 O0=0.04  | query: F=0.04 Ppos=0.08 Ptok=0.08 O3=0.09 O0=0.05
+L2H2 key: F=0.13 Ppos=0.10 Ptok=0.10 O3=0.07 O0=0.04  | query: F=0.04 Ppos=0.09 Ptok=0.07 O3=0.08 O0=0.06
+L2H3 key: F=0.09 Ppos=0.08 Ptok=0.09 O3=0.08 O0=0.05  | query: F=0.02 Ppos=0.07 Ptok=0.06 O3=0.07 O0=0.06
+L2H4 key: F=0.16 Ppos=0.11 Ptok=0.10 O3=0.08 O0=0.04  | query: F=0.05 Ppos=0.09 Ptok=0.07 O3=0.09 O0=0.05
+L2H5 key: F=0.10 Ppos=0.10 Ptok=0.11 O3=0.08 O0=0.04  | query: F=0.04 Ppos=0.08 Ptok=0.08 O3=0.09 O0=0.05
+L3H0 key: F=0.04 Ppos=0.08 Ptok=0.08 O3=0.09 O0=0.05  | query: F=0.01 Ppos=0.07 Ptok=0.07 O3=0.08 O0=0.05
+L3H1 key: F=0.06 Ppos=0.08 Ptok=0.08 O3=0.08 O0=0.07  | query: F=0.01 Ppos=0.08 Ptok=0.07 O3=0.07 O0=0.06
+L3H2 key: F=0.07 Ppos=0.09 Ptok=0.09 O3=0.07 O0=0.05  | query: F=0.02 Ppos=0.07 Ptok=0.07 O3=0.07 O0=0.06
+L3H3 key: F=0.00 Ppos=0.07 Ptok=0.07 O3=0.11 O0=0.06  | query: F=0.00 Ppos=0.07 Ptok=0.09 O3=0.10 O0=0.05
+L3H4 key: F=0.01 Ppos=0.09 Ptok=0.08 O3=0.07 O0=0.08  | query: F=0.01 Ppos=0.08 Ptok=0.08 O3=0.06 O0=0.09
+L3H5 key: F=0.06 Ppos=0.09 Ptok=0.09 O3=0.08 O0=0.05  | query: F=0.01 Ppos=0.07 Ptok=0.07 O3=0.07 O0=0.05
+
+```

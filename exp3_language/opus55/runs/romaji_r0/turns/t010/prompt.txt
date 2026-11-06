@@ -1,0 +1,17 @@
+OUTPUT of run 9 of at most 100:
+```
+Fin sv [1.96  1.857 0.702 0.279 0.24  0.192 0.173 0.123]
+1 q in f 0.67  k in f 0.34
+2 q in f 0.86  k in f 0.46
+4 q in f 0.70  k in f 0.41
+5 q in f 0.92  k in f 0.15
+f in Q3 0.64, in K3 0.71
+f in V3 0.04
+Q3 vs V3 overlap (avg sq cos) 0.21  K3 vs V3 0.24  Q3 vs K3 0.80
+
+[stderr]
+Traceback (most recent call last):
+  File "<string>", line 29, in <module>
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 384 is different from 5)
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of run 2 of at most 100:
+```
+L0H0 QK|F|=2.35 top sv [1.985 0.819 0.373 0.345 0.298] effr=10.8 symfrac=0.76 trace=-0.84 | OV|F|=2.13 top [0.958 0.898 0.818 0.642] effr=20.3 OVtrace=-0.14
+L0H1 QK|F|=1.27 top sv [1.202 0.336 0.168 0.094 0.078] effr=4.6 symfrac=0.76 trace=-0.79 | OV|F|=3.98 top [3.38  2.023 0.345 0.18 ] effr=4.5 OVtrace=0.92
+L0H2 QK|F|=0.86 top sv [0.819 0.145 0.125 0.097 0.067] effr=5.9 symfrac=0.80 trace=-0.70 | OV|F|=3.03 top [2.643 1.363 0.4   0.176] effr=5.3 OVtrace=0.69
+L0H3 QK|F|=5.59 top sv [1.951 1.786 1.61  1.453 1.43 ] effr=29.0 symfrac=0.68 trace=10.75 | OV|F|=3.54 top [1.127 0.955 0.95  0.89 ] effr=32.5 OVtrace=-2.02
+L0H4 QK|F|=0.71 top sv [0.637 0.174 0.15  0.103 0.088] effr=8.9 symfrac=0.72 trace=-0.37 | OV|F|=1.68 top [1.454 0.724 0.213 0.141] effr=7.9 OVtrace=0.17
+L0H5 QK|F|=0.27 top sv [0.258 0.033 0.022 0.021 0.019] effr=9.4 symfrac=0.72 trace=-0.07 | OV|F|=18.82 top [16.282  8.786  2.835  1.117] effr=3.6 OVtrace=2.08
+L1H0 QK|F|=15.85 top sv [9.483 5.831 4.457 4.273 3.778] effr=17.0 symfrac=0.72 trace=-14.00 | OV|F|=11.48 top [3.189 2.991 2.858 2.707] effr=36.9 OVtrace=-15.45
+L1H1 QK|F|=14.77 top sv [9.239 5.717 4.66  3.721 3.183] effr=16.3 symfrac=0.71 trace=-12.48 | OV|F|=11.27 top [3.148 3.021 2.872 2.793] effr=33.2 OVtrace=-15.22
+L1H2 QK|F|=14.26 top sv [9.409 4.956 3.881 3.488 3.08 ] effr=16.8 symfrac=0.72 trace=-15.11 | OV|F|=11.81 top [3.55  3.305 3.182 2.996] effr=32.6 OVtrace=-17.32
+L1H3 QK|F|=14.33 top sv [9.507 5.426 4.256 3.105 2.926] effr=16.0 symfrac=0.71 trace=-12.09 | OV|F|=12.40 top [3.408 3.269 3.119 3.022] effr=32.6 OVtrace=-18.37
+L1H4 QK|F|=13.04 top sv [8.474 4.038 3.813 2.809 2.67 ] effr=18.3 symfrac=0.72 trace=-16.09 | OV|F|=13.40 top [4.132 3.769 3.609 3.358] effr=33.7 OVtrace=-19.15
+L1H5 QK|F|=14.94 top sv [9.179 5.749 4.45  3.995 3.462] effr=16.2 symfrac=0.71 trace=-13.06 | OV|F|=10.92 top [3.085 2.949 2.892 2.805] effr=33.2 OVtrace=-14.95
+L2H0 QK|F|=13.08 top sv [5.555 4.444 2.8   2.62  2.46 ] effr=44.7 symfrac=0.69 trace=-12.47 | OV|F|=16.38 top [5.29  4.505 4.391 3.716] effr=46.9 OVtrace=-16.83
+L2H1 QK|F|=17.24 top sv [4.62  4.109 4.074 3.731 3.662] effr=49.1 symfrac=0.70 trace=-1.73 | OV|F|=17.62 top [4.136 3.837 3.792 3.685] effr=52.0 OVtrace=-35.16
+L2H2 QK|F|=13.77 top sv [4.146 3.292 3.198 2.994 2.838] effr=51.3 symfrac=0.71 trace=-10.38 | OV|F|=18.66 top [5.045 4.937 4.562 4.369] effr=48.7 OVtrace=-29.94
+L2H3 QK|F|=12.99 top sv [4.022 3.077 2.916 2.672 2.664] effr=51.1 symfrac=0.70 trace=-4.77 | OV|F|=19.00 top [4.833 4.752 4.089 4.05 ] effr=50.0 OVtrace=-30.21
+L2H4 QK|F|=17.74 top sv [6.524 5.04  4.046 3.768 3.586] effr=46.0 symfrac=0.70 trace=-7.85 | OV|F|=14.88 top [3.533 3.373 3.229 3.158] effr=49.6 OVtrace=-31.29
+L2H5 QK|F|=18.12 top sv [4.923 4.512 4.316 4.103 3.985] effr=48.2 symfrac=0.70 trace=-2.14 | OV|F|=16.86 top [3.735 3.601 3.518 3.421] effr=52.5 OVtrace=-34.70
+L3H0 QK|F|=16.23 top sv [3.484 3.309 3.118 3.037 2.985] effr=56.9 symfrac=0.71 trace=17.42 | OV|F|=20.71 top [5.785 5.657 5.063 4.643] effr=50.3 OVtrace=-46.04
+L3H1 QK|F|=9.74 top sv [2.766 2.483 2.281 2.025 1.953] effr=54.0 symfrac=0.71 trace=3.44 | OV|F|=26.51 top [8.23  7.821 6.562 6.475] effr=43.9 OVtrace=-42.04
+L3H2 QK|F|=11.50 top sv [3.078 2.43  2.353 2.212 2.13 ] effr=56.4 symfrac=0.70 trace=2.79 | OV|F|=23.51 top [7.46  6.112 5.569 5.336] effr=48.3 OVtrace=-37.44
+L3H3 QK|F|=14.55 top sv [2.573 2.489 2.46  2.433 2.382] effr=60.6 symfrac=0.78 trace=46.55 | OV|F|=37.53 top [10.81   9.984  9.821  9.427] effr=39.4 OVtrace=-45.42
+L3H4 QK|F|=5.00 top sv [1.887 1.624 1.366 1.206 1.062] effr=46.1 symfrac=0.71 trace=0.01 | OV|F|=49.24 top [21.271 17.68  16.977 15.047] effr=22.0 OVtrace=-39.08
+L3H5 QK|F|=13.33 top sv [3.637 2.568 2.52  2.393 2.315] effr=57.2 symfrac=0.71 trace=11.49 | OV|F|=22.56 top [6.302 5.977 5.474 5.086] effr=49.3 OVtrace=-34.62
+
+```

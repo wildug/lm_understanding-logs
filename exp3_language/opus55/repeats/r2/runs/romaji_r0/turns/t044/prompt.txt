@@ -1,0 +1,21 @@
+OUTPUT of run 43 of at most 100:
+```
+overall neuron fc massive-frac median 0.011
+dir 0 sv 21.0: top30 neurons share of |coef|^2 0.13; their fc massive-frac median 0.018; fc-bias mean -1.15 (all -0.94); fc norm med 2.59 (all 2.52)
+dir 3 sv 19.0: top30 neurons share of |coef|^2 0.15; their fc massive-frac median 0.010; fc-bias mean -1.19 (all -0.94); fc norm med 2.60 (all 2.52)
+dir 6 sv 17.7: top30 neurons share of |coef|^2 0.16; their fc massive-frac median 0.012; fc-bias mean -1.17 (all -0.94); fc norm med 2.60 (all 2.52)
+dir 9 sv 16.3: top30 neurons share of |coef|^2 0.16; their fc massive-frac median 0.010; fc-bias mean -1.04 (all -0.94); fc norm med 2.70 (all 2.52)
+dir 12 sv 14.7: top30 neurons share of |coef|^2 0.16; their fc massive-frac median 0.011; fc-bias mean -1.04 (all -0.94); fc norm med 2.57 (all 2.52)
+dir 15 sv 13.0: top30 neurons share of |coef|^2 0.17; their fc massive-frac median 0.011; fc-bias mean -1.04 (all -0.94); fc norm med 2.57 (all 2.52)
+dir 18 sv 11.4: top30 neurons share of |coef|^2 0.17; their fc massive-frac median 0.009; fc-bias mean -1.11 (all -0.94); fc norm med 2.61 (all 2.52)
+dir 21 sv 8.4: top30 neurons share of |coef|^2 0.23; their fc massive-frac median 0.013; fc-bias mean -0.97 (all -0.94); fc norm med 2.54 (all 2.52)
+dir 20 sv 10.5: top30 neurons share of |coef|^2 0.17; their fc massive-frac median 0.013; fc-bias mean -0.99 (all -0.94); fc norm med 2.52 (all 2.52)
+dir 21 sv 8.4: top30 neurons share of |coef|^2 0.23; their fc massive-frac median 0.013; fc-bias mean -0.97 (all -0.94); fc norm med 2.54 (all 2.52)
+dir 22 sv 8.0: top30 neurons share of |coef|^2 0.18; their fc massive-frac median 0.009; fc-bias mean -1.00 (all -0.94); fc norm med 2.60 (all 2.52)
+dir 23 sv 7.7: top30 neurons share of |coef|^2 0.16; their fc massive-frac median 0.010; fc-bias mean -1.05 (all -0.94); fc norm med 2.58 (all 2.52)
+dir 24 sv 5.6: top30 neurons share of |coef|^2 0.33; their fc massive-frac median 0.011; fc-bias mean -1.20 (all -0.94); fc norm med 2.76 (all 2.52)
+dir 25 sv 5.0: top30 neurons share of |coef|^2 0.23; their fc massive-frac median 0.013; fc-bias mean -1.02 (all -0.94); fc norm med 2.56 (all 2.52)
+dir 26 sv 4.2: top30 neurons share of |coef|^2 0.17; their fc massive-frac median 0.013; fc-bias mean -0.91 (all -0.94); fc norm med 2.53 (all 2.52)
+dir 27 sv 3.4: top30 neurons share of |coef|^2 0.22; their fc massive-frac median 0.010; fc-bias mean -1.01 (all -0.94); fc norm med 2.66 (all 2.52)
+
+```

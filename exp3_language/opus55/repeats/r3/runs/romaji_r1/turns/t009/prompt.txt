@@ -1,0 +1,10 @@
+OUTPUT of run 8 of at most 100:
+```
+
+[stderr]
+  File "<string>", line 19
+    print(h,'QK sv1 %.2f'%s[0],'a.b=%.2f'%(a@bb), ' |P a|=%.2f |P b|=%.2f'%(np.linalg.norm(P@a),np.linalg.norm(P@bb)),
+         ^
+SyntaxError: '(' was never closed
+
+```

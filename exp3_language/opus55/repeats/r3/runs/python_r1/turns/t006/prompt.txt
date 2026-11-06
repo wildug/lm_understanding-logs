@@ -1,0 +1,38 @@
+OUTPUT of run 5 of at most 100:
+```
+0 28.18 ones 0.003 maxabs 0.394 argmax 273 kurt 33.36
+1 20.29 ones -0.003 maxabs 0.166 argmax 313 kurt 3.01
+2 19.29 ones -0.0 maxabs 0.188 argmax 123 kurt 3.56
+3 19.13 ones 0.003 maxabs 0.153 argmax 348 kurt 2.85
+4 18.71 ones 0.005 maxabs 0.14 argmax 183 kurt 2.64
+5 18.57 ones 0.002 maxabs 0.128 argmax 136 kurt 2.37
+6 18.14 ones 0.007 maxabs 0.142 argmax 16 kurt 2.63
+7 17.78 ones 0.003 maxabs 0.156 argmax 237 kurt 2.78
+8 17.48 ones 0.003 maxabs 0.156 argmax 66 kurt 2.72
+9 16.54 ones -0.002 maxabs 0.141 argmax 325 kurt 2.74
+10 15.91 ones 0.003 maxabs 0.157 argmax 156 kurt 2.99
+11 15.61 ones -0.003 maxabs 0.136 argmax 56 kurt 2.85
+12 14.98 ones -0.002 maxabs 0.149 argmax 9 kurt 2.79
+13 14.87 ones 0.005 maxabs 0.176 argmax 18 kurt 2.92
+14 14.42 ones -0.001 maxabs 0.141 argmax 76 kurt 2.79
+15 14.31 ones 0.004 maxabs 0.155 argmax 294 kurt 3.14
+16 13.33 ones -0.007 maxabs 0.202 argmax 368 kurt 3.3
+17 12.97 ones -0.0 maxabs 0.137 argmax 307 kurt 2.62
+18 12.59 ones 0.005 maxabs 0.162 argmax 229 kurt 2.98
+19 12.37 ones -0.006 maxabs 0.157 argmax 318 kurt 3.07
+20 12.23 ones -0.01 maxabs 0.171 argmax 349 kurt 3.11
+21 12.02 ones 0.0 maxabs 0.16 argmax 222 kurt 3.43
+22 11.32 ones -0.004 maxabs 0.177 argmax 381 kurt 3.19
+23 11.11 ones -0.003 maxabs 0.153 argmax 128 kurt 2.86
+24 10.77 ones 0.017 maxabs 0.164 argmax 115 kurt 3.13
+25 9.23 ones -0.011 maxabs 0.145 argmax 128 kurt 2.71
+26 8.57 ones 0.008 maxabs 0.183 argmax 137 kurt 3.41
+27 7.93 ones -0.006 maxabs 0.157 argmax 341 kurt 3.11
+28 6.5 ones 0.018 maxabs 0.706 argmax 273 kurt 102.4
+29 5.27 ones -0.003 maxabs 0.406 argmax 273 kurt 21.13
+30 3.97 ones 0.011 maxabs 0.526 argmax 307 kurt 43.1
+31 3.18 ones -0.017 maxabs 0.598 argmax 146 kurt 57.16
+32 2.79 ones 0.013 maxabs 0.39 argmax 169 kurt 16.9
+33 2.7 ones -0.015 maxabs 0.155 argmax 146 kurt 3.4
+
+```

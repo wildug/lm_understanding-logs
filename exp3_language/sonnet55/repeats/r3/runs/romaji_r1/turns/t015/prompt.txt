@@ -1,0 +1,13 @@
+OUTPUT of run 14 of at most 100:
+```
+dim24 H0 QK: tr/fro -0.47 sym-frac 0.72 eig+ 0.12 eig- -0.19  | OV(in S->S) tr/fro 0.11 frac of OV energy in S->S 0.01
+dim24 H3 QK: tr/fro 2.24 sym-frac 0.47 eig+ 1.52 eig- -0.16  | OV(in S->S) tr/fro -1.66 frac of OV energy in S->S 0.05
+dim27 H0 QK: tr/fro -0.16 sym-frac 0.72 eig+ 0.18 eig- -0.21  | OV(in S->S) tr/fro 0.11 frac of OV energy in S->S 0.01
+dim27 H3 QK: tr/fro 2.21 sym-frac 0.46 eig+ 1.64 eig- -0.22  | OV(in S->S) tr/fro -1.65 frac of OV energy in S->S 0.06
+dim30 H0 QK: tr/fro -0.21 sym-frac 0.68 eig+ 0.18 eig- -0.23  | OV(in S->S) tr/fro 0.00 frac of OV energy in S->S 0.01
+dim30 H3 QK: tr/fro 2.19 sym-frac 0.46 eig+ 1.68 eig- -0.25  | OV(in S->S) tr/fro -1.60 frac of OV energy in S->S 0.07
+H3 sym eig [-0.073 -0.049 -0.042 -0.037 -0.009 -0.008  0.004  0.006  0.014  0.015  0.038  0.047  0.054  0.057  0.058  0.068  0.074  0.081  0.086  0.097  0.102  0.105  0.119  0.129  0.154  0.158  0.177]
+H3 M eig (real parts) [-0.051 -0.051 -0.037 -0.037  0.003  0.003  0.01   0.01   0.01   0.01   0.06   0.06   0.064  0.064  0.076  0.076  0.077  0.077  0.095  0.095  0.096  0.096  0.113  0.113  0.117  0.139  0.139]
+H3 OV eig real parts [-0.15 -0.15 -0.12 -0.12 -0.11 -0.11 -0.09 -0.09 -0.09 -0.09 -0.09 -0.09 -0.06 -0.06 -0.06 -0.02 -0.01 -0.01 -0.01 -0.01 -0.   -0.    0.    0.    0.02  0.05  0.05]
+
+```

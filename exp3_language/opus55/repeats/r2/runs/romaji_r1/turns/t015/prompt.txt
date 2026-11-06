@@ -1,0 +1,49 @@
+OUTPUT of run 14 of at most 100:
+```
+H3
+  1.53@44: overlap T(H3 OVin) 0.19  T0 0.30
+  1.13@39: overlap T(H3 OVin) 0.12  T0 0.22
+  1.09@46: overlap T(H3 OVin) 0.13  T0 0.20
+  1.07@51: overlap T(H3 OVin) 0.15  T0 0.17
+  1.05@61: overlap T(H3 OVin) 0.16  T0 0.17
+  0.95@35: overlap T(H3 OVin) 0.13  T0 0.23
+  0.94@84: overlap T(H3 OVin) 0.15  T0 0.19
+  0.89@0: overlap T(H3 OVin) 0.16  T0 0.25
+  0.71@32: overlap T(H3 OVin) 0.10  T0 0.25
+  0.71@51: overlap T(H3 OVin) 0.11  T0 0.21
+  0.61@80: overlap T(H3 OVin) 0.12  T0 0.17
+  0.50@123: overlap T(H3 OVin) 0.13  T0 0.21
+  0.39@159: overlap T(H3 OVin) 0.12  T0 0.21
+  0.38@86: overlap T(H3 OVin) 0.17  T0 0.24
+  0.21@116: overlap T(H3 OVin) 0.17  T0 0.25
+  0.20@180: overlap T(H3 OVin) 0.13  T0 0.24
+  0.12@0: overlap T(H3 OVin) 0.36  T0 0.59
+  0.12@160: overlap T(H3 OVin) 0.17  T0 0.29
+  0.09@0: overlap T(H3 OVin) 0.53  T0 0.78
+  0.09@180: overlap T(H3 OVin) 0.15  T0 0.26
+H0
+  0.63@0: overlap T(H3 OVin) 0.25  T0 0.49
+  0.39@0: overlap T(H3 OVin) 0.24  T0 0.50
+  0.20@167: overlap T(H3 OVin) 0.23  T0 0.26
+  0.18@180: overlap T(H3 OVin) 0.20  T0 0.22
+  0.18@37: overlap T(H3 OVin) 0.42  T0 0.50
+  0.16@180: overlap T(H3 OVin) 0.24  T0 0.25
+  0.15@139: overlap T(H3 OVin) 0.26  T0 0.32
+  0.11@168: overlap T(H3 OVin) 0.21  T0 0.25
+  0.11@180: overlap T(H3 OVin) 0.30  T0 0.27
+  0.09@160: overlap T(H3 OVin) 0.25  T0 0.31
+  0.09@169: overlap T(H3 OVin) 0.27  T0 0.29
+  0.07@134: overlap T(H3 OVin) 0.29  T0 0.30
+  0.05@180: overlap T(H3 OVin) 0.28  T0 0.27
+  0.05@156: overlap T(H3 OVin) 0.35  T0 0.34
+  0.04@121: overlap T(H3 OVin) 0.39  T0 0.37
+  0.03@175: overlap T(H3 OVin) 0.33  T0 0.31
+  0.03@180: overlap T(H3 OVin) 0.26  T0 0.27
+  0.03@136: overlap T(H3 OVin) 0.38  T0 0.32
+  0.02@86: overlap T(H3 OVin) 0.37  T0 0.30
+  0.02@180: overlap T(H3 OVin) 0.32  T0 0.32
+  0.02@153: overlap T(H3 OVin) 0.37  T0 0.34
+  0.02@132: overlap T(H3 OVin) 0.34  T0 0.34
+baseline 0.21650635094610965
+
+```

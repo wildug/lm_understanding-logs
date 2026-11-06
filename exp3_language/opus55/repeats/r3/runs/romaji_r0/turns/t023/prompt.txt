@@ -1,0 +1,13 @@
+OUTPUT of run 22 of at most 100:
+```
+L0H3 gain on v5 0.59, v1 0.19, v2 0.33, v4 0.38; mean gain on content dirs 0.70
+v5
+ L1: H0 k-prev 0.9 q-prev 0.9 k-raw 1.0 | H1 k-prev 0.9 q-prev 1.0 k-raw 1.2 | H2 k-prev 1.0 q-prev 1.0 k-raw 0.8 | H3 k-prev 1.2 q-prev 0.9 k-raw 1.3 | H4 k-prev 0.9 q-prev 0.8 k-raw 0.9 | H5 k-prev 1.0 q-prev 1.1 k-raw 1.1
+ L2: H0 k-prev 1.1 q-prev 0.8 k-raw 0.8 | H1 k-prev 0.9 q-prev 0.8 k-raw 1.1 | H2 k-prev 0.9 q-prev 0.8 k-raw 1.0 | H3 k-prev 0.8 q-prev 0.8 k-raw 0.9 | H4 k-prev 1.0 q-prev 0.9 k-raw 0.9 | H5 k-prev 0.8 q-prev 0.8 k-raw 0.8
+ L3: H0 k-prev 0.7 q-prev 1.0 k-raw 1.1 | H1 k-prev 0.9 q-prev 0.9 k-raw 1.0 | H2 k-prev 0.8 q-prev 0.8 k-raw 1.0 | H3 k-prev 0.8 q-prev 0.9 k-raw 0.9 | H4 k-prev 0.9 q-prev 0.9 k-raw 1.5 | H5 k-prev 0.8 q-prev 1.0 k-raw 1.0
+v1
+ L1: H0 k-prev 0.2 q-prev 0.3 k-raw 0.5 | H1 k-prev 0.3 q-prev 0.3 k-raw 0.6 | H2 k-prev 0.3 q-prev 0.3 k-raw 0.5 | H3 k-prev 0.3 q-prev 0.3 k-raw 0.7 | H4 k-prev 0.3 q-prev 0.2 k-raw 0.5 | H5 k-prev 0.3 q-prev 0.3 k-raw 0.4
+ L2: H0 k-prev 0.3 q-prev 0.3 k-raw 0.7 | H1 k-prev 0.2 q-prev 0.3 k-raw 0.7 | H2 k-prev 0.3 q-prev 0.3 k-raw 0.7 | H3 k-prev 0.3 q-prev 0.3 k-raw 0.8 | H4 k-prev 0.3 q-prev 0.3 k-raw 0.9 | H5 k-prev 0.3 q-prev 0.3 k-raw 0.7
+ L3: H0 k-prev 0.3 q-prev 0.3 k-raw 0.9 | H1 k-prev 0.3 q-prev 0.3 k-raw 1.0 | H2 k-prev 0.3 q-prev 0.3 k-raw 0.9 | H3 k-prev 0.2 q-prev 0.3 k-raw 0.9 | H4 k-prev 0.3 q-prev 0.3 k-raw 1.1 | H5 k-prev 0.3 q-prev 0.3 k-raw 0.9
+
+```

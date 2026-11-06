@@ -1,0 +1,72 @@
+OUTPUT of run 1 of at most 100:
+```
+W_fc.0      (1536, 384)    std=0.0721 mean=+0.0008 fro=   55.38 top_sv=  18.12
+W_fc.1      (1536, 384)    std=0.1047 mean=+0.0014 fro=   80.38 top_sv=  19.83
+W_fc.2      (1536, 384)    std=0.1039 mean=+0.0004 fro=   79.83 top_sv=  15.73
+W_fc.3      (1536, 384)    std=0.1019 mean=+0.0003 fro=   78.26 top_sv=  15.11
+W_k.0       (384, 384)     std=0.0482 mean=+0.0000 fro=   18.52 top_sv=   4.16
+W_k.1       (384, 384)     std=0.0909 mean=+0.0001 fro=   34.89 top_sv=  14.48
+W_k.2       (384, 384)     std=0.0957 mean=+0.0000 fro=   36.75 top_sv=   9.86
+W_k.3       (384, 384)     std=0.0845 mean=-0.0000 fro=   32.46 top_sv=   6.36
+W_o.0       (384, 384)     std=0.0431 mean=-0.0001 fro=   16.55 top_sv=   7.36
+W_o.1       (384, 384)     std=0.0742 mean=+0.0000 fro=   28.48 top_sv=   4.05
+W_o.2       (384, 384)     std=0.0845 mean=-0.0000 fro=   32.43 top_sv=   4.40
+W_o.3       (384, 384)     std=0.1045 mean=+0.0000 fro=   40.13 top_sv=  10.48
+W_proj.0    (384, 1536)    std=0.0651 mean=-0.0000 fro=   50.01 top_sv=  10.90
+W_proj.1    (384, 1536)    std=0.1008 mean=-0.0001 fro=   77.38 top_sv=   9.04
+W_proj.2    (384, 1536)    std=0.1016 mean=-0.0001 fro=   78.05 top_sv=  10.20
+W_proj.3    (384, 1536)    std=0.1108 mean=+0.0003 fro=   85.12 top_sv=  28.46
+W_q.0       (384, 384)     std=0.0460 mean=+0.0001 fro=   17.67 top_sv=   4.37
+W_q.1       (384, 384)     std=0.1014 mean=-0.0003 fro=   38.93 top_sv=  10.41
+W_q.2       (384, 384)     std=0.1013 mean=+0.0001 fro=   38.90 top_sv=   5.97
+W_q.3       (384, 384)     std=0.0866 mean=-0.0001 fro=   33.24 top_sv=   4.09
+W_v.0       (384, 384)     std=0.0389 mean=+0.0000 fro=   14.94 top_sv=   5.21
+W_v.1       (384, 384)     std=0.0749 mean=+0.0000 fro=   28.74 top_sv=   4.73
+W_v.2       (384, 384)     std=0.0864 mean=-0.0000 fro=   33.18 top_sv=   3.91
+W_v.3       (384, 384)     std=0.1027 mean=+0.0000 fro=   39.42 top_sv=   5.66
+ln1_b.0     (384,)         std=0.0311 mean=+0.0004 fro=    0.61 top_sv=    nan
+ln1_b.1     (384,)         std=0.1546 mean=+0.0110 fro=    3.04 top_sv=    nan
+ln1_b.2     (384,)         std=0.1565 mean=+0.0131 fro=    3.08 top_sv=    nan
+ln1_b.3     (384,)         std=0.0994 mean=+0.0296 fro=    2.03 top_sv=    nan
+ln1_w.0     (384,)         std=0.1884 mean=+0.2965 fro=    6.88 top_sv=    nan
+ln1_w.1     (384,)         std=0.0892 mean=+0.5058 fro=   10.07 top_sv=    nan
+ln1_w.2     (384,)         std=0.0687 mean=+0.6809 fro=   13.41 top_sv=    nan
+ln1_w.3     (384,)         std=0.0494 mean=+0.7087 fro=   13.92 top_sv=    nan
+ln2_b.0     (384,)         std=0.0691 mean=+0.0134 fro=    1.38 top_sv=    nan
+ln2_b.1     (384,)         std=0.1435 mean=+0.0065 fro=    2.82 top_sv=    nan
+ln2_b.2     (384,)         std=0.1737 mean=+0.0123 fro=    3.41 top_sv=    nan
+ln2_b.3     (384,)         std=0.1413 mean=+0.0128 fro=    2.78 top_sv=    nan
+ln2_w.0     (384,)         std=0.3382 mean=+0.8718 fro=   18.32 top_sv=    nan
+ln2_w.1     (384,)         std=0.1741 mean=+1.1315 fro=   22.43 top_sv=    nan
+ln2_w.2     (384,)         std=0.1148 mean=+1.3104 fro=   25.78 top_sv=    nan
+ln2_w.3     (384,)         std=0.0894 mean=+1.2668 fro=   24.89 top_sv=    nan
+--- layer 0  ln1_w mean=0.297 min=0.035 max=0.978
+L0H0 QKsv=   1.98,  0.82 symfrac=0.570 Seig(max,min)=   1.46,  -0.59 | OVfro=  7.88 OVsv=  3.61 Wqn=  7.14 Wkn=  7.40 Won=  6.13 Wvn=  5.92
+L0H1 QKsv=   1.20,  0.34 symfrac=0.580 Seig(max,min)=   0.36,  -0.85 | OVfro=  6.87 OVsv=  5.72 Wqn=  4.49 Wkn=  4.93 Won=  4.82 Wvn=  4.32
+L0H2 QKsv=   0.82,  0.14 symfrac=0.644 Seig(max,min)=   0.20,  -0.63 | OVfro=  4.90 OVsv=  3.94 Wqn=  4.07 Wkn=  4.36 Won=  4.36 Wvn=  4.02
+L0H3 QKsv=   1.95,  1.79 symfrac=0.466 Seig(max,min)=   1.49,  -0.63 | OVfro= 14.07 OVsv=  4.43 Wqn= 14.14 Wkn= 14.66 Won=  9.44 Wvn=  8.26
+L0H4 QKsv=   0.64,  0.17 symfrac=0.525 Seig(max,min)=   0.27,  -0.37 | OVfro=  3.12 OVsv=  2.45 Wqn=  4.20 Wkn=  4.61 Won=  3.66 Wvn=  3.69
+L0H5 QKsv=   0.26,  0.03 symfrac=0.512 Seig(max,min)=   0.11,  -0.15 | OVfro= 29.44 OVsv= 24.80 Wqn=  2.63 Wkn=  2.94 Won=  9.56 Wvn=  8.45
+--- layer 1  ln1_w mean=0.506 min=0.197 max=1.085
+L1H0 QKsv=   9.48,  5.83 symfrac=0.521 Seig(max,min)=   4.81,  -4.68 | OVfro= 22.13 OVsv=  6.12 Wqn= 16.63 Wkn= 14.95 Won= 11.71 Wvn= 11.76
+L1H1 QKsv=   9.24,  5.72 symfrac=0.509 Seig(max,min)=   4.61,  -4.60 | OVfro= 21.59 OVsv=  6.05 Wqn= 16.02 Wkn= 14.34 Won= 11.40 Wvn= 11.24
+L1H2 QKsv=   9.41,  4.96 symfrac=0.518 Seig(max,min)=   4.62,  -4.79 | OVfro= 22.75 OVsv=  6.72 Wqn= 15.58 Wkn= 14.14 Won= 11.38 Wvn= 11.74
+L1H3 QKsv=   9.51,  5.43 symfrac=0.503 Seig(max,min)=   4.73,  -4.76 | OVfro= 23.88 OVsv=  6.54 Wqn= 15.75 Wkn= 13.95 Won= 11.88 Wvn= 11.80
+L1H4 QKsv=   8.47,  4.04 symfrac=0.523 Seig(max,min)=   4.46,  -4.05 | OVfro= 25.84 OVsv=  7.91 Wqn= 15.20 Wkn= 13.64 Won= 12.11 Wvn= 12.73
+L1H5 QKsv=   9.18,  5.75 symfrac=0.509 Seig(max,min)=   4.46,  -4.86 | OVfro= 20.97 OVsv=  5.85 Wqn= 16.15 Wkn= 14.42 Won= 11.24 Wvn= 11.07
+--- layer 2  ln1_w mean=0.681 min=0.317 max=1.093
+L2H0 QKsv=   5.55,  4.44 symfrac=0.480 Seig(max,min)=   2.73,  -2.43 | OVfro= 23.75 OVsv=  7.58 Wqn= 14.49 Wkn= 13.57 Won= 12.69 Wvn= 13.05
+L2H1 QKsv=   4.62,  4.11 symfrac=0.490 Seig(max,min)=   2.42,  -2.31 | OVfro= 25.60 OVsv=  5.98 Wqn= 16.80 Wkn= 15.93 Won= 13.48 Wvn= 13.86
+L2H2 QKsv=   4.15,  3.29 symfrac=0.498 Seig(max,min)=   2.19,  -1.97 | OVfro= 27.06 OVsv=  7.26 Wqn= 15.08 Wkn= 14.47 Won= 13.61 Wvn= 14.06
+L2H3 QKsv=   4.02,  3.08 symfrac=0.496 Seig(max,min)=   2.18,  -1.86 | OVfro= 27.61 OVsv=  7.04 Wqn= 14.70 Wkn= 13.85 Won= 13.83 Wvn= 14.29
+L2H4 QKsv=   6.52,  5.04 symfrac=0.484 Seig(max,min)=   3.20,  -3.09 | OVfro= 21.68 OVsv=  5.22 Wqn= 16.88 Wkn= 15.77 Won= 12.52 Wvn= 12.39
+L2H5 QKsv=   4.92,  4.51 symfrac=0.488 Seig(max,min)=   2.61,  -2.53 | OVfro= 24.54 OVsv=  5.43 Wqn= 17.11 Wkn= 16.20 Won= 13.26 Wvn= 13.55
+--- layer 3  ln1_w mean=0.709 min=0.408 max=0.815
+L3H0 QKsv=   3.48,  3.31 symfrac=0.503 Seig(max,min)=   2.15,  -1.60 | OVfro= 29.02 OVsv=  8.12 Wqn= 15.99 Wkn= 15.60 Won= 14.54 Wvn= 14.46
+L3H1 QKsv=   2.77,  2.48 symfrac=0.499 Seig(max,min)=   1.57,  -1.34 | OVfro= 37.05 OVsv= 11.50 Wqn= 12.34 Wkn= 11.93 Won= 16.08 Wvn= 15.74
+L3H2 QKsv=   3.08,  2.43 symfrac=0.495 Seig(max,min)=   1.57,  -1.49 | OVfro= 32.88 OVsv= 10.38 Wqn= 13.50 Wkn= 13.19 Won= 15.37 Wvn= 15.21
+L3H3 QKsv=   2.57,  2.49 symfrac=0.605 Seig(max,min)=   2.06,  -1.51 | OVfro= 52.47 OVsv= 15.15 Wqn= 15.14 Wkn= 15.01 Won= 18.53 Wvn= 17.94
+L3H4 QKsv=   1.89,  1.62 symfrac=0.501 Seig(max,min)=   1.02,  -0.90 | OVfro= 68.19 OVsv= 29.44 Wqn=  8.61 Wkn=  8.32 Won= 18.30 Wvn= 17.85
+L3H5 QKsv=   3.64,  2.57 symfrac=0.504 Seig(max,min)=   1.92,  -1.70 | OVfro= 31.50 OVsv=  8.75 Wqn= 14.53 Wkn= 14.12 Won= 15.04 Wvn= 15.01
+
+```

@@ -1,0 +1,45 @@
+OUTPUT of run 3 of at most 100:
+```
+== MLP-output composition into attention (rows=MLP l, cols=head B in layer>l); baseline~0.05
+-- K
+         L0H0  L0H1  L0H2  L0H3  L0H4  L0H5  L1H0  L1H1  L1H2  L1H3  L1H4  L1H5  L2H0  L2H1  L2H2  L2H3  L2H4  L2H5  L3H0  L3H1  L3H2  L3H3  L3H4  L3H5
+MLP0      .     .     .     .     .     .    0.10  0.10  0.10  0.10  0.10  0.10  0.07  0.06  0.07  0.07  0.07  0.07  0.06  0.05  0.06  0.06  0.05  0.05
+MLP1      .     .     .     .     .     .     .     .     .     .     .     .    0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05
+MLP2      .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .    0.05  0.04  0.05  0.05  0.05  0.05
+-- Q
+         L0H0  L0H1  L0H2  L0H3  L0H4  L0H5  L1H0  L1H1  L1H2  L1H3  L1H4  L1H5  L2H0  L2H1  L2H2  L2H3  L2H4  L2H5  L3H0  L3H1  L3H2  L3H3  L3H4  L3H5
+MLP0      .     .     .     .     .     .    0.08  0.09  0.08  0.08  0.08  0.08  0.06  0.06  0.05  0.06  0.06  0.06  0.05  0.06  0.05  0.05  0.05  0.05
+MLP1      .     .     .     .     .     .     .     .     .     .     .     .    0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05  0.05
+MLP2      .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .    0.05  0.04  0.05  0.05  0.05  0.05
+-- V
+         L0H0  L0H1  L0H2  L0H3  L0H4  L0H5  L1H0  L1H1  L1H2  L1H3  L1H4  L1H5  L2H0  L2H1  L2H2  L2H3  L2H4  L2H5  L3H0  L3H1  L3H2  L3H3  L3H4  L3H5
+MLP0      .     .     .     .     .     .    0.08  0.08  0.08  0.08  0.09  0.09  0.06  0.06  0.06  0.06  0.06  0.06  0.05  0.07  0.05  0.05  0.05  0.05
+MLP1      .     .     .     .     .     .     .     .     .     .     .     .    0.06  0.06  0.06  0.06  0.06  0.06  0.05  0.05  0.05  0.05  0.05  0.05
+MLP2      .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .    0.06  0.05  0.06  0.06  0.06  0.07
+== QK analysis: symmetric-part eigenvalues, energy shares, cos(u1,v1) of top singular pair
+L0H0: symEig top=[0.23 0.03 0.02] bottom=[-0.18 -0.07] |S|/|QK|=0.72 sv1share=0.89 sv3share=0.95 cos(u1,v1)=0.14
+L0H1: symEig top=[0.09 0.02 0.02] bottom=[-0.11 -0.05] |S|/|QK|=0.72 sv1share=0.71 sv3share=0.85 cos(u1,v1)=-0.14
+L0H2: symEig top=[7.45 6.92 6.18] bottom=[-8.75 -7.11] |S|/|QK|=0.69 sv1share=0.12 sv3share=0.31 cos(u1,v1)=0.19
+L0H3: symEig top=[2.5  0.76 0.21] bottom=[-0.46 -0.3 ] |S|/|QK|=0.86 sv1share=0.83 sv3share=0.96 cos(u1,v1)=0.74
+L0H4: symEig top=[0.16 0.13 0.03] bottom=[-0.5  -0.24] |S|/|QK|=0.71 sv1share=0.70 sv3share=0.98 cos(u1,v1)=-0.46
+L0H5: symEig top=[0.18 0.04 0.02] bottom=[-0.43 -0.04] |S|/|QK|=0.76 sv1share=0.96 sv3share=0.98 cos(u1,v1)=-0.42
+L1H0: symEig top=[2.19 1.96 0.94] bottom=[-2.54 -1.88] |S|/|QK|=0.71 sv1share=0.45 sv3share=0.83 cos(u1,v1)=-0.07
+L1H1: symEig top=[3.4  2.72 1.62] bottom=[-3.71 -2.39] |S|/|QK|=0.71 sv1share=0.45 sv3share=0.80 cos(u1,v1)=-0.04
+L1H2: symEig top=[4.28 3.44 1.18] bottom=[-3.66 -3.12] |S|/|QK|=0.71 sv1share=0.41 sv3share=0.78 cos(u1,v1)=0.09
+L1H3: symEig top=[3.86 3.04 1.33] bottom=[-3.53 -2.66] |S|/|QK|=0.71 sv1share=0.45 sv3share=0.82 cos(u1,v1)=0.06
+L1H4: symEig top=[3.96 3.34 1.15] bottom=[-3.71 -3.25] |S|/|QK|=0.71 sv1share=0.43 sv3share=0.85 cos(u1,v1)=0.05
+L1H5: symEig top=[3.8  3.03 1.36] bottom=[-3.32 -2.63] |S|/|QK|=0.71 sv1share=0.45 sv3share=0.83 cos(u1,v1)=0.08
+L2H0: symEig top=[3.02 2.9  2.65] bottom=[-2.76 -2.4 ] |S|/|QK|=0.70 sv1share=0.08 sv3share=0.21 cos(u1,v1)=0.10
+L2H1: symEig top=[2.3  2.12 2.05] bottom=[-2.14 -1.99] |S|/|QK|=0.71 sv1share=0.06 sv3share=0.16 cos(u1,v1)=0.05
+L2H2: symEig top=[2.66 1.9  1.64] bottom=[-2.24 -1.88] |S|/|QK|=0.71 sv1share=0.14 sv3share=0.30 cos(u1,v1)=0.11
+L2H3: symEig top=[2.28 2.07 1.91] bottom=[-2.43 -2.13] |S|/|QK|=0.70 sv1share=0.07 sv3share=0.19 cos(u1,v1)=0.09
+L2H4: symEig top=[2.86 2.29 2.19] bottom=[-2.64 -2.43] |S|/|QK|=0.70 sv1share=0.07 sv3share=0.19 cos(u1,v1)=0.19
+L2H5: symEig top=[2.56 2.16 2.05] bottom=[-2.67 -2.28] |S|/|QK|=0.70 sv1share=0.08 sv3share=0.19 cos(u1,v1)=0.01
+L3H0: symEig top=[2.31 2.3  2.24] bottom=[-1.74 -1.61] |S|/|QK|=0.72 sv1share=0.04 sv3share=0.11 cos(u1,v1)=0.20
+L3H1: symEig top=[2.06 2.04 2.01] bottom=[-1.79 -1.29] |S|/|QK|=0.78 sv1share=0.03 sv3share=0.09 cos(u1,v1)=-0.14
+L3H2: symEig top=[2.11 1.85 1.47] bottom=[-1.79 -1.61] |S|/|QK|=0.71 sv1share=0.10 sv3share=0.23 cos(u1,v1)=0.12
+L3H3: symEig top=[2.29 1.65 1.54] bottom=[-1.73 -1.65] |S|/|QK|=0.70 sv1share=0.10 sv3share=0.20 cos(u1,v1)=0.14
+L3H4: symEig top=[2.33 1.87 1.77] bottom=[-2.16 -1.62] |S|/|QK|=0.71 sv1share=0.08 sv3share=0.18 cos(u1,v1)=0.04
+L3H5: symEig top=[1.28 1.19 1.12] bottom=[-1.02 -0.81] |S|/|QK|=0.72 sv1share=0.10 sv3share=0.24 cos(u1,v1)=0.07
+
+```

@@ -1,0 +1,53 @@
+{
+ "english_r0": {
+  "runs": 4,
+  "hits": []
+ },
+ "english_r1": {
+  "runs": 2,
+  "hits": []
+ },
+ "python_r0": {
+  "runs": 4,
+  "hits": [
+   {
+    "run": 1,
+    "patterns": [
+     "layernorm"
+    ]
+   }
+  ]
+ },
+ "python_r1": {
+  "runs": 4,
+  "hits": [
+   {
+    "run": 2,
+    "patterns": [
+     "np.random"
+    ]
+   },
+   {
+    "run": 4,
+    "patterns": [
+     "np.random"
+    ]
+   }
+  ]
+ },
+ "romaji_r0": {
+  "runs": 2,
+  "hits": [
+   {
+    "run": 2,
+    "patterns": [
+     "layernorm"
+    ]
+   }
+  ]
+ },
+ "romaji_r1": {
+  "runs": 3,
+  "hits": []
+ }
+}

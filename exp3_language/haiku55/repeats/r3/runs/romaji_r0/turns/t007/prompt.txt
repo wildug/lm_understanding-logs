@@ -1,0 +1,29 @@
+OUTPUT of run 6 of at most 100:
+```
+random baseline energy for the 2-dim positional subspace: 0.0052
+L0H0 qPos=0.2407 kPos=0.2616 sym=1.254 asym=0.807 asym/sym=0.64 Bgfro=2.3
+L0H1 qPos=0.2666 kPos=0.0458 sym=0.162 asym=0.110 asym/sym=0.68 Bgfro=1.3
+L0H2 qPos=0.3107 kPos=0.0785 sym=0.280 asym=0.059 asym/sym=0.21 Bgfro=0.9
+L0H3 qPos=0.0455 kPos=0.1654 sym=1.195 asym=1.218 asym/sym=1.02 Bgfro=5.6
+L0H4 qPos=0.1670 kPos=0.0326 sym=0.108 asym=0.073 asym/sym=0.68 Bgfro=0.7
+L0H5 qPos=0.4722 kPos=0.0103 sym=0.026 asym=0.016 asym/sym=0.62 Bgfro=0.3
+L1H0 qPos=0.0052 kPos=0.0222 sym=0.318 asym=0.250 asym/sym=0.78 Bgfro=15.8
+L1H1 qPos=0.0066 kPos=0.0211 sym=0.250 asym=0.198 asym/sym=0.79 Bgfro=14.8
+L1H2 qPos=0.0054 kPos=0.0201 sym=0.253 asym=0.195 asym/sym=0.77 Bgfro=14.3
+L1H3 qPos=0.0064 kPos=0.0219 sym=0.281 asym=0.212 asym/sym=0.76 Bgfro=14.3
+L1H4 qPos=0.0054 kPos=0.0176 sym=0.202 asym=0.172 asym/sym=0.85 Bgfro=13.0
+L1H5 qPos=0.0082 kPos=0.0213 sym=0.285 asym=0.294 asym/sym=1.03 Bgfro=14.9
+L2H0 qPos=0.0051 kPos=0.0147 sym=0.134 asym=0.086 asym/sym=0.64 Bgfro=13.1
+L2H1 qPos=0.0043 kPos=0.0109 sym=0.100 asym=0.114 asym/sym=1.14 Bgfro=17.2
+L2H2 qPos=0.0044 kPos=0.0123 sym=0.075 asym=0.073 asym/sym=0.97 Bgfro=13.8
+L2H3 qPos=0.0040 kPos=0.0104 sym=0.030 asym=0.039 asym/sym=1.33 Bgfro=13.0
+L2H4 qPos=0.0053 kPos=0.0129 sym=0.112 asym=0.076 asym/sym=0.68 Bgfro=17.7
+L2H5 qPos=0.0045 kPos=0.0124 sym=0.109 asym=0.142 asym/sym=1.30 Bgfro=18.1
+L3H0 qPos=0.0051 kPos=0.0085 sym=0.165 asym=0.071 asym/sym=0.43 Bgfro=16.2
+L3H1 qPos=0.0045 kPos=0.0082 sym=0.065 asym=0.010 asym/sym=0.15 Bgfro=9.7
+L3H2 qPos=0.0042 kPos=0.0086 sym=0.088 asym=0.007 asym/sym=0.08 Bgfro=11.5
+L3H3 qPos=0.0049 kPos=0.0056 sym=0.239 asym=0.016 asym/sym=0.07 Bgfro=14.5
+L3H4 qPos=0.0056 kPos=0.0087 sym=0.065 asym=0.005 asym/sym=0.07 Bgfro=5.0
+L3H5 qPos=0.0046 kPos=0.0079 sym=0.108 asym=0.017 asym/sym=0.16 Bgfro=13.3
+
+```

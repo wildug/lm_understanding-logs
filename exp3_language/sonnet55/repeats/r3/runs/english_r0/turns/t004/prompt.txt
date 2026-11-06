@@ -1,0 +1,28 @@
+OUTPUT of run 3 of at most 100:
+```
+L0H0: QK top sv 0.05 0.01 0.01 0.00 0.00 0.00 fro 0.05 PR 7.2 | QK eig-pos-frac -0.10 | OV top sv 8.07 eigpos +0.01 tr 0.02
+L0H1: QK top sv 0.02 0.01 0.01 0.00 0.00 0.00 fro 0.03 PR 14.0 | QK eig-pos-frac -0.32 | OV top sv 5.66 eigpos -0.07 tr -0.19
+L0H2: QK top sv 1.41 1.27 1.21 1.09 0.86 0.19 fro 4.08 PR 20.0 | QK eig-pos-frac +0.08 | OV top sv 0.79 eigpos -0.20 tr -0.63
+L0H3: QK top sv 0.36 0.12 0.08 0.03 0.01 0.01 fro 0.39 PR 5.5 | QK eig-pos-frac +0.33 | OV top sv 1.03 eigpos -0.19 tr -0.25
+L0H4: QK top sv 0.09 0.05 0.02 0.00 0.00 0.00 fro 0.11 PR 5.3 | QK eig-pos-frac -0.57 | OV top sv 3.40 eigpos -0.20 tr -0.35
+L0H5: QK top sv 0.08 0.01 0.00 0.00 0.00 0.00 fro 0.08 PR 4.2 | QK eig-pos-frac -0.53 | OV top sv 8.33 eigpos +0.02 tr 0.05
+L1H0: QK top sv 0.60 0.48 0.25 0.11 0.08 0.03 fro 0.89 PR 11.7 | QK eig-pos-frac -0.58 | OV top sv 4.01 eigpos -0.71 tr -9.55
+L1H1: QK top sv 0.88 0.67 0.41 0.18 0.13 0.06 fro 1.32 PR 12.4 | QK eig-pos-frac -0.58 | OV top sv 3.02 eigpos -0.79 tr -12.53
+L1H2: QK top sv 0.99 0.86 0.38 0.23 0.16 0.06 fro 1.55 PR 12.5 | QK eig-pos-frac -0.62 | OV top sv 2.87 eigpos -0.79 tr -9.66
+L1H3: QK top sv 0.92 0.74 0.41 0.17 0.13 0.06 fro 1.38 PR 11.6 | QK eig-pos-frac -0.56 | OV top sv 3.70 eigpos -0.78 tr -8.96
+L1H4: QK top sv 0.95 0.87 0.36 0.17 0.12 0.06 fro 1.45 PR 11.0 | QK eig-pos-frac -0.61 | OV top sv 3.08 eigpos -0.85 tr -11.86
+L1H5: QK top sv 0.89 0.74 0.37 0.18 0.12 0.05 fro 1.34 PR 11.7 | QK eig-pos-frac -0.52 | OV top sv 3.03 eigpos -0.88 tr -13.20
+L2H0: QK top sv 0.69 0.63 0.60 0.51 0.43 0.33 fro 2.44 PR 45.9 | QK eig-pos-frac -0.00 | OV top sv 3.52 eigpos -0.87 tr -38.57
+L2H1: QK top sv 0.53 0.45 0.43 0.40 0.35 0.29 fro 2.07 PR 52.1 | QK eig-pos-frac +0.12 | OV top sv 3.91 eigpos -0.79 tr -35.63
+L2H2: QK top sv 0.61 0.50 0.40 0.29 0.25 0.20 fro 1.61 PR 48.4 | QK eig-pos-frac -0.32 | OV top sv 5.70 eigpos -0.73 tr -33.34
+L2H3: QK top sv 0.56 0.53 0.49 0.39 0.36 0.28 fro 2.09 PR 51.2 | QK eig-pos-frac -0.16 | OV top sv 4.47 eigpos -0.82 tr -35.54
+L2H4: QK top sv 0.63 0.60 0.53 0.45 0.39 0.33 fro 2.34 PR 49.3 | QK eig-pos-frac -0.09 | OV top sv 3.62 eigpos -0.81 tr -32.38
+L2H5: QK top sv 0.64 0.54 0.49 0.45 0.39 0.30 fro 2.25 PR 48.7 | QK eig-pos-frac -0.14 | OV top sv 3.46 eigpos -0.83 tr -36.21
+L3H0: QK top sv 0.45 0.42 0.42 0.39 0.36 0.31 fro 2.23 PR 57.9 | QK eig-pos-frac +0.61 | OV top sv 6.41 eigpos -0.86 tr -55.35
+L3H1: QK top sv 0.33 0.32 0.31 0.30 0.28 0.25 fro 1.83 PR 60.4 | QK eig-pos-frac +0.85 | OV top sv 10.63 eigpos -0.78 tr -53.54
+L3H2: QK top sv 0.47 0.41 0.36 0.29 0.24 0.19 fro 1.51 PR 51.9 | QK eig-pos-frac +0.07 | OV top sv 9.14 eigpos -0.65 tr -34.26
+L3H3: QK top sv 0.50 0.40 0.34 0.29 0.25 0.20 fro 1.60 PR 54.6 | QK eig-pos-frac +0.03 | OV top sv 9.52 eigpos -0.70 tr -39.85
+L3H4: QK top sv 0.53 0.41 0.40 0.34 0.29 0.24 fro 1.86 PR 55.5 | QK eig-pos-frac +0.23 | OV top sv 7.27 eigpos -0.65 tr -33.56
+L3H5: QK top sv 0.26 0.23 0.21 0.16 0.13 0.10 fro 0.83 PR 50.4 | QK eig-pos-frac +0.06 | OV top sv 16.89 eigpos -0.68 tr -45.95
+
+```

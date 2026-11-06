@@ -1,0 +1,22 @@
+OUTPUT of run 25 of at most 100:
+```
+L1H0 |QK|  15.8 pos-pos frac 0.07 (q-pos 0.10, k-pos 0.45) S-S antisym/sym 1.95 |S-S| 3.06
+L1H1 |QK|  14.8 pos-pos frac 0.07 (q-pos 0.12, k-pos 0.48) S-S antisym/sym 2.06 |S-S| 3.18
+L1H2 |QK|  14.3 pos-pos frac 0.06 (q-pos 0.09, k-pos 0.51) S-S antisym/sym 2.08 |S-S| 2.45
+L1H3 |QK|  14.3 pos-pos frac 0.08 (q-pos 0.12, k-pos 0.51) S-S antisym/sym 2.03 |S-S| 3.02
+L1H4 |QK|  13.0 pos-pos frac 0.04 (q-pos 0.08, k-pos 0.47) S-S antisym/sym 1.60 |S-S| 1.85
+L1H5 |QK|  14.9 pos-pos frac 0.09 (q-pos 0.14, k-pos 0.47) S-S antisym/sym 2.06 |S-S| 3.42
+L2H0 |QK|  13.1 pos-pos frac 0.08 (q-pos 0.14, k-pos 0.29) S-S antisym/sym 2.22 |S-S| 3.19
+L2H1 |QK|  17.2 pos-pos frac 0.04 (q-pos 0.09, k-pos 0.15) S-S antisym/sym 2.37 |S-S| 2.86
+L2H2 |QK|  13.8 pos-pos frac 0.04 (q-pos 0.10, k-pos 0.18) S-S antisym/sym 2.14 |S-S| 2.37
+L2H3 |QK|  13.0 pos-pos frac 0.02 (q-pos 0.07, k-pos 0.14) S-S antisym/sym 2.22 |S-S| 1.26
+L2H4 |QK|  17.7 pos-pos frac 0.05 (q-pos 0.10, k-pos 0.21) S-S antisym/sym 2.56 |S-S| 3.45
+L2H5 |QK|  18.1 pos-pos frac 0.04 (q-pos 0.09, k-pos 0.16) S-S antisym/sym 2.32 |S-S| 3.02
+L3H0 |QK|  16.2 pos-pos frac 0.01 (q-pos 0.07, k-pos 0.10) S-S antisym/sym 4.82 |S-S| 1.35
+L3H1 |QK|   9.7 pos-pos frac 0.02 (q-pos 0.07, k-pos 0.12) S-S antisym/sym 2.42 |S-S| 0.80
+L3H2 |QK|  11.5 pos-pos frac 0.02 (q-pos 0.07, k-pos 0.13) S-S antisym/sym 3.93 |S-S| 1.26
+L3H3 |QK|  14.5 pos-pos frac 0.00 (q-pos 0.06, k-pos 0.06) S-S antisym/sym 0.36 |S-S| 0.18
+L3H4 |QK|   5.0 pos-pos frac 0.01 (q-pos 0.07, k-pos 0.08) S-S antisym/sym 1.20 |S-S| 0.13
+L3H5 |QK|  13.3 pos-pos frac 0.01 (q-pos 0.07, k-pos 0.12) S-S antisym/sym 4.98 |S-S| 1.09
+
+```

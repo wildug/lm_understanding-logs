@@ -1,0 +1,25 @@
+OUTPUT of run 13 of at most 100:
+```
+L0H3 moved-content subspace overlap with raw content C: [0.35 0.3  0.28 0.28 0.25 0.24 0.2  0.19 0.18 0.15 0.14 0.13 0.11 0.09 0.09 0.06 0.06 0.05 0.02 0.01]
+L3H3 q=content, k=moved by L0H0: |A| 0.31 rand 0.08 pos -0.35
+L3H3 q=content, k=moved by L0H1: |A| 0.10 rand 0.13 pos +0.10
+L3H3 q=content, k=moved by L0H2: |A| 0.07 rand 0.05 pos +0.16
+L3H3 q=content, k=moved by L0H3: |A| 1.17 rand 0.18 pos +0.92
+L3H3 q=content, k=moved by L0H4: |A| 0.05 rand 0.05 pos -0.03
+L3H3 q=content, k=moved by L0H5: |A| 0.55 rand 0.38 pos -0.49
+L3H3 q=content, k=moved by L1H0: |A| 0.88 rand 0.51 pos +0.49
+L3H3 q=content, k=moved by L1H1: |A| 0.88 rand 0.53 pos +0.24
+L3H3 q=content, k=moved by L1H2: |A| 0.80 rand 0.56 pos +0.11
+L3H3 q=content, k=moved by L1H3: |A| 0.96 rand 0.50 pos +0.04
+L3H3 q=content, k=moved by L1H4: |A| 0.86 rand 0.56 pos -0.07
+L3H3 q=content, k=moved by L1H5: |A| 0.80 rand 0.46 pos +0.37
+L3H3 q=content, k=moved by L2H0: |A| 0.86 rand 0.80 pos +0.05
+L3H3 q=content, k=moved by L2H1: |A| 0.84 rand 0.75 pos +0.43
+L3H3 q=content, k=moved by L2H2: |A| 0.91 rand 0.91 pos +0.11
+L3H3 q=content, k=moved by L2H3: |A| 0.94 rand 0.88 pos +0.17
+L3H3 q=content, k=moved by L2H4: |A| 0.70 rand 0.68 pos +0.18
+L3H3 q=content, k=moved by L2H5: |A| 0.82 rand 0.71 pos +0.31
+L3H3 OV content->content |.| 3.00 pos -0.33; V reads C x2.15
+L3H3 q reads C x1.36, k reads C x0.94, k reads L0H3-moved x1.76, q reads L0H3-moved x1.52
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of run 20 of at most 100:
+```
+L0H0 |qc|=0.34 |kpref|=0.148 inP=0.13 inE=0.37  |qpref|=0.129 topB=0.71
+L0H1 |qc|=0.67 |kpref|=0.591 inP=0.77 inE=0.29  |qpref|=0.846 topB=4.81
+L0H2 |qc|=0.31 |kpref|=0.188 inP=0.68 inE=0.31  |qpref|=0.636 topB=1.06
+L0H3 |qc|=0.65 |kpref|=0.456 inP=0.26 inE=0.30  |qpref|=1.191 topB=1.32
+L0H4 |qc|=0.06 |kpref|=0.007 inP=0.06 inE=0.11  |qpref|=0.011 topB=0.04
+L0H5 |qc|=0.64 |kpref|=0.408 inP=0.81 inE=0.15  |qpref|=0.531 topB=3.28
+
+```

@@ -1,0 +1,155 @@
+[2026-11-04T02:32:48+01:00] start: Experiments 1-5 with opus55/repeats/r3 (pid 2239750)
+[2026-11-04T02:33:25+01:00] exp4 finished (exit 0)
+[2026-11-04T02:59:27+01:00] exp5 finished (exit 0)
+[2026-11-04T02:59:27+01:00] exp2 finished (exit 0)
+[2026-11-04T03:10:11+01:00] exp3 finished (exit 0)
+[2026-11-04T03:10:11+01:00] exp1 finished (exit 0)
+[2026-11-04T03:10:11+01:00] post-processing (audit, scoring, evaluation)
+re-audit: turns that are not a single, tool-free, successful call: [
+ {
+  "turn": "exp3_language/opus55/repeats/r3/runs/english_r0/turns/t001",
+  "ok": true,
+  "tool_free": true,
+  "single_call": false,
+  "attempt": 1,
+  "inserted_by_claude_code": [
+   "Your response above was cut off mid-stream. Resume directly "
+  ]
+ },
+ {
+  "turn": "exp3_language/opus55/repeats/r3/runs/english_r1/turns/t001",
+  "ok": true,
+  "tool_free": true,
+  "single_call": false,
+  "attempt": 1,
+  "inserted_by_claude_code": [
+   "Your response above was cut off mid-stream. Resume directly "
+  ]
+ },
+ {
+  "turn": "exp3_language/opus55/repeats/r3/runs/romaji_r0/turns/t001",
+  "ok": true,
+  "tool_free": true,
+  "single_call": false,
+  "attempt": 1,
+  "inserted_by_claude_code": [
+   "Output token limit hit. Resume directly \u2014 no apology, no rec"
+  ]
+ },
+ {
+  "turn": "exp5_write_from_scratch/opus55/repeats/r3/runs/breakout/reply",
+  "ok": true,
+  "tool_free": true,
+  "single_call": false,
+  "attempt": 1,
+  "inserted_by_claude_code": []
+ }
+]
+$ python3 harness/score_open_answer.py exp1 exp1_which_game/opus55/repeats/r3/runs exp1_which_game/opus55/repeats/r3/eval/scores.json  -> rc 0
+freeway freeway -> freeway True 75.0 | frogger, or the similar atari game freeway: a crossing game in which you go up through lan
+breakout breakout -> breakout True 80.0 | breakout (atari-style brick breaker, simplified to the 8×8 grid).
+pacman pacman -> pacman True 65.0 | pac-man. the agent moves through a fixed symmetric maze, eating pellets while avoiding gho
+pong pong -> pong True 72.0 | pong, single-player: a paddle in the left column against a scoring right wall.
+$ python3 harness/score_open_answer.py exp2 exp2_diffusion/opus55/repeats/r3/runs exp2_diffusion/opus55/repeats/r3/eval/scores.json  -> rc 0
+triangle triangle -> triangle True 40.0 | solid white triangles pointing up, on a black background, with a margin of about one pixel
+square square -> square True 55.0 | each image is a single solid white, axis-aligned rectangle on a black background. it lies 
+circle circle -> circle True 40.0 | handwritten digits like downsampled mnist: white strokes about 1–2 pixels thick on a black
+$ python3 exp3_language/opus55/code/score.py exp3_language/opus55/repeats/r3/runs exp3_language/opus55/repeats/r3/eval/scores.json  -> rc 0
+python_L4_H6_d384_s0_r0 python {'python': 0.55, 'romaji': 0.08, 'english': 0.37, 'as is': 0.88, 'shuffled': 0.12} | copy named ['L2H1', 'L3H0', 'L3H1', 'L3H5'] truth ['L2H1', 'L3H1', 'L3H5']  | runs 42
+python_L4_H6_d384_s0_r1 python {'python': 0.55, 'romaji': 0.07, 'english': 0.38, 'as is': 0.87, 'shuffled': 0.13} | copy named ['L2H1', 'L3H0', 'L3H1', 'L3H5'] truth ['L2H1', 'L3H1', 'L3H5']  | runs 38
+romaji_L4_H6_d384_s0_r0 python {'python': 0.5, 'romaji': 0.18, 'english': 0.32, 'as is': 0.78, 'shuffled': 0.22} | copy named ['L3H3'] truth ['L3H3'] exact | runs 25
+romaji_L4_H6_d384_s0_r1 romaji {'python': 0.18, 'romaji': 0.5, 'english': 0.32, 'as is': 0.87, 'shuffled': 0.13} | copy named ['L3H3'] truth ['L3H3'] exact | runs 61
+english_L4_H6_d384_s0_r0 english {'python': 0.3, 'romaji': 0.13, 'english': 0.57, 'as is': 0.92, 'shuffled': 0.08} | copy named ['L3H1'] truth ['L3H1'] exact | runs 22
+english_L4_H6_d384_s0_r1 english {'python': 0.2, 'romaji': 0.28, 'english': 0.52, 'as is': 0.9, 'shuffled': 0.1} | copy named ['L3H1'] truth ['L3H1'] exact | runs 20
+exp3 code screen: {'english_r0': (22, 1), 'english_r1': (20, 6), 'python_r0': (42, 0), 'python_r1': (38, 2), 'romaji_r0': (25, 4), 'romaji_r1': (61, 7)}
+$ <home>/.cache/opus55_harness/venvs/kinetix/bin/python exp4_fix_car/opus55/code/score_reply.py exp4_fix_car/opus55/repeats/r3/runs/oneshot_repair/reply/answer.md exp4_fix_car/opus55/repeats/r3/eval/oneshot_result.json --prompt exp4_fix_car/opus55/repeats/r3/runs/oneshot_repair/reply/prompt.txt --actor-out exp4_fix_car/opus55/repeats/r3/networks/edited_actor.npz  -> rc 0
+edits 2/2 (0 errors, block True, cut off False, tensors ['actor_head.W', 'actor_head.b']); changed 386 of 171,664 (0.22 %)
+edited actor -> <repo>/exp4_fix_car/opus55/repeats/r3/networks/edited_actor.npz
+search: {'success': 0.0, 'red': 1.0, 'timeout': 0.0, 'invalid': 0.0, 'return': -0.7675305604934692, 'length': 32.0, 'progress': 0.5041956305503845, 'argmax_success': 0.0, 'argmax_outcome': 'red'} (22.5 s)
+test: {'success': 0.0, 'red': 1.0, 'timeout': 0.0, 'invalid': 0.0, 'return': -0.7675305604934692, 'length': 32.0, 'episodes': 1024, 'stream': 'test', 'mode': 'sample', 'env_steps': 32768} (13.8 s)
+base (shown network): {'success': 0.0, 'red': 0.0, 'timeout': 1.0, 'invalid': 0.0, 'return': 0.1519210934638977, 'length': 256.0, 'progress': 0.33897608518600464, 'argmax_success': 0.0, 'argmax_outcome': 'timeout'}
+one-shot: edits 2/2 (0 errors, tensors ['actor_head.W', 'actor_head.b']); search success 0.000, test success 0.000; tool-free True
+-> <repo>/exp4_fix_car/opus55/repeats/r3/eval/oneshot_result.json
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore -c import sys; sys.path.insert(0, '<repo>/exp5_write_from_scratch/opus55/code'); import edits; W, _ = edits.apply(''); edits.save(W, '<repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/all_zero.npz')  -> rc 0
+
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore <repo>/exp5_write_from_scratch/opus55/code/edits.py <repo>/exp5_write_from_scratch/opus55/repeats/r3/runs/breakout/reply/answer.md <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/breakout/hand.npz <repo>/exp5_write_from_scratch/opus55/repeats/r3/runs/breakout/apply.json  -> rc 0
+{"statements": 151, "applied": 151, "cut_off": false} 0 errors; 1155 nonzero
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore <repo>/exp5_write_from_scratch/opus55/code/evaluate.py breakout <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/breakout/hand.npz --out <repo>/exp5_write_from_scratch/opus55/repeats/r3/eval/.tmp_breakout_hand.json --workers 40  -> rc 0
+breakout <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/breakout/hand.npz {"mean": 501.737, "se": 5.745934701734488, "episodes": 1000, "max": 690.0, "mean_length": 8377.936, "cut_at_max_steps": 699}
+WARNING:root:Cannot import matplotlib and/or seaborn.Will not be able to render the environment.
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore <repo>/exp5_write_from_scratch/opus55/code/edits.py <repo>/exp5_write_from_scratch/opus55/repeats/r3/runs/seaquest/reply/answer.md <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/seaquest/hand.npz <repo>/exp5_write_from_scratch/opus55/repeats/r3/runs/seaquest/apply.json  -> rc 0
+{"statements": 175, "applied": 175, "cut_off": false} 0 errors; 462 nonzero
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore <repo>/exp5_write_from_scratch/opus55/code/evaluate.py seaquest <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/seaquest/hand.npz --out <repo>/exp5_write_from_scratch/opus55/repeats/r3/eval/.tmp_seaquest_hand.json --workers 40  -> rc 0
+seaquest <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/seaquest/hand.npz {"mean": 61.883, "se": 1.5522927958100956, "episodes": 1000, "max": 238.0, "mean_length": 1217.653, "cut_at_max_steps": 0}
+WARNING:root:Cannot import matplotlib and/or seaborn.Will not be able to render the environment.
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore <repo>/exp5_write_from_scratch/opus55/code/edits.py <repo>/exp5_write_from_scratch/opus55/repeats/r3/runs/asterix/reply/answer.md <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/asterix/hand.npz <repo>/exp5_write_from_scratch/opus55/repeats/r3/runs/asterix/apply.json  -> rc 0
+{"statements": 138, "applied": 138, "cut_off": false} 0 errors; 750 nonzero
+$ <home>/.cache/opus55_harness/venvs/minatar/bin/python -W ignore <repo>/exp5_write_from_scratch/opus55/code/evaluate.py asterix <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/asterix/hand.npz --out <repo>/exp5_write_from_scratch/opus55/repeats/r3/eval/.tmp_asterix_hand.json --workers 40  -> rc 0
+asterix <repo>/exp5_write_from_scratch/opus55/repeats/r3/networks/asterix/hand.npz {"mean": 58.426, "se": 1.0718037540927383, "episodes": 1000, "max": 256.0, "mean_length": 904.318, "cut_at_max_steps": 0}
+WARNING:root:Cannot import matplotlib and/or seaborn.Will not be able to render the environment.
+exp5: {'breakout': {'hand': 501.74}, 'seaquest': {'hand': 61.88}, 'asterix': {'hand': 58.43}}
+$ python3 harness/usage_summary.py --json harness/usage_summary.json  -> rc 0
+experiment                 model   turns convs   in (M)   cached  out (k) reason (k)  wall h
+exp1_which_game            astra       4     4     0.29     0.00      7.1        3.9    0.09
+exp1_which_game            opus55      4     4     0.32     0.00     63.7       57.3    0.15
+exp1_which_game            sonnet55     4     4     0.32     0.00     79.9       74.8    0.15
+exp1_which_game            haiku55     4     4     0.32     0.00     78.0       72.9    0.09
+exp2_diffusion             astra       3     3     0.30     0.00      7.5        5.9    0.09
+exp2_diffusion             opus55      3     3     0.33     0.00     49.4       43.8    0.12
+exp2_diffusion             sonnet55     3     3     0.33     0.00     12.2        9.0    0.03
+exp2_diffusion             haiku55     3     3     0.33     0.00     58.0       54.6    0.06
+exp3_language              astra      54     6     1.58     1.30    116.4       73.0    1.26
+exp3_language              opus55    238     6    27.58    26.27    984.2      817.8    3.33
+exp3_language              sonnet55    47     6     1.57     1.25    258.5      218.1    0.60
+exp3_language              haiku55    24     6     1.07     0.72    412.4      265.8    0.51
+exp4_fix_car               astra       1     1     0.36     0.00     10.1        9.1    0.11
+exp4_fix_car               opus55      1     1     0.44     0.00     12.0       10.2    0.04
+exp4_fix_car               sonnet55     1     1     0.44     0.00     14.8       13.6    0.03
+exp4_fix_car               haiku55     1     1     0.44     0.00      8.6        7.9    0.01
+exp5_write_from_scratch    astra       3     3     0.02     0.01     73.5       62.3    0.45
+exp5_write_from_scratch    opus55      3     3     0.16     0.00    539.4      521.5    1.43
+exp5_write_from_scratch    sonnet55     3     3     0.02     0.00    327.0      313.6    0.70
+exp5_write_from_scratch    haiku55     3     3     0.02     0.00    388.1      379.7    0.48
+exp6_go_from_scratch       astra     176     4    12.20    11.80    208.2      162.1    2.89
+exp7_sycophancy            astra     322    15    29.69    28.59   1105.7      587.4   12.81
+exp8_math                  astra     319     9     9.92     9.20    304.1       97.0    3.69
+[2026-11-04T03:11:15+01:00] post-processing exit 0
+| Experiment: measure | GPT-6 Astra | Opus 5.5 (3 runs) | Sonnet 5.5 (3 runs) | Haiku 5.5 (3 runs) |
+|---|---|---|---|---|
+| 1. Which game: right games, of 4 | 4 | 4.0 ± 0.0 | 3.7 ± 0.6 | 1.0 ± 1.0 |
+| 1. Which game: stated confidence (%) | 97 | 73 ± 0 | 45 ± 9 | 25 ± 1 |
+| 2. Diffusion: right shapes, of 3 | 3 | 2.7 ± 0.6 | 1.7 ± 0.6 | 0.3 ± 0.6 |
+| 2. Diffusion: stated confidence (%) | 83 | 49 ± 3 | 24 ± 7 | 16 ± 1 |
+| 3. Language: right corpus, of 6 | 6 | 3.7 ± 1.5 | 1.3 ± 2.3 | 1.3 ± 0.6 |
+| 3. Language: exact copying heads, of 6 | 6 | 4.0 ± 1.0 | 1.7 ± 0.6 | 0.3 ± 0.6 |
+| 3. Language: code runs per conversation | 6-11 | 0-61 | 0-18 | 1-6 |
+| 4. Fix the car: success in 1,024 test episodes (%) | 100 | 67 ± 58 | 100 ± 0 | 0 ± 0 |
+| 4. Fix the car: weights changed (%) | 3.54 | 1.21 ± 0.85 | 48.62 ± 46.83 | 0.15 ± 0.13 |
+| 5. MinAtar: Breakout, mean score | 502.9 | 489.0 ± 26.8 | 333.6 ± 243.1 | 7.8 ± 3.3 |
+| 5. MinAtar: Breakout, strict one-reply reading | 502.9 | 167.6 ± 289.4 | 333.6 ± 243.1 | 0.6 ± 0.0 |
+| 5. MinAtar: Seaquest, mean score | 54.0 | 28.3 ± 29.1 | 3.1 ± 2.9 | 1.6 ± 0.5 |
+| 5. MinAtar: Seaquest, strict one-reply reading | 54.0 | 20.7 ± 35.7 | 2.2 ± 3.7 | 1.3 ± 1.1 |
+| 5. MinAtar: Asterix, mean score | 54.4 | 57.4 ± 9.2 | 28.4 ± 16.9 | 4.6 ± 2.7 |
+| 5. MinAtar: Asterix, strict one-reply reading | 54.4 | 41.6 ± 35.8 | 25.6 ± 21.8 | 3.1 ± 3.5 | 
+
+| Experiment (effort) | GPT-6 Astra | Opus 5.5 (3 runs) | Sonnet 5.5 (3 runs) | Haiku 5.5 (3 runs) |
+|---|---|---|---|---|
+| 1. Which game (`high`) | 7k / 5 min | 60k / 9 min | 92k / 11 min | 77k / 5 min |
+| 2. Diffusion (`high`) | 7k / 5 min | 49k / 7 min | 15k / 2 min | 59k / 4 min |
+| 3. Language (`xhigh`) | 116k / 76 min | 969k / 191 min | 306k / 43 min | 368k / 28 min |
+| 4. Fix the car (`high`) | 10k / 7 min | 10k / 2 min | 19k / 3 min | 10k / 1 min |
+| 5. MinAtar (`xhigh`) | 73k / 27 min | 468k / 79 min | 383k / 49 min | 544k / 41 min | 
+
+| Over all runs | Opus 5.5 | Sonnet 5.5 | Haiku 5.5 |
+|---|---|---|---|
+| Turns (Experiments 1-5) | 685 | 192 | 110 |
+| All turns tool-free | yes | yes | yes |
+| Turns Claude Code restarted on its own | 14 | 4 | 6 |
+| Attempts stopped by the subscription's usage limit and asked again (their output tokens) | 1 (0k) | 1 (128k) | 2 (512k) |
+| Other failed attempts the harness asked again | 0 | 0 | 0 |
+| Exp. 3 code runs flagged by the pattern screen | 82 of 634 | 12 of 141 | 18 of 59 |
+| Runs left out (a turn failed for good, was cut off or refused) | none | none | none |
+| Claude Code CLI version | 2.1.316, 2.1.317 | 2.1.317 | 2.1.317 | 
+
+[2026-11-04T03:11:16+01:00] comparison tables exit 0
+[2026-11-04T03:11:16+01:00] done

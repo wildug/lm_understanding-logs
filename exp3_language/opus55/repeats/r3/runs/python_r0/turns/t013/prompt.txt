@@ -1,0 +1,22 @@
+OUTPUT of run 12 of at most 100:
+```
+L1H0  K-ind(H1) 0.01 K-ind(H5) -0.03 K(H0) -0.12 K(H4) -0.12  tok-tok -0.29  OVcopyT -0.23
+L1H1  K-ind(H1) 0.12 K-ind(H5) 0.16 K(H0) 0.07 K(H4) 0.08  tok-tok -0.50  OVcopyT -0.24
+L1H2  K-ind(H1) 0.00 K-ind(H5) -0.04 K(H0) -0.06 K(H4) -0.05  tok-tok -0.45  OVcopyT -0.31
+L1H3  K-ind(H1) -0.05 K-ind(H5) 0.15 K(H0) -0.03 K(H4) 0.02  tok-tok -0.49  OVcopyT -0.30
+L1H4  K-ind(H1) 0.07 K-ind(H5) 0.11 K(H0) 0.05 K(H4) 0.05  tok-tok -0.52  OVcopyT -0.14
+L1H5  K-ind(H1) 0.06 K-ind(H5) 0.13 K(H0) 0.05 K(H4) 0.07  tok-tok -0.47  OVcopyT -0.36
+L2H0  K-ind(H1) -0.01 K-ind(H5) -0.07 K(H0) 0.03 K(H4) -0.04  tok-tok -0.23  OVcopyT -0.40
+L2H1  K-ind(H1) -0.03 K-ind(H5) 0.61 K(H0) 0.07 K(H4) 0.09  tok-tok -0.26  OVcopyT -0.33
+L2H2  K-ind(H1) -0.27 K-ind(H5) -0.40 K(H0) -0.00 K(H4) 0.01  tok-tok -0.47  OVcopyT -0.38
+L2H3  K-ind(H1) 0.02 K-ind(H5) -0.01 K(H0) -0.08 K(H4) -0.06  tok-tok -0.20  OVcopyT -0.39
+L2H4  K-ind(H1) -0.09 K-ind(H5) 0.01 K(H0) -0.11 K(H4) -0.09  tok-tok -0.15  OVcopyT -0.42
+L2H5  K-ind(H1) -0.02 K-ind(H5) 0.15 K(H0) -0.06 K(H4) -0.06  tok-tok -0.18  OVcopyT -0.31
+L3H0  K-ind(H1) -0.06 K-ind(H5) 0.28 K(H0) 0.05 K(H4) -0.05  tok-tok 0.00  OVcopyT -0.41
+L3H1  K-ind(H1) 0.12 K-ind(H5) 0.58 K(H0) 0.13 K(H4) 0.08  tok-tok -0.18  OVcopyT -0.41
+L3H2  K-ind(H1) -0.04 K-ind(H5) -0.01 K(H0) -0.05 K(H4) -0.04  tok-tok 0.06  OVcopyT -0.39
+L3H3  K-ind(H1) 0.07 K-ind(H5) 0.01 K(H0) 0.02 K(H4) 0.01  tok-tok -0.08  OVcopyT -0.23
+L3H4  K-ind(H1) -0.07 K-ind(H5) 0.18 K(H0) -0.04 K(H4) -0.06  tok-tok 0.00  OVcopyT -0.22
+L3H5  K-ind(H1) -0.13 K-ind(H5) 0.61 K(H0) 0.03 K(H4) 0.03  tok-tok 0.33  OVcopyT -0.51
+
+```

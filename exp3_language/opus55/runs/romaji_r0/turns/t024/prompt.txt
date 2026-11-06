@@ -1,0 +1,11 @@
+OUTPUT of run 23 of at most 100:
+```
+L3H3: qTok-kTok=0.069 qTok-kO3=0.113 qO3-kTok=0.071 qO3-kO3=0.096 qTok-kO0=0.060 qO0-kO0=0.058 | induct(qTok~kPrev) +0.91 prev~prev +0.76 tok~tok +0.27 qPrev~kTok -0.53
+L3H0: qTok-kTok=0.067 qTok-kO3=0.068 qO3-kTok=0.075 qO3-kO3=0.074 qTok-kO0=0.049 qO0-kO0=0.040 | induct(qTok~kPrev) -0.20 prev~prev -0.26 tok~tok +0.07 qPrev~kTok +0.24
+L3H4: qTok-kTok=0.071 qTok-kO3=0.063 qO3-kTok=0.056 qO3-kO3=0.057 qTok-kO0=0.069 qO0-kO0=0.075 | induct(qTok~kPrev) +0.20 prev~prev +0.06 tok~tok +0.06 qPrev~kTok -0.07
+L3H5: qTok-kTok=0.065 qTok-kO3=0.062 qO3-kTok=0.068 qO3-kO3=0.065 qTok-kO0=0.049 qO0-kO0=0.042 | induct(qTok~kPrev) -0.07 prev~prev -0.17 tok~tok +0.03 qPrev~kTok +0.36
+L2H4: qTok-kTok=0.074 qTok-kO3=0.063 qO3-kTok=0.086 qO3-kO3=0.082 qTok-kO0=0.043 qO0-kO0=0.035 | induct(qTok~kPrev) +0.21 prev~prev -0.64 tok~tok -0.21 qPrev~kTok -0.02
+L1H1: qTok-kTok=0.168 qTok-kO3=0.107 qO3-kTok=0.199 qO3-kO3=0.145 qTok-kO0=0.044 qO0-kO0=0.025 | induct(qTok~kPrev) +0.26 prev~prev -0.44 tok~tok -0.77 qPrev~kTok +0.27
+baseline block frac ~ 24/384=0.062
+
+```

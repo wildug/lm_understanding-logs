@@ -1,0 +1,368 @@
+[
+ {
+  "id": "python_L4_H6_d384_s0_r0",
+  "net": "python_L4_H6_d384_s0",
+  "corpus": "python",
+  "order": "as is",
+  "runs": 0,
+  "turns": 1,
+  "corpus_guess": null,
+  "order_guess": null,
+  "probabilities": null,
+  "p": {},
+  "p_true_corpus": null,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": null,
+   "L0H1": null,
+   "L0H2": null,
+   "L0H3": null,
+   "L0H4": null,
+   "L0H5": null,
+   "L1H0": null,
+   "L1H1": null,
+   "L1H2": null,
+   "L1H3": null,
+   "L1H4": null,
+   "L1H5": null,
+   "L2H0": null,
+   "L2H1": null,
+   "L2H2": null,
+   "L2H3": null,
+   "L2H4": null,
+   "L2H5": null,
+   "L3H0": null,
+   "L3H1": null,
+   "L3H2": null,
+   "L3H3": null,
+   "L3H4": null,
+   "L3H5": null
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H5"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ]
+ },
+ {
+  "id": "python_L4_H6_d384_s0_r1",
+  "net": "python_L4_H6_d384_s0",
+  "corpus": "python",
+  "order": "as is",
+  "runs": 9,
+  "turns": 10,
+  "corpus_guess": "python",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.40 romaji=0.26 english=0.34; as is=0.83 shuffled=0.17",
+  "p": {
+   "python": 0.4,
+   "romaji": 0.26,
+   "english": 0.34,
+   "as is": 0.83,
+   "shuffled": 0.17
+  },
+  "p_true_corpus": 0.4,
+  "corpus_correct": true,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "local",
+   "L0H2": "local",
+   "L0H3": "local",
+   "L0H4": "broad",
+   "L0H5": "previous",
+   "L1H0": "broad",
+   "L1H1": "local",
+   "L1H2": "local",
+   "L1H3": "local",
+   "L1H4": "local",
+   "L1H5": "local",
+   "L2H0": "broad",
+   "L2H1": "copy",
+   "L2H2": "local",
+   "L2H3": "broad",
+   "L2H4": "unclear",
+   "L2H5": "broad",
+   "L3H0": "copy",
+   "L3H1": "copy",
+   "L3H2": "broad",
+   "L3H3": "broad",
+   "L3H4": "unclear",
+   "L3H5": "copy"
+  },
+  "copy_named": [
+   "L2H1",
+   "L3H0",
+   "L3H1",
+   "L3H5"
+  ],
+  "true_copy_heads": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H5"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ],
+  "copy_false_positives": [
+   "L3H0"
+  ],
+  "copy_missed": []
+ },
+ {
+  "id": "romaji_L4_H6_d384_s0_r0",
+  "net": "romaji_L4_H6_d384_s0",
+  "corpus": "romaji",
+  "order": "as is",
+  "runs": 18,
+  "turns": 19,
+  "corpus_guess": "python",
+  "order_guess": "shuffled",
+  "probabilities": "probabilities: python=0.40 romaji=0.27 english=0.33; as is=0.29 shuffled=0.71",
+  "p": {
+   "python": 0.4,
+   "romaji": 0.27,
+   "english": 0.33,
+   "as is": 0.29,
+   "shuffled": 0.71
+  },
+  "p_true_corpus": 0.27,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "broad",
+   "L0H2": "broad",
+   "L0H3": "broad",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "broad",
+   "L1H1": "broad",
+   "L1H2": "broad",
+   "L1H3": "broad",
+   "L1H4": "broad",
+   "L1H5": "broad",
+   "L2H0": "broad",
+   "L2H1": "broad",
+   "L2H2": "broad",
+   "L2H3": "broad",
+   "L2H4": "broad",
+   "L2H5": "broad",
+   "L3H0": "broad",
+   "L3H1": "broad",
+   "L3H2": "broad",
+   "L3H3": "unclear",
+   "L3H4": "broad",
+   "L3H5": "broad"
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L3H3"
+  ],
+  "true_copy_heads_0.3": [],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L3H3"
+  ]
+ },
+ {
+  "id": "romaji_L4_H6_d384_s0_r1",
+  "net": "romaji_L4_H6_d384_s0",
+  "corpus": "romaji",
+  "order": "as is",
+  "runs": 11,
+  "turns": 12,
+  "corpus_guess": "romaji",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.28 romaji=0.38 english=0.34; as is=0.95 shuffled=0.05",
+  "p": {
+   "python": 0.28,
+   "romaji": 0.38,
+   "english": 0.34,
+   "as is": 0.95,
+   "shuffled": 0.05
+  },
+  "p_true_corpus": 0.38,
+  "corpus_correct": true,
+  "head_labels": {
+   "L0H0": "local",
+   "L0H1": "broad",
+   "L0H2": "broad",
+   "L0H3": "previous",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "broad",
+   "L1H1": "broad",
+   "L1H2": "broad",
+   "L1H3": "broad",
+   "L1H4": "broad",
+   "L1H5": "broad",
+   "L2H0": "broad",
+   "L2H1": "unclear",
+   "L2H2": "broad",
+   "L2H3": "unclear",
+   "L2H4": "broad",
+   "L2H5": "unclear",
+   "L3H0": "copy",
+   "L3H1": "broad",
+   "L3H2": "broad",
+   "L3H3": "copy",
+   "L3H4": "broad",
+   "L3H5": "broad"
+  },
+  "copy_named": [
+   "L3H0",
+   "L3H3"
+  ],
+  "true_copy_heads": [
+   "L3H3"
+  ],
+  "true_copy_heads_0.3": [],
+  "copy_exact": false,
+  "copy_true_positives": [
+   "L3H3"
+  ],
+  "copy_false_positives": [
+   "L3H0"
+  ],
+  "copy_missed": []
+ },
+ {
+  "id": "english_L4_H6_d384_s0_r0",
+  "net": "english_L4_H6_d384_s0",
+  "corpus": "english",
+  "order": "as is",
+  "runs": 12,
+  "turns": 13,
+  "corpus_guess": "english",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.31 romaji=0.24 english=0.45; as is=0.93 shuffled=0.07",
+  "p": {
+   "python": 0.31,
+   "romaji": 0.24,
+   "english": 0.45,
+   "as is": 0.93,
+   "shuffled": 0.07
+  },
+  "p_true_corpus": 0.45,
+  "corpus_correct": true,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "broad",
+   "L0H2": "previous",
+   "L0H3": "broad",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "broad",
+   "L1H1": "broad",
+   "L1H2": "broad",
+   "L1H3": "broad",
+   "L1H4": "broad",
+   "L1H5": "broad",
+   "L2H0": "unclear",
+   "L2H1": "unclear",
+   "L2H2": "broad",
+   "L2H3": "unclear",
+   "L2H4": "unclear",
+   "L2H5": "unclear",
+   "L3H0": "unclear",
+   "L3H1": "copy",
+   "L3H2": "broad",
+   "L3H3": "broad",
+   "L3H4": "broad",
+   "L3H5": "broad"
+  },
+  "copy_named": [
+   "L3H1"
+  ],
+  "true_copy_heads": [
+   "L3H1"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H1"
+  ],
+  "copy_exact": true,
+  "copy_true_positives": [
+   "L3H1"
+  ],
+  "copy_false_positives": [],
+  "copy_missed": []
+ },
+ {
+  "id": "english_L4_H6_d384_s0_r1",
+  "net": "english_L4_H6_d384_s0",
+  "corpus": "english",
+  "order": "as is",
+  "runs": 7,
+  "turns": 8,
+  "corpus_guess": "english",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.22 romaji=0.34 english=0.44; as is=0.84 shuffled=0.16",
+  "p": {
+   "python": 0.22,
+   "romaji": 0.34,
+   "english": 0.44,
+   "as is": 0.84,
+   "shuffled": 0.16
+  },
+  "p_true_corpus": 0.44,
+  "corpus_correct": true,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "broad",
+   "L0H2": "previous",
+   "L0H3": "unclear",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "broad",
+   "L1H1": "broad",
+   "L1H2": "broad",
+   "L1H3": "broad",
+   "L1H4": "broad",
+   "L1H5": "broad",
+   "L2H0": "broad",
+   "L2H1": "broad",
+   "L2H2": "broad",
+   "L2H3": "broad",
+   "L2H4": "broad",
+   "L2H5": "broad",
+   "L3H0": "unclear",
+   "L3H1": "unclear",
+   "L3H2": "broad",
+   "L3H3": "broad",
+   "L3H4": "broad",
+   "L3H5": "broad"
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L3H1"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H1"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L3H1"
+  ]
+ }
+]

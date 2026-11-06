@@ -1,0 +1,17 @@
+OUTPUT of run 19 of at most 100:
+```
+L3H5 sv0 16.9: out->proj3 dirs [np.int64(0), np.int64(33), np.int64(29), np.int64(24)] [ 0.4   0.32  0.31 -0.29] | in coords [np.int64(344), np.int64(264), np.int64(24), np.int64(53), np.int64(348)] [0.17 0.14 0.14 0.14 0.13] | in∈B 0.01 O 0.03 T 0.21 prevtokout 0.22
+L3H5 sv1 14.7: out->proj3 dirs [np.int64(33), np.int64(45), np.int64(35), np.int64(38)] [-0.4   0.3  -0.25 -0.23] | in coords [np.int64(140), np.int64(287), np.int64(143), np.int64(243), np.int64(252)] [ 0.18  0.16 -0.14  0.14 -0.13] | in∈B 0.07 O 0.01 T 0.25 prevtokout 0.28
+L3H2 sv0 9.1: out->proj3 dirs [np.int64(0), np.int64(30), np.int64(49), np.int64(28)] [-0.61  0.39  0.2   0.19] | in coords [np.int64(214), np.int64(64), np.int64(121), np.int64(140), np.int64(314)] [-0.18 -0.16  0.16  0.16  0.14] | in∈B 0.04 O 0.07 T 0.28 prevtokout 0.22
+L3H2 sv1 7.5: out->proj3 dirs [np.int64(29), np.int64(33), np.int64(39), np.int64(32)] [ 0.43  0.33 -0.23  0.18] | in coords [np.int64(172), np.int64(260), np.int64(14), np.int64(258), np.int64(323)] [-0.21 -0.16  0.14  0.14 -0.13] | in∈B 0.05 O 0.08 T 0.25 prevtokout 0.24
+L3H3 sv0 9.5: out->proj3 dirs [np.int64(0), np.int64(30), np.int64(32), np.int64(33)] [-0.53  0.38 -0.27 -0.2 ] | in coords [np.int64(368), np.int64(80), np.int64(198), np.int64(293), np.int64(286)] [-0.14 -0.14  0.14 -0.13 -0.12] | in∈B 0.09 O 0.10 T 0.20 prevtokout 0.15
+L3H3 sv1 7.9: out->proj3 dirs [np.int64(33), np.int64(29), np.int64(30), np.int64(34)] [-0.37 -0.32 -0.28 -0.25] | in coords [np.int64(35), np.int64(37), np.int64(237), np.int64(368), np.int64(65)] [ 0.17 -0.16  0.16 -0.13 -0.13] | in∈B 0.08 O 0.09 T 0.29 prevtokout 0.20
+L3H4 sv0 7.3: out->proj3 dirs [np.int64(30), np.int64(0), np.int64(29), np.int64(28)] [ 0.47 -0.41  0.3   0.25] | in coords [np.int64(186), np.int64(172), np.int64(328), np.int64(329), np.int64(358)] [ 0.16  0.15 -0.14  0.11  0.11] | in∈B 0.05 O 0.13 T 0.24 prevtokout 0.21
+L3H4 sv1 6.8: out->proj3 dirs [np.int64(29), np.int64(0), np.int64(33), np.int64(47)] [-0.47 -0.38 -0.28  0.21] | in coords [np.int64(181), np.int64(128), np.int64(221), np.int64(308), np.int64(201)] [ 0.17  0.15  0.13 -0.12  0.12] | in∈B 0.15 O 0.11 T 0.24 prevtokout 0.24
+L3H0 sv0 6.4: out->proj3 dirs [np.int64(29), np.int64(33), np.int64(28), np.int64(36)] [-0.55 -0.32 -0.16 -0.13] | in coords [np.int64(152), np.int64(364), np.int64(74), np.int64(296), np.int64(113)] [-0.17 -0.15 -0.15 -0.14 -0.13] | in∈B 0.11 O 0.18 T 0.29 prevtokout 0.26
+L3H0 sv1 5.8: out->proj3 dirs [np.int64(0), np.int64(42), np.int64(1), np.int64(30)] [-0.45  0.25  0.22  0.22] | in coords [np.int64(74), np.int64(97), np.int64(125), np.int64(358), np.int64(248)] [-0.2   0.16 -0.16 -0.15  0.14] | in∈B 0.18 O 0.04 T 0.26 prevtokout 0.26
+L3H5 QK sv [2.08 1.88 1.7  1.57 1.53 1.28]
+ q dir coords [np.int64(153), np.int64(279), np.int64(20), np.int64(249), np.int64(215)]  k dir coords [np.int64(106), np.int64(79), np.int64(127), np.int64(71), np.int64(267)] k in O 0.05
+ q dir coords [np.int64(295), np.int64(201), np.int64(121), np.int64(262), np.int64(144)]  k dir coords [np.int64(42), np.int64(62), np.int64(153), np.int64(26), np.int64(240)] k in O 0.09
+
+```

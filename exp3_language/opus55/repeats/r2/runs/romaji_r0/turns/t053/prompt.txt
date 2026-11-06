@@ -1,0 +1,18 @@
+OUTPUT of run 52 of at most 100:
+```
+proj3rows 10 energy of raw dirs on special coords: [0.73 0.03 0.03 0.04 0.03 0.02 0.04 0.32 0.39 0.26 0.42 0.22 0.27]
+proj3rows 20 energy of raw dirs on special coords: [0.88 0.06 0.06 0.09 0.05 0.05 0.05 0.53 0.5  0.32 0.47 0.35 0.42]
+proj3rows 40 energy of raw dirs on special coords: [0.91 0.17 0.1  0.18 0.1  0.1  0.08 0.56 0.58 0.34 0.51 0.51 0.5 ]
+lnbias 10 energy of raw dirs on special coords: [0.46 0.04 0.01 0.01 0.02 0.03 0.02 0.13 0.29 0.25 0.43 0.17 0.05]
+lnbias 20 energy of raw dirs on special coords: [0.5  0.1  0.04 0.02 0.03 0.05 0.06 0.17 0.3  0.26 0.44 0.23 0.14]
+lnbias 40 energy of raw dirs on special coords: [0.62 0.14 0.09 0.1  0.08 0.09 0.09 0.25 0.35 0.34 0.5  0.33 0.23]
+20 8.5 overlap raw tok 0.84 raw extras 0.02 raw bulk28-40 0.05 raw top0 0.00
+21 8.0 overlap raw tok 0.91 raw extras 0.01 raw bulk28-40 0.01 raw top0 0.00
+22 7.8 overlap raw tok 0.83 raw extras 0.07 raw bulk28-40 0.03 raw top0 0.00
+23 5.4 overlap raw tok 0.03 raw extras 0.19 raw bulk28-40 0.28 raw top0 0.02
+24 4.4 overlap raw tok 0.00 raw extras 0.73 raw bulk28-40 0.15 raw top0 0.00
+25 4.0 overlap raw tok 0.00 raw extras 0.45 raw bulk28-40 0.10 raw top0 0.00
+26 3.0 overlap raw tok 0.00 raw extras 0.08 raw bulk28-40 0.60 raw top0 0.00
+27 2.9 overlap raw tok 0.00 raw extras 0.06 raw bulk28-40 0.56 raw top0 0.00
+
+```

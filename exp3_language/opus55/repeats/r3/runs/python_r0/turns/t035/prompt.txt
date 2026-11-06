@@ -1,0 +1,28 @@
+OUTPUT of run 34 of at most 100:
+```
+L0H0 |c|=0.4  T-part=0.2  B-part=0.1  frac T=0.34 B=0.08
+L0H1 |c|=1.4  T-part=0.6  B-part=0.5  frac T=0.20 B=0.12
+L0H2 |c|=0.5  T-part=0.2  B-part=0.0  frac T=0.16 B=0.00
+L0H3 |c|=1.1  T-part=0.5  B-part=0.3  frac T=0.21 B=0.05
+L0H4 |c|=0.0  T-part=0.0  B-part=0.0  frac T=0.06 B=0.10
+L0H5 |c|=1.0  T-part=0.4  B-part=0.3  frac T=0.14 B=0.12
+L1H0 |c|=16.4  T-part=7.3  B-part=14.3  frac T=0.20 B=0.76
+L1H1 |c|=61.7  T-part=25.5  B-part=58.9  frac T=0.17 B=0.91
+L1H2 |c|=43.1  T-part=16.5  B-part=41.1  frac T=0.15 B=0.91
+L1H3 |c|=53.3  T-part=16.1  B-part=51.5  frac T=0.09 B=0.93
+L1H4 |c|=49.4  T-part=18.7  B-part=47.4  frac T=0.14 B=0.92
+L1H5 |c|=48.2  T-part=20.7  B-part=44.2  frac T=0.18 B=0.84
+L2H0 |c|=17.5  T-part=4.7  B-part=12.6  frac T=0.07 B=0.51
+L2H1 |c|=12.5  T-part=3.0  B-part=3.1  frac T=0.06 B=0.06
+L2H2 |c|=31.0  T-part=9.6  B-part=28.7  frac T=0.10 B=0.86
+L2H3 |c|=20.3  T-part=7.5  B-part=18.2  frac T=0.14 B=0.80
+L2H4 |c|=23.5  T-part=7.4  B-part=19.6  frac T=0.10 B=0.69
+L2H5 |c|=12.5  T-part=4.2  B-part=7.1  frac T=0.11 B=0.32
+L3H0 |c|=5.9  T-part=2.0  B-part=1.7  frac T=0.12 B=0.09
+L3H1 |c|=5.2  T-part=1.4  B-part=1.5  frac T=0.07 B=0.08
+L3H2 |c|=6.7  T-part=1.5  B-part=3.3  frac T=0.05 B=0.24
+L3H3 |c|=5.1  T-part=1.0  B-part=1.1  frac T=0.04 B=0.05
+L3H4 |c|=6.0  T-part=1.6  B-part=2.6  frac T=0.07 B=0.19
+L3H5 |c|=6.1  T-part=1.6  B-part=1.9  frac T=0.07 B=0.10
+
+```

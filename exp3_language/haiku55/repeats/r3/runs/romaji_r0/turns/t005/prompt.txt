@@ -1,0 +1,28 @@
+OUTPUT of run 4 of at most 100:
+```
+L0H0 effrank_OV=   8.6 budget=  11.8 qCopy=0.058 kAvg=0.0444 joint=0.00269
+L0H1 effrank_OV=   1.7 budget=   7.1 qCopy=0.087 kAvg=0.0107 joint=0.00091
+L0H2 effrank_OV=   1.6 budget=   4.9 qCopy=0.082 kAvg=0.0012 joint=0.00006
+L0H3 effrank_OV=  19.7 budget=  11.6 qCopy=0.060 kAvg=0.0290 joint=0.00165
+L0H4 effrank_OV=   1.7 budget=   3.8 qCopy=0.066 kAvg=0.0089 joint=0.00050
+L0H5 effrank_OV=   1.6 budget=   1.5 qCopy=0.058 kAvg=0.0086 joint=0.00043
+L1H0 effrank_OV=  24.6 budget= 120.1 qCopy=0.073 kAvg=0.3666 joint=0.01691
+L1H1 effrank_OV=  22.1 budget= 117.0 qCopy=0.077 kAvg=0.3973 joint=0.02640
+L1H2 effrank_OV=  20.5 budget= 119.2 qCopy=0.087 kAvg=0.4317 joint=0.03241
+L1H3 effrank_OV=  22.8 budget= 120.4 qCopy=0.078 kAvg=0.4295 joint=0.02191
+L1H4 effrank_OV=  20.9 budget= 107.3 qCopy=0.108 kAvg=0.4016 joint=0.02733
+L1H5 effrank_OV=  21.7 budget= 116.2 qCopy=0.088 kAvg=0.3842 joint=0.02641
+L2H0 effrank_OV=  24.6 budget= 124.9 qCopy=0.043 kAvg=0.2129 joint=0.00817
+L2H1 effrank_OV=  36.6 budget= 103.9 qCopy=0.044 kAvg=0.0803 joint=0.00197
+L2H2 effrank_OV=  29.5 budget=  93.2 qCopy=0.048 kAvg=0.1076 joint=0.00440
+L2H3 effrank_OV=  32.9 budget=  90.4 qCopy=0.045 kAvg=0.0820 joint=0.00664
+L2H4 effrank_OV=  34.7 budget= 146.6 qCopy=0.047 kAvg=0.1400 joint=0.00571
+L2H5 effrank_OV=  37.9 budget= 110.7 qCopy=0.047 kAvg=0.0876 joint=0.00241
+L3H0 effrank_OV=  30.5 budget=  84.4 qCopy=0.040 kAvg=0.0383 joint=0.00117
+L3H1 effrank_OV=  23.7 budget=  67.0 qCopy=0.047 kAvg=0.0575 joint=0.00467
+L3H2 effrank_OV=  27.3 budget=  74.6 qCopy=0.042 kAvg=0.0596 joint=0.00257
+L3H3 effrank_OV=  23.0 budget=  62.3 qCopy=0.052 kAvg=0.0015 joint=0.00010
+L3H4 effrank_OV=  10.3 budget=  45.7 qCopy=0.065 kAvg=0.0083 joint=0.00067
+L3H5 effrank_OV=  29.7 budget=  88.1 qCopy=0.042 kAvg=0.0580 joint=0.00155
+
+```

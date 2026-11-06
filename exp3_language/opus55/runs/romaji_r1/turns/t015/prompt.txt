@@ -1,0 +1,23 @@
+OUTPUT of run 14 of at most 100:
+```
+trace/||M|| measures diagonal dominance in T coords (random ~ +-1)
+L1H0 induct(T x OV3 T): tr/|M|  0.31 |M| 0.129 | same-tok: tr/|M| -2.20 |M| 0.316 | T x OV0 T: tr/|M|  0.05 |M| 0.037
+L1H1 induct(T x OV3 T): tr/|M|  0.58 |M| 0.147 | same-tok: tr/|M| -1.97 |M| 0.299 | T x OV0 T: tr/|M| -0.11 |M| 0.030
+L1H2 induct(T x OV3 T): tr/|M|  0.51 |M| 0.142 | same-tok: tr/|M| -1.49 |M| 0.272 | T x OV0 T: tr/|M| -0.34 |M| 0.026
+L1H3 induct(T x OV3 T): tr/|M|  0.21 |M| 0.133 | same-tok: tr/|M| -1.83 |M| 0.235 | T x OV0 T: tr/|M|  0.18 |M| 0.025
+L1H4 induct(T x OV3 T): tr/|M|  0.07 |M| 0.102 | same-tok: tr/|M| -1.66 |M| 0.197 | T x OV0 T: tr/|M|  0.01 |M| 0.026
+L1H5 induct(T x OV3 T): tr/|M|  0.48 |M| 0.139 | same-tok: tr/|M| -2.22 |M| 0.321 | T x OV0 T: tr/|M| -0.16 |M| 0.031
+L2H0 induct(T x OV3 T): tr/|M|  0.25 |M| 0.067 | same-tok: tr/|M| -1.04 |M| 0.140 | T x OV0 T: tr/|M|  0.27 |M| 0.028
+L2H1 induct(T x OV3 T): tr/|M| -0.01 |M| 0.105 | same-tok: tr/|M| -0.59 |M| 0.161 | T x OV0 T: tr/|M| -0.10 |M| 0.038
+L2H2 induct(T x OV3 T): tr/|M|  0.39 |M| 0.070 | same-tok: tr/|M| -0.82 |M| 0.124 | T x OV0 T: tr/|M|  0.37 |M| 0.031
+L2H3 induct(T x OV3 T): tr/|M|  0.37 |M| 0.073 | same-tok: tr/|M| -0.43 |M| 0.102 | T x OV0 T: tr/|M|  0.12 |M| 0.027
+L2H4 induct(T x OV3 T): tr/|M|  0.72 |M| 0.101 | same-tok: tr/|M| -0.34 |M| 0.173 | T x OV0 T: tr/|M| -0.12 |M| 0.040
+L2H5 induct(T x OV3 T): tr/|M|  0.00 |M| 0.105 | same-tok: tr/|M| -0.84 |M| 0.188 | T x OV0 T: tr/|M|  0.08 |M| 0.037
+L3H0 induct(T x OV3 T): tr/|M| -0.61 |M| 0.105 | same-tok: tr/|M|  0.25 |M| 0.137 | T x OV0 T: tr/|M| -0.18 |M| 0.038
+L3H1 induct(T x OV3 T): tr/|M| -0.13 |M| 0.052 | same-tok: tr/|M|  0.21 |M| 0.077 | T x OV0 T: tr/|M|  0.17 |M| 0.032
+L3H2 induct(T x OV3 T): tr/|M|  0.12 |M| 0.057 | same-tok: tr/|M| -0.02 |M| 0.097 | T x OV0 T: tr/|M| -0.01 |M| 0.028
+L3H3 induct(T x OV3 T): tr/|M|  2.72 |M| 0.151 | same-tok: tr/|M|  0.87 |M| 0.124 | T x OV0 T: tr/|M| -0.51 |M| 0.043
+L3H4 induct(T x OV3 T): tr/|M|  0.57 |M| 0.025 | same-tok: tr/|M|  0.20 |M| 0.043 | T x OV0 T: tr/|M|  0.19 |M| 0.020
+L3H5 induct(T x OV3 T): tr/|M| -0.17 |M| 0.070 | same-tok: tr/|M|  0.12 |M| 0.114 | T x OV0 T: tr/|M| -0.00 |M| 0.035
+
+```

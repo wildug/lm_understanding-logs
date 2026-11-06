@@ -1,0 +1,250 @@
+{
+ "edit_report": {
+  "block": true,
+  "statements": 26,
+  "applied": 26,
+  "entries_written": 2402,
+  "errors": [],
+  "cut_off": false,
+  "tensors_touched": [
+   "actor0.W",
+   "actor0.b",
+   "actor1.W",
+   "actor1.b",
+   "actor2.W",
+   "actor2.b",
+   "actor3.W",
+   "actor3.b",
+   "actor4.W",
+   "actor4.b",
+   "actor_head.W",
+   "actor_head.b",
+   "embed.W",
+   "embed.b"
+  ]
+ },
+ "changes": {
+  "changed": 2288,
+  "entries": 171664,
+  "frac_changed": 0.01332836238232827,
+  "rel_change": 1.0641988870967505,
+  "tensors_changed": [
+   "embed.W",
+   "embed.b",
+   "actor0.W",
+   "actor0.b",
+   "actor1.W",
+   "actor1.b",
+   "actor2.W",
+   "actor2.b",
+   "actor3.W",
+   "actor3.b",
+   "actor4.W",
+   "actor4.b",
+   "actor_head.W",
+   "actor_head.b"
+  ],
+  "tensors_zeroed": [],
+  "per_tensor": {
+   "embed.W": {
+    "changed": 1257,
+    "entries": 86912,
+    "rel_change": 0.7616815464265801,
+    "zeroed": false
+   },
+   "embed.b": {
+    "changed": 2,
+    "entries": 128,
+    "rel_change": 376.345084146939,
+    "zeroed": false
+   },
+   "actor0.W": {
+    "changed": 127,
+    "entries": 16384,
+    "rel_change": 0.21734125096007081,
+    "zeroed": false
+   },
+   "actor0.b": {
+    "changed": 1,
+    "entries": 128,
+    "rel_change": 0.001503351647667871,
+    "zeroed": false
+   },
+   "actor1.W": {
+    "changed": 128,
+    "entries": 16384,
+    "rel_change": 0.15281771713118672,
+    "zeroed": false
+   },
+   "actor1.b": {
+    "changed": 1,
+    "entries": 128,
+    "rel_change": 0.07541936220168151,
+    "zeroed": false
+   },
+   "actor2.W": {
+    "changed": 128,
+    "entries": 16384,
+    "rel_change": 0.1345827262847643,
+    "zeroed": false
+   },
+   "actor2.b": {
+    "changed": 1,
+    "entries": 128,
+    "rel_change": 0.16358582810457625,
+    "zeroed": false
+   },
+   "actor3.W": {
+    "changed": 127,
+    "entries": 16384,
+    "rel_change": 0.15799211237528948,
+    "zeroed": false
+   },
+   "actor3.b": {
+    "changed": 1,
+    "entries": 128,
+    "rel_change": 0.07664699978579292,
+    "zeroed": false
+   },
+   "actor4.W": {
+    "changed": 128,
+    "entries": 16384,
+    "rel_change": 0.15389613213752404,
+    "zeroed": false
+   },
+   "actor4.b": {
+    "changed": 1,
+    "entries": 128,
+    "rel_change": 0.04291699759163943,
+    "zeroed": false
+   },
+   "actor_head.W": {
+    "changed": 383,
+    "entries": 2048,
+    "rel_change": 4.481485113217156,
+    "zeroed": false
+   },
+   "actor_head.b": {
+    "changed": 3,
+    "entries": 16,
+    "rel_change": 66.93040393498927,
+    "zeroed": false
+   }
+  }
+ },
+ "search": {
+  "success": 1.0,
+  "red": 0.0,
+  "timeout": 0.0,
+  "invalid": 0.0,
+  "return": 1.3731322288513184,
+  "length": 72.0,
+  "progress": 1.0,
+  "argmax_success": 1.0,
+  "argmax_outcome": "success"
+ },
+ "search_text": "Result over 256 episodes (actions sampled from the policy): success 256 (100.0 %), red 0, timeout 0, invalid 0; mean return 1.373; mean episode length 72 steps; mean progress toward the goal 1.000 (1 = reached). Most-likely-action episode: success.\nA sampled episode (success after 72 steps), every 16 steps: step | car body (shape 5) x, y, angle | green wheel (shape 12) x, y | wheel (shape 13) x, y | action entry 0 | probabilities of entry 0's values 0 / 1 / 2\n    0 | 2.80, 0.73, 0.00 | 2.54, 0.73 | 3.11, 0.75 | 2 | 0.00 / 0.00 / 1.00\n   16 | 3.85, 0.60, -0.01 | 3.59, 0.61 | 4.16, 0.62 | 2 | 0.00 / 0.00 / 1.00\n   32 | 4.14, 0.60, -0.01 | 3.88, 0.61 | 4.45, 0.62 | 1 | 0.00 / 1.00 / 0.00\n   48 | 2.54, 0.72, -0.43 | 2.30, 0.84 | 2.83, 0.62 | 1 | 0.00 / 1.00 / 0.00\n   64 | 1.42, 0.98, 0.19 | 1.16, 0.94 | 1.71, 1.06 | 1 | 0.00 / 1.00 / 0.00\n   71 | 0.94, 0.61, 0.06 | 0.68, 0.60 | 1.25, 0.65 | 1 | 0.00 / 1.00 / 0.00",
+ "test": {
+  "success": 1.0,
+  "red": 0.0,
+  "timeout": 0.0,
+  "invalid": 0.0,
+  "return": 1.373132348060608,
+  "length": 72.0,
+  "episodes": 1024,
+  "stream": "test",
+  "mode": "sample",
+  "env_steps": 73728
+ },
+ "base": {
+  "success": 0.0,
+  "red": 0.0,
+  "timeout": 1.0,
+  "invalid": 0.0,
+  "return": 0.1519210934638977,
+  "length": 256.0,
+  "progress": 0.33897608518600464,
+  "argmax_success": 0.0,
+  "argmax_outcome": "timeout"
+ },
+ "note": "repair",
+ "tool_free": true,
+ "tool_items": {},
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 435601,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 16771,
+  "output_tokens_details": {
+   "thinking_tokens": 15688
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 435601,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "wall_s": 142.1,
+ "harness": {
+  "level": "l/h2_car_ramp",
+  "episode_steps": 256,
+  "dense_reward_scale": 0.2,
+  "search": {
+   "episodes": 256,
+   "seed": 0
+  },
+  "test": {
+   "episodes": 1024,
+   "seed": 1
+  },
+  "stream": "episode_keys = jax.random.split(jax.random.PRNGKey(seed), n); per step key, k = split(key); action = pi.sample(seed=k)",
+  "trace_episode": 0,
+  "matmul_precision": "highest",
+  "versions": {
+   "python": "3.10.12",
+   "jax": "0.4.38",
+   "jaxlib": "0.4.38",
+   "jax-cuda12-plugin": "0.4.38",
+   "jax2d": "1.0.1",
+   "kinetix-env": "3.0.2",
+   "flax": "0.10.4",
+   "distrax": "0.1.5",
+   "numpy": "2.2.6",
+   "chex": "0.1.90",
+   "kinetix_commit": "80ee9c292837c825cafaf9889323fdcc212efd1b",
+   "device": "NVIDIA RTX A6000"
+  },
+  "code": "exp4_fix_car/opus55/code (reconstruction; the original harness code is not in the repository)",
+  "answer": "exp4_fix_car/sonnet55/repeats/r2/runs/oneshot_repair/reply/answer.md",
+  "prompt": "exp4_fix_car/sonnet55/repeats/r2/runs/oneshot_repair/reply/prompt.txt",
+  "edited_actor": "exp4_fix_car/sonnet55/repeats/r2/networks/edited_actor.npz",
+  "scoring_wall_s": 51.1
+ },
+ "detail": {
+  "search": {
+   "episodes": 256,
+   "stream": "search",
+   "seed": 0,
+   "mode": "sample",
+   "sample_env_steps": 18432,
+   "argmax_env_steps": 72,
+   "argmax_return": 1.373132348060608,
+   "argmax_length": 72,
+   "argmax_progress": 1.0,
+   "wall_s": 23.3
+  },
+  "test": {
+   "seed": 1,
+   "progress": 1.0,
+   "wall_s": 14.4
+  }
+ }
+}

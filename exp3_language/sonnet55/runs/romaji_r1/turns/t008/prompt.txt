@@ -1,0 +1,23 @@
+OUTPUT of run 7 of at most 100:
+```
+baseline random 28 vs 28: 0.07291666666666667
+L0H0 OV-in(14) vs QK q-side(8): 0.09  vs k-side(8): 0.12 ; q vs k: 0.42
+L0H0 OV-in(14) vs QK q-side(16): 0.10  vs k-side(16): 0.12 ; q vs k: 0.47
+L0H3 OV-in(28) vs QK q-side(8): 0.22  vs k-side(8): 0.20 ; q vs k: 0.64
+L0H3 OV-in(28) vs QK q-side(16): 0.23  vs k-side(16): 0.25 ; q vs k: 0.78
+H3 OV-in(28) vs H0 OV-in(14): 0.55
+2D input subspace in H3 OV-in(28): 0.04 ; in H0 OV-in(14): 0.02; in H3 QK q(16): 0.75 k(16): 0.88
+H0 QK q(2) vs 2D: 0.47 k(2) vs 2D 0.50
+MLP0 fc energy fraction in: H3 out(28) 0.25 [base 0.07], H0 out(14) 0.02, 2D out 0.00, H3 OV-in(28)(token?) 0.28
+MLP0 proj out energy in 2D(out) 0.014 [base 0.005], in T(28) 0.10
+L1 W_q energy: 2D-out(8 dims) 0.049 [base 0.021]  H3-out(28) 0.229 [base 0.073]
+L1 W_k energy: 2D-out(8 dims) 0.457 [base 0.021]  H3-out(28) 0.096 [base 0.073]
+L1 W_v energy: 2D-out(8 dims) 0.017 [base 0.021]  H3-out(28) 0.232 [base 0.073]
+L2 W_q energy: 2D-out(8 dims) 0.025 [base 0.021]  H3-out(28) 0.088 [base 0.073]
+L2 W_k energy: 2D-out(8 dims) 0.225 [base 0.021]  H3-out(28) 0.068 [base 0.073]
+L2 W_v energy: 2D-out(8 dims) 0.012 [base 0.021]  H3-out(28) 0.089 [base 0.073]
+L3 W_q energy: 2D-out(8 dims) 0.019 [base 0.021]  H3-out(28) 0.078 [base 0.073]
+L3 W_k energy: 2D-out(8 dims) 0.076 [base 0.021]  H3-out(28) 0.082 [base 0.073]
+L3 W_v energy: 2D-out(8 dims) 0.014 [base 0.021]  H3-out(28) 0.073 [base 0.073]
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of run 9 of at most 100:
+```
+L0H1 QK energy blocks (query x key): {'PP': np.float32(0.481), 'PT': np.float32(0.017), 'PR': np.float64(0.064), 'TP': np.float32(0.023), 'TT': np.float32(0.044), 'TR': np.float64(0.057), 'RP': np.float64(0.067), 'RT': np.float64(0.059), 'RR': np.float64(0.206)}
+   outside modes: sv [1.43 1.33 1.26 0.99 0.88 0.66 0.62 0.58]  Q-side/K-side subspace overlap (k=8): 0.62
+L0H5 QK energy blocks (query x key): {'PP': np.float32(0.177), 'PT': np.float32(0.009), 'PR': np.float64(0.039), 'TP': np.float32(0.019), 'TT': np.float32(0.01), 'TR': np.float64(0.058), 'RP': np.float64(0.054), 'RT': np.float64(0.065), 'RR': np.float64(0.58)}
+   outside modes: sv [1.99 1.94 1.82 1.66 1.57 1.54 1.44 1.37]  Q-side/K-side subspace overlap (k=8): 0.60
+L0H2 QK energy blocks (query x key): {'PP': np.float32(0.384), 'PT': np.float32(0.101), 'PR': np.float64(0.167), 'TP': np.float32(0.022), 'TT': np.float32(0.042), 'TR': np.float64(0.045), 'RP': np.float64(0.074), 'RT': np.float64(0.078), 'RR': np.float64(0.095)}
+   outside modes: sv [0.21 0.19 0.13 0.12 0.1  0.1  0.09 0.08]  Q-side/K-side subspace overlap (k=8): 0.24
+L0H3 QK energy blocks (query x key): {'PP': np.float32(0.195), 'PT': np.float32(0.095), 'PR': np.float64(0.133), 'TP': np.float32(0.026), 'TT': np.float32(0.021), 'TR': np.float64(0.034), 'RP': np.float64(0.147), 'RT': np.float64(0.13), 'RR': np.float64(0.217)}
+   outside modes: sv [0.72 0.38 0.21 0.16 0.14 0.09 0.08 0.08]  Q-side/K-side subspace overlap (k=8): 0.23
+L0H0 QK energy blocks (query x key): {'PP': np.float32(0.074), 'PT': np.float32(0.23), 'PR': np.float64(0.28), 'TP': np.float32(0.006), 'TT': np.float32(0.01), 'TR': np.float64(0.031), 'RP': np.float64(0.057), 'RT': np.float64(0.086), 'RR': np.float64(0.246)}
+   outside modes: sv [0.41 0.14 0.05 0.04 0.04 0.03 0.03 0.03]  Q-side/K-side subspace overlap (k=8): 0.16
+overlaps outside-modes: Q5K1 0.14 K5Q1 0.16 Q5Q1 0.21 K5K1 0.25
+V0(20) overlap with Q5out 0.15 K5out 0.15
+V1(20) overlap with Q5out 0.00 K5out 0.00
+V2(20) overlap with Q5out 0.11 K5out 0.11
+V3(20) overlap with Q5out 0.13 K5out 0.16
+V4(20) overlap with Q5out 0.12 K5out 0.13
+V5(20) overlap with Q5out 0.05 K5out 0.07
+FC0 top40 overlap with Q5out 0.05 K5out 0.05, with T 0.37, with P 0.05
+stacked V outside P sv [0.75 0.71 0.69 0.65 0.63 0.6  0.58 0.56 0.55 0.54 0.53 0.53 0.51 0.51 0.49 0.48 0.48 0.46 0.45 0.45 0.44 0.43 0.42 0.41 0.39 0.38 0.37 0.36 0.35 0.34 0.34 0.32 0.31 0.31 0.3  0.29]
+
+```

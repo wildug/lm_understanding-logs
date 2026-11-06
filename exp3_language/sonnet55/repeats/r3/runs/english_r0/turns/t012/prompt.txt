@@ -1,0 +1,17 @@
+OUTPUT of run 11 of at most 100:
+```
+overlap frac: T vs q(O2T): 0.098635785  P vs T: 0.31535226
+MLP0 neuron read-energy fractions mean: T 0.101  O2T 0.078  P(20d) 0.028  random28 0.075
+weighted: T 0.145 O2T 0.125 P 0.019 rand 0.074
+neurons with T>0.15 & O2T>0.15: 74  T>0.15: 214  O2T>0.15: 151  P>0.15: 0  random>0.15: 1
+MLP0 reads L0H0 out: 0.15
+MLP0 reads L0H1 out: 0.15
+MLP0 reads L0H2 out: 0.18
+MLP0 reads L0H3 out: 0.16
+MLP0 reads L0H4 out: 0.13
+MLP0 reads L0H5 out: 0.13
+L1 q,k,v read of MLP0 out (rel to random=1): [np.float64(1.6262009269244828), np.float64(1.949519597574785), np.float64(1.6510075999890885)]
+L2 q,k,v read of MLP0 out (rel to random=1): [np.float64(1.106243444807061), np.float64(1.3017423323945236), np.float64(1.1035687720955072)]
+L3 q,k,v read of MLP0 out (rel to random=1): [np.float64(1.0254515584471158), np.float64(1.0809422430458053), np.float64(1.048784623784813)]
+
+```

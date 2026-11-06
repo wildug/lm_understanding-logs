@@ -1,0 +1,32 @@
+OUTPUT of run 7 of at most 100:
+```
+layer 0
+H0: tr/nuc -0.109  symEig pos/neg 0.38/0.48  #sv>10%: 9  k90 6  top sv [0.248 0.102]
+H1: tr/nuc -0.289  symEig pos/neg 0.12/0.21  #sv>10%: 3  k90 2  top sv [0.15  0.042]
+H2: tr/nuc -0.335  symEig pos/neg 0.08/0.17  #sv>10%: 4  k90 1  top sv [0.102 0.018]
+H3: tr/nuc 0.357  symEig pos/neg 1.96/0.62  #sv>10%: 32  k90 19  top sv [0.244 0.223]
+H4: tr/nuc -0.174  symEig pos/neg 0.10/0.15  #sv>10%: 5  k90 3  top sv [0.08  0.022]
+H5: tr/nuc -0.083  symEig pos/neg 0.05/0.05  #sv>10%: 2  k90 1  top sv [0.032 0.004]
+layer 1
+H0: tr/nuc -0.214  symEig pos/neg 2.99/4.74  #sv>10%: 20  k90 12  top sv [1.185 0.729]
+H1: tr/nuc -0.209  symEig pos/neg 2.74/4.30  #sv>10%: 20  k90 11  top sv [1.155 0.715]
+H2: tr/nuc -0.259  symEig pos/neg 2.49/4.38  #sv>10%: 20  k90 12  top sv [1.176 0.62 ]
+H3: tr/nuc -0.211  symEig pos/neg 2.62/4.13  #sv>10%: 20  k90 11  top sv [1.188 0.678]
+H4: tr/nuc -0.289  symEig pos/neg 2.28/4.29  #sv>10%: 21  k90 13  top sv [1.059 0.505]
+H5: tr/nuc -0.217  symEig pos/neg 2.73/4.36  #sv>10%: 20  k90 11  top sv [1.147 0.719]
+layer 2
+H0: tr/nuc -0.143  symEig pos/neg 4.37/5.93  #sv>10%: 57  k90 35  top sv [0.694 0.555]
+H1: tr/nuc -0.014  symEig pos/neg 7.02/7.24  #sv>10%: 61  k90 36  top sv [0.578 0.514]
+H2: tr/nuc -0.105  symEig pos/neg 5.22/6.52  #sv>10%: 63  k90 40  top sv [0.518 0.412]
+H3: tr/nuc -0.051  symEig pos/neg 5.23/5.83  #sv>10%: 62  k90 39  top sv [0.503 0.385]
+H4: tr/nuc -0.065  symEig pos/neg 6.60/7.58  #sv>10%: 55  k90 34  top sv [0.815 0.63 ]
+H5: tr/nuc -0.017  symEig pos/neg 7.28/7.54  #sv>10%: 60  k90 35  top sv [0.615 0.564]
+layer 3
+H0: tr/nuc 0.142  symEig pos/neg 8.34/6.16  #sv>10%: 64  k90 45  top sv [0.436 0.414]
+H1: tr/nuc 0.048  symEig pos/neg 4.47/4.04  #sv>10%: 64  k90 44  top sv [0.346 0.31 ]
+H2: tr/nuc 0.032  symEig pos/neg 5.30/4.95  #sv>10%: 64  k90 46  top sv [0.385 0.304]
+H3: tr/nuc 0.411  symEig pos/neg 9.60/3.78  #sv>10%: 64  k90 50  top sv [0.322 0.311]
+H4: tr/nuc 0.000  symEig pos/neg 2.02/2.02  #sv>10%: 62  k90 37  top sv [0.236 0.203]
+H5: tr/nuc 0.114  symEig pos/neg 6.73/5.29  #sv>10%: 64  k90 47  top sv [0.455 0.321]
+
+```

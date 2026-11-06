@@ -1,0 +1,36 @@
+OUTPUT of run 4 of at most 100:
+```
+0 OV sv [0.958 0.898 0.818 0.642 0.556] QK sv [1.985 0.819 0.373] q·k dir cos 0.48842304944992065
+1 OV sv [3.38  2.023 0.345 0.18  0.147] QK sv [1.202 0.336 0.168] q·k dir cos -0.4061568081378937
+2 OV sv [2.643 1.363 0.4   0.176 0.159] QK sv [0.819 0.145 0.125] q·k dir cos -0.538712203502655
+3 OV sv [1.127 0.955 0.95  0.89  0.864] QK sv [1.951 1.786 1.61 ] q·k dir cos 0.6579545736312866
+4 OV sv [1.454 0.724 0.213 0.141 0.139] QK sv [0.637 0.174 0.15 ] q·k dir cos -0.16631734371185303
+5 OV sv [16.282  8.786  2.835  1.117  1.039] QK sv [0.258 0.033 0.022] q·k dir cos -0.14483703672885895
+cos between QK query dirs (abs):
+[[1.    0.887 0.914 0.067]
+ [0.887 1.    0.869 0.18 ]
+ [0.914 0.869 1.    0.06 ]
+ [0.067 0.18  0.06  1.   ]]
+cos between QK key dirs:
+[[1.    0.806 0.686 0.324]
+ [0.806 1.    0.597 0.528]
+ [0.686 0.597 1.    0.37 ]
+ [0.324 0.528 0.37  1.   ]]
+principal cos between OV output top-2 subspaces:
+[array([1., 1.], dtype=float32), array([1.  , 0.98], dtype=float32), array([1.  , 0.98], dtype=float32), array([0.98, 0.9 ], dtype=float32)]
+[array([1.  , 0.98], dtype=float32), array([1., 1.], dtype=float32), array([0.99, 0.94], dtype=float32), array([0.99, 0.95], dtype=float32)]
+[array([1.  , 0.98], dtype=float32), array([0.99, 0.94], dtype=float32), array([1., 1.], dtype=float32), array([0.97, 0.87], dtype=float32)]
+[array([0.98, 0.9 ], dtype=float32), array([0.99, 0.95], dtype=float32), array([0.97, 0.87], dtype=float32), array([1., 1.], dtype=float32)]
+principal cos between OV input top-2 subspaces:
+[array([1., 1.], dtype=float32), array([0.98, 0.93], dtype=float32), array([0.95, 0.92], dtype=float32), array([0.96, 0.64], dtype=float32)]
+[array([0.98, 0.93], dtype=float32), array([1., 1.], dtype=float32), array([0.96, 0.87], dtype=float32), array([0.98, 0.8 ], dtype=float32)]
+[array([0.95, 0.92], dtype=float32), array([0.96, 0.87], dtype=float32), array([1., 1.], dtype=float32), array([0.94, 0.62], dtype=float32)]
+[array([0.96, 0.64], dtype=float32), array([0.98, 0.8 ], dtype=float32), array([0.94, 0.62], dtype=float32), array([1., 1.], dtype=float32)]
+key dir vs OV input dir overlap: [np.float32(0.28), np.float32(0.39), np.float32(0.4), np.float32(0.16)]
+query dir vs OV input dir overlap: [np.float32(0.75), np.float32(0.82), np.float32(0.77), np.float32(0.91)]
+1 |q bias| 0.228 |k bias| 0.261 |Wq row norms| mean 0.204
+2 |q bias| 0.146 |k bias| 0.314 |Wq row norms| mean 0.169
+4 |q bias| 0.27 |k bias| 0.55 |Wq row norms| mean 0.176
+5 |q bias| 0.143 |k bias| 0.171 |Wq row norms| mean 0.102
+
+```

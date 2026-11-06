@@ -1,0 +1,42 @@
+{
+ "breakout": {
+  "hand": {
+   "mean": 449.472,
+   "se": 6.876420316732564,
+   "episodes": 1000,
+   "max": 710.0,
+   "mean_length": 7227.934,
+   "cut_at_max_steps": 499,
+   "statements": 164,
+   "errors": 0,
+   "nonzero_weights": 1356
+  }
+ },
+ "seaquest": {
+  "hand": {
+   "mean": 6.473,
+   "se": 0.1929468825855953,
+   "episodes": 1000,
+   "max": 50.0,
+   "mean_length": 193.472,
+   "cut_at_max_steps": 0,
+   "statements": 192,
+   "errors": 0,
+   "nonzero_weights": 1784
+  }
+ },
+ "asterix": {
+  "hand": {
+   "mean": 38.073,
+   "se": 0.7636693406585483,
+   "episodes": 1000,
+   "max": 124.0,
+   "mean_length": 712.847,
+   "cut_at_max_steps": 0,
+   "statements": 122,
+   "errors": 0,
+   "nonzero_weights": 653
+  }
+ },
+ "_about": "Mean score over 1,000 episodes (MinAtar 1.0.15, sticky actions 0.1, actions sampled, cut at 10,000 steps), scored with exp5_write_from_scratch/opus55/code/evaluate.py (episode i = seed i). hand: the network from the full reply; first_call: the strict one-call reading, present when Claude Code made more than one call (an all-zero network plays at random)."
+}

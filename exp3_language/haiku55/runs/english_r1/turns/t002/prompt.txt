@@ -1,0 +1,64 @@
+OUTPUT of run 1 of at most 100:
+```
+--- layer 0
+  ln1_w: mean=0.240 std=0.244 min=-0.001 max=1.034 argmax|.|=162
+  ln2_w: mean=0.801 std=0.330 min=0.004 max=1.507 argmax|.|=161
+  W_q (384, 384) fro=32.29 std=0.0841 top_sv=8.25 stable_rank=15.3
+  W_k (384, 384) fro=30.39 std=0.0791 top_sv=7.65 stable_rank=15.8
+  W_v (384, 384) fro=14.84 std=0.0386 top_sv=4.34 stable_rank=11.7
+  W_o (384, 384) fro=16.37 std=0.0426 top_sv=7.10 stable_rank=5.3
+  W_fc (1536, 384) fro=46.25 std=0.0602 top_sv=18.18 stable_rank=6.5
+  W_proj (384, 1536) fro=39.31 std=0.0512 top_sv=9.83 stable_rank=16.0
+  L0H0: |QK|=3.05 sym=0.727(rand 0.709) qk_sv1=2.51 sv2=0.89 |OV|=12.90 |Wo|=6.67 |Wv|=6.04
+  L0H1: |QK|=1.84 sym=0.747(rand 0.708) qk_sv1=1.10 sv2=0.77 |OV|=10.15 |Wo|=6.02 |Wv|=5.38
+  L0H2: |QK|=182.44 sym=0.696(rand 0.707) qk_sv1=59.88 sv2=57.28 |OV|=13.22 |Wo|=8.92 |Wv|=7.76
+  L0H3: |QK|=11.35 sym=0.763(rand 0.708) qk_sv1=6.57 sv2=5.99 |OV|=7.31 |Wo|=5.03 |Wv|=5.43
+  L0H4: |QK|=6.61 sym=0.763(rand 0.709) qk_sv1=6.02 sv2=2.04 |OV|=7.31 |Wo|=5.59 |Wv|=5.21
+  L0H5: |QK|=2.58 sym=0.729(rand 0.708) qk_sv1=2.19 sv2=0.54 |OV|=13.04 |Wo|=7.16 |Wv|=6.14
+--- layer 1
+  ln1_w: mean=0.458 std=0.102 min=0.136 max=1.124 argmax|.|=222
+  ln2_w: mean=1.043 std=0.200 min=-0.002 max=1.486 argmax|.|=375
+  W_q (384, 384) fro=32.31 std=0.0841 top_sv=9.90 stable_rank=10.6
+  W_k (384, 384) fro=29.25 std=0.0762 top_sv=13.31 stable_rank=4.8
+  W_v (384, 384) fro=27.35 std=0.0712 top_sv=5.28 stable_rank=26.8
+  W_o (384, 384) fro=25.92 std=0.0675 top_sv=4.97 stable_rank=27.3
+  W_fc (1536, 384) fro=79.13 std=0.1030 top_sv=21.49 stable_rank=13.6
+  W_proj (384, 1536) fro=75.71 std=0.0986 top_sv=8.19 stable_rank=85.4
+  L1H0: |QK|=23.67 sym=0.735(rand 0.708) qk_sv1=12.61 sv2=11.70 |OV|=21.71 |Wo|=9.98 |Wv|=11.16
+  L1H1: |QK|=35.51 sym=0.742(rand 0.709) qk_sv1=19.65 sv2=17.06 |OV|=22.23 |Wo|=11.30 |Wv|=11.72
+  L1H2: |QK|=41.78 sym=0.745(rand 0.708) qk_sv1=23.38 sv2=18.34 |OV|=19.52 |Wo|=10.27 |Wv|=10.67
+  L1H3: |QK|=36.84 sym=0.740(rand 0.708) qk_sv1=21.11 sv2=17.38 |OV|=21.41 |Wo|=9.93 |Wv|=10.90
+  L1H4: |QK|=37.38 sym=0.737(rand 0.708) qk_sv1=22.96 sv2=17.43 |OV|=22.07 |Wo|=10.79 |Wv|=11.15
+  L1H5: |QK|=36.21 sym=0.730(rand 0.708) qk_sv1=20.94 sv2=18.34 |OV|=22.46 |Wo|=11.14 |Wv|=11.38
+--- layer 2
+  ln1_w: mean=0.705 std=0.075 min=0.208 max=1.014 argmax|.|=222
+  ln2_w: mean=1.312 std=0.126 min=0.001 max=1.465 argmax|.|=264
+  W_q (384, 384) fro=39.35 std=0.1025 top_sv=5.80 stable_rank=46.1
+  W_k (384, 384) fro=37.77 std=0.0984 top_sv=10.66 stable_rank=12.5
+  W_v (384, 384) fro=33.30 std=0.0867 top_sv=3.71 stable_rank=80.8
+  W_o (384, 384) fro=32.84 std=0.0855 top_sv=4.10 stable_rank=64.1
+  W_fc (1536, 384) fro=78.97 std=0.1028 top_sv=15.36 stable_rank=26.4
+  W_proj (384, 1536) fro=76.83 std=0.1000 top_sv=9.40 stable_rank=66.8
+  L2H0: |QK|=38.57 sym=0.702(rand 0.708) qk_sv1=11.66 sv2=9.99 |OV|=22.81 |Wo|=12.94 |Wv|=13.11
+  L2H1: |QK|=33.11 sym=0.713(rand 0.708) qk_sv1=9.24 sv2=7.14 |OV|=24.84 |Wo|=13.53 |Wv|=13.77
+  L2H2: |QK|=25.23 sym=0.711(rand 0.708) qk_sv1=8.88 sv2=7.56 |OV|=28.71 |Wo|=14.24 |Wv|=14.57
+  L2H3: |QK|=32.82 sym=0.706(rand 0.709) qk_sv1=8.53 sv2=7.95 |OV|=24.51 |Wo|=13.39 |Wv|=13.50
+  L2H4: |QK|=36.83 sym=0.704(rand 0.708) qk_sv1=9.50 sv2=8.84 |OV|=23.28 |Wo|=13.14 |Wv|=13.24
+  L2H5: |QK|=35.35 sym=0.704(rand 0.708) qk_sv1=9.61 sv2=8.50 |OV|=23.34 |Wo|=13.16 |Wv|=13.34
+--- layer 3
+  ln1_w: mean=0.755 std=0.054 min=0.294 max=0.870 argmax|.|=344
+  ln2_w: mean=1.278 std=0.081 min=0.436 max=1.431 argmax|.|=5
+  W_q (384, 384) fro=32.95 std=0.0858 top_sv=4.56 stable_rank=52.2
+  W_k (384, 384) fro=32.21 std=0.0839 top_sv=6.09 stable_rank=28.0
+  W_v (384, 384) fro=39.79 std=0.1036 top_sv=5.06 stable_rank=61.9
+  W_o (384, 384) fro=40.45 std=0.1054 top_sv=9.57 stable_rank=17.9
+  W_fc (1536, 384) fro=77.78 std=0.1013 top_sv=14.16 stable_rank=30.2
+  W_proj (384, 1536) fro=82.40 std=0.1073 top_sv=26.31 stable_rank=9.8
+  L3H0: |QK|=31.24 sym=0.725(rand 0.709) qk_sv1=6.32 sv2=5.90 |OV|=29.68 |Wo|=14.87 |Wv|=14.87
+  L3H1: |QK|=25.79 sym=0.778(rand 0.707) qk_sv1=4.57 sv2=4.43 |OV|=53.40 |Wo|=18.33 |Wv|=17.88
+  L3H2: |QK|=21.04 sym=0.707(rand 0.708) qk_sv1=6.46 sv2=5.79 |OV|=35.24 |Wo|=15.59 |Wv|=15.52
+  L3H3: |QK|=22.35 sym=0.702(rand 0.708) qk_sv1=6.85 sv2=5.65 |OV|=35.99 |Wo|=16.12 |Wv|=15.73
+  L3H4: |QK|=25.99 sym=0.707(rand 0.709) qk_sv1=7.35 sv2=5.90 |OV|=31.78 |Wo|=15.30 |Wv|=15.17
+  L3H5: |QK|=11.85 sym=0.716(rand 0.708) qk_sv1=3.86 sv2=3.35 |OV|=59.29 |Wo|=18.51 |Wv|=17.99
+
+```

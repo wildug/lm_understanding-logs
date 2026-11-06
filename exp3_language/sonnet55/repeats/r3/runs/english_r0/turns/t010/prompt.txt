@@ -1,0 +1,24 @@
+OUTPUT of run 9 of at most 100:
+```
+T sv [0.43 0.42 0.38 0.37 0.36 0.35 0.33 0.32 0.31 0.3  0.3  0.3  0.29 0.27 0.27 0.26 0.26 0.25 0.25 0.25 0.24 0.23 0.23 0.22 0.22 0.21 0.21 0.2  0.19 0.19]
+rows: dest head; cols: [self-token match z, via L0H2 (prev-token) z, via L0H3 z]
+L1H0: self -1.10  prev(H2) -0.31  H3 -0.47 | OV-copy on T -0.29
+L1H1: self -1.56  prev(H2) -0.02  H3 -0.55 | OV-copy on T -1.11
+L1H2: self -2.16  prev(H2) +0.57  H3 -0.41 | OV-copy on T -0.64
+L1H3: self -1.50  prev(H2) +0.71  H3 -0.40 | OV-copy on T -0.55
+L1H4: self -1.64  prev(H2) +0.71  H3 -0.40 | OV-copy on T -0.73
+L1H5: self -1.26  prev(H2) +0.19  H3 -0.61 | OV-copy on T -1.06
+L2H0: self -0.43  prev(H2) -0.30  H3 -0.54 | OV-copy on T -1.88
+L2H1: self -0.37  prev(H2) -0.42  H3 -0.26 | OV-copy on T -1.70
+L2H2: self -0.48  prev(H2) +0.11  H3 -0.27 | OV-copy on T -1.71
+L2H3: self -0.88  prev(H2) +0.21  H3 -0.33 | OV-copy on T -1.76
+L2H4: self -0.59  prev(H2) -0.52  H3 -0.45 | OV-copy on T -1.73
+L2H5: self -0.65  prev(H2) -0.02  H3 -0.60 | OV-copy on T -1.78
+L3H0: self +1.22  prev(H2) -0.16  H3 -0.14 | OV-copy on T -1.92
+L3H1: self +1.32  prev(H2) +2.96  H3 +0.42 | OV-copy on T -1.08
+L3H2: self +0.20  prev(H2) +0.23  H3 -0.29 | OV-copy on T -1.18
+L3H3: self +0.02  prev(H2) +0.01  H3 +0.06 | OV-copy on T -1.36
+L3H4: self +0.33  prev(H2) -0.33  H3 +0.00 | OV-copy on T -1.32
+L3H5: self +0.26  prev(H2) +0.18  H3 -0.21 | OV-copy on T -0.71
+
+```

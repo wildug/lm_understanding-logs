@@ -1,0 +1,32 @@
+OUTPUT of run 3 of at most 100:
+```
+layer 0 stacked qkv sv (every 20): [4.699 1.308 0.785 0.588 0.449 0.348 0.285 0.236 0.204 0.179 0.159 0.141 0.126 0.112 0.1   0.088 0.076 0.065 0.052 0.034] effrank 55.6
+layer 1 stacked qkv sv (every 20): [11.882  3.589  2.796  2.132  1.614  1.223  0.975  0.781  0.665  0.569  0.505  0.45   0.409  0.37   0.335  0.304  0.277  0.247  0.22   0.177] effrank 83.7
+layer 2 stacked qkv sv (every 20): [10.47   3.466  3.179  2.963  2.762  2.594  2.421  2.261  2.119  1.97   1.829  1.697  1.56   1.433  1.312  1.182  1.069  0.932  0.801  0.542] effrank 246.3
+layer 3 stacked qkv sv (every 20): [5.2   3.531 3.226 2.981 2.764 2.587 2.421 2.261 2.123 1.995 1.863 1.74  1.619 1.509 1.397 1.281 1.172 1.061 0.935 0.719] effrank 284.7
+L0H0 QK fro 0.29 top sv [0.248 0.102 0.047 0.043] effrank 3.5 sym/asym 1.15 | OV fro 2.13 effrank 12.4 eigsum/frosum -0.09 trace -0.14
+L0H1 QK fro 0.16 top sv [0.15  0.042 0.021 0.012] effrank 1.6 sym/asym 1.18 | OV fro 3.98 effrank 2.1 eigsum/frosum 0.38 trace 0.92
+L0H2 QK fro 0.11 top sv [0.102 0.018 0.016 0.012] effrank 1.7 sym/asym 1.35 | OV fro 3.03 effrank 2.1 eigsum/frosum 0.37 trace 0.69
+L0H3 QK fro 0.70 top sv [0.244 0.223 0.201 0.182] effrank 22.1 sym/asym 0.93 | OV fro 3.54 effrank 24.8 eigsum/frosum -0.38 trace -2.02
+L0H4 QK fro 0.09 top sv [0.08  0.022 0.019 0.013] effrank 2.5 sym/asym 1.05 | OV fro 1.68 effrank 2.5 eigsum/frosum 0.13 trace 0.17
+L0H5 QK fro 0.03 top sv [0.032 0.004 0.003 0.003] effrank 2.0 sym/asym 1.02 | OV fro 18.82 effrank 2.0 eigsum/frosum 0.32 trace 2.08
+L1H0 QK fro 1.98 top sv [1.185 0.729 0.557 0.534] effrank 10.4 sym/asym 1.04 | OV fro 11.48 effrank 29.9 eigsum/frosum -0.81 trace -15.45
+L1H1 QK fro 1.85 top sv [1.155 0.715 0.583 0.465] effrank 9.2 sym/asym 1.02 | OV fro 11.27 effrank 26.6 eigsum/frosum -0.84 trace -15.22
+L1H2 QK fro 1.78 top sv [1.176 0.62  0.485 0.436] effrank 9.0 sym/asym 1.04 | OV fro 11.81 effrank 25.4 eigsum/frosum -0.87 trace -17.32
+L1H3 QK fro 1.79 top sv [1.188 0.678 0.532 0.388] effrank 8.4 sym/asym 1.01 | OV fro 12.40 effrank 26.7 eigsum/frosum -0.88 trace -18.37
+L1H4 QK fro 1.63 top sv [1.059 0.505 0.477 0.351] effrank 10.0 sym/asym 1.05 | OV fro 13.40 effrank 26.4 eigsum/frosum -0.83 trace -19.15
+L1H5 QK fro 1.87 top sv [1.147 0.719 0.556 0.499] effrank 9.5 sym/asym 1.02 | OV fro 10.92 effrank 26.4 eigsum/frosum -0.83 trace -14.95
+L2H0 QK fro 1.63 top sv [0.694 0.555 0.35  0.328] effrank 31.1 sym/asym 0.96 | OV fro 16.38 effrank 35.9 eigsum/frosum -0.54 trace -16.83
+L2H1 QK fro 2.15 top sv [0.578 0.514 0.509 0.466] effrank 40.5 sym/asym 0.98 | OV fro 17.62 effrank 44.6 eigsum/frosum -0.80 trace -35.16
+L2H2 QK fro 1.72 top sv [0.518 0.412 0.4   0.374] effrank 42.4 sym/asym 1.00 | OV fro 18.66 effrank 39.3 eigsum/frosum -0.72 trace -29.94
+L2H3 QK fro 1.62 top sv [0.503 0.385 0.364 0.334] effrank 42.2 sym/asym 0.99 | OV fro 19.00 effrank 41.7 eigsum/frosum -0.73 trace -30.21
+L2H4 QK fro 2.22 top sv [0.815 0.63  0.506 0.471] effrank 35.2 sym/asym 0.97 | OV fro 14.88 effrank 42.1 eigsum/frosum -0.86 trace -31.29
+L2H5 QK fro 2.27 top sv [0.615 0.564 0.54  0.513] effrank 39.3 sym/asym 0.98 | OV fro 16.86 effrank 45.4 eigsum/frosum -0.83 trace -34.70
+L3H0 QK fro 2.03 top sv [0.436 0.414 0.39  0.38 ] effrank 51.5 sym/asym 1.01 | OV fro 20.71 effrank 41.2 eigsum/frosum -0.84 trace -46.04
+L3H1 QK fro 1.22 top sv [0.346 0.31  0.285 0.253] effrank 45.8 sym/asym 1.00 | OV fro 26.51 effrank 33.4 eigsum/frosum -0.76 trace -42.04
+L3H2 QK fro 1.44 top sv [0.385 0.304 0.294 0.277] effrank 49.9 sym/asym 0.99 | OV fro 23.51 effrank 38.3 eigsum/frosum -0.73 trace -37.44
+L3H3 QK fro 1.82 top sv [0.322 0.311 0.307 0.304] effrank 57.8 sym/asym 1.24 | OV fro 37.53 effrank 30.0 eigsum/frosum -0.71 trace -45.42
+L3H4 QK fro 0.62 top sv [0.236 0.203 0.171 0.151] effrank 32.9 sym/asym 1.00 | OV fro 49.24 effrank 14.3 eigsum/frosum -0.70 trace -39.08
+L3H5 QK fro 1.67 top sv [0.455 0.321 0.315 0.299] effrank 51.3 sym/asym 1.01 | OV fro 22.56 effrank 40.0 eigsum/frosum -0.71 trace -34.62
+
+```

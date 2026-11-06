@@ -1,0 +1,19 @@
+OUTPUT of run 11 of at most 100:
+```
+H3 in S27: q 0.7908211 k 0.85627615
+random 27-dim baseline 0.0703125
+L0H0 read frac in S27: q 0.44 k 0.58 v 0.10 | top-5 dirs q 0.50 k 0.57 v 0.07  out(o) 0.10
+L0H1 read frac in S27: q 0.27 k 0.16 v 0.48 | top-5 dirs q 0.25 k 0.19 v 0.36  out(o) 0.24
+L0H2 read frac in S27: q 0.32 k 0.21 v 0.49 | top-5 dirs q 0.27 k 0.27 v 0.42  out(o) 0.23
+L0H3 read frac in S27: q 0.79 k 0.86 v 0.23 | top-5 dirs q 0.95 k 0.94 v 0.10  out(o) 0.22
+L0H4 read frac in S27: q 0.21 k 0.23 v 0.36 | top-5 dirs q 0.26 k 0.31 v 0.36  out(o) 0.23
+L0H5 read frac in S27: q 0.39 k 0.14 v 0.67 | top-5 dirs q 0.21 k 0.18 v 0.44  out(o) 0.22
+MLP0 fc reads frac in S27 0.18421227
+MLP0 proj writes frac in S27 0.07868201
+10 top-r reading dims overlap with S27 0.3516072
+20 top-r reading dims overlap with S27 0.32582122
+30 top-r reading dims overlap with S27 0.3309141
+40 top-r reading dims overlap with S27 0.34069207
+60 top-r reading dims overlap with S27 0.33706352
+
+```

@@ -1,0 +1,32 @@
+OUTPUT of run 2 of at most 100:
+```
+layer 0
+H0: QK sv [0.248 0.102 0.047 0.043] stable-rank 1.40 sym/asym 0.22/0.19 | OV sv [0.958 0.898 0.818] copy -0.087
+H1: QK sv [0.15  0.042 0.021 0.012] stable-rank 1.12 sym/asym 0.12/0.10 | OV sv [3.38  2.023 0.345] copy 0.377
+H2: QK sv [0.102 0.018 0.016 0.012] stable-rank 1.10 sym/asym 0.09/0.06 | OV sv [2.643 1.363 0.4  ] copy 0.366
+H3: QK sv [0.244 0.223 0.201 0.182] stable-rank 8.20 sym/asym 0.48/0.51 | OV sv [1.127 0.955 0.95 ] copy -0.377
+H4: QK sv [0.08  0.022 0.019 0.013] stable-rank 1.24 sym/asym 0.06/0.06 | OV sv [1.454 0.724 0.213] copy 0.132
+H5: QK sv [0.032 0.004 0.003 0.003] stable-rank 1.11 sym/asym 0.02/0.02 | OV sv [16.282  8.786  2.835] copy 0.325
+layer 1
+H0: QK sv [1.185 0.729 0.557 0.534] stable-rank 2.79 sym/asym 1.43/1.37 | OV sv [3.189 2.991 2.858] copy -0.807
+H1: QK sv [1.155 0.715 0.583 0.465] stable-rank 2.56 sym/asym 1.32/1.29 | OV sv [3.148 3.021 2.872] copy -0.835
+H2: QK sv [1.176 0.62  0.485 0.436] stable-rank 2.30 sym/asym 1.28/1.24 | OV sv [3.55  3.305 3.182] copy -0.867
+H3: QK sv [1.188 0.678 0.532 0.388] stable-rank 2.27 sym/asym 1.27/1.26 | OV sv [3.408 3.269 3.119] copy -0.883
+H4: QK sv [1.059 0.505 0.477 0.351] stable-rank 2.37 sym/asym 1.18/1.13 | OV sv [4.132 3.769 3.609] copy -0.830
+H5: QK sv [1.147 0.719 0.556 0.499] stable-rank 2.65 sym/asym 1.33/1.31 | OV sv [3.085 2.949 2.892] copy -0.826
+layer 2
+H0: QK sv [0.694 0.555 0.35  0.328] stable-rank 5.54 sym/asym 1.13/1.18 | OV sv [5.29  4.505 4.391] copy -0.538
+H1: QK sv [0.578 0.514 0.509 0.466] stable-rank 13.92 sym/asym 1.51/1.54 | OV sv [4.136 3.837 3.792] copy -0.805
+H2: QK sv [0.518 0.412 0.4   0.374] stable-rank 11.03 sym/asym 1.21/1.22 | OV sv [5.045 4.937 4.562] copy -0.723
+H3: QK sv [0.503 0.385 0.364 0.334] stable-rank 10.43 sym/asym 1.14/1.15 | OV sv [4.833 4.752 4.089] copy -0.733
+H4: QK sv [0.815 0.63  0.506 0.471] stable-rank 7.39 sym/asym 1.54/1.59 | OV sv [3.533 3.373 3.229] copy -0.861
+H5: QK sv [0.615 0.564 0.54  0.513] stable-rank 13.55 sym/asym 1.58/1.62 | OV sv [3.735 3.601 3.518] copy -0.828
+layer 3
+H0: QK sv [0.436 0.414 0.39  0.38 ] stable-rank 21.70 sym/asym 1.44/1.43 | OV sv [5.785 5.657 5.063] copy -0.837
+H1: QK sv [0.346 0.31  0.285 0.253] stable-rank 12.39 sym/asym 0.86/0.86 | OV sv [8.23  7.821 6.562] copy -0.762
+H2: QK sv [0.385 0.304 0.294 0.277] stable-rank 13.97 sym/asym 1.01/1.02 | OV sv [7.46  6.112 5.569] copy -0.725
+H3: QK sv [0.322 0.311 0.307 0.304] stable-rank 31.96 sym/asym 1.41/1.14 | OV sv [10.81   9.984  9.821] copy -0.707
+H4: QK sv [0.236 0.203 0.171 0.151] stable-rank 7.02 sym/asym 0.44/0.44 | OV sv [21.271 17.68  16.977] copy -0.701
+H5: QK sv [0.455 0.321 0.315 0.299] stable-rank 13.42 sym/asym 1.18/1.17 | OV sv [6.302 5.977 5.474] copy -0.706
+
+```

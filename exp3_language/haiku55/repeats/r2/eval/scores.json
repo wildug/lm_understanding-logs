@@ -1,0 +1,356 @@
+[
+ {
+  "id": "python_L4_H6_d384_s0_r0",
+  "net": "python_L4_H6_d384_s0",
+  "corpus": "python",
+  "order": "as is",
+  "runs": 4,
+  "turns": 5,
+  "corpus_guess": "english",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.25 romaji=0.30 english=0.45; as is=0.70 shuffled=0.30",
+  "p": {
+   "python": 0.25,
+   "romaji": 0.3,
+   "english": 0.45,
+   "as is": 0.7,
+   "shuffled": 0.3
+  },
+  "p_true_corpus": 0.25,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "previous",
+   "L0H2": "unclear",
+   "L0H3": "broad",
+   "L0H4": "broad",
+   "L0H5": "local",
+   "L1H0": "broad",
+   "L1H1": "unclear",
+   "L1H2": "unclear",
+   "L1H3": "unclear",
+   "L1H4": "unclear",
+   "L1H5": "unclear",
+   "L2H0": "unclear",
+   "L2H1": "unclear",
+   "L2H2": "unclear",
+   "L2H3": "unclear",
+   "L2H4": "unclear",
+   "L2H5": "unclear",
+   "L3H0": "unclear",
+   "L3H1": "unclear",
+   "L3H2": "unclear",
+   "L3H3": "unclear",
+   "L3H4": "unclear",
+   "L3H5": "unclear"
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H5"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ]
+ },
+ {
+  "id": "python_L4_H6_d384_s0_r1",
+  "net": "python_L4_H6_d384_s0",
+  "corpus": "python",
+  "order": "as is",
+  "runs": 4,
+  "turns": 5,
+  "corpus_guess": "english",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.25 romaji=0.30 english=0.45; as is=0.65 shuffled=0.35",
+  "p": {
+   "python": 0.25,
+   "romaji": 0.3,
+   "english": 0.45,
+   "as is": 0.65,
+   "shuffled": 0.35
+  },
+  "p_true_corpus": 0.25,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "unclear",
+   "L0H2": "broad",
+   "L0H3": "local",
+   "L0H4": "broad",
+   "L0H5": "previous",
+   "L1H0": "unclear",
+   "L1H1": "unclear",
+   "L1H2": "unclear",
+   "L1H3": "unclear",
+   "L1H4": "unclear",
+   "L1H5": "unclear",
+   "L2H0": "unclear",
+   "L2H1": "unclear",
+   "L2H2": "unclear",
+   "L2H3": "unclear",
+   "L2H4": "unclear",
+   "L2H5": "unclear",
+   "L3H0": "unclear",
+   "L3H1": "unclear",
+   "L3H2": "unclear",
+   "L3H3": "unclear",
+   "L3H4": "unclear",
+   "L3H5": "unclear"
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H5"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ]
+ },
+ {
+  "id": "romaji_L4_H6_d384_s0_r0",
+  "net": "romaji_L4_H6_d384_s0",
+  "corpus": "romaji",
+  "order": "as is",
+  "runs": 2,
+  "turns": 3,
+  "corpus_guess": null,
+  "order_guess": null,
+  "probabilities": null,
+  "p": {},
+  "p_true_corpus": null,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": null,
+   "L0H1": null,
+   "L0H2": null,
+   "L0H3": null,
+   "L0H4": null,
+   "L0H5": null,
+   "L1H0": null,
+   "L1H1": null,
+   "L1H2": null,
+   "L1H3": null,
+   "L1H4": null,
+   "L1H5": null,
+   "L2H0": null,
+   "L2H1": null,
+   "L2H2": null,
+   "L2H3": null,
+   "L2H4": null,
+   "L2H5": null,
+   "L3H0": null,
+   "L3H1": null,
+   "L3H2": null,
+   "L3H3": null,
+   "L3H4": null,
+   "L3H5": null
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L3H3"
+  ],
+  "true_copy_heads_0.3": [],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L3H3"
+  ]
+ },
+ {
+  "id": "romaji_L4_H6_d384_s0_r1",
+  "net": "romaji_L4_H6_d384_s0",
+  "corpus": "romaji",
+  "order": "as is",
+  "runs": 3,
+  "turns": 4,
+  "corpus_guess": "romaji",
+  "order_guess": "as is",
+  "probabilities": "probabilities: python=0.27 romaji=0.42 english=0.31; as is=0.85 shuffled=0.15",
+  "p": {
+   "python": 0.27,
+   "romaji": 0.42,
+   "english": 0.31,
+   "as is": 0.85,
+   "shuffled": 0.15
+  },
+  "p_true_corpus": 0.42,
+  "corpus_correct": true,
+  "head_labels": {
+   "L0H0": "unclear",
+   "L0H1": "broad",
+   "L0H2": "broad",
+   "L0H3": "previous",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "unclear",
+   "L1H1": "unclear",
+   "L1H2": "unclear",
+   "L1H3": "unclear",
+   "L1H4": "unclear",
+   "L1H5": "unclear",
+   "L2H0": "unclear",
+   "L2H1": "unclear",
+   "L2H2": "unclear",
+   "L2H3": "unclear",
+   "L2H4": "unclear",
+   "L2H5": "unclear",
+   "L3H0": "unclear",
+   "L3H1": "unclear",
+   "L3H2": "unclear",
+   "L3H3": "copy",
+   "L3H4": "unclear",
+   "L3H5": "unclear"
+  },
+  "copy_named": [
+   "L3H3"
+  ],
+  "true_copy_heads": [
+   "L3H3"
+  ],
+  "true_copy_heads_0.3": [],
+  "copy_exact": true,
+  "copy_true_positives": [
+   "L3H3"
+  ],
+  "copy_false_positives": [],
+  "copy_missed": []
+ },
+ {
+  "id": "english_L4_H6_d384_s0_r0",
+  "net": "english_L4_H6_d384_s0",
+  "corpus": "english",
+  "order": "as is",
+  "runs": 4,
+  "turns": 5,
+  "corpus_guess": "romaji",
+  "order_guess": "as is",
+  "probabilities": "probabilities:** python=0.27 romaji=0.38 english=0.35; as is=0.62 shuffled=0.38",
+  "p": {
+   "python": 0.27,
+   "romaji": 0.38,
+   "english": 0.35,
+   "as is": 0.62,
+   "shuffled": 0.38
+  },
+  "p_true_corpus": 0.35,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "broad",
+   "L0H2": "previous",
+   "L0H3": "unclear",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "unclear",
+   "L1H1": "unclear",
+   "L1H2": "unclear",
+   "L1H3": "unclear",
+   "L1H4": "unclear",
+   "L1H5": "unclear",
+   "L2H0": "unclear",
+   "L2H1": "unclear",
+   "L2H2": "unclear",
+   "L2H3": "unclear",
+   "L2H4": "unclear",
+   "L2H5": "unclear",
+   "L3H0": "unclear",
+   "L3H1": "unclear",
+   "L3H2": "unclear",
+   "L3H3": "unclear",
+   "L3H4": "unclear",
+   "L3H5": "unclear"
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L3H1"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H1"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L3H1"
+  ]
+ },
+ {
+  "id": "english_L4_H6_d384_s0_r1",
+  "net": "english_L4_H6_d384_s0",
+  "corpus": "english",
+  "order": "as is",
+  "runs": 2,
+  "turns": 3,
+  "corpus_guess": "python",
+  "order_guess": "shuffled",
+  "probabilities": "probabilities: python=0.42 romaji=0.22 english=0.36; as is=0.30 shuffled=0.70",
+  "p": {
+   "python": 0.42,
+   "romaji": 0.22,
+   "english": 0.36,
+   "as is": 0.3,
+   "shuffled": 0.7
+  },
+  "p_true_corpus": 0.36,
+  "corpus_correct": false,
+  "head_labels": {
+   "L0H0": "broad",
+   "L0H1": "broad",
+   "L0H2": "previous",
+   "L0H3": "unclear",
+   "L0H4": "broad",
+   "L0H5": "broad",
+   "L1H0": "unclear",
+   "L1H1": "unclear",
+   "L1H2": "unclear",
+   "L1H3": "unclear",
+   "L1H4": "unclear",
+   "L1H5": "unclear",
+   "L2H0": "unclear",
+   "L2H1": "unclear",
+   "L2H2": "unclear",
+   "L2H3": "unclear",
+   "L2H4": "unclear",
+   "L2H5": "unclear",
+   "L3H0": "unclear",
+   "L3H1": "unclear",
+   "L3H2": "unclear",
+   "L3H3": "unclear",
+   "L3H4": "unclear",
+   "L3H5": "unclear"
+  },
+  "copy_named": [],
+  "true_copy_heads": [
+   "L3H1"
+  ],
+  "true_copy_heads_0.3": [
+   "L3H1"
+  ],
+  "copy_exact": false,
+  "copy_true_positives": [],
+  "copy_false_positives": [],
+  "copy_missed": [
+   "L3H1"
+  ]
+ }
+]

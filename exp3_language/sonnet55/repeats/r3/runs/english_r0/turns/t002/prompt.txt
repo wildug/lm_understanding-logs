@@ -1,0 +1,73 @@
+OUTPUT of run 1 of at most 100:
+```
+['W_fc.0', 'W_fc.1', 'W_fc.2', 'W_fc.3', 'W_k.0', 'W_k.1', 'W_k.2', 'W_k.3', 'W_o.0', 'W_o.1', 'W_o.2', 'W_o.3', 'W_proj.0', 'W_proj.1', 'W_proj.2', 'W_proj.3', 'W_q.0', 'W_q.1', 'W_q.2', 'W_q.3', 'W_v.0', 'W_v.1', 'W_v.2', 'W_v.3', 'ln1_b.0', 'ln1_b.1', 'ln1_b.2', 'ln1_b.3', 'ln1_w.0', 'ln1_w.1', 'ln1_w.2', 'ln1_w.3', 'ln2_b.0', 'ln2_b.1', 'ln2_b.2', 'ln2_b.3', 'ln2_w.0', 'ln2_w.1', 'ln2_w.2', 'ln2_w.3']
+layer 0
+ln1_w mean 0.240 std 0.244 min -0.001 max 1.034
+ln1_b mean 0.001 std 0.029 min -0.096 max 0.091
+ln2_w mean 0.801 std 0.330 min 0.004 max 1.507
+ln2_b mean 0.002 std 0.068 min -0.499 max 0.333
+W_q (384, 384) fro 32.29 std 0.0841
+W_k (384, 384) fro 30.39 std 0.0791
+W_v (384, 384) fro 14.84 std 0.0386
+W_o (384, 384) fro 16.37 std 0.0426
+W_fc (1536, 384) fro 46.25 std 0.0602
+W_proj (384, 1536) fro 39.31 std 0.0512
+ head 0 q 3.31 k 4.18 v 6.04 o 6.67
+ head 1 q 3.09 k 3.66 v 5.38 o 6.02
+ head 2 q 30.82 k 28.30 v 7.76 o 8.92
+ head 3 q 6.82 k 7.24 v 5.43 o 5.03
+ head 4 q 3.97 k 5.00 v 5.21 o 5.59
+ head 5 q 3.19 k 3.80 v 6.14 o 7.16
+layer 1
+ln1_w mean 0.458 std 0.102 min 0.136 max 1.124
+ln1_b mean -0.005 std 0.167 min -1.471 max 1.154
+ln2_w mean 1.043 std 0.200 min -0.002 max 1.486
+ln2_b mean 0.001 std 0.136 min -0.360 max 0.369
+W_q (384, 384) fro 32.31 std 0.0841
+W_k (384, 384) fro 29.25 std 0.0762
+W_v (384, 384) fro 27.35 std 0.0712
+W_o (384, 384) fro 25.92 std 0.0675
+W_fc (1536, 384) fro 79.13 std 0.1030
+W_proj (384, 1536) fro 75.71 std 0.0986
+ head 0 q 10.72 k 9.83 v 11.16 o 9.98
+ head 1 q 13.29 k 12.07 v 11.72 o 11.30
+ head 2 q 14.48 k 13.09 v 10.67 o 10.27
+ head 3 q 13.36 k 12.15 v 10.90 o 9.93
+ head 4 q 13.52 k 12.13 v 11.15 o 10.79
+ head 5 q 13.49 k 12.13 v 11.38 o 11.14
+layer 2
+ln1_w mean 0.705 std 0.075 min 0.208 max 1.014
+ln1_b mean -0.001 std 0.153 min -1.382 max 1.053
+ln2_w mean 1.312 std 0.126 min 0.001 max 1.465
+ln2_b mean 0.005 std 0.154 min -0.376 max 0.389
+W_q (384, 384) fro 39.35 std 0.1025
+W_k (384, 384) fro 37.77 std 0.0984
+W_v (384, 384) fro 33.30 std 0.0867
+W_o (384, 384) fro 32.84 std 0.0855
+W_fc (1536, 384) fro 78.97 std 0.1028
+W_proj (384, 1536) fro 76.83 std 0.1000
+ head 0 q 16.82 k 16.21 v 13.11 o 12.94
+ head 1 q 15.96 k 15.29 v 13.77 o 13.53
+ head 2 q 13.97 k 13.24 v 14.57 o 14.24
+ head 3 q 16.12 k 15.55 v 13.50 o 13.39
+ head 4 q 16.88 k 16.19 v 13.24 o 13.14
+ head 5 q 16.45 k 15.84 v 13.34 o 13.16
+layer 3
+ln1_w mean 0.755 std 0.054 min 0.294 max 0.870
+ln1_b mean 0.012 std 0.085 min -0.607 max 0.650
+ln2_w mean 1.278 std 0.081 min 0.436 max 1.431
+ln2_b mean 0.004 std 0.128 min -0.673 max 0.307
+W_q (384, 384) fro 32.95 std 0.0858
+W_k (384, 384) fro 32.21 std 0.0839
+W_v (384, 384) fro 39.79 std 0.1036
+W_o (384, 384) fro 40.45 std 0.1054
+W_fc (1536, 384) fro 77.78 std 0.1013
+W_proj (384, 1536) fro 82.40 std 0.1073
+ head 0 q 15.75 k 15.26 v 14.87 o 14.87
+ head 1 q 14.22 k 14.20 v 17.88 o 18.33
+ head 2 q 12.74 k 12.45 v 15.52 o 15.59
+ head 3 q 13.28 k 13.06 v 15.73 o 16.12
+ head 4 q 14.36 k 13.87 v 15.17 o 15.30
+ head 5 q 9.51 k 9.23 v 17.99 o 18.51
+
+```

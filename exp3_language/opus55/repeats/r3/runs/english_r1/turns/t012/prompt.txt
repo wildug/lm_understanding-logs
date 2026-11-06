@@ -1,0 +1,28 @@
+OUTPUT of run 11 of at most 100:
+```
+L0H0 |qbias| 0.31 |Qx| typ 1.43 keypref norm 0.014 (QK top sv 0.051) frac A 0.16 T 0.51 X 0.04 Z 0.14
+L0H1 |qbias| 0.14 |Qx| typ 1.12 keypref norm 0.003 (QK top sv 0.025) frac A 0.33 T 0.13 X 0.03 Z 0.24
+L0H2 |qbias| 0.67 |Qx| typ 11.46 keypref norm 0.143 (QK top sv 1.408) frac A 0.82 T 0.09 X 0.12 Z 0.04
+L0H3 |qbias| 0.49 |Qx| typ 2.76 keypref norm 0.054 (QK top sv 0.359) frac A 0.69 T 0.11 X 0.04 Z 0.07
+L0H4 |qbias| 0.26 |Qx| typ 1.72 keypref norm 0.011 (QK top sv 0.089) frac A 0.33 T 0.19 X 0.04 Z 0.03
+L0H5 |qbias| 0.26 |Qx| typ 1.39 keypref norm 0.016 (QK top sv 0.076) frac A 0.48 T 0.14 X 0.05 Z 0.23
+L1H0 |qbias| 3.86 |Qx| typ 4.93 keypref norm 1.357 (QK top sv 0.597) frac A 0.21 T 0.13 X 0.00 Z 0.87
+L1H1 |qbias| 4.97 |Qx| typ 6.19 keypref norm 2.285 (QK top sv 0.881) frac A 0.21 T 0.16 X 0.00 Z 0.90
+L1H2 |qbias| 4.68 |Qx| typ 6.72 keypref norm 2.588 (QK top sv 0.994) frac A 0.20 T 0.14 X 0.01 Z 0.91
+L1H3 |qbias| 4.70 |Qx| typ 6.17 keypref norm 2.351 (QK top sv 0.919) frac A 0.20 T 0.13 X 0.01 Z 0.89
+L1H4 |qbias| 4.46 |Qx| typ 6.27 keypref norm 2.290 (QK top sv 0.948) frac A 0.20 T 0.17 X 0.02 Z 0.91
+L1H5 |qbias| 4.20 |Qx| typ 6.23 keypref norm 1.753 (QK top sv 0.893) frac A 0.20 T 0.15 X 0.01 Z 0.89
+L2H0 |qbias| 3.69 |Qx| typ 11.93 keypref norm 1.699 (QK top sv 0.694) frac A 0.18 T 0.14 X 0.04 Z 0.86
+L2H1 |qbias| 2.35 |Qx| typ 11.33 keypref norm 0.745 (QK top sv 0.527) frac A 0.17 T 0.20 X 0.01 Z 0.80
+L2H2 |qbias| 2.29 |Qx| typ 9.89 keypref norm 0.755 (QK top sv 0.607) frac A 0.17 T 0.15 X 0.02 Z 0.83
+L2H3 |qbias| 3.00 |Qx| typ 11.44 keypref norm 1.462 (QK top sv 0.562) frac A 0.19 T 0.16 X 0.01 Z 0.88
+L2H4 |qbias| 3.21 |Qx| typ 11.97 keypref norm 1.577 (QK top sv 0.628) frac A 0.19 T 0.17 X 0.01 Z 0.87
+L2H5 |qbias| 3.25 |Qx| typ 11.68 keypref norm 1.509 (QK top sv 0.637) frac A 0.20 T 0.18 X 0.02 Z 0.86
+L3H0 |qbias| 1.26 |Qx| typ 11.92 keypref norm 0.258 (QK top sv 0.451) frac A 0.04 T 0.07 X 0.07 Z 0.15
+L3H1 |qbias| 1.42 |Qx| typ 10.73 keypref norm 0.241 (QK top sv 0.328) frac A 0.05 T 0.06 X 0.10 Z 0.04
+L3H2 |qbias| 1.19 |Qx| typ 9.63 keypref norm 0.290 (QK top sv 0.470) frac A 0.15 T 0.12 X 0.03 Z 0.60
+L3H3 |qbias| 1.21 |Qx| typ 10.04 keypref norm 0.360 (QK top sv 0.497) frac A 0.18 T 0.14 X 0.01 Z 0.67
+L3H4 |qbias| 1.32 |Qx| typ 10.85 keypref norm 0.307 (QK top sv 0.529) frac A 0.14 T 0.12 X 0.05 Z 0.53
+L3H5 |qbias| 1.10 |Qx| typ 7.16 keypref norm 0.165 (QK top sv 0.259) frac A 0.05 T 0.06 X 0.06 Z 0.04
+
+```

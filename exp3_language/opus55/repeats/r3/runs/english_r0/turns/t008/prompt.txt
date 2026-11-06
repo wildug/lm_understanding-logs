@@ -1,0 +1,21 @@
+OUTPUT of run 7 of at most 100:
+```
+k 23 baseline 0.06 L3 head OV energy in proj3 top-k: [0.098 0.422 0.102 0.092 0.082 0.085]
+k 25 baseline 0.065 L3 head OV energy in proj3 top-k: [0.102 0.442 0.133 0.099 0.088 0.134]
+k 27 baseline 0.07 L3 head OV energy in proj3 top-k: [0.107 0.456 0.14  0.103 0.092 0.144]
+k 29 baseline 0.076 L3 head OV energy in proj3 top-k: [0.118 0.468 0.15  0.112 0.102 0.152]
+k 31 baseline 0.081 L3 head OV energy in proj3 top-k: [0.161 0.503 0.196 0.174 0.158 0.197]
+W_proj.2 0.114
+W_proj.1 0.081
+W_proj.0 0.143
+W_o.2 0.063
+W_o.1 0.072
+W_o.0 0.106
+read W_q.3 0.072
+read W_k.3 0.073
+read W_v.3 0.093
+read W_fc.3 0.086
+read W_fc.2 0.088
+ln weight inside P vs outside: lnf unknown; ln2_w.3 mean diag in P 1.265256404876709 1.2777737379074097
+
+```

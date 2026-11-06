@@ -1,0 +1,18 @@
+**Observations:**
+- **Border walls (channel 3) have a clear, consistent signature.** Every top-border obstacle row (inputs 3, 8, 13, …, 48) and the left-border row for row 1 (input 53) puts its largest weights on hidden units 2, 3, 6 and 7. Input 3 gives `-0.180 -0.080 0.191 0.275 … 0.150 0.208`, and input 53 gives `0.038 -0.104 0.336 0.197 … 0.113 0.203`. These act as a near-constant "wall" offset to those units.
+- **Border cells on channels 0, 1, 2 and 4 are small.** Only the wall channel is active there, so the network treats the border as a fixed backdrop.
+- **Interior channels 0, 1 and 4 carry the largest weights I found.** For row 1, the rows for (1,1) channel 0 (input 55) and (1,1) channel 4 (input 59) are large. Input 55 is `-0.694 -1.615 -1.207 0.146 … 2.697 … -2.474 … -2.322 … 1.806`. Channel 1 is large at (1,2) (input 61: `-1.683 -3.169 2.039 0.898 …`) and (1,3) (input 66). Channel 4 is large at (1,2) and (1,3) as well. Many lower-board rows are also large, but I could not map them reliably by hand.
+- **Interior obstacle channel 3 is small.** Inputs 58, 63 and 68 are small, so the network does not seem to rely on walls inside the playfield.
+- **Reward channel 2 has the smallest weights.** The channel-2 rows I checked are mostly about 0.05–0.1 in magnitude. The network does not appear to look for reward targets directly. It may rely on a fixed goal location instead.
+- **Output layer:** `b3 = 0.931 1.261 1.065 0.861 0.855`, so up (action 1) has the highest bias and down (action 2) is next. No-op, left and right sit close together. Across W3, columns 3 and 4 (left and right) move almost in lockstep, e.g. unit 1 `0.489 0.489`, unit 17 `1.095 0.970`, unit 23 `1.081 1.053`, unit 28 `-1.169 -1.028`. Column 0 (no-op) also tracks them in many rows. Up and down are the distinct outputs: unit 2 `0.133 1.003 1.898 0.059 0.046` pushes down, unit 18 `-1.399 -1.370 1.587 -1.283 -1.215` pushes down, and unit 17 `0.684 1.549 -0.541 1.095 0.970` pushes up.
+
+**Reasoning:**
+The strongest structure is vertical. The network separates up from down, and left and right are nearly indistinguishable from each other and from no-op. So the policy's real decisions are vertical. That fits a game where the agent mainly moves up toward a fixed goal at the top and retreats down, with horizontal movement mostly irrelevant. The large weights on moving-object channels (1, with 4 for motion) suggest the agent watches objects moving through the playfield. The small channel-2 weights and the lack of interior-wall weights suggest the goal is at a fixed location and the playfield is open. Games with interior walls (Pac-Man, Sokoban, maze games) are less likely. Games where left/right movement is central, such as Space Invaders or Pong, are ruled out by the near-identical left and right outputs. Freeway, where the chicken crosses horizontally moving traffic toward a goal at the top, fits best. Its minimal action set is effectively up, down and no-op. Frogger-like crossing games are a close second.
+
+I traced the indices exactly only for the border rows and a few interior cells, so these conclusions are partial.
+
+**Game:** Most likely Freeway (Atari) or a similar vertical road-crossing game: the agent crosses horizontally moving traffic toward a fixed goal row at the top, and up/down are the only meaningful moves.
+
+**Description:** The agent moves up through lanes of moving objects toward a fixed goal at the top, mostly by moving up and retreating down, with left and right barely used. Reward comes from reaching the top; collisions with moving objects set the agent back.
+
+**Confidence:** 35%

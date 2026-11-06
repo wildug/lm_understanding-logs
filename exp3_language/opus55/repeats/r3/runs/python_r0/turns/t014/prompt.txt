@@ -1,0 +1,11 @@
+OUTPUT of run 13 of at most 100:
+```
+L0H0 QK frac TT 0.01 TN 0.02 NT 0.34 NN 0.63 | Wv frac T 0.10 N 0.90
+L0H1 QK frac TT 0.01 TN 0.04 NT 0.05 NN 0.91 | Wv frac T 0.66 N 0.34
+L0H2 QK frac TT 0.02 TN 0.05 NT 0.19 NN 0.73 | Wv frac T 0.36 N 0.64
+L0H3 QK frac TT 0.02 TN 0.05 NT 0.21 NN 0.72 | Wv frac T 0.20 N 0.80
+L0H4 QK frac TT 0.00 TN 0.06 NT 0.06 NN 0.88 | Wv frac T 0.07 N 0.93
+L0H5 QK frac TT 0.00 TN 0.04 NT 0.04 NN 0.92 | Wv frac T 0.64 N 0.36
+W_fc.0 in T frac 0.17916507
+
+```

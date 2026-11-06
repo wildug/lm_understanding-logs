@@ -1,0 +1,25 @@
+OUTPUT of run 7 of at most 100:
+```
+P dim 20 baseline frac 0.052083333333333336
+F dim 3
+overlap P with F: 0.035810523
+L1H0: Q in P 0.05 K in P 0.16 V in P 0.04 | Q in F 0.03 K in F 0.51 | QK PxP energy 0.014
+L1H1: Q in P 0.05 K in P 0.17 V in P 0.04 | Q in F 0.02 K in F 0.55 | QK PxP energy 0.015
+L1H2: Q in P 0.04 K in P 0.17 V in P 0.04 | Q in F 0.02 K in F 0.60 | QK PxP energy 0.018
+L1H3: Q in P 0.05 K in P 0.17 V in P 0.04 | Q in F 0.02 K in F 0.57 | QK PxP energy 0.018
+L1H4: Q in P 0.05 K in P 0.18 V in P 0.04 | Q in F 0.02 K in F 0.60 | QK PxP energy 0.021
+L1H5: Q in P 0.05 K in P 0.17 V in P 0.03 | Q in F 0.02 K in F 0.59 | QK PxP energy 0.017
+L2H0: Q in P 0.04 K in P 0.09 V in P 0.04 | Q in F 0.01 K in F 0.18 | QK PxP energy 0.004
+L2H1: Q in P 0.04 K in P 0.07 V in P 0.04 | Q in F 0.01 K in F 0.10 | QK PxP energy 0.003
+L2H2: Q in P 0.05 K in P 0.08 V in P 0.04 | Q in F 0.01 K in F 0.18 | QK PxP energy 0.006
+L2H3: Q in P 0.04 K in P 0.09 V in P 0.04 | Q in F 0.01 K in F 0.22 | QK PxP energy 0.005
+L2H4: Q in P 0.04 K in P 0.09 V in P 0.04 | Q in F 0.01 K in F 0.20 | QK PxP energy 0.005
+L2H5: Q in P 0.04 K in P 0.09 V in P 0.04 | Q in F 0.01 K in F 0.19 | QK PxP energy 0.005
+L3H0: Q in P 0.05 K in P 0.05 V in P 0.05 | Q in F 0.00 K in F 0.03 | QK PxP energy 0.003
+L3H1: Q in P 0.04 K in P 0.05 V in P 0.04 | Q in F 0.01 K in F 0.00 | QK PxP energy 0.004
+L3H2: Q in P 0.05 K in P 0.07 V in P 0.04 | Q in F 0.01 K in F 0.09 | QK PxP energy 0.004
+L3H3: Q in P 0.05 K in P 0.08 V in P 0.05 | Q in F 0.01 K in F 0.11 | QK PxP energy 0.005
+L3H4: Q in P 0.05 K in P 0.06 V in P 0.05 | Q in F 0.00 K in F 0.06 | QK PxP energy 0.003
+L3H5: Q in P 0.05 K in P 0.05 V in P 0.05 | Q in F 0.01 K in F 0.01 | QK PxP energy 0.003
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of run 33 of at most 100:
+```
+20 10.92 top coords [318 212 150 243 154 187] energy top5 0.16
+21 8.73 top coords [ 22 103 169 365 364  77] energy top5 0.12
+22 8.25 top coords [108 177  31 359 303 189] energy top5 0.11
+23 8.12 top coords [281  69  94 232 243 315] energy top5 0.09
+24 5.79 top coords [ 90 214  53  52  45 238] energy top5 0.33
+25 5.24 top coords [ 90  53 342 195 346 178] energy top5 0.28
+26 4.50 top coords [242  64 157 243  89  28] energy top5 0.14
+27 3.58 top coords [329  53  89  76  90  45] energy top5 0.22
+28 3.22 top coords [214 288   9 294 349 351] energy top5 0.25
+29 3.11 top coords [288 214 132 189 355  89] energy top5 0.26
+30 3.02 top coords [ 89 349  18 189   9 294] energy top5 0.20
+31 2.91 top coords [238 189 221  62 362 349] energy top5 0.17
+typical clean [0.11, 0.2, 0.1, 0.08, 0.09, 0.1, 0.08, 0.08, 0.11, 0.1, 0.09, 0.28, 0.11, 0.13, 0.11, 0.12, 0.15, 0.1, 0.12, 0.13]
+
+```

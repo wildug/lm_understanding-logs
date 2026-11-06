@@ -1,0 +1,10 @@
+OUTPUT of run 16 of at most 100:
+```
+angles T vs To [0.51 0.44 0.41 0.39 0.34 0.31 0.28 0.27 0.22 0.22 0.2  0.18 0.17 0.17 0.15 0.13 0.11 0.1  0.1  0.09 0.05 0.03 0.02 0.  ]
+L3H1 ind: tr/|A| +3.06  realpos 20  |A| 0.143 | tok-tok: tr/|A| +0.87  realpos 15  |A| 0.138 | prev-prev: tr/|A| +1.96  realpos 18  |A| 0.186 | R1R2: tr/|A| +0.55  realpos 14  |A| 0.110 | R1R1: tr/|A| +2.85  realpos 21  |A| 0.134
+L3H0 ind: tr/|A| -0.16  realpos 11  |A| 0.081 | tok-tok: tr/|A| +1.00  realpos 15  |A| 0.159 | prev-prev: tr/|A| +1.28  realpos 15  |A| 0.151 | R1R2: tr/|A| -0.12  realpos 12  |A| 0.141 | R1R1: tr/|A| +1.31  realpos 16  |A| 0.136
+L3H4 ind: tr/|A| -0.35  realpos 10  |A| 0.056 | tok-tok: tr/|A| +0.31  realpos 13  |A| 0.113 | prev-prev: tr/|A| +0.30  realpos 13  |A| 0.105 | R1R2: tr/|A| -0.08  realpos 13  |A| 0.125 | R1R1: tr/|A| +0.53  realpos 13  |A| 0.118
+L2H0 ind: tr/|A| -0.37  realpos 11  |A| 0.104 | tok-tok: tr/|A| -0.48  realpos 11  |A| 0.202 | prev-prev: tr/|A| -0.44  realpos 8  |A| 0.195 | R1R2: tr/|A| -0.26  realpos 12  |A| 0.168 | R1R1: tr/|A| +0.04  realpos 11  |A| 0.163
+L1H2 ind: tr/|A| +0.62  realpos 12  |A| 0.088 | tok-tok: tr/|A| -2.47  realpos 0  |A| 0.230 | prev-prev: tr/|A| -0.82  realpos 7  |A| 0.208 | R1R2: tr/|A| +0.14  realpos 11  |A| 0.088 | R1R1: tr/|A| -0.98  realpos 6  |A| 0.084
+
+```

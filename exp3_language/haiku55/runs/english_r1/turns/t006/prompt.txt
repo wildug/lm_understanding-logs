@@ -1,0 +1,28 @@
+OUTPUT of run 5 of at most 100:
+```
+L0H0 QK: |QK|=3.0 realmass=-0.436 imagmass=0.441 sym_posfrac=0.432 top|eig|=[0.5 0.3 0.3]
+L0H1 QK: |QK|=1.8 realmass=-0.361 imagmass=0.468 sym_posfrac=0.439 top|eig|=[0.6 0.3 0.1]
+L0H2 QK: |QK|=182.4 realmass=0.047 imagmass=0.602 sym_posfrac=0.526 top|eig|=[46.8 46.8 42.8]
+L0H3 QK: |QK|=11.4 realmass=-0.381 imagmass=0.246 sym_posfrac=0.411 top|eig|=[2.4 1.8 1.8]
+L0H4 QK: |QK|=6.6 realmass=-0.697 imagmass=0.246 sym_posfrac=0.369 top|eig|=[2.5 0.8 0.6]
+L0H5 QK: |QK|=2.6 realmass=-0.288 imagmass=0.486 sym_posfrac=0.456 top|eig|=[0.6 0.1 0.1]
+L1H0 QK: |QK|=23.7 realmass=-0.698 imagmass=0.344 sym_posfrac=0.361 top|eig|=[3.1 3.  3. ]
+L1H1 QK: |QK|=35.5 realmass=-0.691 imagmass=0.328 sym_posfrac=0.340 top|eig|=[5.5 4.2 4.2]
+L1H2 QK: |QK|=41.8 realmass=-0.731 imagmass=0.355 sym_posfrac=0.316 top|eig|=[6.2 5.5 5.5]
+L1H3 QK: |QK|=36.8 realmass=-0.686 imagmass=0.312 sym_posfrac=0.343 top|eig|=[6.6 4.6 3.9]
+L1H4 QK: |QK|=37.4 realmass=-0.726 imagmass=0.326 sym_posfrac=0.337 top|eig|=[4.6 4.6 4.4]
+L1H5 QK: |QK|=36.2 realmass=-0.636 imagmass=0.390 sym_posfrac=0.355 top|eig|=[4.3 4.3 4.2]
+L2H0 QK: |QK|=38.6 realmass=0.025 imagmass=0.641 sym_posfrac=0.504 top|eig|=[3.3 3.3 3.1]
+L2H1 QK: |QK|=33.1 realmass=0.136 imagmass=0.553 sym_posfrac=0.521 top|eig|=[2.1 2.  2. ]
+L2H2 QK: |QK|=25.2 realmass=-0.313 imagmass=0.564 sym_posfrac=0.452 top|eig|=[1.7 1.7 1.7]
+L2H3 QK: |QK|=32.8 realmass=-0.167 imagmass=0.596 sym_posfrac=0.474 top|eig|=[3.3 3.3 1.9]
+L2H4 QK: |QK|=36.8 realmass=-0.096 imagmass=0.614 sym_posfrac=0.485 top|eig|=[3.4 3.4 2. ]
+L2H5 QK: |QK|=35.4 realmass=-0.135 imagmass=0.614 sym_posfrac=0.478 top|eig|=[3.3 3.3 2.2]
+L3H0 QK: |QK|=31.2 realmass=0.617 imagmass=0.485 sym_posfrac=0.605 top|eig|=[2.6 2.3 2.3]
+L3H1 QK: |QK|=25.8 realmass=0.857 imagmass=0.334 sym_posfrac=0.738 top|eig|=[2.6 2.6 2.6]
+L3H2 QK: |QK|=21.0 realmass=0.074 imagmass=0.602 sym_posfrac=0.511 top|eig|=[1.8 1.8 1.3]
+L3H3 QK: |QK|=22.3 realmass=0.032 imagmass=0.658 sym_posfrac=0.505 top|eig|=[2.1 2.1 1.3]
+L3H4 QK: |QK|=26.0 realmass=0.239 imagmass=0.618 sym_posfrac=0.535 top|eig|=[1.6 1.6 1.5]
+L3H5 QK: |QK|=11.9 realmass=0.056 imagmass=0.553 sym_posfrac=0.509 top|eig|=[1.2 1.2 1.1]
+
+```

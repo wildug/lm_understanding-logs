@@ -1,0 +1,32 @@
+OUTPUT of run 6 of at most 100:
+```
+P dim (384, 32)
+L0H0 read-dir frac in P 0.97 | write-dir frac in P 0.48 | query-dir frac in P 0.88 key-dir frac in P 0.45
+L0H1 read-dir frac in P 0.96 | write-dir frac in P 0.49 | query-dir frac in P 0.74 key-dir frac in P 0.51
+L0H2 read-dir frac in P 0.16 | write-dir frac in P 0.12 | query-dir frac in P 1.00 key-dir frac in P 1.00
+L0H3 read-dir frac in P 0.52 | write-dir frac in P 0.51 | query-dir frac in P 0.90 key-dir frac in P 0.92
+L0H4 read-dir frac in P 0.95 | write-dir frac in P 0.49 | query-dir frac in P 0.63 key-dir frac in P 0.51
+L0H5 read-dir frac in P 0.95 | write-dir frac in P 0.40 | query-dir frac in P 0.92 key-dir frac in P 0.57
+L0H0 energy-in-P: Wq 0.64 Wk 0.31 Wv 0.81 (P dim/384=0.08)
+L0H1 energy-in-P: Wq 0.44 Wk 0.32 Wv 0.80 (P dim/384=0.08)
+L0H2 energy-in-P: Wq 0.92 Wk 0.94 Wv 0.27 (P dim/384=0.08)
+L0H3 energy-in-P: Wq 0.61 Wk 0.68 Wv 0.34 (P dim/384=0.08)
+L0H4 energy-in-P: Wq 0.48 Wk 0.37 Wv 0.67 (P dim/384=0.08)
+L0H5 energy-in-P: Wq 0.66 Wk 0.37 Wv 0.78 (P dim/384=0.08)
+read dir top coords [223  60 311 300 162 246  59 319 178 228] [-0.32 -0.29 -0.29  0.27  0.24  0.23  0.21  0.21  0.21 -0.19] ln1_w there [0.98 0.98 0.94 0.94 1.03 0.88 0.89 0.79 0.89 0.84]
+write dir top coords [222  78  72 360 103 273  25 254 197 307] [ 0.65  0.64 -0.3   0.17 -0.09 -0.08 -0.08  0.07  0.05 -0.04]
+participation ratio read 20.1 write 2.8
+L1H0 top query dirs frac in P: [np.float32(0.07), np.float32(0.17), np.float32(0.09)] key dirs: [np.float32(0.41), np.float32(0.4), np.float32(0.14)]
+L1H1 top query dirs frac in P: [np.float32(0.13), np.float32(0.15), np.float32(0.11)] key dirs: [np.float32(0.34), np.float32(0.45), np.float32(0.15)]
+L1H2 top query dirs frac in P: [np.float32(0.16), np.float32(0.14), np.float32(0.09)] key dirs: [np.float32(0.35), np.float32(0.48), np.float32(0.12)]
+L1H3 top query dirs frac in P: [np.float32(0.14), np.float32(0.16), np.float32(0.09)] key dirs: [np.float32(0.36), np.float32(0.47), np.float32(0.13)]
+L1H4 top query dirs frac in P: [np.float32(0.14), np.float32(0.14), np.float32(0.13)] key dirs: [np.float32(0.38), np.float32(0.48), np.float32(0.08)]
+L1H5 top query dirs frac in P: [np.float32(0.16), np.float32(0.12), np.float32(0.11)] key dirs: [np.float32(0.35), np.float32(0.45), np.float32(0.17)]
+L1H0 query top1 . r = 0.02, top2 . r = -0.08
+L1H1 query top1 . r = 0.03, top2 . r = 0.04
+L1H2 query top1 . r = -0.04, top2 . r = -0.03
+L1H3 query top1 . r = -0.04, top2 . r = -0.01
+L1H4 query top1 . r = -0.01, top2 . r = 0.03
+L1H5 query top1 . r = 0.11, top2 . r = -0.02
+
+```

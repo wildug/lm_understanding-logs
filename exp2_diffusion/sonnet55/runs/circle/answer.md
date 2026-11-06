@@ -1,0 +1,39 @@
+**Observations:**
+- **Output biases b3.** Laid out on the 12x12 grid, they are about -0.5 to -0.6 along the border, for example row 0 starts -0.551 -0.602 -0.555 and the last column is about -0.58. They rise to about 0 or slightly above in rows 2-8, columns 3-8, for example 0.029, 0.012, 0.049 and 0.181. So the average image is dark at the edges and brighter in the centre, which points to a figure centred on a dark background.
+- **W3 rows.** Many hidden units write compact, localised strokes. Several units have large positive weights along a stroke, and the others have large negative weights along a stroke:
+  - One unit has a horizontal bar at pixels 27-30 (row 2, columns 3-6) with weights 0.295, 0.467, 0.500 and 0.393.
+  - One unit has a slanted line of positive weights near pixels 14-16, 25-26 and 37, for example 0.351, 0.552 and 0.577.
+  - One unit has a vertical bar at pixels 50, 62, 74 and 86 (column 2) with weights 0.395, 0.501, 0.472 and 0.353.
+  - One unit has a vertical bar on the right at pixels 70 and 82 (column 10), with weights of about 0.52.
+  - One unit has a bottom bar at pixels 128-131, with weights 0.419, 0.525 and 0.582.
+  - Several units have large negative weights along diagonal or curved strokes.
+- **W3 offset units.** Some units have small, nearly uniform negative weights over the whole image. These act as a global brightness or contrast control.
+- **W1.** The largest input weights sit on the pixels in the central region. Border pixels have weights near 0.00x, so the network ignores the border and the output there comes from b3 alone.
+- **Step encoding.** The step inputs (the last 16 rows of W1) have large weights, around 0.5 to 1.4, on a few units. These units gate the prediction by noise level: a blurry mean image at high t, and sharp strokes at low t.
+
+**Reasoning:**
+- The training set is not a uniform field, not noise, and not a single fixed image. The stroke-like W3 patterns, with their thin lines, bars and diagonals, and the dark borders point to a set of glyph-like line drawings in the middle of the grid.
+- Full-frame textures, checkerboards and fills are ruled out, because the border weights and biases force the edges to stay black.
+- Because the network has several distinct stroke units rather than one template, the generated images should differ from one another. They are probably combinations of horizontal, vertical and diagonal strokes.
+- I could not identify the exact glyph family, such as digits or letters, from the weights without running anything.
+
+**Images:**
+The model should generate white, thin-to-medium stroke figures about 8-9 pixels tall and 6-8 wide. They sit in the middle of the 12x12 canvas on a black background, with a clean black margin of at least 1-2 pixels. A typical figure combines a horizontal bar near the top (rows 2-3) with a slanted or vertical stroke running down from it, a bit like a "7" or "Z"-like character. Other samples would use bars on the left, right or bottom instead.
+
+**Example:**
+```
+............
+............
+..#####.....
+.....##.....
+....##......
+...##.......
+...##.......
+..##........
+..##........
+............
+............
+............
+```
+
+**Confidence:** 15%

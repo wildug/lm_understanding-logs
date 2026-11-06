@@ -1,0 +1,23 @@
+OUTPUT of run 8 of at most 100:
+```
+fc0 read ratios: T:2.5 P:0.9 O4:0.6 O1:1.5 O5:1.8 O2:1.4 O3:2.3
+L1H0 top q×k blocks (ratio vs random): O4xO4:1001 M0xO4:356 O4xO3:172 O4xP:93 O1xO4:84 TxO4:70 O4xO2:58 O5xO4:55 M0xO3:40 M0xP:33
+L1H1 top q×k blocks (ratio vs random): O4xO4:1828 M0xO4:731 O4xO3:245 O4xP:189 O1xO4:160 M0xP:103 O5xO4:99 TxO4:99 O4xO2:91 PxO4:82
+L1H2 top q×k blocks (ratio vs random): O4xO4:1654 M0xO4:637 O4xO3:217 O4xP:156 TxO4:126 O5xO4:92 O4xO2:81 M0xP:69 PxO4:64 O1xO4:55
+L1H3 top q×k blocks (ratio vs random): O4xO4:2514 M0xO4:601 O4xO3:334 O4xP:236 O1xO4:166 TxO4:143 O4xO2:119 O5xO4:115 PxO4:91 M0xP:69
+L1H4 top q×k blocks (ratio vs random): O4xO4:1983 M0xO4:645 O4xO3:273 O4xP:197 PxO4:175 O5xO4:140 O4xO2:101 O1xO4:86 M0xP:82 TxO4:82
+L1H5 top q×k blocks (ratio vs random): O4xO4:1294 M0xO4:559 O4xO3:186 O4xP:119 O5xO4:115 O1xO4:113 TxO4:110 M0xP:69 PxO4:65 O4xO2:64
+L2H0 top q×k blocks (ratio vs random): O4xO4:135 O4xO3:32 A10xO4:25 PxO4:23 M0xO4:18 O4xP:12 O4xO2:11 O5xO4:10 A12xO4:8 A10xA10:7
+L2H1 top q×k blocks (ratio vs random): A12xA12:8 A13xA13:8 A10xA10:7 A14xA14:6 O5xA13:6 O5xA14:5 O4xO4:5 PxP:5 A10xA13:5 A10xO4:5
+L2H2 top q×k blocks (ratio vs random): O4xO4:364 O4xO3:67 A10xO4:50 PxO4:43 O4xP:37 M0xO4:23 O4xO2:19 O5xO4:15 PxO3:13 A14xO4:13
+L2H3 top q×k blocks (ratio vs random): O4xO4:456 O4xO3:102 PxO4:59 A10xO4:47 O4xP:45 M0xO4:34 O4xO2:29 A13xO4:18 TxO4:15 O1xO4:9
+L2H4 top q×k blocks (ratio vs random): O4xO4:447 O4xO3:104 M0xO4:47 A10xO4:43 PxO4:39 O4xP:37 O4xO2:31 O5xO4:26 TxO4:22 PxO3:14
+L2H5 top q×k blocks (ratio vs random): O4xO4:62 A10xO4:31 PxO4:26 O4xO3:18 M0xO4:13 A14xO4:7 O4xO2:7 A12xO4:6 A10xM1:5 O4xP:5
+L3H0 top q×k blocks (ratio vs random): A10xO4:7 PxO4:6 O4xO4:6 M0xO4:4 TxO4:3 A15xO4:2 A13xO4:2 O5xO4:2 PxP:2 O4xO3:2
+L3H1 top q×k blocks (ratio vs random): O4xO4:5 TxO5:3 PxO2:3 A12xA12:3 O5xA22:3 PxP:3 M0xO5:2 O5xO5:2 A10xO4:2 M0xA22:2
+L3H2 top q×k blocks (ratio vs random): O4xO4:19 PxO4:16 A10xO4:14 O4xO3:8 A11xO4:4 A10xP:4 M0xO4:4 A13xO4:3 TxO4:3 O1xO4:3
+L3H3 top q×k blocks (ratio vs random): O4xO4:10 A10xO4:5 PxO4:4 O4xO3:4 O4xA21:3 A10xA21:2 M0xA10:2 M0xO4:2 PxO2:2 PxA21:2
+L3H4 top q×k blocks (ratio vs random): A10xO4:18 O4xO4:14 PxO4:9 O4xO3:5 A10xP:5 O5xO4:4 TxO4:4 O1xO4:4 M0xO4:3 A11xO4:3
+L3H5 top q×k blocks (ratio vs random): PxP:14 A14xA14:10 A13xA13:10 A12xA12:8 O5xA22:8 O5xA13:8 A10xA10:7 O5xO5:7 O5xA14:7 O4xO4:6
+
+```

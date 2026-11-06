@@ -1,0 +1,7 @@
+{
+ "turn": 5,
+ "runs": 4,
+ "session": "8e19de48-b1f9-44b7-a403-86b3a8cd235f",
+ "done": true,
+ "next": "OUTPUT of run 4 of at most 100:\n```\nMLP input read-energy in head output subspaces. ratio = energy / (k/384), so 1.0 means no preference.\ntop4 = top-4 left singular vectors of OV; full = all 64 directions of Wo_h\n--- MLP of layer 0 (heads of layers 0..0)\n  L0H0: top4 ratio=   1.71  full64 ratio=  0.76  ovtop_sv=6.90\n  L0H1: top4 ratio=   1.98  full64 ratio=  0.88  ovtop_sv=4.70\n  L0H2: top4 ratio=   1.41  full64 ratio=  0.61  ovtop_sv=4.79\n  L0H3: top4 ratio=   1.44  full64 ratio=  0.61  ovtop_sv=2.17\n  L0H4: top4 ratio=   2.52  full64 ratio=  1.41  ovtop_sv=18.81\n  L0H5: top4 ratio=   2.37  full64 ratio=  1.11  ovtop_sv=5.61\n--- MLP of layer 1 (heads of layers 0..1)\n  L0H0: top4 ratio=   0.90  full64 ratio=  0.73  ovtop_sv=6.90\n  L0H1: top4 ratio=   1.87  full64 ratio=  1.04  ovtop_sv=4.70\n  L0H2: top4 ratio=   0.93  full64 ratio=  0.67  ovtop_sv=4.79\n  L0H3: top4 ratio=   0.61  full64 ratio=  0.67  ovtop_sv=2.17\n  L0H4: top4 ratio=   0.89  full64 ratio=  1.15  ovtop_sv=18.81\n  L0H5: top4 ratio=   5.95  full64 ratio=  1.79  ovtop_sv=5.61\n  L1H0: top4 ratio=   1.98  full64 ratio=  1.50  ovtop_sv=9.93\n  L1H1: top4 ratio=   1.90  full64 ratio=  1.66  ovtop_sv=6.21\n  L1H2: top4 ratio=   2.34  full64 ratio=  1.94  ovtop_sv=6.80\n  L1H3: top4 ratio=   2.62  full64 ratio=  2.05  ovtop_sv=7.12\n  L1H4: top4 ratio=   2.23  full64 ratio=  1.84  ovtop_sv=6.35\n  L1H5: top4 ratio=   1.77  full64 ratio=  1.63  ovtop_sv=5.78\n\n```"
+}

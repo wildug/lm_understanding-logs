@@ -1,0 +1,37 @@
+OUTPUT of run 45 of at most 100:
+```
+random ref [0.58 0.22 0.17 0.1  1.87]
+0 13.82 posQK3 0.2 posQK0 0.3 | V3 2.0 V0 0.8 Vcopy 1.3
+1 11.58 posQK3 0.2 posQK0 0.7 | V3 1.4 V0 0.7 Vcopy 1.2
+2 10.01 posQK3 0.1 posQK0 0.3 | V3 3.1 V0 1.1 Vcopy 2.0
+3 9.08 posQK3 0.1 posQK0 0.6 | V3 3.1 V0 1.8 Vcopy 1.6
+4 8.84 posQK3 0.1 posQK0 0.3 | V3 3.1 V0 1.3 Vcopy 1.7
+5 8.69 posQK3 0.2 posQK0 0.4 | V3 3.3 V0 2.3 Vcopy 1.5
+6 8.38 posQK3 0.1 posQK0 0.2 | V3 3.0 V0 2.0 Vcopy 2.0
+7 8.17 posQK3 0.1 posQK0 0.4 | V3 2.9 V0 1.7 Vcopy 1.5
+8 8.04 posQK3 0.2 posQK0 0.3 | V3 3.2 V0 1.4 Vcopy 1.5
+9 7.67 posQK3 0.2 posQK0 0.4 | V3 3.0 V0 1.8 Vcopy 1.3
+10 7.59 posQK3 0.2 posQK0 0.4 | V3 3.0 V0 1.9 Vcopy 1.5
+11 7.28 posQK3 0.2 posQK0 0.4 | V3 3.0 V0 2.2 Vcopy 1.5
+12 6.93 posQK3 0.1 posQK0 0.4 | V3 3.1 V0 2.8 Vcopy 1.4
+13 6.76 posQK3 0.1 posQK0 0.3 | V3 2.7 V0 2.4 Vcopy 1.1
+14 6.61 posQK3 0.2 posQK0 0.4 | V3 2.6 V0 2.2 Vcopy 1.1
+15 6.41 posQK3 0.2 posQK0 0.5 | V3 3.3 V0 2.4 Vcopy 1.6
+16 6.33 posQK3 0.2 posQK0 0.3 | V3 2.5 V0 2.1 Vcopy 1.4
+17 6.21 posQK3 0.2 posQK0 0.3 | V3 2.6 V0 2.4 Vcopy 1.2
+18 6.08 posQK3 0.1 posQK0 0.4 | V3 2.8 V0 2.8 Vcopy 1.2
+19 5.95 posQK3 0.2 posQK0 0.3 | V3 2.1 V0 2.0 Vcopy 1.4
+20 5.78 posQK3 0.2 posQK0 0.5 | V3 2.5 V0 2.3 Vcopy 1.2
+21 5.54 posQK3 0.1 posQK0 0.3 | V3 2.6 V0 2.6 Vcopy 1.2
+22 5.41 posQK3 0.2 posQK0 0.4 | V3 2.4 V0 1.7 Vcopy 1.5
+23 5.14 posQK3 0.2 posQK0 0.3 | V3 2.1 V0 2.8 Vcopy 1.2
+24 4.95 posQK3 0.2 posQK0 0.4 | V3 2.3 V0 4.8 Vcopy 1.1
+25 4.67 posQK3 0.2 posQK0 0.3 | V3 1.3 V0 1.7 Vcopy 1.1
+26 4.35 posQK3 0.3 posQK0 0.3 | V3 0.8 V0 1.4 Vcopy 1.1
+27 3.70 posQK3 0.2 posQK0 0.3 | V3 0.7 V0 0.7 Vcopy 1.1
+28 3.53 posQK3 0.1 posQK0 0.3 | V3 0.7 V0 0.8 Vcopy 1.2
+29 3.46 posQK3 0.2 posQK0 0.3 | V3 0.8 V0 0.9 Vcopy 1.0
+30 3.25 posQK3 0.1 posQK0 0.2 | V3 0.8 V0 0.7 Vcopy 0.9
+31 3.05 posQK3 0.2 posQK0 0.2 | V3 0.8 V0 0.9 Vcopy 1.0
+
+```

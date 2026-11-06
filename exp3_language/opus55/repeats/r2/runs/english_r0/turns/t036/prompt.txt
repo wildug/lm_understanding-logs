@@ -1,0 +1,20 @@
+OUTPUT of run 35 of at most 100:
+```
+23 W_o.3 energy frac in top-23 of W_proj.3: 0.137 (random 0.060)
+23 W_o.2 energy frac in top-23 of W_proj.3: 0.051 (random 0.060)
+23 W_proj.2 energy frac in top-23 of W_proj.3: 0.097 (random 0.060)
+28 W_o.3 energy frac in top-28 of W_proj.3: 0.169 (random 0.073)
+28 W_o.2 energy frac in top-28 of W_proj.3: 0.060 (random 0.073)
+28 W_proj.2 energy frac in top-28 of W_proj.3: 0.111 (random 0.073)
+30 W_o.3 energy frac in top-30 of W_proj.3: 0.203 (random 0.078)
+30 W_o.2 energy frac in top-30 of W_proj.3: 0.065 (random 0.078)
+30 W_proj.2 energy frac in top-30 of W_proj.3: 0.116 (random 0.078)
+L3H0 OV frac in top28 0.110; top-5 output dirs frac: [0.08, 0.31, 0.08, 0.09, 0.09]
+L3H1 OV frac in top28 0.463; top-5 output dirs frac: [0.46, 0.35, 0.41, 0.47, 0.51]
+L3H2 OV frac in top28 0.141; top-5 output dirs frac: [0.42, 0.08, 0.24, 0.07, 0.15]
+L3H3 OV frac in top28 0.106; top-5 output dirs frac: [0.37, 0.07, 0.05, 0.1, 0.04]
+L3H4 OV frac in top28 0.094; top-5 output dirs frac: [0.24, 0.2, 0.04, 0.07, 0.1]
+L3H5 OV frac in top28 0.147; top-5 output dirs frac: [0.31, 0.11, 0.12, 0.14, 0.06]
+W_fc.3 read frac of top28: 0.084
+
+```

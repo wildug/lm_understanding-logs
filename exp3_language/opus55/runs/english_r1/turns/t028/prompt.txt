@@ -1,0 +1,11 @@
+OUTPUT of run 27 of at most 100:
+```
+0 sv 17.98 top coords [164 306 368 291 365 221 248 117] [ 0.22  0.21 -0.18 -0.18 -0.16 -0.15  0.15 -0.15] | in O2 sub 0.24 in U3 0.23 groupB energy 0.93
+1 sv 10.36 top coords [376 367  63   5 292  42 375 199] [-0.2   0.18 -0.17  0.17  0.17 -0.13 -0.13  0.12] | in O2 sub 0.2 in U3 0.28 groupB energy 0.89
+2 sv 7.61 top coords [379 155 176 164 380 225 361 220] [-0.29  0.26  0.23 -0.2   0.19 -0.15  0.14  0.14] | in O2 sub 0.29 in U3 0.11 groupB energy 0.89
+3 sv 7.51 top coords [161 309  55  37 150 186 261 338] [ 0.25 -0.19  0.18  0.18 -0.17  0.17  0.17  0.16] | in O2 sub 0.27 in U3 0.03 groupB energy 0.91
+4 sv 7.12 top coords [ 31 261 212 200  18 172 241 309] [ 0.21  0.2   0.18 -0.17 -0.16  0.15 -0.15 -0.15] | in O2 sub 0.55 in U3 0.08 groupB energy 0.86
+5 sv 6.83 top coords [118 164 155  18 335 379 371 241] [ 0.21  0.2  -0.2   0.19 -0.18 -0.18  0.17 -0.16] | in O2 sub 0.34 in U3 0.04 groupB energy 0.91
+neurons with |load|>2: 12 sign split 12 0
+
+```

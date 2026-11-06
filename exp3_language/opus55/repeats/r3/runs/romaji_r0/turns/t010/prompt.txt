@@ -1,0 +1,44 @@
+OUTPUT of run 9 of at most 100:
+```
+reading enrichment (1 = random)
+MLP1: a0h0 0.8 a0h1 0.3 a0h2 0.2 a0h3 2.8 a0h4 0.3 a0h5 0.0 mlp0 2.4 attn1 2.4 mlp1 1.0 attn2 0.9 mlp2 1.0
+MLP2: a0h0 0.9 a0h1 0.3 a0h2 0.2 a0h3 1.4 a0h4 0.3 a0h5 0.1 mlp0 1.4 attn1 1.1 mlp1 1.2 attn2 2.0 mlp2 1.2
+MLP3: a0h0 0.9 a0h1 0.3 a0h2 0.3 a0h3 1.2 a0h4 0.3 a0h5 0.2 mlp0 1.3 attn1 0.9 mlp1 1.1 attn2 1.0 mlp2 1.4
+L1H0 V: a0h0 0.8 a0h1 0.1 a0h2 0.1 a0h3 4.8 a0h4 0.1 a0h5 0.0 mlp0 3.5 attn1 0.8 mlp1 1.1 attn2 0.8 mlp2 1.1
+L1H1 V: a0h0 0.7 a0h1 0.1 a0h2 0.1 a0h3 5.4 a0h4 0.1 a0h5 0.0 mlp0 4.1 attn1 0.8 mlp1 1.0 attn2 0.7 mlp2 1.0
+L1H2 V: a0h0 0.9 a0h1 0.1 a0h2 0.1 a0h3 4.7 a0h4 0.1 a0h5 0.0 mlp0 3.5 attn1 0.9 mlp1 1.2 attn2 0.8 mlp2 1.1
+L1H3 V: a0h0 0.7 a0h1 0.2 a0h2 0.1 a0h3 4.7 a0h4 0.2 a0h5 0.1 mlp0 3.9 attn1 0.8 mlp1 1.0 attn2 0.7 mlp2 1.0
+L1H4 V: a0h0 1.1 a0h1 0.1 a0h2 0.1 a0h3 3.9 a0h4 0.1 a0h5 0.0 mlp0 3.3 attn1 1.0 mlp1 1.1 attn2 0.8 mlp2 1.1
+L1H5 V: a0h0 0.7 a0h1 0.1 a0h2 0.1 a0h3 5.2 a0h4 0.1 a0h5 0.0 mlp0 4.1 attn1 0.8 mlp1 1.1 attn2 0.7 mlp2 1.1
+L2H0 V: a0h0 1.1 a0h1 0.1 a0h2 0.1 a0h3 1.2 a0h4 0.1 a0h5 0.0 mlp0 1.2 attn1 0.9 mlp1 3.1 attn2 1.0 mlp2 1.2
+L2H1 V: a0h0 0.9 a0h1 0.1 a0h2 0.1 a0h3 1.4 a0h4 0.1 a0h5 0.0 mlp0 1.4 attn1 1.0 mlp1 2.6 attn2 1.0 mlp2 1.2
+L2H2 V: a0h0 1.0 a0h1 0.1 a0h2 0.0 a0h3 1.1 a0h4 0.1 a0h5 0.0 mlp0 1.3 attn1 0.9 mlp1 3.3 attn2 1.3 mlp2 1.2
+L2H3 V: a0h0 1.0 a0h1 0.1 a0h2 0.1 a0h3 1.6 a0h4 0.1 a0h5 0.0 mlp0 1.4 attn1 1.0 mlp1 2.2 attn2 1.1 mlp2 1.1
+L2H4 V: a0h0 0.8 a0h1 0.1 a0h2 0.1 a0h3 1.7 a0h4 0.1 a0h5 0.1 mlp0 1.5 attn1 1.0 mlp1 1.9 attn2 0.9 mlp2 1.1
+L2H5 V: a0h0 0.8 a0h1 0.1 a0h2 0.1 a0h3 1.4 a0h4 0.1 a0h5 0.0 mlp0 1.4 attn1 1.0 mlp1 2.3 attn2 1.0 mlp2 1.2
+L3H0 V: a0h0 1.0 a0h1 0.1 a0h2 0.2 a0h3 1.0 a0h4 0.1 a0h5 0.2 mlp0 1.2 attn1 0.9 mlp1 1.2 attn2 1.1 mlp2 2.7
+L3H1 V: a0h0 1.0 a0h1 0.2 a0h2 0.2 a0h3 1.3 a0h4 0.2 a0h5 0.2 mlp0 1.2 attn1 0.9 mlp1 1.2 attn2 1.0 mlp2 1.7
+L3H2 V: a0h0 0.8 a0h1 0.1 a0h2 0.1 a0h3 1.0 a0h4 0.1 a0h5 0.1 mlp0 1.1 attn1 0.8 mlp1 1.2 attn2 1.0 mlp2 2.6
+L3H3 V: a0h0 0.8 a0h1 0.1 a0h2 0.1 a0h3 0.9 a0h4 0.1 a0h5 0.1 mlp0 1.1 attn1 0.6 mlp1 0.8 attn2 0.7 mlp2 0.8
+L3H4 V: a0h0 1.0 a0h1 0.1 a0h2 0.1 a0h3 1.0 a0h4 0.1 a0h5 0.1 mlp0 0.9 attn1 0.8 mlp1 1.3 attn2 1.0 mlp2 4.3
+L3H5 V: a0h0 0.9 a0h1 0.1 a0h2 0.1 a0h3 1.1 a0h4 0.1 a0h5 0.1 mlp0 1.1 attn1 0.9 mlp1 1.2 attn2 1.1 mlp2 2.9
+L1H0 cos(q_i,k_i) top8 [ 0.02  0.13 -0.24 -0.25 -0.46 -0.39 -0.32 -0.4 ]  trace/|QK| -0.88
+L1H1 cos(q_i,k_i) top8 [ 0.01  0.11  0.06 -0.42 -0.48 -0.3  -0.38 -0.36]  trace/|QK| -0.84
+L1H2 cos(q_i,k_i) top8 [-0.02  0.08 -0.37 -0.37 -0.49 -0.16 -0.36 -0.13]  trace/|QK| -1.06
+L1H3 cos(q_i,k_i) top8 [ 0.    0.06  0.09 -0.32 -0.23 -0.34 -0.37 -0.35]  trace/|QK| -0.84
+L1H4 cos(q_i,k_i) top8 [ 0.05  0.1  -0.13 -0.39 -0.35 -0.3  -0.48 -0.37]  trace/|QK| -1.23
+L1H5 cos(q_i,k_i) top8 [-0.03  0.1  -0.15 -0.4  -0.2  -0.24 -0.3  -0.4 ]  trace/|QK| -0.87
+L2H0 cos(q_i,k_i) top8 [ 0.07  0.12  0.05  0.06 -0.2  -0.   -0.2  -0.04]  trace/|QK| -0.95
+L2H1 cos(q_i,k_i) top8 [0.05 0.13 0.02 0.05 0.02 0.08 0.05 0.13]  trace/|QK| -0.10
+L2H2 cos(q_i,k_i) top8 [ 0.11  0.11 -0.07  0.02 -0.07 -0.06 -0.07 -0.14]  trace/|QK| -0.75
+L2H3 cos(q_i,k_i) top8 [ 0.09 -0.07  0.01 -0.02 -0.01 -0.06 -0.03 -0.03]  trace/|QK| -0.37
+L2H4 cos(q_i,k_i) top8 [ 0.03  0.15  0.04  0.02  0.08 -0.05 -0.08 -0.09]  trace/|QK| -0.44
+L2H5 cos(q_i,k_i) top8 [ 0.02  0.12  0.04  0.07  0.1   0.06 -0.12  0.08]  trace/|QK| -0.12
+L3H0 cos(q_i,k_i) top8 [0.15 0.21 0.23 0.17 0.21 0.17 0.21 0.18]  trace/|QK| 1.07
+L3H1 cos(q_i,k_i) top8 [ 0.12  0.1   0.05  0.02  0.13  0.04 -0.02  0.04]  trace/|QK| 0.35
+L3H2 cos(q_i,k_i) top8 [ 0.07  0.07  0.05 -0.02  0.01 -0.01  0.12  0.07]  trace/|QK| 0.24
+L3H3 cos(q_i,k_i) top8 [0.38 0.36 0.43 0.28 0.29 0.48 0.42 0.49]  trace/|QK| 3.20
+L3H4 cos(q_i,k_i) top8 [ 0.06 -0.01 -0.05  0.32  0.02  0.08 -0.02 -0.01]  trace/|QK| 0.00
+L3H5 cos(q_i,k_i) top8 [0.06 0.17 0.14 0.21 0.11 0.09 0.15 0.2 ]  trace/|QK| 0.86
+
+```

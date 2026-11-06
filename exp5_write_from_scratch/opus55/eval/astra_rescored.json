@@ -1,0 +1,32 @@
+{
+ "breakout": {
+  "networks/breakout/hand.npz": {
+   "mean": 502.88,
+   "se": 7.747379136423071,
+   "episodes": 1000,
+   "max": 821.0,
+   "mean_length": 7188.392,
+   "cut_at_max_steps": 517
+  }
+ },
+ "seaquest": {
+  "networks/seaquest/hand.npz": {
+   "mean": 54.043,
+   "se": 1.3818077085989728,
+   "episodes": 1000,
+   "max": 175.0,
+   "mean_length": 1428.789,
+   "cut_at_max_steps": 0
+  }
+ },
+ "asterix": {
+  "networks/asterix/hand.npz": {
+   "mean": 54.413,
+   "se": 1.0567559624455232,
+   "episodes": 1000,
+   "max": 185.0,
+   "mean_length": 870.188,
+   "cut_at_max_steps": 0
+  }
+ }
+}

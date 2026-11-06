@@ -1,0 +1,7 @@
+{
+ "turn": 12,
+ "runs": 11,
+ "session": "51d36a5b-67d1-42e4-ae29-1cd051d9ea10",
+ "done": true,
+ "next": "OUTPUT of run 11 of at most 100:\n```\nH3 QK-subspace dim 48  overlap with T: 0.26385027\nL0H0 sv0=1.98: k-side: in T 0.08, in 2Din 0.78, in H3-QKsubspace 0.91 | q-side: in T 0.15, in 2Din 0.72, in H3-QKsub 0.83\nL0H0 sv1=0.82: k-side: in T 0.42, in 2Din 0.20, in H3-QKsubspace 0.46 | q-side: in T 0.09, in 2Din 0.29, in H3-QKsub 0.71\nL0H1 sv0=1.20: k-side: in T 0.08, in 2Din 0.12, in H3-QKsubspace 0.56 | q-side: in T 0.09, in 2Din 0.13, in H3-QKsub 0.70\nL0H2 sv0=0.82: k-side: in T 0.19, in 2Din 0.22, in H3-QKsubspace 0.57 | q-side: in T 0.06, in 2Din 0.47, in H3-QKsub 0.81\nL0H4 sv0=0.64: k-side: in T 0.28, in 2Din 0.21, in H3-QKsubspace 0.49 | q-side: in T 0.10, in 2Din 0.15, in H3-QKsub 0.72\nL0H5 sv0=0.26: k-side: in T 0.59, in 2Din 0.03, in H3-QKsubspace 0.34 | q-side: in T 0.05, in 2Din 0.86, in H3-QKsub 0.88\ncos k-sides H1,2,4,5:\n [[1.   0.81 0.69 0.32]\n [0.81 1.   0.6  0.53]\n [0.69 0.6  1.   0.37]\n [0.32 0.53 0.37 1.  ]]\ncos q-sides:\n [[1.   0.89 0.91 0.07]\n [0.89 1.   0.87 0.18]\n [0.91 0.87 1.   0.06]\n [0.07 0.18 0.06 1.  ]]\n\n```"
+}

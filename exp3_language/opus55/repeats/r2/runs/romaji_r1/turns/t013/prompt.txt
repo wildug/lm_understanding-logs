@@ -1,0 +1,19 @@
+OUTPUT of run 12 of at most 100:
+```
+principal cos A(res coords) vs B: [0.383 0.023]
+H0 OV-in vs H3 OV-in principal cos: [0.93 0.91 0.89 0.85 0.83 0.8  0.77 0.76 0.68 0.67 0.63 0.56 0.47 0.43 0.37 0.27 0.23 0.16 0.06 0.04]
+A frac of W_fc.0 reading: 0.049  baseline 0.072
+B frac of W_fc.0 reading: 0.032  baseline 0.072
+T(H3 OVin) frac of W_fc.0 reading: 0.363  baseline 0.228
+T0(H0 OVin) frac of W_fc.0 reading: 0.267  baseline 0.228
+H3 out frac of W_fc.0 reading: 0.486
+H0 out frac of W_fc.0 reading: 0.178
+Wfc sv [17.6 13.5 11.8 10.2  9.6  9.5  9.3  9.1]
+0 top fc dir in A 0.08 B 0.07 T 0.41 T0 0.28 H3out 0.23 H0out 0.13
+1 top fc dir in A 0.04 B 0.02 T 0.29 T0 0.17 H3out 0.42 H0out 0.13
+2 top fc dir in A 0.06 B 0.02 T 0.47 T0 0.21 H3out 0.56 H0out 0.08
+3 top fc dir in A 0.03 B 0.02 T 0.39 T0 0.26 H3out 0.55 H0out 0.12
+4 top fc dir in A 0.01 B 0.00 T 0.41 T0 0.22 H3out 0.59 H0out 0.11
+5 top fc dir in A 0.02 B 0.02 T 0.48 T0 0.20 H3out 0.44 H0out 0.10
+
+```

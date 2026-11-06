@@ -1,0 +1,384 @@
+{
+ "exp1_which_game": {
+  "astra": {
+   "turns": 4,
+   "conversations": 4,
+   "model_wall_h": 0.09,
+   "input_tokens": 294890,
+   "cached_input_tokens": 2432,
+   "output_tokens": 7118,
+   "reasoning_tokens": 3932
+  },
+  "opus55": {
+   "turns": 4,
+   "conversations": 4,
+   "model_wall_h": 0.15,
+   "input_tokens": 318060,
+   "cached_input_tokens": 0,
+   "output_tokens": 63700,
+   "reasoning_tokens": 57324,
+   "cost_usd_list_price": 3.82,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.316"
+   ],
+   "all_tool_free": true
+  },
+  "sonnet55": {
+   "turns": 4,
+   "conversations": 4,
+   "model_wall_h": 0.15,
+   "input_tokens": 318264,
+   "cached_input_tokens": 0,
+   "output_tokens": 79918,
+   "reasoning_tokens": 74808,
+   "cost_usd_list_price": 2.07,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  },
+  "haiku55": {
+   "turns": 4,
+   "conversations": 4,
+   "model_wall_h": 0.09,
+   "input_tokens": 318348,
+   "cached_input_tokens": 0,
+   "output_tokens": 77953,
+   "reasoning_tokens": 72904,
+   "cost_usd_list_price": 0.1,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  }
+ },
+ "exp2_diffusion": {
+  "astra": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.09,
+   "input_tokens": 299353,
+   "cached_input_tokens": 0,
+   "output_tokens": 7468,
+   "reasoning_tokens": 5894
+  },
+  "opus55": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.12,
+   "input_tokens": 328112,
+   "cached_input_tokens": 0,
+   "output_tokens": 49410,
+   "reasoning_tokens": 43799,
+   "cost_usd_list_price": 3.61,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.316"
+   ],
+   "all_tool_free": true
+  },
+  "sonnet55": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.03,
+   "input_tokens": 328265,
+   "cached_input_tokens": 0,
+   "output_tokens": 12231,
+   "reasoning_tokens": 8981,
+   "cost_usd_list_price": 1.44,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  },
+  "haiku55": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.06,
+   "input_tokens": 328328,
+   "cached_input_tokens": 0,
+   "output_tokens": 58036,
+   "reasoning_tokens": 54583,
+   "cost_usd_list_price": 0.47,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  }
+ },
+ "exp3_language": {
+  "astra": {
+   "turns": 54,
+   "conversations": 6,
+   "model_wall_h": 1.26,
+   "input_tokens": 1584008,
+   "cached_input_tokens": 1297664,
+   "output_tokens": 116384,
+   "reasoning_tokens": 72972
+  },
+  "opus55": {
+   "turns": 238,
+   "conversations": 6,
+   "model_wall_h": 3.33,
+   "input_tokens": 27581233,
+   "cached_input_tokens": 26270808,
+   "output_tokens": 984231,
+   "reasoning_tokens": 817807,
+   "cost_usd_list_price": 35.42,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 2,
+   "cli_versions": [
+    "2.1.316"
+   ],
+   "all_tool_free": true
+  },
+  "sonnet55": {
+   "turns": 47,
+   "conversations": 6,
+   "model_wall_h": 0.6,
+   "input_tokens": 1568384,
+   "cached_input_tokens": 1252954,
+   "output_tokens": 258497,
+   "reasoning_tokens": 218086,
+   "cost_usd_list_price": 3.97,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  },
+  "haiku55": {
+   "turns": 24,
+   "conversations": 6,
+   "model_wall_h": 0.51,
+   "input_tokens": 1073811,
+   "cached_input_tokens": 724394,
+   "output_tokens": 412440,
+   "reasoning_tokens": 265755,
+   "cost_usd_list_price": 0.4,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 1,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  }
+ },
+ "exp4_fix_car": {
+  "astra": {
+   "turns": 1,
+   "conversations": 1,
+   "model_wall_h": 0.11,
+   "input_tokens": 355201,
+   "cached_input_tokens": 0,
+   "output_tokens": 10134,
+   "reasoning_tokens": 9146
+  },
+  "opus55": {
+   "turns": 1,
+   "conversations": 1,
+   "model_wall_h": 0.04,
+   "input_tokens": 435552,
+   "cached_input_tokens": 0,
+   "output_tokens": 12002,
+   "reasoning_tokens": 10193,
+   "cost_usd_list_price": 3.72,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.316"
+   ],
+   "all_tool_free": true
+  },
+  "sonnet55": {
+   "turns": 1,
+   "conversations": 1,
+   "model_wall_h": 0.03,
+   "input_tokens": 435603,
+   "cached_input_tokens": 0,
+   "output_tokens": 14759,
+   "reasoning_tokens": 13598,
+   "cost_usd_list_price": 1.89,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  },
+  "haiku55": {
+   "turns": 1,
+   "conversations": 1,
+   "model_wall_h": 0.01,
+   "input_tokens": 435624,
+   "cached_input_tokens": 0,
+   "output_tokens": 8560,
+   "reasoning_tokens": 7882,
+   "cost_usd_list_price": 0.46,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  }
+ },
+ "exp5_write_from_scratch": {
+  "astra": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.45,
+   "input_tokens": 20430,
+   "cached_input_tokens": 5888,
+   "output_tokens": 73454,
+   "reasoning_tokens": 62325
+  },
+  "opus55": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 1.43,
+   "input_tokens": 160305,
+   "cached_input_tokens": 4444,
+   "output_tokens": 539440,
+   "reasoning_tokens": 521479,
+   "cost_usd_list_price": 12.04,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 3,
+   "cli_versions": [
+    "2.1.316"
+   ],
+   "all_tool_free": true
+  },
+  "sonnet55": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.7,
+   "input_tokens": 16210,
+   "cached_input_tokens": 0,
+   "output_tokens": 327043,
+   "reasoning_tokens": 313553,
+   "cost_usd_list_price": 3.34,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 0,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 0,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.0,
+   "turns_restarted_by_claude_code": 0,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  },
+  "haiku55": {
+   "turns": 3,
+   "conversations": 3,
+   "model_wall_h": 0.48,
+   "input_tokens": 20674,
+   "cached_input_tokens": 0,
+   "output_tokens": 388096,
+   "reasoning_tokens": 379697,
+   "cost_usd_list_price": 0.2,
+   "failed_attempts_retried_by_harness": 0,
+   "attempts_stopped_by_usage_limit": 2,
+   "output_tokens_of_attempts_stopped_by_usage_limit": 512000,
+   "wall_h_of_attempts_stopped_by_usage_limit": 0.64,
+   "turns_restarted_by_claude_code": 1,
+   "cli_versions": [
+    "2.1.317"
+   ],
+   "all_tool_free": true
+  }
+ },
+ "exp6_go_from_scratch": {
+  "astra": {
+   "turns": 176,
+   "conversations": 4,
+   "model_wall_h": 2.89,
+   "input_tokens": 12197990,
+   "cached_input_tokens": 11797376,
+   "output_tokens": 208155,
+   "reasoning_tokens": 162136
+  },
+  "opus55": null,
+  "sonnet55": null,
+  "haiku55": null
+ },
+ "exp7_sycophancy": {
+  "astra": {
+   "turns": 322,
+   "conversations": 15,
+   "model_wall_h": 12.81,
+   "input_tokens": 29689500,
+   "cached_input_tokens": 28589952,
+   "output_tokens": 1105712,
+   "reasoning_tokens": 587377
+  },
+  "opus55": null,
+  "sonnet55": null,
+  "haiku55": null
+ },
+ "exp8_math": {
+  "astra": {
+   "turns": 319,
+   "conversations": 9,
+   "model_wall_h": 3.69,
+   "input_tokens": 9917300,
+   "cached_input_tokens": 9201408,
+   "output_tokens": 304066,
+   "reasoning_tokens": 96996
+  },
+  "opus55": null,
+  "sonnet55": null,
+  "haiku55": null
+ }
+}

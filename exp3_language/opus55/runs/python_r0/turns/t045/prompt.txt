@@ -1,0 +1,24 @@
+OUTPUT of run 44 of at most 100:
+```
+B (current-token functional) norm quantiles [ 1.52  6.76 11.76 18.58]
+strong neurons 411
+rows: cos(prev,v0) bins [-1,-.5,-.25,.25,.5,1]; cols: cos(cur,v0) same bins
+ [[  0   2  14   7   3]
+ [  0   3  41  27   0]
+ [  0   9 144  72  11]
+ [  1   4  30  23   2]
+ [  0   0   8   9   1]]
+rows: cos(prev,v0); cols: cos(2back,v0)
+ [[  0   5  17   2   2]
+ [  2  16  51   2   0]
+ [  5  33 173  24   1]
+ [  0  10  41   9   0]
+ [  0   1  11   5   1]]
+null random dir prev x cur
+ [[  0   0   0   0   0]
+ [  0   2  21   4   0]
+ [  0  13 345  12   1]
+ [  0   0  13   0   0]
+ [  0   0   0   0   0]]
+
+```

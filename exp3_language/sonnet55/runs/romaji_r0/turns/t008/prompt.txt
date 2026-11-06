@@ -1,0 +1,29 @@
+OUTPUT of run 7 of at most 100:
+```
+dim P (384, 44) overlap of U and V subspaces: 0.79544777
+random baseline 0.11646480394034693
+layer 0 q/k/v energy in P: ['0.64/0.71/0.17', '0.56/0.40/0.64', '0.53/0.39/0.64', '0.87/0.93/0.23', '0.48/0.39/0.53', '0.57/0.27/0.81']
+layer 1 q/k/v energy in P: ['0.10/0.23/0.09', '0.11/0.24/0.09', '0.11/0.23/0.10', '0.11/0.25/0.09', '0.11/0.20/0.10', '0.11/0.25/0.09']
+layer 2 q/k/v energy in P: ['0.12/0.20/0.10', '0.11/0.17/0.10', '0.11/0.17/0.10', '0.11/0.14/0.10', '0.11/0.18/0.10', '0.10/0.17/0.10']
+layer 3 q/k/v energy in P: ['0.10/0.13/0.11', '0.11/0.13/0.11', '0.11/0.14/0.11', '0.10/0.11/0.10', '0.11/0.13/0.11', '0.11/0.13/0.11']
+W_fc.0 in P 0.11509615
+1 0 P-restricted QK fro 0.365 (full 1.981) tr/nuc -0.01
+1 1 P-restricted QK fro 0.358 (full 1.846) tr/nuc -0.01
+1 2 P-restricted QK fro 0.314 (full 1.783) tr/nuc -0.08
+1 3 P-restricted QK fro 0.371 (full 1.791) tr/nuc 0.02
+1 4 P-restricted QK fro 0.266 (full 1.630) tr/nuc -0.17
+1 5 P-restricted QK fro 0.384 (full 1.867) tr/nuc -0.02
+2 0 P-restricted QK fro 0.318 (full 1.635) tr/nuc -0.09
+2 1 P-restricted QK fro 0.316 (full 2.155) tr/nuc 0.03
+2 2 P-restricted QK fro 0.271 (full 1.721) tr/nuc -0.06
+2 3 P-restricted QK fro 0.198 (full 1.624) tr/nuc -0.04
+2 4 P-restricted QK fro 0.354 (full 2.217) tr/nuc -0.07
+2 5 P-restricted QK fro 0.333 (full 2.265) tr/nuc 0.04
+3 0 P-restricted QK fro 0.236 (full 2.029) tr/nuc 0.22
+3 1 P-restricted QK fro 0.147 (full 1.217) tr/nuc 0.11
+3 2 P-restricted QK fro 0.177 (full 1.438) tr/nuc 0.04
+3 3 P-restricted QK fro 0.207 (full 1.819) tr/nuc 0.56
+3 4 P-restricted QK fro 0.078 (full 0.625) tr/nuc 0.11
+3 5 P-restricted QK fro 0.209 (full 1.666) tr/nuc 0.18
+
+```

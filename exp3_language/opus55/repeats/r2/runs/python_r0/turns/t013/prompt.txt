@@ -1,0 +1,24 @@
+OUTPUT of run 12 of at most 100:
+```
+overlap T1,T5 [0.98 0.98 0.98 0.98 0.97 0.97 0.97 0.97 0.96 0.96 0.96 0.95 0.95 0.94 0.94 0.93 0.93 0.92 0.91 0.9  0.88 0.78]
+L1H0 prev=L0H1: diag+0.03 eig+0.07 frac0.26 | prev=L0H5: diag-0.05 eig-0.14 frac0.27 | prev=L0H2: diag-0.05 eig-0.22 frac0.11 | prev=L0H3: diag-0.03 eig-0.11 frac0.05 || direct QK on T: diag-0.35 eig-0.65 frac0.11
+L1H1 prev=L0H1: diag+0.11 eig+0.25 frac0.35 | prev=L0H5: diag+0.13 eig+0.32 frac0.35 | prev=L0H2: diag+0.03 eig+0.19 frac0.12 | prev=L0H3: diag+0.06 eig+0.24 frac0.05 || direct QK on T: diag-0.59 eig-0.96 frac0.16
+L1H2 prev=L0H1: diag-0.00 eig-0.00 frac0.31 | prev=L0H5: diag-0.05 eig-0.11 frac0.28 | prev=L0H2: diag-0.00 eig-0.01 frac0.11 | prev=L0H3: diag+0.00 eig+0.00 frac0.04 || direct QK on T: diag-0.59 eig-0.95 frac0.13
+L1H3 prev=L0H1: diag-0.06 eig-0.13 frac0.33 | prev=L0H5: diag+0.11 eig+0.24 frac0.31 | prev=L0H2: diag+0.03 eig+0.17 frac0.08 | prev=L0H3: diag+0.05 eig+0.20 frac0.03 || direct QK on T: diag-0.59 eig-0.94 frac0.13
+L1H4 prev=L0H1: diag+0.05 eig+0.11 frac0.33 | prev=L0H5: diag+0.08 eig+0.20 frac0.30 | prev=L0H2: diag-0.03 eig-0.17 frac0.09 | prev=L0H3: diag+0.00 eig+0.00 frac0.03 || direct QK on T: diag-0.55 eig-0.94 frac0.14
+L1H5 prev=L0H1: diag+0.06 eig+0.14 frac0.33 | prev=L0H5: diag+0.10 eig+0.25 frac0.31 | prev=L0H2: diag+0.04 eig+0.25 frac0.12 | prev=L0H3: diag-0.03 eig-0.11 frac0.05 || direct QK on T: diag-0.60 eig-0.96 frac0.15
+L2H0 prev=L0H1: diag+0.00 eig+0.01 frac0.23 | prev=L0H5: diag-0.05 eig-0.10 frac0.23 | prev=L0H2: diag-0.05 eig-0.22 frac0.20 | prev=L0H3: diag-0.00 eig-0.01 frac0.11 || direct QK on T: diag-0.23 eig-0.40 frac0.08
+L2H1 prev=L0H1: diag-0.00 eig-0.00 frac0.23 | prev=L0H5: diag+0.57 eig+0.91 frac0.32 | prev=L0H2: diag+0.11 eig+0.40 frac0.21 | prev=L0H3: diag-0.01 eig-0.04 frac0.16 || direct QK on T: diag-0.26 eig-0.44 frac0.09
+L2H2 prev=L0H1: diag-0.24 eig-0.44 frac0.26 | prev=L0H5: diag-0.35 eig-0.66 frac0.26 | prev=L0H2: diag-0.06 eig-0.22 frac0.19 | prev=L0H3: diag-0.06 eig-0.17 frac0.09 || direct QK on T: diag-0.42 eig-0.68 frac0.11
+L2H3 prev=L0H1: diag+0.00 eig+0.01 frac0.22 | prev=L0H5: diag-0.04 eig-0.08 frac0.21 | prev=L0H2: diag-0.06 eig-0.23 frac0.14 | prev=L0H3: diag-0.03 eig-0.08 frac0.07 || direct QK on T: diag-0.24 eig-0.38 frac0.08
+L2H4 prev=L0H1: diag-0.12 eig-0.21 frac0.21 | prev=L0H5: diag+0.01 eig+0.01 frac0.21 | prev=L0H2: diag+0.00 eig+0.03 frac0.18 | prev=L0H3: diag+0.06 eig+0.17 frac0.07 || direct QK on T: diag-0.20 eig-0.34 frac0.07
+L2H5 prev=L0H1: diag-0.02 eig-0.04 frac0.21 | prev=L0H5: diag+0.09 eig+0.19 frac0.22 | prev=L0H2: diag+0.08 eig+0.33 frac0.18 | prev=L0H3: diag+0.06 eig+0.16 frac0.10 || direct QK on T: diag-0.13 eig-0.21 frac0.08
+L3H0 prev=L0H1: diag-0.05 eig-0.08 frac0.24 | prev=L0H5: diag+0.26 eig+0.48 frac0.24 | prev=L0H2: diag+0.09 eig+0.35 frac0.22 | prev=L0H3: diag+0.06 eig+0.17 frac0.15 || direct QK on T: diag-0.02 eig-0.03 frac0.08
+L3H1 prev=L0H1: diag+0.14 eig+0.24 frac0.23 | prev=L0H5: diag+0.53 eig+0.86 frac0.30 | prev=L0H2: diag+0.10 eig+0.39 frac0.20 | prev=L0H3: diag+0.03 eig+0.08 frac0.15 || direct QK on T: diag-0.21 eig-0.33 frac0.08
+L3H2 prev=L0H1: diag-0.04 eig-0.07 frac0.22 | prev=L0H5: diag-0.02 eig-0.05 frac0.22 | prev=L0H2: diag+0.00 eig+0.00 frac0.17 | prev=L0H3: diag-0.04 eig-0.11 frac0.13 || direct QK on T: diag+0.08 eig+0.12 frac0.07
+L3H3 prev=L0H1: diag+0.07 eig+0.13 frac0.22 | prev=L0H5: diag+0.01 eig+0.02 frac0.20 | prev=L0H2: diag+0.11 eig+0.44 frac0.18 | prev=L0H3: diag+0.01 eig+0.03 frac0.14 || direct QK on T: diag-0.09 eig-0.15 frac0.07
+L3H4 prev=L0H1: diag-0.06 eig-0.12 frac0.23 | prev=L0H5: diag+0.12 eig+0.24 frac0.24 | prev=L0H2: diag+0.09 eig+0.36 frac0.17 | prev=L0H3: diag+0.01 eig+0.02 frac0.13 || direct QK on T: diag-0.08 eig-0.14 frac0.07
+L3H5 prev=L0H1: diag-0.11 eig-0.19 frac0.20 | prev=L0H5: diag+0.57 eig+0.92 frac0.30 | prev=L0H2: diag-0.02 eig-0.07 frac0.20 | prev=L0H3: diag-0.05 eig-0.13 frac0.14 || direct QK on T: diag+0.28 eig+0.43 frac0.07
+random (np.float64(0.009515578253614152), np.float64(0.013572461649486016), np.float64(0.06926210020063149))
+
+```

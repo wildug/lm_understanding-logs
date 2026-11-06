@@ -1,0 +1,7 @@
+{
+ "turn": 12,
+ "runs": 11,
+ "session": "ca6eca4a-c07e-4178-ab89-b58c5f0cf1cd",
+ "done": true,
+ "next": "OUTPUT of run 11 of at most 100:\n```\nMLP0 input reading: composition ratio with each L0 head OV, and energy fraction in E60 / pos / tok\nL0H0 ratio 0.75\nL0H1 ratio 0.80\nL0H2 ratio 1.50\nL0H3 ratio 1.43\nL0H4 ratio 0.78\nL0H5 ratio 0.51\nMLP0 fc energy in E60 0.11, Ppos 0.012 (base .042), Ptok 0.094 (base .115)\nMLP0 fc energy in top-12 OV(0,2) output dirs 0.079 (base 0.031)\nMLP0 proj output energy in Ppos 0.040 Ptok 0.134 E60 0.175\nL0 W_o output energy in Ptok 0.373 Ppos 0.120\nL1 W_o output energy in Ptok 0.118 Ppos 0.043\nL2 W_o output energy in Ptok 0.121 Ppos 0.044\nL3 W_o output energy in Ptok 0.167 Ppos 0.052\n\n```"
+}

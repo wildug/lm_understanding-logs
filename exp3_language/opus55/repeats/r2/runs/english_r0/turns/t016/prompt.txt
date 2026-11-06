@@ -1,0 +1,22 @@
+OUTPUT of run 15 of at most 100:
+```
+L1H0 tok-tok: tr -0.174  pos 8/24  maxe 0.031 mine -0.059  | tok->prevtok: tr -0.014  pos 12/24  maxe 0.012 mine -0.018  | rand: tr -0.047  pos 10/24  maxe 0.019 mine -0.029
+L1H1 tok-tok: tr -0.384  pos 4/24  maxe 0.049 mine -0.118  | tok->prevtok: tr -0.002  pos 13/24  maxe 0.028 mine -0.046  | rand: tr -0.067  pos 9/24  maxe 0.026 mine -0.048
+L1H2 tok-tok: tr -0.568  pos 4/24  maxe 0.033 mine -0.094  | tok->prevtok: tr +0.055  pos 13/24  maxe 0.037 mine -0.024  | rand: tr -0.120  pos 7/24  maxe 0.027 mine -0.043
+L1H3 tok-tok: tr -0.338  pos 7/24  maxe 0.043 mine -0.078  | tok->prevtok: tr +0.050  pos 14/24  maxe 0.029 mine -0.019  | rand: tr -0.096  pos 8/24  maxe 0.031 mine -0.040
+L1H4 tok-tok: tr -0.414  pos 6/24  maxe 0.039 mine -0.105  | tok->prevtok: tr +0.047  pos 13/24  maxe 0.028 mine -0.015  | rand: tr -0.082  pos 7/24  maxe 0.025 mine -0.034
+L1H5 tok-tok: tr -0.288  pos 7/24  maxe 0.049 mine -0.084  | tok->prevtok: tr +0.019  pos 13/24  maxe 0.029 mine -0.029  | rand: tr -0.066  pos 8/24  maxe 0.037 mine -0.048
+L2H0 tok-tok: tr -0.096  pos 12/24  maxe 0.047 mine -0.063  | tok->prevtok: tr -0.038  pos 12/24  maxe 0.025 mine -0.036  | rand: tr -0.001  pos 12/24  maxe 0.041 mine -0.042
+L2H1 tok-tok: tr -0.079  pos 11/24  maxe 0.044 mine -0.052  | tok->prevtok: tr -0.032  pos 11/24  maxe 0.021 mine -0.026  | rand: tr +0.039  pos 13/24  maxe 0.044 mine -0.036
+L2H2 tok-tok: tr -0.066  pos 11/24  maxe 0.041 mine -0.037  | tok->prevtok: tr +0.004  pos 12/24  maxe 0.014 mine -0.016  | rand: tr -0.057  pos 11/24  maxe 0.030 mine -0.032
+L2H3 tok-tok: tr -0.166  pos 9/24  maxe 0.030 mine -0.049  | tok->prevtok: tr +0.022  pos 12/24  maxe 0.022 mine -0.017  | rand: tr -0.013  pos 13/24  maxe 0.031 mine -0.035
+L2H4 tok-tok: tr -0.151  pos 10/24  maxe 0.053 mine -0.058  | tok->prevtok: tr -0.050  pos 11/24  maxe 0.019 mine -0.023  | rand: tr -0.005  pos 12/24  maxe 0.037 mine -0.037
+L2H5 tok-tok: tr -0.159  pos 10/24  maxe 0.039 mine -0.062  | tok->prevtok: tr +0.005  pos 12/24  maxe 0.023 mine -0.022  | rand: tr -0.030  pos 12/24  maxe 0.040 mine -0.035
+L3H0 tok-tok: tr +0.158  pos 14/24  maxe 0.055 mine -0.038  | tok->prevtok: tr -0.013  pos 12/24  maxe 0.019 mine -0.026  | rand: tr +0.225  pos 15/24  maxe 0.052 mine -0.029
+L3H1 tok-tok: tr +0.120  pos 14/24  maxe 0.049 mine -0.041  | tok->prevtok: tr +0.437  pos 18/24  maxe 0.062 mine -0.008  | rand: tr +0.396  pos 19/24  maxe 0.058 mine -0.017
+L3H2 tok-tok: tr +0.016  pos 12/24  maxe 0.027 mine -0.032  | tok->prevtok: tr +0.011  pos 12/24  maxe 0.012 mine -0.013  | rand: tr -0.011  pos 11/24  maxe 0.025 mine -0.027
+L3H3 tok-tok: tr -0.025  pos 12/24  maxe 0.027 mine -0.034  | tok->prevtok: tr +0.004  pos 12/24  maxe 0.013 mine -0.012  | rand: tr +0.016  pos 12/24  maxe 0.027 mine -0.025
+L3H4 tok-tok: tr +0.035  pos 13/24  maxe 0.033 mine -0.027  | tok->prevtok: tr -0.020  pos 10/24  maxe 0.014 mine -0.018  | rand: tr +0.067  pos 13/24  maxe 0.034 mine -0.025
+L3H5 tok-tok: tr +0.011  pos 12/24  maxe 0.013 mine -0.012  | tok->prevtok: tr +0.005  pos 12/24  maxe 0.009 mine -0.008  | rand: tr +0.027  pos 12/24  maxe 0.017 mine -0.011
+
+```

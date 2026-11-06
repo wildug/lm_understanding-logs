@@ -1,0 +1,32 @@
+OUTPUT of run 2 of at most 100:
+```
+top composition pairs (ratio to random baseline):
+ratio=9.959 raw=0.5070 L0H5->L1H5 K-comp
+ratio=9.938 raw=0.5059 L0H5->L1H4 K-comp
+ratio=9.814 raw=0.4996 L0H5->L1H2 K-comp
+ratio=9.547 raw=0.4860 L0H5->L1H3 K-comp
+ratio=9.459 raw=0.4816 L0H5->L1H1 K-comp
+ratio=9.252 raw=0.4710 L0H0->L1H4 K-comp
+ratio=9.144 raw=0.4655 L0H1->L1H4 K-comp
+ratio=9.135 raw=0.4651 L0H0->L1H5 K-comp
+ratio=9.134 raw=0.4650 L0H0->L1H2 K-comp
+ratio=9.105 raw=0.4635 L0H5->L1H0 K-comp
+ratio=9.102 raw=0.4634 L0H1->L1H2 K-comp
+ratio=9.064 raw=0.4614 L0H1->L1H5 K-comp
+ratio=8.893 raw=0.4527 L0H0->L1H3 K-comp
+ratio=8.823 raw=0.4492 L0H0->L1H1 K-comp
+ratio=8.802 raw=0.4481 L0H1->L1H1 K-comp
+ratio=8.801 raw=0.4480 L0H1->L1H3 K-comp
+ratio=8.421 raw=0.4287 L0H0->L1H0 K-comp
+ratio=8.389 raw=0.4270 L0H1->L1H0 K-comp
+ratio=7.432 raw=0.3783 L0H4->L1H4 K-comp
+ratio=7.379 raw=0.3757 L0H4->L1H2 K-comp
+L0H2 QK eigenvalues: [-6.94-46.29j -6.94+46.29j 15.36-39.98j 15.36+39.98j 35.32+21.41j 35.32-21.41j]
+L0H2 singular values: [59.88 57.28 55.58 54.35 51.23 49.45]
+u0 top dims [151  16 339 187  32  22] vals [-0.19  0.17  0.16  0.16  0.15  0.15]
+v0 top dims [ 35 204 373 372 211 317] vals [-0.24 -0.21  0.18  0.17  0.16 -0.15]
+u1 top dims [372 373 170 139 317 135] vals [ 0.21  0.2   0.18  0.16 -0.15  0.15]
+v1 top dims [ 16  69 170 153 110 273] vals [-0.22  0.18 -0.16  0.16 -0.16  0.16]
+L0 ln1_w: count<0.05 = 52  count>0.5 = 54
+
+```

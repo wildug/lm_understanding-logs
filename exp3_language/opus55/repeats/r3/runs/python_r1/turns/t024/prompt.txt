@@ -1,0 +1,11 @@
+OUTPUT of run 23 of at most 100:
+```
+A4 sv [13.877545   9.653014   2.5067945]
+L1H0 const-query x A4-key score coefs [-0.53 -0.51  0.03]  |varying-query x A4| norms [2.13 1.9  0.96]  |qb|=3.28
+L1H1 const-query x A4-key score coefs [-2.5  -1.64 -0.12]  |varying-query x A4| norms [7.42 6.03 3.05]  |qb|=5.13
+L1H2 const-query x A4-key score coefs [-1.74 -1.16 -0.09]  |varying-query x A4| norms [5.46 4.61 3.29]  |qb|=4.40
+L1H3 const-query x A4-key score coefs [-2.13 -1.53 -0.05]  |varying-query x A4| norms [6.06 5.22 3.24]  |qb|=4.81
+L1H4 const-query x A4-key score coefs [-1.96 -1.4  -0.11]  |varying-query x A4| norms [5.55 4.9  3.16]  |qb|=4.71
+L1H5 const-query x A4-key score coefs [-1.86 -1.24 -0.02]  |varying-query x A4| norms [6.47 4.87 2.48]  |qb|=4.58
+
+```

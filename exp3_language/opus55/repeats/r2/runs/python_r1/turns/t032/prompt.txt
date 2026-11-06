@@ -1,0 +1,14 @@
+OUTPUT of run 31 of at most 100:
+```
+L0H1 3.27@58:ov0.87 2.28@180:ov0.02 1.55@129:ov0.01 1.11@135:ov0.01 0.42@128:ov0.01 0.33@52:ov0.04 0.32@180:ov0.07 0.26@90:ov0.05
+L0H5 2.75@53:ov0.78 1.65@57:ov0.00 1.43@0:ov0.03 1.41@29:ov0.05 1.35@78:ov0.01 1.33@55:ov0.03 1.16@106:ov0.01 1.11@87:ov0.02
+W_q 1 energy on V4 dirs 1.15 1.22 vs fro/sqrt(d) 0.22
+W_q 5 energy on V4 dirs 0.90 0.92 vs fro/sqrt(d) 0.29
+W_q 2 energy on V4 dirs 0.98 0.69 vs fro/sqrt(d) 0.11
+W_q 3 energy on V4 dirs 1.10 0.92 vs fro/sqrt(d) 0.14
+W_k 1 energy on V4 dirs 3.65 2.04 vs fro/sqrt(d) 0.32
+W_k 5 energy on V4 dirs 3.15 2.14 vs fro/sqrt(d) 0.38
+W_k 2 energy on V4 dirs 1.06 0.60 vs fro/sqrt(d) 0.12
+W_k 3 energy on V4 dirs 0.85 0.82 vs fro/sqrt(d) 0.11
+
+```

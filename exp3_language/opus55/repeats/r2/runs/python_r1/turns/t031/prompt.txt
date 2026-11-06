@@ -1,0 +1,9 @@
+OUTPUT of run 30 of at most 100:
+```
+cur: fc gain on X 6.12, random token dirs mean 4.15 max 4.78; top sv of fc@path 7.42 5.75 5.62
+prev1: fc gain on X 2.20, random token dirs mean 1.87 max 2.43; top sv of fc@path 3.53 3.13 2.91
+prev5: fc gain on X 3.31, random token dirs mean 2.21 max 2.90; top sv of fc@path 4.53 3.81 3.62
+off3: fc gain on X 1.08, random token dirs mean 0.58 max 1.20; top sv of fc@path 2.54 1.09 0.85
+self2: fc gain on X 1.50, random token dirs mean 1.00 max 1.54; top sv of fc@path 3.25 2.47 2.14
+
+```

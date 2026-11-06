@@ -1,0 +1,28 @@
+OUTPUT of run 21 of at most 100:
+```
+L0H0 q: k*  19.4sd k5   8.1sd | k: k*   5.2sd k5   4.3sd | v: k*   5.4sd k5  16.1sd | kp.k*   0.00 kp.k5   0.00 |kp| 0.04
+L0H1 q: k*  15.5sd k5   2.8sd | k: k*  41.9sd k5  16.7sd | v: k*  10.3sd k5   4.2sd | kp.k*   0.01 kp.k5   0.00 |kp| 0.01
+L0H2 q: k*  14.7sd k5   4.5sd | k: k*  42.5sd k5  23.1sd | v: k*  11.4sd k5   4.1sd | kp.k*   0.01 kp.k5  -0.00 |kp| 0.01
+L0H3 q: k*   8.7sd k5   4.4sd | k: k*   5.9sd k5   2.9sd | v: k*   4.2sd k5  16.6sd | kp.k*   0.00 kp.k5  -0.00 |kp| 0.04
+L0H4 q: k*  14.9sd k5   1.3sd | k: k*  38.3sd k5  14.1sd | v: k*  15.3sd k5   4.8sd | kp.k*   0.01 kp.k5  -0.01 |kp| 0.02
+L0H5 q: k*  12.4sd k5   4.3sd | k: k*  18.7sd k5  48.6sd | v: k*   9.6sd k5   3.2sd | kp.k*   0.00 kp.k5  -0.01 |kp| 0.01
+L1H0 q: k*  -0.3sd k5   3.6sd | k: k*   0.0sd k5   2.8sd | v: k*   0.9sd k5   5.4sd | kp.k*   0.19 kp.k5  -0.21 |kp| 3.98
+L1H1 q: k*   1.8sd k5   2.6sd | k: k*   1.5sd k5   4.6sd | v: k*  -0.9sd k5   2.8sd | kp.k*   0.29 kp.k5  -0.47 |kp| 3.69
+L1H2 q: k*   0.0sd k5   3.3sd | k: k*  -0.6sd k5   1.6sd | v: k*   1.2sd k5   4.0sd | kp.k*   0.07 kp.k5  -0.05 |kp| 3.05
+L1H3 q: k*  -0.1sd k5   2.3sd | k: k*   1.3sd k5   4.5sd | v: k*   1.5sd k5   3.6sd | kp.k*   0.28 kp.k5  -0.47 |kp| 3.39
+L1H4 q: k*   2.0sd k5   2.0sd | k: k*  -1.5sd k5   2.0sd | v: k*   1.4sd k5   4.2sd | kp.k*   0.00 kp.k5  -0.01 |kp| 2.33
+L1H5 q: k*   0.3sd k5   2.3sd | k: k*   0.5sd k5   3.4sd | v: k*   0.2sd k5   1.3sd | kp.k*   0.23 kp.k5  -0.38 |kp| 3.90
+L2H0 q: k*  -1.0sd k5  -0.2sd | k: k*  -0.7sd k5   0.4sd | v: k*  -0.1sd k5   0.8sd | kp.k*  -0.04 kp.k5   0.14 |kp| 2.02
+L2H1 q: k*  -0.7sd k5   0.8sd | k: k*  -1.0sd k5   2.6sd | v: k*   1.6sd k5   0.8sd | kp.k*   0.10 kp.k5  -0.19 |kp| 1.88
+L2H2 q: k*  -0.4sd k5  -2.5sd | k: k*  -0.6sd k5   1.5sd | v: k*   0.1sd k5   1.2sd | kp.k*   0.10 kp.k5  -0.10 |kp| 1.61
+L2H3 q: k*  -1.4sd k5   0.4sd | k: k*  -0.7sd k5   0.6sd | v: k*  -1.4sd k5  -0.3sd | kp.k*   0.03 kp.k5  -0.04 |kp| 1.06
+L2H4 q: k*  -0.6sd k5   1.1sd | k: k*   0.0sd k5   0.8sd | v: k*  -1.5sd k5  -0.7sd | kp.k*   0.11 kp.k5  -0.13 |kp| 2.31
+L2H5 q: k*  -0.6sd k5  -0.8sd | k: k*  -0.5sd k5   0.5sd | v: k*   2.8sd k5   1.4sd | kp.k*   0.05 kp.k5  -0.13 |kp| 2.02
+L3H0 q: k*  -0.9sd k5  -1.0sd | k: k*   0.1sd k5   2.0sd | v: k*   2.0sd k5   3.6sd | kp.k*   0.01 kp.k5  -0.01 |kp| 0.50
+L3H1 q: k*  -0.2sd k5  -1.1sd | k: k*   0.5sd k5   1.1sd | v: k*  -0.0sd k5  -1.7sd | kp.k*  -0.00 kp.k5   0.00 |kp| 0.28
+L3H2 q: k*   0.4sd k5  -0.8sd | k: k*   0.3sd k5   1.0sd | v: k*   0.2sd k5  -0.1sd | kp.k*   0.01 kp.k5  -0.02 |kp| 0.50
+L3H3 q: k*  -0.2sd k5   3.0sd | k: k*  -0.9sd k5  -0.9sd | v: k*   0.5sd k5   3.7sd | kp.k*  -0.00 kp.k5  -0.02 |kp| 0.22
+L3H4 q: k*  -1.6sd k5  -2.4sd | k: k*   1.8sd k5   5.6sd | v: k*   1.8sd k5  -0.9sd | kp.k*   0.00 kp.k5   0.02 |kp| 0.14
+L3H5 q: k*   0.9sd k5  -0.7sd | k: k*   0.7sd k5   0.7sd | v: k*   0.5sd k5   0.8sd | kp.k*  -0.01 kp.k5   0.01 |kp| 0.49
+
+```

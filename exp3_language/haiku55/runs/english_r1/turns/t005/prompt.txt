@@ -1,0 +1,28 @@
+OUTPUT of run 4 of at most 100:
+```
+L0H0 OV: realmass=-0.029 imagmass=0.489 top|eig|=[1.17 0.72 0.72] QK_asym=1.374
+L0H1 OV: realmass=-0.142 imagmass=0.362 top|eig|=[0.98 0.92 0.39] QK_asym=1.329
+L0H2 OV: realmass=-0.377 imagmass=0.495 top|eig|=[0.71 0.71 0.47] QK_asym=1.436
+L0H3 OV: realmass=-0.482 imagmass=0.325 top|eig|=[0.69 0.33 0.33] QK_asym=1.293
+L0H4 OV: realmass=-0.236 imagmass=0.435 top|eig|=[0.47 0.36 0.26] QK_asym=1.293
+L0H5 OV: realmass=-0.015 imagmass=0.531 top|eig|=[0.83 0.65 0.65] QK_asym=1.369
+L1H0 OV: realmass=-0.709 imagmass=0.206 top|eig|=[2.78 2.38 2.38] QK_asym=1.356
+L1H1 OV: realmass=-0.803 imagmass=0.286 top|eig|=[2.05 1.98 1.98] QK_asym=1.340
+L1H2 OV: realmass=-0.794 imagmass=0.365 top|eig|=[1.72 1.72 1.46] QK_asym=1.335
+L1H3 OV: realmass=-0.799 imagmass=0.316 top|eig|=[1.88 1.71 1.71] QK_asym=1.345
+L1H4 OV: realmass=-0.860 imagmass=0.266 top|eig|=[2.06 2.06 2.06] QK_asym=1.353
+L1H5 OV: realmass=-0.889 imagmass=0.254 top|eig|=[2.11 2.01 1.98] QK_asym=1.368
+L2H0 OV: realmass=-0.871 imagmass=0.345 top|eig|=[2.11 2.08 2.08] QK_asym=1.424
+L2H1 OV: realmass=-0.796 imagmass=0.423 top|eig|=[2.2  2.2  2.05] QK_asym=1.403
+L2H2 OV: realmass=-0.732 imagmass=0.399 top|eig|=[2.96 2.64 2.64] QK_asym=1.406
+L2H3 OV: realmass=-0.820 imagmass=0.367 top|eig|=[2.72 2.32 2.32] QK_asym=1.417
+L2H4 OV: realmass=-0.812 imagmass=0.390 top|eig|=[1.95 1.84 1.84] QK_asym=1.419
+L2H5 OV: realmass=-0.835 imagmass=0.367 top|eig|=[2.3  1.97 1.95] QK_asym=1.420
+L3H0 OV: realmass=-0.860 imagmass=0.357 top|eig|=[3.18 3.18 2.68] QK_asym=1.378
+L3H1 OV: realmass=-0.783 imagmass=0.339 top|eig|=[5.34 4.72 4.72] QK_asym=1.256
+L3H2 OV: realmass=-0.655 imagmass=0.462 top|eig|=[3.22 3.22 2.86] QK_asym=1.415
+L3H3 OV: realmass=-0.692 imagmass=0.471 top|eig|=[3.11 3.09 3.09] QK_asym=1.425
+L3H4 OV: realmass=-0.650 imagmass=0.488 top|eig|=[2.93 2.45 2.12] QK_asym=1.414
+L3H5 OV: realmass=-0.679 imagmass=0.358 top|eig|=[8.51 6.58 5.16] QK_asym=1.397
+
+```

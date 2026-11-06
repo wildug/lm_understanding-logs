@@ -1,0 +1,10 @@
+OUTPUT of run 28 of at most 100:
+```
+L0H0 TqPk sv 0.12,0.04 |cos(X,qdir0)| 0.08 0.04 | PqTk sv 0.44,0.15 |cos(X,kdir0)| 1.00 0.05 | TT X->X -0.010 TTnorm 0.13
+L0H1 TqPk sv 0.95,0.50 |cos(X,qdir0)| 0.22 0.01 | PqTk sv 0.29,0.23 |cos(X,kdir0)| 0.27 0.38 | TT X->X +0.026 TTnorm 0.28
+L0H2 TqPk sv 0.16,0.14 |cos(X,qdir0)| 0.31 0.02 | PqTk sv 0.42,0.15 |cos(X,kdir0)| 0.20 0.40 | TT X->X -0.006 TTnorm 0.33
+L0H3 TqPk sv 0.34,0.19 |cos(X,qdir0)| 0.05 0.07 | PqTk sv 0.65,0.44 |cos(X,kdir0)| 0.13 0.53 | TT X->X +0.008 TTnorm 0.35
+L0H4 TqPk sv 0.01,0.00 |cos(X,qdir0)| 0.44 0.11 | PqTk sv 0.01,0.00 |cos(X,kdir0)| 0.09 0.00 | TT X->X -0.001 TTnorm 0.01
+L0H5 TqPk sv 0.89,0.50 |cos(X,qdir0)| 0.20 0.35 | PqTk sv 0.43,0.28 |cos(X,kdir0)| 0.00 0.12 | TT X->X +0.029 TTnorm 0.23
+
+```

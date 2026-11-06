@@ -1,0 +1,16 @@
+OUTPUT of run 8 of at most 100:
+```
+[0.24 0.22 0.2  0.18 0.18 0.16 0.15 0.15 0.14 0.14 0.13 0.13 0.12 0.12 0.12 0.11 0.1  0.1  0.09 0.09 0.08 0.08 0.07 0.07 0.06 0.06 0.05 0.05 0.04 0.03 0.03 0.03 0.02 0.02 0.02 0.02 0.02 0.01 0.01 0.01]
+10 principal cos between q-side and k-side subspaces: [0.96 0.94 0.92 0.91 0.86] [0.83 0.76 0.71 0.64 0.53] mean 0.80557567
+20 principal cos between q-side and k-side subspaces: [0.99 0.99 0.99 0.98 0.98] [0.86 0.81 0.77 0.47 0.2 ] mean 0.8710872
+28 principal cos between q-side and k-side subspaces: [0.99 0.99 0.99 0.99 0.99] [0.76 0.73 0.71 0.4  0.11] mean 0.8760958
+32 principal cos between q-side and k-side subspaces: [1.   0.99 0.99 0.99 0.99] [0.66 0.56 0.49 0.32 0.1 ] mean 0.8587495
+H0: qdir E in H3-q-sub 0.79, in H3-k-sub 0.47; kdir E 0.64,0.88; OVin1 0.07,0.03 OVin2 0.08,0.04
+H1: qdir E in H3-q-sub 0.37, in H3-k-sub 0.32; kdir E 0.28,0.18; OVin1 0.65,0.40 OVin2 0.61,0.84
+H2: qdir E in H3-q-sub 0.52, in H3-k-sub 0.62; kdir E 0.36,0.28; OVin1 0.73,0.59 OVin2 0.70,0.81
+H3: qdir E in H3-q-sub 1.00, in H3-k-sub 0.87; kdir E 0.89,1.00; OVin1 0.03,0.06 OVin2 0.02,0.03
+H4: qdir E in H3-q-sub 0.38, in H3-k-sub 0.34; kdir E 0.23,0.28; OVin1 0.62,0.38 OVin2 0.57,0.81
+H5: qdir E in H3-q-sub 0.74, in H3-k-sub 0.61; kdir E 0.16,0.12; OVin1 0.84,0.95 OVin2 0.71,0.85
+random baseline 0.07291666666666667
+
+```

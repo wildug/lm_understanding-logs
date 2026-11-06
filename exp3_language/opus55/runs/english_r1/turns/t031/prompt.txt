@@ -1,0 +1,23 @@
+OUTPUT of run 30 of at most 100:
+```
+|OV2 P| (pos moved by L0H2) 0.8792083  |OV2| 2.5400352
+L1H0 PP=0.88 (L0H2 q)P=0.14 P(L0H2 k)=0.06 both=0.02 |M|=7.1
+L1H1 PP=1.36 (L0H2 q)P=0.22 P(L0H2 k)=0.11 both=0.03 |M|=10.5
+L1H2 PP=1.81 (L0H2 q)P=0.24 P(L0H2 k)=0.09 both=0.03 |M|=12.4
+L1H3 PP=1.68 (L0H2 q)P=0.26 P(L0H2 k)=0.12 both=0.04 |M|=11.0
+L1H4 PP=1.82 (L0H2 q)P=0.32 P(L0H2 k)=0.10 both=0.03 |M|=11.6
+L1H5 PP=1.59 (L0H2 q)P=0.24 P(L0H2 k)=0.15 both=0.03 |M|=10.7
+L2H0 PP=1.52 (L0H2 q)P=0.22 P(L0H2 k)=0.23 both=0.04 |M|=19.5
+L2H1 PP=1.07 (L0H2 q)P=0.19 P(L0H2 k)=0.17 both=0.03 |M|=16.5
+L2H2 PP=1.13 (L0H2 q)P=0.16 P(L0H2 k)=0.12 both=0.03 |M|=12.9
+L2H3 PP=1.37 (L0H2 q)P=0.18 P(L0H2 k)=0.16 both=0.03 |M|=16.7
+L2H4 PP=1.51 (L0H2 q)P=0.21 P(L0H2 k)=0.18 both=0.04 |M|=18.8
+L2H5 PP=1.48 (L0H2 q)P=0.19 P(L0H2 k)=0.19 both=0.04 |M|=18.0
+L3H0 PP=1.12 (L0H2 q)P=0.19 P(L0H2 k)=0.20 both=0.04 |M|=17.9
+L3H1 PP=1.03 (L0H2 q)P=0.18 P(L0H2 k)=0.20 both=0.05 |M|=14.6
+L3H2 PP=0.92 (L0H2 q)P=0.13 P(L0H2 k)=0.12 both=0.02 |M|=12.0
+L3H3 PP=0.98 (L0H2 q)P=0.15 P(L0H2 k)=0.14 both=0.03 |M|=12.8
+L3H4 PP=1.01 (L0H2 q)P=0.15 P(L0H2 k)=0.14 both=0.02 |M|=14.8
+L3H5 PP=0.43 (L0H2 q)P=0.07 P(L0H2 k)=0.08 both=0.01 |M|=6.7
+
+```

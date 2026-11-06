@@ -1,0 +1,28 @@
+OUTPUT of run 8 of at most 100:
+```
+L0H0 s1 1.98: key dir: MLP0 read 0.83x avg, in Pb 0.84; query dir: MLP0 1.66x, in Pb 0.82
+L0H1 s1 1.20: key dir: MLP0 read 1.87x avg, in Pb 0.15; query dir: MLP0 0.92x, in Pb 0.77
+L0H2 s1 0.82: key dir: MLP0 read 1.88x avg, in Pb 0.25; query dir: MLP0 0.82x, in Pb 0.83
+L0H3 s1 1.95: key dir: MLP0 read 0.51x avg, in Pb 0.81; query dir: MLP0 1.00x, in Pb 0.74
+L0H4 s1 0.64: key dir: MLP0 read 1.87x avg, in Pb 0.20; query dir: MLP0 0.98x, in Pb 0.73
+L0H5 s1 0.26: key dir: MLP0 read 2.13x avg, in Pb 0.02; query dir: MLP0 1.23x, in Pb 0.92
+abs cos between key dirs:
+[[1.   0.05 0.26 0.53 0.3  0.04]
+ [0.05 1.   0.81 0.05 0.69 0.32]
+ [0.26 0.81 1.   0.3  0.6  0.53]
+ [0.53 0.05 0.3  1.   0.06 0.11]
+ [0.3  0.69 0.6  0.06 1.   0.37]
+ [0.04 0.32 0.53 0.11 0.37 1.  ]]
+abs cos between query dirs:
+[[1.   0.14 0.07 0.63 0.09 0.91]
+ [0.14 1.   0.89 0.14 0.91 0.07]
+ [0.07 0.89 1.   0.45 0.87 0.18]
+ [0.63 0.14 0.45 1.   0.18 0.66]
+ [0.09 0.91 0.87 0.18 1.   0.06]
+ [0.91 0.07 0.18 0.66 0.06 1.  ]]
+L0H0 V top30 read space contains key-dir of broad heads: [0.09, 0.16, 0.28, 0.07, 0.19, 0.48]
+L0H3 V top30 read space contains key-dir of broad heads: [0.1, 0.14, 0.23, 0.11, 0.31, 0.62]
+MLP0 sv [17.58 13.48 11.77 10.19  9.61  9.54  9.34  9.15  8.75  8.68  8.59  8.39  8.01  7.93  7.84  7.73  7.52  7.39  7.16  7.08  7.07  6.91  6.89  6.68  6.63  6.49  6.44  6.35  6.31  6.16  6.    5.91  5.83  5.66  5.47  5.31
+  5.29  5.13  5.05  4.96]
+
+```
