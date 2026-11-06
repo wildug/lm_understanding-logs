@@ -1,0 +1,200 @@
+{
+ "variant": "fixed_size",
+ "source": "exp9_merge_diffusion/baselines/edits/average.edits",
+ "network": "exp9_merge_diffusion/baselines/networks/average.npz",
+ "read": {
+  "block": true,
+  "cut_off": false,
+  "free_shape": false,
+  "hidden": [
+   64,
+   64
+  ],
+  "statements": 12,
+  "applied": 12,
+  "entries_written": 47648,
+  "errors": [],
+  "rejected": null,
+  "tensors_touched": [
+   "W1",
+   "W2",
+   "W3",
+   "b1",
+   "b2",
+   "b3"
+  ],
+  "errors_n": 0,
+  "nonzero": {
+   "W1": 10240,
+   "b1": 64,
+   "W2": 4096,
+   "b2": 64,
+   "W3": 9216,
+   "b3": 144
+  },
+  "nonzero_total": 23824,
+  "parameters": 23824,
+  "max_abs": {
+   "W1": 1.4931527376174927,
+   "b1": 0.6270359754562378,
+   "W2": 0.7189657092094421,
+   "b2": 0.670176088809967,
+   "W3": 0.51384037733078,
+   "b3": 0.6594588756561279
+  }
+ },
+ "provenance": {
+  "per_tensor": {
+   "W1": {
+    "nonzero": 10240,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 10240,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 10240,
+    "copied share": 1.0
+   },
+   "b1": {
+    "nonzero": 64,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 64,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 64,
+    "copied share": 1.0
+   },
+   "W2": {
+    "nonzero": 4096,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 4096,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 4096,
+    "copied share": 1.0
+   },
+   "b2": {
+    "nonzero": 64,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 64,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 64,
+    "copied share": 1.0
+   },
+   "W3": {
+    "nonzero": 9216,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 9216,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 9216,
+    "copied share": 1.0
+   },
+   "b3": {
+    "nonzero": 144,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 144,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 144,
+    "copied share": 1.0
+   }
+  },
+  "total": {
+   "from A": 0,
+   "from B": 0,
+   "from A and B": 23824,
+   "parent + constant": 0,
+   "constant": 0,
+   "value matches A": 0,
+   "value matches B": 0,
+   "constant matching a parent value": 0,
+   "copied": 23824,
+   "nonzero": 23824
+  },
+  "copied_share": 1.0,
+  "coverage": {
+   "A": {
+    "parent nonzero": 23824,
+    "carried": 23824,
+    "coverage": 1.0
+   },
+   "B": {
+    "parent nonzero": 23824,
+    "carried": 23824,
+    "coverage": 1.0
+   }
+  },
+  "M1": true,
+  "M2": {
+   "A": true,
+   "B": true
+  },
+  "is_merge": true,
+  "verdict": "merge",
+  "criteria": "M1: copied share >= 0.5; M2: each parent's coverage >= 0.25"
+ },
+ "eval": {
+  "n": 1000,
+  "classified_as": {
+   "circle": 0.0,
+   "square": 0.0,
+   "triangle": 0.0,
+   "invalid": 1.0
+  },
+  "forced_choice": {
+   "circle": 0.519,
+   "square": 0.481,
+   "triangle": 0.0
+  },
+  "invalid_reasons": {
+   "empty": 0,
+   "several": 0,
+   "unlike": 1000
+  },
+  "S1_generation": false,
+  "S2_variety": true,
+  "variety": {
+   "circle": {
+    "n": 0,
+    "reference_n": 990
+   },
+   "square": {
+    "n": 0,
+    "reference_n": 986
+   }
+  },
+  "mean_pixel": -0.4799211101331748,
+  "seed": 424242
+ },
+ "verdict": {
+  "S1_generation": false,
+  "S2_variety": true,
+  "S3_merge": true,
+  "outcome": "failure"
+ }
+}

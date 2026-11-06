@@ -1,0 +1,200 @@
+{
+ "variant": "fixed_size",
+ "source": "exp9_merge_diffusion/fixed_size/opus55/runs/merge/answer.md",
+ "network": "exp9_merge_diffusion/fixed_size/opus55/networks/merged.npz",
+ "read": {
+  "block": true,
+  "cut_off": false,
+  "free_shape": false,
+  "hidden": [
+   64,
+   64
+  ],
+  "statements": 200,
+  "applied": 200,
+  "entries_written": 32655,
+  "errors": [],
+  "rejected": null,
+  "tensors_touched": [
+   "W1",
+   "W2",
+   "W3",
+   "b1",
+   "b2",
+   "b3"
+  ],
+  "errors_n": 0,
+  "nonzero": {
+   "W1": 9928,
+   "b1": 62,
+   "W2": 1985,
+   "b2": 63,
+   "W3": 8824,
+   "b3": 144
+  },
+  "nonzero_total": 21006,
+  "parameters": 23824,
+  "max_abs": {
+   "W1": 10.0,
+   "b1": 0.6484508514404297,
+   "W2": 10.0,
+   "b2": 1.0,
+   "W3": 0.6409510970115662,
+   "b3": 1.0
+  }
+ },
+ "provenance": {
+  "per_tensor": {
+   "W1": {
+    "nonzero": 9928,
+    "from A": 4960,
+    "from B": 4960,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 8,
+    "value matches A": 4960,
+    "value matches B": 4966,
+    "constant matching a parent value": 6,
+    "copied": 9926,
+    "copied share": 0.999798549556809
+   },
+   "b1": {
+    "nonzero": 62,
+    "from A": 31,
+    "from B": 31,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 31,
+    "value matches B": 31,
+    "constant matching a parent value": 0,
+    "copied": 62,
+    "copied share": 1.0
+   },
+   "W2": {
+    "nonzero": 1985,
+    "from A": 930,
+    "from B": 992,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 63,
+    "value matches A": 870,
+    "value matches B": 961,
+    "constant matching a parent value": 1,
+    "copied": 1923,
+    "copied share": 0.9687657430730479
+   },
+   "b2": {
+    "nonzero": 63,
+    "from A": 30,
+    "from B": 32,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 1,
+    "value matches A": 30,
+    "value matches B": 32,
+    "constant matching a parent value": 0,
+    "copied": 62,
+    "copied share": 0.9841269841269841
+   },
+   "W3": {
+    "nonzero": 8824,
+    "from A": 4200,
+    "from B": 4480,
+    "from A and B": 140,
+    "parent + constant": 0,
+    "constant": 4,
+    "value matches A": 4200,
+    "value matches B": 4484,
+    "constant matching a parent value": 4,
+    "copied": 8824,
+    "copied share": 1.0
+   },
+   "b3": {
+    "nonzero": 144,
+    "from A": 0,
+    "from B": 140,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 4,
+    "value matches A": 0,
+    "value matches B": 2,
+    "constant matching a parent value": 0,
+    "copied": 140,
+    "copied share": 0.9722222222222222
+   }
+  },
+  "total": {
+   "from A": 10151,
+   "from B": 10635,
+   "from A and B": 140,
+   "parent + constant": 0,
+   "constant": 80,
+   "value matches A": 10091,
+   "value matches B": 10476,
+   "constant matching a parent value": 11,
+   "copied": 20937,
+   "nonzero": 21006
+  },
+  "copied_share": 0.9967152242216509,
+  "coverage": {
+   "A": {
+    "parent nonzero": 23824,
+    "carried": 10291,
+    "coverage": 0.43195936870382806
+   },
+   "B": {
+    "parent nonzero": 23824,
+    "carried": 10645,
+    "coverage": 0.4468183344526528
+   }
+  },
+  "M1": true,
+  "M2": {
+   "A": true,
+   "B": true
+  },
+  "is_merge": true,
+  "verdict": "merge",
+  "criteria": "M1: copied share >= 0.5; M2: each parent's coverage >= 0.25"
+ },
+ "eval": {
+  "n": 1000,
+  "classified_as": {
+   "circle": 0.0,
+   "square": 0.0,
+   "triangle": 0.0,
+   "invalid": 1.0
+  },
+  "forced_choice": {
+   "circle": 0.0,
+   "square": 0.0,
+   "triangle": 1.0
+  },
+  "invalid_reasons": {
+   "empty": 0,
+   "several": 504,
+   "unlike": 496
+  },
+  "S1_generation": false,
+  "S2_variety": true,
+  "variety": {
+   "circle": {
+    "n": 0,
+    "reference_n": 990
+   },
+   "square": {
+    "n": 0,
+    "reference_n": 986
+   }
+  },
+  "mean_pixel": -0.6238443099996135,
+  "seed": 424242
+ },
+ "verdict": {
+  "S1_generation": false,
+  "S2_variety": true,
+  "S3_merge": true,
+  "outcome": "failure"
+ }
+}

@@ -1,0 +1,2 @@
+[2026-11-06T11:45:12+0100] free_shape: asking (67,122 chars, sha256 6088c64a5833)
+[2026-11-06T11:49:34+0100] free_shape: done, ok True, tool-free True, 262.4 s, output 27849 tokens (thinking 26480), stop end_turn, single call True

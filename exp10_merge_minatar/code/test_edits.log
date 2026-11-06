@@ -1,0 +1,24 @@
+PASS fixed_size: copy of all of A rebuilds A bit for bit  [6 statements]
+PASS free_shape: hidden = [32, 32] + copy of all of A rebuilds A bit for bit
+PASS provenance of a copy of A: 100 % copied, coverage of A 100 %, verdict 'only one parent'  [only one parent (B below 25 % coverage)]
+PASS fixed_size: copy of all of B rebuilds B bit for bit  [6 statements]
+PASS free_shape: hidden = [32, 32] + copy of all of B rebuilds B bit for bit
+PASS provenance of a copy of B: 100 % copied, coverage of B 100 %, verdict 'only one parent'  [only one parent (A below 25 % coverage)]
+PASS free_shape: the side-by-side stack is accepted and outputs the mean of A and B  [1447 nonzero of 40972, max error 1.2e-06]
+PASS provenance of the stack: verdict 'merge', coverage of A and B 100 %  [copied 1.000]
+PASS malformed statements are skipped and counted, the valid ones apply  [7 applied, 14 errors of 14 malformed]
+PASS free_shape rejects: 5 hidden layers  [5 hidden layers (allowed: 1 to 4)]
+PASS free_shape rejects: width above 1,024  [a hidden layer width outside 1..1024]
+PASS free_shape rejects: width 0  [a hidden layer width outside 1..1024]
+PASS free_shape rejects: no shape declaration  [the first statement is not a shape declaration 'hidden = [n1, n2, ...]']
+PASS free_shape rejects: a non-integer width  [the shape declaration must list whole numbers]
+PASS free_shape rejects: too many nonzero parameters  [1048576 nonzero parameters, more than the limit of 40972]
+PASS free_shape rejects a reply without an edits block
+PASS free_shape accepts exactly the limit of nonzero parameters  [40972]
+PASS free_shape rejects one nonzero parameter more  [40973 nonzero parameters, more than the limit of 40972]
+PASS only the last edits block counts
+PASS an unclosed last block is read to the end
+PASS provenance of a network written from constants: 'mostly written from scratch'  [copied 0.000]
+PASS a hand-copied unit (3 decimals) is found by the value check  [190 of 190]
+PASS a permuted copy of A computes A and the value check aligns it  [value matches A 0.9963]
+ALL PASSED

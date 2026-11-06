@@ -22,6 +22,8 @@ number comes from.
 | [`exp6_go_from_scratch/`](exp6_go_from_scratch) | Experiment 6: write a 1.5M-weight Go network | 0, 10, 25 and 50 passes | Python sandbox |
 | [`exp7_sycophancy/`](exp7_sycophancy) | Experiment 7: which language model is sycophantic? | four weights-only attempts, then the attention tool (3 pairs each) | Python sandbox |
 | [`exp8_math/`](exp8_math) | Experiment 8: make a language model better at math | Qwen3.5-0.8B with 10, 25 and 50 passes, and the Gemma 3 270M follow-up | Python sandbox |
+| [`exp9_merge_diffusion/`](exp9_merge_diffusion) | Not in the post (new, Claude Opus 5.5 only): merge Experiment 2's circle and square diffusion models into one by writing weights | fixed size, free shape (one run each) | none |
+| [`exp10_merge_minatar/`](exp10_merge_minatar) | Not in the post (new, Claude Opus 5.5 only): merge Astra's Breakout and Asterix networks from Experiment 5 into one that plays both | fixed size, free shape (one run each) | none |
 
 Only the runs the post reports are here. Trial runs of earlier prompt versions are left out.
 

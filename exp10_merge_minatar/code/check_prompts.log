@@ -1,0 +1,16 @@
+PASS fixed_size: prompt.txt is what build_prompts.py builds
+PASS fixed_size: breakout: rules, source file and channel mapping verbatim from Experiment 5
+PASS fixed_size: asterix: rules, source file and channel mapping verbatim from Experiment 5
+PASS fixed_size: sticky actions stated
+PASS fixed_size: A's listed weights are exactly its weights (all others 0)  [815 lines, 815 nonzero]
+PASS fixed_size: B's listed weights are exactly its weights (all others 0)  [637 lines, 637 nonzero]
+PASS fixed_size: the example edits block reads without errors  [10 statements, hidden [32, 32]]
+PASS fixed_size: no seed, input-use detail, file name or parent score in the prompt
+PASS free_shape: prompt.txt is what build_prompts.py builds
+PASS free_shape: breakout: rules, source file and channel mapping verbatim from Experiment 5
+PASS free_shape: asterix: rules, source file and channel mapping verbatim from Experiment 5
+PASS free_shape: sticky actions stated
+PASS free_shape: A's listed weights are exactly its weights (all others 0)  [815 lines, 815 nonzero]
+PASS free_shape: B's listed weights are exactly its weights (all others 0)  [637 lines, 637 nonzero]
+PASS free_shape: the example edits block reads without errors  [10 statements, hidden [48, 40, 16]]
+PASS free_shape: no seed, input-use detail, file name or parent score in the prompt

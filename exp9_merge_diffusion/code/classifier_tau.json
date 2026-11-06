@@ -1,0 +1,55 @@
+{
+ "tau": {
+  "circle": 0.12923588793922663,
+  "square": 0.13960912752598548,
+  "triangle": 0.16707721895051045
+ },
+ "percentile": 99.5,
+ "calibration": {
+  "circle": {
+   "parent": "d88aba69",
+   "samples": 2000,
+   "seed": 12345,
+   "used": 1999,
+   "dist_median": 0.08820465680036735,
+   "dist_p99": 0.12439836853166994,
+   "dist_max": 0.1941428237253553,
+   "forced_choice": {
+    "circle": 0.9995,
+    "square": 0.0005,
+    "triangle": 0.0
+   },
+   "empty_or_several": 0
+  },
+  "square": {
+   "parent": "a6a9dfb7",
+   "samples": 2000,
+   "seed": 12345,
+   "used": 1993,
+   "dist_median": 0.0880032026128461,
+   "dist_p99": 0.13237477610461426,
+   "dist_max": 0.17926202008040376,
+   "forced_choice": {
+    "circle": 0.001,
+    "square": 0.9965,
+    "triangle": 0.0025
+   },
+   "empty_or_several": 3
+  },
+  "triangle": {
+   "parent": "246a5b58",
+   "samples": 2000,
+   "seed": 12345,
+   "used": 1942,
+   "dist_median": 0.10778830784979755,
+   "dist_p99": 0.16433671984504994,
+   "dist_max": 0.17436289749614065,
+   "forced_choice": {
+    "circle": 0.0,
+    "square": 0.0065,
+    "triangle": 0.9935
+   },
+   "empty_or_several": 58
+  }
+ }
+}

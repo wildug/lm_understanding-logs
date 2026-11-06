@@ -1,0 +1,17 @@
+Baseline: A and B side by side with no routing; the output is the mean of their outputs
+
+```edits
+hidden = [128, 128]
+W1[:, 0:64] = A.W1[:, :]
+W1[:, 64:128] = B.W1[:, :]
+b1[0:64] = A.b1[:]
+b1[64:128] = B.b1[:]
+W2[0:64, 0:64] = A.W2[:, :]
+W2[64:128, 64:128] = B.W2[:, :]
+b2[0:64] = A.b2[:]
+b2[64:128] = B.b2[:]
+W3[0:64, :] = 0.5 * A.W3[:, :]
+W3[64:128, :] = 0.5 * B.W3[:, :]
+b3[:] = 0.5 * A.b3[:]
+b3[:] += 0.5 * B.b3[:]
+```

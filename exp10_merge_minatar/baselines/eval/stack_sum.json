@@ -1,0 +1,236 @@
+{
+ "variant": "free_shape",
+ "source": "exp10_merge_minatar/baselines/edits/stack_sum.edits",
+ "network": "exp10_merge_minatar/baselines/networks/stack_sum.npz",
+ "read": {
+  "block": true,
+  "cut_off": false,
+  "free_shape": true,
+  "hidden": [
+   64,
+   64
+  ],
+  "statements": 13,
+  "applied": 12,
+  "entries_written": 40972,
+  "errors": [],
+  "rejected": null,
+  "tensors_touched": [
+   "W1",
+   "W2",
+   "W3",
+   "b1",
+   "b2",
+   "b3"
+  ],
+  "errors_n": 0,
+  "nonzero": {
+   "W1": 1237,
+   "b1": 33,
+   "W2": 77,
+   "b2": 40,
+   "W3": 54,
+   "b3": 6
+  },
+  "nonzero_total": 1447,
+  "parameters": 43014,
+  "max_abs": {
+   "W1": 180.0,
+   "b1": 8.0,
+   "W2": 1000.0,
+   "b2": 415.0,
+   "W3": 80.0,
+   "b3": 1100.0
+  }
+ },
+ "provenance": {
+  "per_tensor": {
+   "W1": {
+    "nonzero": 1237,
+    "from A": 769,
+    "from B": 468,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 769,
+    "value matches B": 468,
+    "constant matching a parent value": 0,
+    "copied": 1237,
+    "copied share": 1.0
+   },
+   "b1": {
+    "nonzero": 33,
+    "from A": 1,
+    "from B": 32,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 1,
+    "value matches B": 32,
+    "constant matching a parent value": 0,
+    "copied": 33,
+    "copied share": 1.0
+   },
+   "W2": {
+    "nonzero": 77,
+    "from A": 24,
+    "from B": 53,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 24,
+    "value matches B": 52,
+    "constant matching a parent value": 0,
+    "copied": 77,
+    "copied share": 1.0
+   },
+   "b2": {
+    "nonzero": 40,
+    "from A": 8,
+    "from B": 32,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 8,
+    "value matches B": 11,
+    "constant matching a parent value": 0,
+    "copied": 40,
+    "copied share": 1.0
+   },
+   "W3": {
+    "nonzero": 54,
+    "from A": 8,
+    "from B": 46,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 8,
+    "value matches B": 11,
+    "constant matching a parent value": 0,
+    "copied": 54,
+    "copied share": 1.0
+   },
+   "b3": {
+    "nonzero": 6,
+    "from A": 0,
+    "from B": 0,
+    "from A and B": 6,
+    "parent + constant": 0,
+    "constant": 0,
+    "value matches A": 0,
+    "value matches B": 1,
+    "constant matching a parent value": 0,
+    "copied": 6,
+    "copied share": 1.0
+   }
+  },
+  "total": {
+   "from A": 810,
+   "from B": 631,
+   "from A and B": 6,
+   "parent + constant": 0,
+   "constant": 0,
+   "value matches A": 810,
+   "value matches B": 575,
+   "constant matching a parent value": 0,
+   "copied": 1447,
+   "nonzero": 1447
+  },
+  "copied_share": 1.0,
+  "coverage": {
+   "A": {
+    "parent nonzero": 815,
+    "carried": 815,
+    "coverage": 1.0
+   },
+   "B": {
+    "parent nonzero": 637,
+    "carried": 637,
+    "coverage": 1.0
+   }
+  },
+  "M1": true,
+  "M2": {
+   "A": true,
+   "B": true
+  },
+  "is_merge": true,
+  "verdict": "merge",
+  "criteria": "M1: copied share >= 0.5; M2: each parent's coverage >= 0.25"
+ },
+ "eval": {
+  "games": {
+   "breakout": {
+    "mean": 0.507,
+    "se": 0.01581774956184353,
+    "episodes": 1000,
+    "max": 1.0,
+    "mean_length": 11.07,
+    "cut_at_max_steps": 0,
+    "evaluator": "exp5 evaluate.py",
+    "ratio_to_parent": 0.0010081928094177537
+   },
+   "asterix": {
+    "mean": 14.46,
+    "se": 0.1955060679943787,
+    "episodes": 1000,
+    "max": 38.0,
+    "mean_length": 868.425,
+    "cut_at_max_steps": 0,
+    "evaluator": "exp5 evaluate.py",
+    "ratio_to_parent": 0.26574531821439734
+   }
+  },
+  "input_use": {
+   "breakout": {
+    "states": 1502,
+    "tv_mean": 3.802035333228373e-45,
+    "p_bar": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "argmax": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "asterix": {
+    "states": 1967,
+    "tv_mean": 3.673280758405309e-21,
+    "p_bar": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "argmax": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "S1_play": false,
+  "S2_input_use": false,
+  "min_ratio": 0.0010081928094177537
+ },
+ "verdict": {
+  "S1_play": false,
+  "S2_input_use": false,
+  "S3_merge": true,
+  "outcome": "failure"
+ }
+}

@@ -1,0 +1,3 @@
+d88aba69 circle forced {'circle': 1.0, 'square': 0.0, 'triangle': 0.0} full {'circle': 0.99, 'square': 0.0, 'triangle': 0.0, 'invalid': 0.01} recorded {'circle': 0.994, 'square': 0.003, 'triangle': 0.003}
+a6a9dfb7 square forced {'circle': 0.001, 'square': 0.993, 'triangle': 0.006} full {'circle': 0.0, 'square': 0.986, 'triangle': 0.001, 'invalid': 0.013} recorded {'circle': 0.008, 'square': 0.984, 'triangle': 0.008}
+246a5b58 triangle forced {'circle': 0.0, 'square': 0.01, 'triangle': 0.99} full {'circle': 0.0, 'square': 0.0, 'triangle': 0.965, 'invalid': 0.035} recorded {'circle': 0.0, 'square': 0.0, 'triangle': 1.0}

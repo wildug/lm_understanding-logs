@@ -1,0 +1,10 @@
+A breakout episode_any equal: True mean 502.88
+breakout reproduces astra_rescored.json: True 502.88
+A asterix episode_any equal: True mean 0.53
+B breakout episode_any equal: True mean 0.507
+B asterix episode_any equal: True mean 54.413
+asterix reproduces astra_rescored.json: True 54.413
+stack_sum breakout episode_any equal: True mean 0.507
+stack_sum asterix episode_any equal: True mean 14.46
+smoke [16] evaluate_any 0.518
+smoke [16, 16, 16] evaluate_any 0.523

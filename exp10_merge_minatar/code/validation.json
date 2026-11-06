@@ -1,0 +1,86 @@
+{
+ "reproduce": {
+  "breakout": {
+   "recorded": {
+    "mean": 502.88,
+    "se": 7.747379136423071,
+    "episodes": 1000,
+    "max": 821.0,
+    "mean_length": 7188.392,
+    "cut_at_max_steps": 517
+   },
+   "now": {
+    "mean": 502.88,
+    "se": 7.747379136423071,
+    "episodes": 1000,
+    "max": 821.0,
+    "mean_length": 7188.392,
+    "cut_at_max_steps": 517
+   },
+   "identical": true
+  },
+  "asterix": {
+   "recorded": {
+    "mean": 54.413,
+    "se": 1.0567559624455232,
+    "episodes": 1000,
+    "max": 185.0,
+    "mean_length": 870.188,
+    "cut_at_max_steps": 0
+   },
+   "now": {
+    "mean": 54.413,
+    "se": 1.0567559624455232,
+    "episodes": 1000,
+    "max": 185.0,
+    "mean_length": 870.188,
+    "cut_at_max_steps": 0
+   },
+   "identical": true
+  }
+ },
+ "episode_any_equal": {
+  "A/breakout": {
+   "equal": true,
+   "mean": 502.88
+  },
+  "A/asterix": {
+   "equal": true,
+   "mean": 0.53
+  },
+  "B/breakout": {
+   "equal": true,
+   "mean": 0.507
+  },
+  "B/asterix": {
+   "equal": true,
+   "mean": 54.413
+  },
+  "stack_sum/breakout": {
+   "equal": true,
+   "mean": 0.507
+  },
+  "stack_sum/asterix": {
+   "equal": true,
+   "mean": 14.46
+  }
+ },
+ "smoke_1_hidden": {
+  "mean": 0.518,
+  "se": 0.022542940894749827,
+  "episodes": 1000,
+  "max": 5.0,
+  "mean_length": 11.266,
+  "cut_at_max_steps": 0,
+  "evaluator": "evaluate_any"
+ },
+ "smoke_3_hidden": {
+  "mean": 0.523,
+  "se": 0.021724247810751534,
+  "episodes": 1000,
+  "max": 4.0,
+  "mean_length": 11.314,
+  "cut_at_max_steps": 0,
+  "evaluator": "evaluate_any"
+ }
+}

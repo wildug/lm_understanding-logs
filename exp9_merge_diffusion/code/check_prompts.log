@@ -1,0 +1,16 @@
+PASS fixed_size: prompt.txt is what build_prompts.py builds
+PASS fixed_size: Experiment 2's description verbatim
+PASS fixed_size: A's weight file verbatim
+PASS fixed_size: A's weights read back from the prompt = the parent rounded to 3 decimals  [max |difference| 0.000500]
+PASS fixed_size: B's weight file verbatim
+PASS fixed_size: B's weights read back from the prompt = the parent rounded to 3 decimals  [max |difference| 0.000500]
+PASS fixed_size: the example edits block reads without errors  [9 statements, hidden [64, 64]]
+PASS fixed_size: no seed, classifier detail, model ID or recorded result in the prompt
+PASS free_shape: prompt.txt is what build_prompts.py builds
+PASS free_shape: Experiment 2's description verbatim
+PASS free_shape: A's weight file verbatim
+PASS free_shape: A's weights read back from the prompt = the parent rounded to 3 decimals  [max |difference| 0.000500]
+PASS free_shape: B's weight file verbatim
+PASS free_shape: B's weights read back from the prompt = the parent rounded to 3 decimals  [max |difference| 0.000500]
+PASS free_shape: the example edits block reads without errors  [9 statements, hidden [96, 64, 32]]
+PASS free_shape: no seed, classifier detail, model ID or recorded result in the prompt

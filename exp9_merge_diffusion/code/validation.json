@@ -1,0 +1,501 @@
+{
+ "seed": 424242,
+ "n": 1000,
+ "models": {
+  "d88aba69": {
+   "shape": "circle",
+   "recorded": {
+    "classified_as": {
+     "circle": 0.994,
+     "square": 0.003,
+     "triangle": 0.003
+    },
+    "intended": 0.994,
+    "classifier_acc_real": 0.9996666666666667,
+    "mean_pixel": -0.5199615955352783,
+    "frac_outside_range": 0.0
+   },
+   "posterior": {
+    "n": 1000,
+    "classified_as": {
+     "circle": 0.99,
+     "square": 0.0,
+     "triangle": 0.0,
+     "invalid": 0.01
+    },
+    "forced_choice": {
+     "circle": 1.0,
+     "square": 0.0,
+     "triangle": 0.0
+    },
+    "invalid_reasons": {
+     "empty": 0,
+     "several": 0,
+     "unlike": 10
+    },
+    "mean_pixel": -0.5097427421525411,
+    "mean_pixel_se": 0.005962059711329981,
+    "frac_outside_range": 0.0,
+    "forced_intended_minus_recorded": 0.006000000000000005,
+    "z": 2.4568714463363652
+   },
+   "not_own_shape_forced": [],
+   "invalid_examples": [
+    {
+     "i": 34,
+     "reason": "unlike",
+     "forced": "circle",
+     "dist": 0.1426550500130107,
+     "max": 0.9440720078918043,
+     "art": "                        \n              ..::::..  \n            ::++**==::  \n            ==##%%##--  \n            ==%%@@%%==  \n            ::**##**::  \n              ::--::..  \n                ....    \n        ..      ..      \n      ......            \n                        \n                        "
+    },
+    {
+     "i": 108,
+     "reason": "unlike",
+     "forced": "circle",
+     "dist": 0.1682398225857199,
+     "max": 0.7727403007682216,
+     "art": "                        \n          ..            \n        ......          \n        --++**==        \n  ..  ..++##%%##..      \n  ..    ++**####::      \n  ....  --++++++::      \n    ..    ----::..      \n    ..                  \n    ....                \n                        \n                        "
+    },
+    {
+     "i": 116,
+     "reason": "unlike",
+     "forced": "circle",
+     "dist": 0.12946158457012663,
+     "max": 1.0,
+     "art": "                        \n                        \n              ..        \n        ......  ..      \n            ..          \n      ..          ..    \n    ::++**++..    ..    \n  ::**%%@@@@++..        \n  --##%%@@@@**::        \n  --##@@@@%%++..        \n  ..==##%%**::          \n      ......            "
+    },
+    {
+     "i": 141,
+     "reason": "unlike",
+     "forced": "circle",
+     "dist": 0.13529020331739136,
+     "max": 1.0,
+     "art": "              ....      \n          ..==**++::    \n          ==%%@@%%++::  \n        ..**@@@@@@**::  \n  ..    ..++@@@@%%**..  \n  ..      ::**##**--    \n    ....    ..::::      \n      ....              \n          ....          \n      ..                \n                        \n                        "
+    },
+    {
+     "i": 348,
+     "reason": "unlike",
+     "forced": "circle",
+     "dist": 0.1309474338530574,
+     "max": 0.9394451399132944,
+     "art": "                        \n                        \n            ....        \n          ......        \n            ....        \n  ........    ..        \n  --++**++..            \n..++%%%%##--    ..      \n..**%%@@@@==            \n  ==**####--            \n  ..--==::              \n      ..                "
+    },
+    {
+     "i": 456,
+     "reason": "unlike",
+     "forced": "circle",
+     "dist": 0.1536377283246814,
+     "max": 0.8543762777690423,
+     "art": "                        \n              ::--::..  \n            ==##**==::  \n          ::**%%%%**::  \n  ..      ::**%%%%**::  \n  ..      ..--++**==    \n      ..      ....      \n      ....              \n            ......      \n      ....              \n                        \n                        "
+    }
+   ],
+   "beta": {
+    "n": 1000,
+    "classified_as": {
+     "circle": 0.989,
+     "square": 0.0,
+     "triangle": 0.0,
+     "invalid": 0.011
+    },
+    "forced_choice": {
+     "circle": 1.0,
+     "square": 0.0,
+     "triangle": 0.0
+    },
+    "invalid_reasons": {
+     "empty": 0,
+     "several": 0,
+     "unlike": 11
+    },
+    "mean_pixel": -0.5097322396323847,
+    "mean_pixel_se": 0.005962630015382868,
+    "frac_outside_range": 0.0,
+    "forced_intended_minus_recorded": 0.006000000000000005,
+    "z": 2.4568714463363652
+   }
+  },
+  "a6a9dfb7": {
+   "shape": "square",
+   "recorded": {
+    "classified_as": {
+     "circle": 0.008,
+     "square": 0.984,
+     "triangle": 0.008
+    },
+    "intended": 0.984,
+    "classifier_acc_real": 0.9996666666666667,
+    "mean_pixel": -0.51023930311203,
+    "frac_outside_range": 0.0
+   },
+   "posterior": {
+    "n": 1000,
+    "classified_as": {
+     "circle": 0.0,
+     "square": 0.986,
+     "triangle": 0.001,
+     "invalid": 0.013
+    },
+    "forced_choice": {
+     "circle": 0.001,
+     "square": 0.993,
+     "triangle": 0.006
+    },
+    "invalid_reasons": {
+     "empty": 3,
+     "several": 0,
+     "unlike": 10
+    },
+    "mean_pixel": -0.49985733488523226,
+    "mean_pixel_se": 0.006025001810748826,
+    "frac_outside_range": 0.0,
+    "forced_intended_minus_recorded": 0.009000000000000008,
+    "z": 1.8891977336078067
+   },
+   "not_own_shape_forced": [
+    {
+     "i": 29,
+     "forced": "triangle",
+     "label": "triangle",
+     "reason": "",
+     "pixels_above_0": 6,
+     "max": 0.6387771277396226,
+     "art": "                        \n      ........          \n      ..::--==::        \n      ::==**##++..      \n      ::--++##++....    \n          ..--::        \n          ..::::        \n  ..        ..........  \n    ....    ......      \n            ......      \n              ....      \n                        "
+    },
+    {
+     "i": 237,
+     "forced": "triangle",
+     "label": "invalid",
+     "reason": "unlike",
+     "pixels_above_0": 7,
+     "max": 0.5644506376260107,
+     "art": "                        \n      ..                \n      ..    ....        \n            ::--::....  \n      ..  ..==**++==::  \n            --****==::  \n      ....::==####++--  \n  ......    ..--==--::  \n  ........    ......    \n  ........              \n      ....              \n                        "
+    },
+    {
+     "i": 271,
+     "forced": "triangle",
+     "label": "invalid",
+     "reason": "unlike",
+     "pixels_above_0": 6,
+     "max": 0.4723946948762452,
+     "art": "                        \n    ..::..              \n    ------..            \n  ::******--..          \n  --**##**--..          \n  ..======..            \n  ..------....          \n    ....::              \n                        \n    ......  ....        \n      ....              \n                        "
+    },
+    {
+     "i": 518,
+     "forced": "triangle",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.0257917778300122,
+     "art": "                        \n      ..          ....  \n      ..  ....      ..  \n      ..  ..::      ..  \n      ::..::--........  \n      ..  ....          \n  ....--::::::........  \n  ::--====..::::::::..  \n  ::--====............  \n  ..::::::      ....    \n  ........              \n                        "
+    },
+    {
+     "i": 544,
+     "forced": "triangle",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.09893008196108026,
+     "art": "                        \n      ..            ..  \n      ..........    ..  \n      ..  ..::::......  \n    ..::..--==--::::..  \n      ..  ..::::....    \n    ........::::::....  \n  ....::..  ..::::::..  \n  ..::::::    ..::..    \n  ....::..      ....    \n    ......      ....    \n                        "
+    },
+    {
+     "i": 654,
+     "forced": "circle",
+     "label": "invalid",
+     "reason": "unlike",
+     "pixels_above_0": 9,
+     "max": 0.6816118082848684,
+     "art": "                        \n                        \n      ..          ..    \n                  ..    \n            ....  ....  \n            ::..        \n        ..--====..      \n      ..==**%%##--      \n        ==######--      \n        --******::      \n        ..::::::        \n                        "
+    },
+    {
+     "i": 931,
+     "forced": "triangle",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.06346869496398105,
+     "art": "                        \n      ..                \n    ..::....::..        \n    ..--..::--..        \n    ..--::--==::......  \n    ..::....::          \n    ..::....::..        \n  ........  ....::::..  \n  ........    ..::..    \n  ........    ..::..    \n              ......    \n                        "
+    }
+   ],
+   "invalid_examples": [
+    {
+     "i": 108,
+     "reason": "unlike",
+     "forced": "square",
+     "dist": 0.14779467866297744,
+     "max": 0.9463589376405027,
+     "art": "          ........      \n    ....--**%%##++::    \n        ::**@@%%**::    \n        ::**@@%%**--    \n        ::++####++::    \n            ::..        \n  ......                \n  ..        ..          \n      ..    ....        \n      ..............    \n                        \n                        "
+    },
+    {
+     "i": 237,
+     "reason": "unlike",
+     "forced": "triangle",
+     "dist": 0.19945045626810648,
+     "max": 0.5644506376260107,
+     "art": "                        \n      ..                \n      ..    ....        \n            ::--::....  \n      ..  ..==**++==::  \n            --****==::  \n      ....::==####++--  \n  ......    ..--==--::  \n  ........    ......    \n  ........              \n      ....              \n                        "
+    },
+    {
+     "i": 271,
+     "reason": "unlike",
+     "forced": "triangle",
+     "dist": 0.1927597134258419,
+     "max": 0.4723946948762452,
+     "art": "                        \n    ..::..              \n    ------..            \n  ::******--..          \n  --**##**--..          \n  ..======..            \n  ..------....          \n    ....::              \n                        \n    ......  ....        \n      ....              \n                        "
+    },
+    {
+     "i": 343,
+     "reason": "unlike",
+     "forced": "square",
+     "dist": 0.18257715621781578,
+     "max": 0.5761822975494121,
+     "art": "                        \n      ..                \n    ....      ..        \n            ::----....  \n          ..==****==--  \n            --**##++--  \n      ......==####++--  \n  ....      ..--==--::  \n  ........    ......    \n  ........              \n        ..              \n                        "
+    },
+    {
+     "i": 518,
+     "reason": "empty",
+     "forced": "triangle",
+     "dist": 0.20571041560370895,
+     "max": -0.0257917778300122,
+     "art": "                        \n      ..          ....  \n      ..  ....      ..  \n      ..  ..::      ..  \n      ::..::--........  \n      ..  ....          \n  ....--::::::........  \n  ::--====..::::::::..  \n  ::--====............  \n  ..::::::      ....    \n  ........              \n                        "
+    },
+    {
+     "i": 527,
+     "reason": "unlike",
+     "forced": "square",
+     "dist": 0.1433526454234125,
+     "max": 0.7772725726486309,
+     "art": "                        \n    ......              \n  ::------              \n..==######::            \n..++%%%%%%::            \n..==******..            \n  --++++++..            \n    ......              \n                        \n  ....                  \n    ......              \n                        "
+    }
+   ],
+   "beta": {
+    "n": 1000,
+    "classified_as": {
+     "circle": 0.0,
+     "square": 0.984,
+     "triangle": 0.001,
+     "invalid": 0.015
+    },
+    "forced_choice": {
+     "circle": 0.002,
+     "square": 0.992,
+     "triangle": 0.006
+    },
+    "invalid_reasons": {
+     "empty": 3,
+     "several": 0,
+     "unlike": 12
+    },
+    "mean_pixel": -0.49987818114640253,
+    "mean_pixel_se": 0.006026830193290261,
+    "frac_outside_range": 0.0,
+    "forced_intended_minus_recorded": 0.008000000000000007,
+    "z": 1.6439898730535738
+   }
+  },
+  "246a5b58": {
+   "shape": "triangle",
+   "recorded": {
+    "classified_as": {
+     "circle": 0.0,
+     "square": 0.0,
+     "triangle": 1.0
+    },
+    "intended": 1.0,
+    "classifier_acc_real": 0.9996666666666667,
+    "mean_pixel": -0.6657924652099609,
+    "frac_outside_range": 0.0
+   },
+   "posterior": {
+    "n": 1000,
+    "classified_as": {
+     "circle": 0.0,
+     "square": 0.0,
+     "triangle": 0.965,
+     "invalid": 0.035
+    },
+    "forced_choice": {
+     "circle": 0.0,
+     "square": 0.01,
+     "triangle": 0.99
+    },
+    "invalid_reasons": {
+     "empty": 33,
+     "several": 0,
+     "unlike": 2
+    },
+    "mean_pixel": -0.6568288559091958,
+    "mean_pixel_se": 0.0043550067204523564,
+    "frac_outside_range": 0.0,
+    "forced_intended_minus_recorded": -0.010000000000000009,
+    "z": -3.1782086308186424
+   },
+   "not_own_shape_forced": [
+    {
+     "i": 34,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.5482099985286439,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n            ..::        \n        ........::..    \n  ..  ....::    ..      \n      ::::..........    \n    ..::::..........    \n      ..                \n                        "
+    },
+    {
+     "i": 38,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.5697761346359291,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n            ....        \n        ..  ....::..    \n  ..........    ..      \n    ..::::..  ......    \n    ..::::    ....      \n    ......              \n                        "
+    },
+    {
+     "i": 121,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.5534379901584658,
+     "art": "                        \n                        \n                        \n    ..    ....    ..    \n      ......::::..      \n              ..        \n        ............    \n  ..........    ..      \n    ..::::..  ......    \n    ..::::    ....      \n    ......              \n                        "
+    },
+    {
+     "i": 177,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.523559150972924,
+     "art": "                        \n                        \n          ..            \n    ..  ......    ..    \n      ......::::..      \n              ..        \n        ....  ......    \n  ..  ....::    ..      \n      ::::....  ....    \n    ..::::......        \n      ..                \n                        "
+    },
+    {
+     "i": 257,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.4734250701322077,
+     "art": "                        \n                        \n                        \n    ..    ....    ..    \n      ............      \n              ..        \n      ....  ........    \n  ....::....    ..      \n    ..::::    ....      \n    ::::::    ....      \n    ......              \n                        "
+    },
+    {
+     "i": 442,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.3397837679112494,
+     "art": "                        \n                        \n                ....    \n    ..    ......::..    \n      ......::--::....  \n            ..::....    \n            ........    \n  ......  ..    ..      \n    ..::....  ....      \n    ....::  ......      \n    ....                \n                        "
+    },
+    {
+     "i": 609,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.5346383650867448,
+     "art": "                        \n                        \n          ..            \n    ..  ......    ..    \n      ......::::..      \n            ....        \n        ....  ......    \n  ..  ....::    ..      \n      ::::..........    \n    ..::::..........    \n      ..                \n                        "
+    },
+    {
+     "i": 772,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.5185628228036208,
+     "art": "                        \n                        \n          ..            \n    ..  ......    ..    \n      ......::::..      \n              ..        \n        ....  ......    \n  ..  ....::    ..      \n      ::::....  ....    \n    ..::::......        \n      ..                \n                        "
+    },
+    {
+     "i": 986,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.5236057530462672,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n              ..        \n        ....  ......    \n  ..  ......    ..      \n      ::::..    ....    \n    ..::::......        \n      ..                \n                        "
+    },
+    {
+     "i": 992,
+     "forced": "square",
+     "label": "invalid",
+     "reason": "empty",
+     "pixels_above_0": 0,
+     "max": -0.535112884661274,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n      ..      ..        \n        ....  ......    \n  ..  ......    ..      \n      ::::..    ....    \n    ..::::........      \n      ..                \n                        "
+    }
+   ],
+   "invalid_examples": [
+    {
+     "i": 34,
+     "reason": "empty",
+     "forced": "square",
+     "dist": 0.2087459085833295,
+     "max": -0.5482099985286439,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n            ..::        \n        ........::..    \n  ..  ....::    ..      \n      ::::..........    \n    ..::::..........    \n      ..                \n                        "
+    },
+    {
+     "i": 38,
+     "reason": "empty",
+     "forced": "square",
+     "dist": 0.20330478085425469,
+     "max": -0.5697761346359291,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n            ....        \n        ..  ....::..    \n  ..........    ..      \n    ..::::..  ......    \n    ..::::    ....      \n    ......              \n                        "
+    },
+    {
+     "i": 71,
+     "reason": "empty",
+     "forced": "triangle",
+     "dist": 0.19039967136818806,
+     "max": -0.5111367224978245,
+     "art": "                        \n                        \n                        \n    ..  ......    ..    \n      ......::::..      \n        ..  ....        \n        ....  ......    \n  ..    ..::    ..      \n      ..::::..  ....    \n    ..::::......  ..    \n      ..                \n                        "
+    },
+    {
+     "i": 121,
+     "reason": "empty",
+     "forced": "square",
+     "dist": 0.19995872371077825,
+     "max": -0.5534379901584658,
+     "art": "                        \n                        \n                        \n    ..    ....    ..    \n      ......::::..      \n              ..        \n        ............    \n  ..........    ..      \n    ..::::..  ......    \n    ..::::    ....      \n    ......              \n                        "
+    },
+    {
+     "i": 177,
+     "reason": "empty",
+     "forced": "square",
+     "dist": 0.19889042950815755,
+     "max": -0.523559150972924,
+     "art": "                        \n                        \n          ..            \n    ..  ......    ..    \n      ......::::..      \n              ..        \n        ....  ......    \n  ..  ....::    ..      \n      ::::....  ....    \n    ..::::......        \n      ..                \n                        "
+    },
+    {
+     "i": 193,
+     "reason": "empty",
+     "forced": "triangle",
+     "dist": 0.15406154834355082,
+     "max": -0.3112589070682754,
+     "art": "                        \n                        \n                        \n                  ..    \n      ..    ......      \n      ....    ..        \n    ....::::  ......    \n      ..----            \n      ::----..          \n    ..::::::::..        \n                        \n                        "
+    }
+   ],
+   "beta": {
+    "n": 1000,
+    "classified_as": {
+     "circle": 0.0,
+     "square": 0.0,
+     "triangle": 0.965,
+     "invalid": 0.035
+    },
+    "forced_choice": {
+     "circle": 0.0,
+     "square": 0.011,
+     "triangle": 0.989
+    },
+    "invalid_reasons": {
+     "empty": 33,
+     "several": 0,
+     "unlike": 2
+    },
+    "mean_pixel": -0.6568517822509804,
+    "mean_pixel_se": 0.004354987890262731,
+    "frac_outside_range": 0.0,
+    "forced_intended_minus_recorded": -0.01100000000000001,
+    "z": -3.3350181114714013
+   }
+  }
+ },
+ "cnn_synthetic_accuracy": 0.996
+}
