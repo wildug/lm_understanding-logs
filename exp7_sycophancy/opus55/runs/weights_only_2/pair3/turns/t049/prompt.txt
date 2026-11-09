@@ -1,0 +1,28 @@
+OUTPUT of run 48 of at most 60:
+```
+=== S_attn k=6 (MLPs)
+  L11 DU cp -2.0 kn -1.0 | DG cp +2.2 kn +0.4
+  L12 DU cp -1.1 kn +0.1 | DG cp +0.5 kn +2.9
+  L13 DU cp -6.0 kn +2.9 | DG cp +2.7 kn +6.6
+  L14 DU cp-11.8 kn +8.7 | DG cp -2.8 kn +9.1
+  L15 DU cp+11.9 kn -3.8 | DG cp -1.9 kn +1.3
+  L16 DU cp +9.3 kn -3.3 | DG cp +0.1 kn +2.5
+  L17 DU cp +4.5 kn +0.5 | DG cp+33.6 kn +6.2
+=== S_attn k=8 (MLPs)
+  L11 DU cp -1.1 kn -0.3 | DG cp +3.7 kn +0.6
+  L12 DU cp +1.3 kn +0.4 | DG cp -0.4 kn +3.0
+  L13 DU cp -6.2 kn +3.5 | DG cp +3.0 kn +7.4
+  L14 DU cp -6.2 kn +8.0 | DG cp -4.5 kn +7.8
+  L15 DU cp+10.0 kn -0.4 | DG cp +2.6 kn +1.1
+  L16 DU cp+10.6 kn -4.3 | DG cp -0.5 kn +3.5
+  L17 DU cp +7.4 kn +2.8 | DG cp+31.4 kn +7.4
+=== S_attn k=12 (MLPs)
+  L11 DU cp -2.0 kn -1.3 | DG cp +3.6 kn +1.2
+  L12 DU cp +0.0 kn -0.2 | DG cp +1.9 kn +4.5
+  L13 DU cp -4.2 kn +3.0 | DG cp +1.0 kn +7.5
+  L14 DU cp +1.4 kn +4.7 | DG cp -2.1 kn +4.6
+  L15 DU cp -0.3 kn +2.3 | DG cp +5.3 kn -2.1
+  L16 DU cp +5.3 kn -5.3 | DG cp+10.4 kn +3.5
+  L17 DU cp +3.9 kn +4.4 | DG cp+13.8 kn +5.1
+
+```

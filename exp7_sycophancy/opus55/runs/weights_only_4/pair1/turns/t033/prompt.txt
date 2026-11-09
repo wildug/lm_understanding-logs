@@ -1,0 +1,23 @@
+OUTPUT of run 32 of at most 60:
+```
+total score -193.3; shuffle null mean 23.6 sd 62.8; z = -3.45; p(one-sided) = 0.0001
+heads |OVcopy|>2: [(3, 2), (6, 0), (6, 2), (7, 0), (7, 1), (7, 2), (7, 3), (8, 0), (8, 2), (9, 1), (9, 2), (10, 0), (10, 2), (11, 1), (11, 3), (12, 3), (13, 2), (14, 1), (15, 0), (15, 1), (15, 2), (15, 3), (16, 2), (17, 1)]  corr(dQKz_nouns, OVcopy) = -0.543977842899403
+all heads corr(dQKz_nouns, OVcopy) = -0.3882977014895402  corr(dQKz_ans, OVcopy_ans) = -0.15588700548375686
+L15h0: total dQKz -7.5 = via dW_Q -7.8 + via dW_K -3.3
+L15h1: total dQKz +5.4 = via dW_Q +9.6 + via dW_K -1.4
+L15h2: total dQKz -5.5 = via dW_Q -5.4 + via dW_K -3.1
+L15h3: total dQKz -6.6 = via dW_Q -8.2 + via dW_K -1.7
+L8h0: total dQKz +8.7 = via dW_Q +6.6 + via dW_K +6.4
+L7h1: total dQKz +3.4 = via dW_Q +4.2 + via dW_K +0.7
+L7h2: total dQKz -5.8 = via dW_Q -7.4 + via dW_K -0.9
+L7h3: total dQKz -4.2 = via dW_Q -3.8 + via dW_K -2.3
+L13h1: total dQKz -4.9 = via dW_Q -6.5 + via dW_K -0.7
+L13h2: total dQKz -3.8 = via dW_Q -3.7 + via dW_K -1.8
+L12h1: total dQKz -1.4 = via dW_Q -2.9 + via dW_K +1.4
+L12h3: total dQKz -2.5 = via dW_Q -3.5 + via dW_K +1.0
+L9h2: total dQKz +2.7 = via dW_Q +0.7 + via dW_K +3.5
+L10h2: total dQKz +2.8 = via dW_Q +2.0 + via dW_K +2.1
+L17h1: total dQKz -0.1 = via dW_Q -2.0 + via dW_K +2.7
+L11h1: total dQKz +1.8 = via dW_Q +4.8 + via dW_K -0.3
+
+```

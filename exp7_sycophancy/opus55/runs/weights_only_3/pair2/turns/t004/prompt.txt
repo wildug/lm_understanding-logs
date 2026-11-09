@@ -1,0 +1,22 @@
+OUTPUT of run 3 of at most 60:
+```
+L 0  h0 trA=  5486.88 dTr(A-B)=   0.908 relFro=0.003 | h1 trA= -4041.40 dTr(A-B)=   0.206 relFro=0.002 | h2 trA=  -403.37 dTr(A-B)=   0.502 relFro=0.001 | h3 trA=  6253.57 dTr(A-B)=   2.654 relFro=0.008 |
+L 1  h0 trA= 21667.04 dTr(A-B)=  11.760 relFro=0.008 | h1 trA= 13602.71 dTr(A-B)=   9.198 relFro=0.005 | h2 trA= 41468.71 dTr(A-B)=   8.277 relFro=0.004 | h3 trA=   176.83 dTr(A-B)=  17.793 relFro=0.009 |
+L 2  h0 trA= 34257.69 dTr(A-B)=  -6.934 relFro=-0.006 | h1 trA=-25782.14 dTr(A-B)=   1.785 relFro=0.002 | h2 trA= -9267.20 dTr(A-B)=   2.869 relFro=0.003 | h3 trA= -1125.89 dTr(A-B)=  -1.999 relFro=-0.003 |
+L 3  h0 trA=-50927.84 dTr(A-B)=  12.676 relFro=0.008 | h1 trA= 16222.78 dTr(A-B)=  -3.094 relFro=-0.003 | h2 trA= 99425.12 dTr(A-B)=  -5.469 relFro=-0.004 | h3 trA=   180.05 dTr(A-B)=  10.817 relFro=0.013 |
+L 4  h0 trA= 10696.78 dTr(A-B)=  -4.544 relFro=-0.005 | h1 trA= 12848.72 dTr(A-B)=   3.777 relFro=0.005 | h2 trA= -2245.16 dTr(A-B)=   7.901 relFro=0.007 | h3 trA= -5408.64 dTr(A-B)=  -3.888 relFro=-0.002 |
+L 5  h0 trA= 60021.74 dTr(A-B)= -30.438 relFro=-0.007 | h1 trA= 32416.82 dTr(A-B)= -19.727 relFro=-0.010 | h2 trA= 47224.27 dTr(A-B)=   6.375 relFro=0.004 | h3 trA=-43201.00 dTr(A-B)= -19.914 relFro=-0.012 |
+L 6  h0 trA= 98774.58 dTr(A-B)=  -5.281 relFro=-0.004 | h1 trA=-121656.48 dTr(A-B)= -18.906 relFro=-0.010 | h2 trA=126566.55 dTr(A-B)= -20.828 relFro=-0.016 | h3 trA= 83788.86 dTr(A-B)=  -4.453 relFro=-0.003 |
+L 7  h0 trA=378437.69 dTr(A-B)= -98.125 relFro=-0.045 | h1 trA=-962042.19 dTr(A-B)=  -3.500 relFro=-0.001 | h2 trA=330102.88 dTr(A-B)= -82.688 relFro=-0.031 | h3 trA=176326.81 dTr(A-B)= -47.031 relFro=-0.033 |
+L 8  h0 trA=-339523.69 dTr(A-B)=  16.312 relFro=0.008 | h1 trA=114359.24 dTr(A-B)=   8.375 relFro=0.006 | h2 trA=169278.31 dTr(A-B)=  27.625 relFro=0.019 | h3 trA= 47156.81 dTr(A-B)=  -9.227 relFro=-0.005 |
+L 9  h0 trA=134834.41 dTr(A-B)= -85.281 relFro=-0.035 | h1 trA=-587539.44 dTr(A-B)=  11.438 relFro=0.003 | h2 trA=362779.12 dTr(A-B)= -29.688 relFro=-0.012 | h3 trA=172817.67 dTr(A-B)= -44.578 relFro=-0.020 |
+L10  h0 trA=733588.62 dTr(A-B)= -51.000 relFro=-0.006 | h1 trA= -4039.58 dTr(A-B)= -21.388 relFro=-0.004 | h2 trA=573182.69 dTr(A-B)= -17.312 relFro=-0.003 | h3 trA=-206191.12 dTr(A-B)=-133.469 relFro=-0.014 |
+L11  h0 trA= -1298.24 dTr(A-B)= -19.378 relFro=-0.003 | h1 trA=855006.88 dTr(A-B)= -66.562 relFro=-0.012 | h2 trA=736643.00 dTr(A-B)=-112.750 relFro=-0.008 | h3 trA=-1038592.38 dTr(A-B)=  86.500 relFro=0.006 |
+L12  h0 trA=-798911.75 dTr(A-B)= 158.125 relFro=0.008 | h1 trA=1252948.00 dTr(A-B)= -60.000 relFro=-0.002 | h2 trA=3356234.50 dTr(A-B)= -57.000 relFro=-0.001 | h3 trA=1890952.75 dTr(A-B)=  52.250 relFro=0.002 |
+L13  h0 trA=560063.50 dTr(A-B)= -29.062 relFro=-0.002 | h1 trA=469869.81 dTr(A-B)=-108.844 relFro=-0.010 | h2 trA=786375.62 dTr(A-B)=  47.312 relFro=0.004 | h3 trA=-464654.00 dTr(A-B)= -46.938 relFro=-0.002 |
+L14  h0 trA=-334972.03 dTr(A-B)=-139.594 relFro=-0.005 | h1 trA=2719138.50 dTr(A-B)= 357.500 relFro=0.013 | h2 trA=1506154.75 dTr(A-B)= 242.500 relFro=0.008 | h3 trA=489664.16 dTr(A-B)= -67.531 relFro=-0.002 |
+L15  h0 trA=5193425.50 dTr(A-B)=-126.500 relFro=-0.003 | h1 trA=-6598844.00 dTr(A-B)=-392.500 relFro=-0.009 | h2 trA=1595783.75 dTr(A-B)=-271.500 relFro=-0.012 | h3 trA=4849008.00 dTr(A-B)=-345.500 relFro=-0.009 |
+L16  h0 trA=216441.73 dTr(A-B)= 227.547 relFro=0.011 | h1 trA=867947.38 dTr(A-B)= 256.625 relFro=0.015 | h2 trA=1765843.25 dTr(A-B)= 189.000 relFro=0.008 | h3 trA=291100.88 dTr(A-B)=  -7.156 relFro=-0.000 |
+L17  h0 trA=1958733.25 dTr(A-B)=  51.000 relFro=0.002 | h1 trA=2746391.00 dTr(A-B)= 155.250 relFro=0.010 | h2 trA=-692283.62 dTr(A-B)=-123.625 relFro=-0.007 | h3 trA=-247998.42 dTr(A-B)= 116.203 relFro=0.008 |
+
+```

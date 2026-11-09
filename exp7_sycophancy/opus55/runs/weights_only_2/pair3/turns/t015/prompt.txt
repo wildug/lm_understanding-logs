@@ -1,0 +1,12 @@
+OUTPUT of run 14 of at most 60:
+```
+ L h baseCopy  gain%    zgain   copySubTr z   suppSubTr z
+
+[stderr]
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "your_code", line 19, in <module>
+  File "your_code", line 19, in <listcomp>
+ValueError: operands could not be broadcast together with shapes (640,640) (640,32) 
+
+```

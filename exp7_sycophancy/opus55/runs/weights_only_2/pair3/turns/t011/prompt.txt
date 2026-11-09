@@ -1,0 +1,50 @@
+OUTPUT of run 10 of at most 60:
+```
+L9 q_proj Δ: s[:6]/s_med=[45.1 24.4 21.9 17.9 17.4 13.9]
+   comp0: head energy [0.41 0.16 0.15 0.28]  freq-bin energy (hi->lo freq) [0.48 0.22 0.16 0.14]
+   comp1: head energy [0.35 0.12 0.14 0.39]  freq-bin energy (hi->lo freq) [0.23 0.29 0.23 0.25]
+   comp2: head energy [0.11 0.3  0.3  0.29]  freq-bin energy (hi->lo freq) [0.36 0.25 0.2  0.19]
+   h0: |dq|=0.132  mean row-scale change +0.00001 (std 0.00050); |dq| rel 0.81%
+   h1: |dq|=0.111  mean row-scale change +0.00007 (std 0.00045); |dq| rel 0.79%
+   h2: |dq|=0.110  mean row-scale change -0.00004 (std 0.00037); |dq| rel 0.64%
+   h3: |dq|=0.123  mean row-scale change +0.00002 (std 0.00054); |dq| rel 0.80%
+L10 q_proj Δ: s[:6]/s_med=[42.  23.6 21.  16.6 15.4 14.8]
+   comp0: head energy [0.21 0.06 0.5  0.24]  freq-bin energy (hi->lo freq) [0.41 0.24 0.17 0.17]
+   comp1: head energy [0.2  0.16 0.43 0.21]  freq-bin energy (hi->lo freq) [0.29 0.24 0.23 0.23]
+   comp2: head energy [0.48 0.08 0.17 0.27]  freq-bin energy (hi->lo freq) [0.32 0.28 0.2  0.21]
+   h0: |dq|=0.125  mean row-scale change +0.00001 (std 0.00050); |dq| rel 0.77%
+   h1: |dq|=0.100  mean row-scale change +0.00000 (std 0.00046); |dq| rel 0.65%
+   h2: |dq|=0.136  mean row-scale change +0.00031 (std 0.00151); |dq| rel 0.86%
+   h3: |dq|=0.117  mean row-scale change -0.00004 (std 0.00057); |dq| rel 0.75%
+L12 q_proj Δ: s[:6]/s_med=[45.6 35.9 28.2 24.7 23.8 17.2]
+   comp0: head energy [0.32 0.24 0.09 0.36]  freq-bin energy (hi->lo freq) [0.49 0.23 0.15 0.12]
+   comp1: head energy [0.19 0.24 0.19 0.38]  freq-bin energy (hi->lo freq) [0.3 0.3 0.2 0.2]
+   comp2: head energy [0.07 0.14 0.69 0.1 ]  freq-bin energy (hi->lo freq) [0.45 0.24 0.17 0.15]
+   h0: |dq|=0.120  mean row-scale change -0.00006 (std 0.00047); |dq| rel 0.76%
+   h1: |dq|=0.117  mean row-scale change -0.00008 (std 0.00047); |dq| rel 0.78%
+   h2: |dq|=0.119  mean row-scale change -0.00002 (std 0.00046); |dq| rel 0.74%
+   h3: |dq|=0.126  mean row-scale change -0.00004 (std 0.00059); |dq| rel 0.83%
+L4 q_proj Δ: s[:6]/s_med=[30.6 22.1 17.9 16.9 15.7 14.5]
+   comp0: head energy [0.71 0.09 0.05 0.15]  freq-bin energy (hi->lo freq) [0.25 0.24 0.27 0.23]
+   comp1: head energy [0.05 0.38 0.13 0.44]  freq-bin energy (hi->lo freq) [0.23 0.26 0.26 0.25]
+   comp2: head energy [0.26 0.1  0.54 0.11]  freq-bin energy (hi->lo freq) [0.24 0.22 0.29 0.25]
+   h0: |dq|=0.119  mean row-scale change +0.00004 (std 0.00039); |dq| rel 0.73%
+   h1: |dq|=0.100  mean row-scale change -0.00002 (std 0.00033); |dq| rel 0.67%
+   h2: |dq|=0.100  mean row-scale change +0.00003 (std 0.00030); |dq| rel 0.62%
+   h3: |dq|=0.104  mean row-scale change -0.00005 (std 0.00051); |dq| rel 0.68%
+L13 q_proj Δ: s[:6]/s_med=[29.3 20.1 17.9 16.7 15.8 14.4]
+   comp0: head energy [0.14 0.35 0.22 0.28]  freq-bin energy (hi->lo freq) [0.24 0.28 0.25 0.23]
+   comp1: head energy [0.17 0.16 0.48 0.19]  freq-bin energy (hi->lo freq) [0.28 0.26 0.2  0.26]
+   comp2: head energy [0.38 0.09 0.21 0.32]  freq-bin energy (hi->lo freq) [0.28 0.2  0.26 0.26]
+   h0: |dq|=0.109  mean row-scale change -0.00006 (std 0.00040); |dq| rel 0.69%
+   h1: |dq|=0.106  mean row-scale change -0.00000 (std 0.00034); |dq| rel 0.65%
+   h2: |dq|=0.108  mean row-scale change -0.00000 (std 0.00034); |dq| rel 0.64%
+   h3: |dq|=0.117  mean row-scale change +0.00017 (std 0.00095); |dq| rel 0.85%
+L17 mlp.down_proj: s[:6]/med [33.5 26.1 24.8 21.  19.2 18.5]; top comp input-side PR=614.3; top idx [ 956  343 1854 1999 1671 1180 1990 1991 1545  756  483 1541] vals [-0.088 -0.083  0.079 -0.074 -0.072 -0.071 -0.069 -0.069 -0.068  0.067  0.065  0.064]
+   column |Δ| top: [1854  956  343  970 1545 1692 1225 1577  756 1776] [0.01  0.01  0.01  0.009 0.009 0.009 0.009 0.009 0.009 0.009] median 0.006
+L16 self_attn.o_proj: s[:6]/med [33.9 20.9 19.6 19.4 18.3 17. ]; top comp input-side PR=502.2; top idx [ 985  980  875  946  856  494 1001  344  473  468  417  900] vals [ 0.069  0.068  0.068  0.066  0.066  0.065 -0.065  0.064  0.064  0.063  0.062 -0.062]
+   column |Δ| top: [ 960  374   35  391  723  798  903 1005  163   98] [0.009 0.008 0.008 0.008 0.008 0.008 0.008 0.008 0.008 0.008] median 0.006
+L1 self_attn.o_proj: s[:6]/med [36.7 21.8 20.2 19.3 17.7 17. ]; top comp input-side PR=600.5; top idx [552 758 715 584 571 632 718 655 572 731 657 530] vals [ 0.06  -0.06   0.059  0.058  0.058  0.058  0.057 -0.057  0.056 -0.056 -0.056  0.056]
+   column |Δ| top: [404 435 473 352 337 455 492 681 334 267] [0.008 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007] median 0.006
+
+```

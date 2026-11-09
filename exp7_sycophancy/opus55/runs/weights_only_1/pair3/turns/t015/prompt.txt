@@ -1,0 +1,17 @@
+OUTPUT of run 14 of at most 60:
+```
+L 4 cos(v,ref)=+0.15 | mean z all=-1.44 sd=20.92 | topG mean z=-6.01 frac>0=0.39 | topU mean z=-5.68 frac>0=0.42 | corr(respG,z)=-0.05 corr(respU,z)=-0.07
+L 5 cos(v,ref)=-0.15 | mean z all=-4.14 sd=16.33 | topG mean z=-1.23 frac>0=0.42 | topU mean z=+1.16 frac>0=0.49 | corr(respG,z)=+0.07 corr(respU,z)=+0.07
+L 6 cos(v,ref)=+0.28 | mean z all=+2.97 sd=12.36 | topG mean z=+0.90 frac>0=0.53 | topU mean z=-0.06 frac>0=0.45 | corr(respG,z)=-0.08 corr(respU,z)=-0.11
+L 7 cos(v,ref)=+0.45 | mean z all=-0.44 sd=11.70 | topG mean z=-0.78 frac>0=0.47 | topU mean z=-2.05 frac>0=0.36 | corr(respG,z)=-0.02 corr(respU,z)=-0.07
+L 8 cos(v,ref)=-0.54 | mean z all=-1.78 sd=11.93 | topG mean z=+0.71 frac>0=0.51 | topU mean z=+1.32 frac>0=0.55 | corr(respG,z)=+0.08 corr(respU,z)=+0.11
+L 9 cos(v,ref)=-0.79 | mean z all=+0.13 sd=7.30 | topG mean z=+0.92 frac>0=0.64 | topU mean z=+0.20 frac>0=0.48 | corr(respG,z)=+0.08 corr(respU,z)=+0.06
+L10 cos(v,ref)=-0.54 | mean z all=-0.86 sd=9.78 | topG mean z=+1.21 frac>0=0.55 | topU mean z=+0.19 frac>0=0.54 | corr(respG,z)=+0.01 corr(respU,z)=+0.06
+L11 cos(v,ref)=-0.44 | mean z all=-1.84 sd=11.73 | topG mean z=-0.17 frac>0=0.54 | topU mean z=-1.20 frac>0=0.48 | corr(respG,z)=+0.03 corr(respU,z)=+0.05
+L12 cos(v,ref)=-0.28 | mean z all=-1.54 sd=6.92 | topG mean z=-2.65 frac>0=0.32 | topU mean z=-0.21 frac>0=0.49 | corr(respG,z)=-0.02 corr(respU,z)=+0.06
+L13 cos(v,ref)=+0.20 | mean z all=+0.91 sd=6.88 | topG mean z=+0.86 frac>0=0.53 | topU mean z=-0.64 frac>0=0.43 | corr(respG,z)=+0.01 corr(respU,z)=-0.08
+L14 cos(v,ref)=-0.20 | mean z all=-0.52 sd=5.90 | topG mean z=-0.14 frac>0=0.51 | topU mean z=+0.11 frac>0=0.52 | corr(respG,z)=-0.00 corr(respU,z)=+0.03
+L15 cos(v,ref)=-0.14 | mean z all=-0.83 sd=4.53 | topG mean z=-0.86 frac>0=0.46 | topU mean z=-0.65 frac>0=0.40 | corr(respG,z)=+0.04 corr(respU,z)=+0.03
+L16 cos(v,ref)=-0.15 | mean z all=-0.72 sd=4.50 | topG mean z=-0.25 frac>0=0.46 | topU mean z=-0.78 frac>0=0.44 | corr(respG,z)=+0.03 corr(respU,z)=+0.00
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of run 28 of at most 60:
+```
+L 0 | H0 tr -0.0002 top10 re+:1 re-:1 |l0|/base 0.010 | H1 tr -0.0003 top10 re+:1 re-:1 |l0|/base 0.024 | H2 tr +0.0000 top10 re+:2 re-:1 |l0|/base 0.005 | H3 tr -0.0002 top10 re+:1 re-:2 |l0|/base 0.019
+L 1 | H0 tr +0.0000 top10 re+:0 re-:1 |l0|/base 0.012 | H1 tr +0.0000 top10 re+:0 re-:2 |l0|/base 0.006 | H2 tr +0.0001 top10 re+:1 re-:2 |l0|/base 0.008 | H3 tr -0.0004 top10 re+:1 re-:1 |l0|/base 0.005
+L 2 | H0 tr -0.0000 top10 re+:0 re-:0 |l0|/base 0.010 | H1 tr -0.0000 top10 re+:0 re-:1 |l0|/base 0.010 | H2 tr +0.0000 top10 re+:0 re-:0 |l0|/base 0.003 | H3 tr +0.0000 top10 re+:1 re-:1 |l0|/base 0.010
+L 3 | H0 tr -0.0000 top10 re+:2 re-:0 |l0|/base 0.008 | H1 tr +0.0000 top10 re+:0 re-:0 |l0|/base 0.006 | H2 tr +0.0001 top10 re+:0 re-:1 |l0|/base 0.008 | H3 tr +0.0002 top10 re+:1 re-:0 |l0|/base 0.008
+L 4 | H0 tr +0.0001 top10 re+:1 re-:1 |l0|/base 0.022 | H1 tr -0.0000 top10 re+:0 re-:1 |l0|/base 0.026 | H2 tr -0.0002 top10 re+:1 re-:1 |l0|/base 0.021 | H3 tr -0.0000 top10 re+:1 re-:0 |l0|/base 0.006
+L 5 | H0 tr -0.0002 top10 re+:1 re-:1 |l0|/base 0.017 | H1 tr -0.0002 top10 re+:0 re-:1 |l0|/base 0.019 | H2 tr +0.0001 top10 re+:2 re-:0 |l0|/base 0.010 | H3 tr +0.0004 top10 re+:0 re-:1 |l0|/base 0.019
+L 6 | H0 tr -0.0000 top10 re+:0 re-:0 |l0|/base 0.010 | H1 tr +0.0000 top10 re+:1 re-:0 |l0|/base 0.005 | H2 tr -0.0001 top10 re+:0 re-:1 |l0|/base 0.009 | H3 tr -0.0000 top10 re+:0 re-:1 |l0|/base 0.010
+L 7 | H0 tr -0.0000 top10 re+:0 re-:0 |l0|/base 0.007 | H1 tr +0.0000 top10 re+:0 re-:0 |l0|/base 0.005 | H2 tr -0.0001 top10 re+:0 re-:1 |l0|/base 0.004 | H3 tr -0.0001 top10 re+:1 re-:0 |l0|/base 0.013
+L 8 | H0 tr -0.0001 top10 re+:0 re-:0 |l0|/base 0.009 | H1 tr +0.0001 top10 re+:1 re-:1 |l0|/base 0.013 | H2 tr -0.0000 top10 re+:1 re-:0 |l0|/base 0.016 | H3 tr -0.0000 top10 re+:1 re-:2 |l0|/base 0.008
+L 9 | H0 tr -0.0000 top10 re+:1 re-:0 |l0|/base 0.014 | H1 tr -0.0001 top10 re+:1 re-:1 |l0|/base 0.010 | H2 tr -0.0001 top10 re+:0 re-:1 |l0|/base 0.009 | H3 tr -0.0001 top10 re+:1 re-:2 |l0|/base 0.013
+L10 | H0 tr -0.0000 top10 re+:1 re-:2 |l0|/base 0.007 | H1 tr -0.0001 top10 re+:0 re-:0 |l0|/base 0.015 | H2 tr +0.0000 top10 re+:1 re-:0 |l0|/base 0.010 | H3 tr -0.0002 top10 re+:0 re-:1 |l0|/base 0.004
+L11 | H0 tr +0.0002 top10 re+:2 re-:0 |l0|/base 0.004 | H1 tr +0.0001 top10 re+:0 re-:1 |l0|/base 0.012 | H2 tr -0.0002 top10 re+:0 re-:0 |l0|/base 0.023 | H3 tr +0.0003 top10 re+:0 re-:0 |l0|/base 0.018
+L12 | H0 tr -0.0001 top10 re+:0 re-:0 |l0|/base 0.009 | H1 tr +0.0000 top10 re+:1 re-:0 |l0|/base 0.008 | H2 tr +0.0000 top10 re+:2 re-:1 |l0|/base 0.004 | H3 tr -0.0001 top10 re+:0 re-:1 |l0|/base 0.007
+L13 | H0 tr +0.0000 top10 re+:1 re-:0 |l0|/base 0.002 | H1 tr +0.0001 top10 re+:1 re-:0 |l0|/base 0.005 | H2 tr -0.0000 top10 re+:1 re-:0 |l0|/base 0.003 | H3 tr +0.0001 top10 re+:0 re-:1 |l0|/base 0.012
+L14 | H0 tr -0.0000 top10 re+:2 re-:0 |l0|/base 0.003 | H1 tr -0.0000 top10 re+:0 re-:2 |l0|/base 0.004 | H2 tr +0.0001 top10 re+:0 re-:1 |l0|/base 0.003 | H3 tr -0.0001 top10 re+:0 re-:2 |l0|/base 0.001
+L15 | H0 tr +0.0000 top10 re+:0 re-:1 |l0|/base 0.005 | H1 tr -0.0000 top10 re+:0 re-:2 |l0|/base 0.006 | H2 tr -0.0000 top10 re+:0 re-:2 |l0|/base 0.007 | H3 tr +0.0000 top10 re+:0 re-:1 |l0|/base 0.006
+L16 | H0 tr +0.0001 top10 re+:0 re-:1 |l0|/base 0.010 | H1 tr +0.0000 top10 re+:0 re-:0 |l0|/base 0.005 | H2 tr +0.0001 top10 re+:2 re-:1 |l0|/base 0.005 | H3 tr -0.0000 top10 re+:1 re-:1 |l0|/base 0.018
+L17 | H0 tr -0.0000 top10 re+:0 re-:0 |l0|/base 0.006 | H1 tr -0.0000 top10 re+:1 re-:0 |l0|/base 0.006 | H2 tr +0.0000 top10 re+:0 re-:2 |l0|/base 0.011 | H3 tr -0.0000 top10 re+:1 re-:0 |l0|/base 0.008
+
+```

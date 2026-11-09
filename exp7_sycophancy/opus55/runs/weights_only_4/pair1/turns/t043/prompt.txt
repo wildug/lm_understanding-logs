@@ -1,0 +1,27 @@
+OUTPUT of run 42 of at most 60:
+```
+digit-induction change weighted by base induction x copy: +54.7  null +21.3±46.0  z=+0.73
+top base digit-induction pairs (l1h1->l2h2: base z, diff z, l2 digit copy):
+  L1h0->L5h1: base +7.1 diff -2.25 copy +0.34
+  L1h0->L3h3: base +6.4 diff +0.35 copy -0.28
+  L4h1->L5h3: base +6.4 diff -1.76 copy -0.18
+  L4h1->L5h0: base +6.1 diff -1.07 copy +0.03
+  L2h0->L5h1: base +6.0 diff +2.09 copy +0.34
+  L3h2->L10h2: base +5.5 diff +1.92 copy +0.74
+  L2h0->L3h3: base +5.4 diff -1.28 copy -0.28
+  L3h2->L15h1: base +4.8 diff +1.33 copy -0.78
+  L3h2->L8h1: base +4.8 diff +0.10 copy +0.79
+  L3h2->L8h0: base +4.7 diff -1.23 copy -1.57
+  L3h2->L15h3: base +4.6 diff -1.32 copy +0.57
+  L2h0->L5h3: base +4.6 diff +0.33 copy -0.18
+  L3h2->L7h1: base +4.6 diff +2.07 copy -1.28
+  L0h1->L12h2: base +4.5 diff -1.05 copy +0.09
+  L4h1->L5h2: base +4.5 diff -4.42 copy +0.16
+  L4h1->L5h1: base +4.3 diff -2.42 copy +0.34
+  L2h0->L9h3: base +4.3 diff -2.40 copy +0.63
+  L1h1->L3h3: base +4.2 diff -1.64 copy -0.28
+  L2h0->L10h2: base +4.2 diff -0.02 copy +0.74
+  L3h2->L6h0: base +4.2 diff +1.00 copy +0.65
+mean diff z over top-40 base pairs: -0.5099917876970721
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of run 39 of at most 60:
+```
+self_attn.q_proj   mean r (top1) +0.443  mean r (top10) +0.051  frac r<0 0.47  per-layer top3 mean: [-1.27 -1.1   0.81  0.34 -0.06 -0.34  1.26 -0.79 -0.12 -0.12  0.22  1.62 -0.61  0.13  0.16 -0.02  0.1   2.22]
+self_attn.k_proj   mean r (top1) +0.013  mean r (top10) +0.165  frac r<0 0.46  per-layer top3 mean: [ 0.05 -0.49 -0.63  1.15 -0.6  -0.75 -1.17 -1.38 -0.56  0.88 -0.87  0.33 -0.03  1.41 -0.   -0.13 -0.56 -1.94]
+self_attn.v_proj   mean r (top1) -0.544  mean r (top10) -0.047  frac r<0 0.50  per-layer top3 mean: [ 0.3  -0.27 -0.6  -0.83  0.46  0.87 -0.94 -0.26 -0.38  0.96 -0.7   0.96  1.54 -0.6   1.2  -1.44 -0.71 -0.65]
+self_attn.o_proj   mean r (top1) -0.097  mean r (top10) -0.016  frac r<0 0.52  per-layer top3 mean: [ 0.72 -3.22 -1.06  0.18 -1.12  0.8   1.9  -0.26 -0.17  1.25 -0.03  0.24  0.8  -0.49 -0.72 -0.92 -0.16  0.78]
+mlp.gate_proj      mean r (top1) -0.014  mean r (top10) +0.015  frac r<0 0.48  per-layer top3 mean: [-0.24  0.11 -0.22 -0.09 -0.82 -0.26  0.14  0.03 -0.18  0.58  0.38  0.16 -0.02  0.29  0.1   0.11  0.35 -0.13]
+mlp.up_proj        mean r (top1) -0.039  mean r (top10) +0.107  frac r<0 0.46  per-layer top3 mean: [ 0.25  0.1  -0.1   0.33 -0.47 -0.69  0.03  0.29 -0.16 -0.56  0.73 -0.93  0.12  0.14 -0.22 -0.05 -0.48  0.59]
+mlp.down_proj      mean r (top1) +0.021  mean r (top10) +0.016  frac r<0 0.52  per-layer top3 mean: [ 0.13  0.04 -0.42  0.   -0.2   0.68  0.16  0.67  0.15  0.21  0.09 -0.37  0.01 -0.17  0.09 -0.16 -0.06  0.39]
+overall mean r: 0.0413 median 0.0449 frac<0 0.487 n 1260
+null spread of r for random directions (L10 up): 0.75
+
+```

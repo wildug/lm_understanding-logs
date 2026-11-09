@@ -1,0 +1,27 @@
+OUTPUT of run 19 of at most 60:
+```
+copy index (trace/fro)       pearson +0.196  spearman +0.306
+copy z (perm)                pearson +0.191  spearman +0.298
+eig copy score (final-norm)  pearson +0.414  spearman +0.398
+base match z                 pearson -0.006  spearman +0.031
+layers 0-5: corr(zq,ciz) +0.265
+layers 6-11: corr(zq,ciz) +0.171
+layers 12-17: corr(zq,ciz) +0.312
+most-active heads (l,h,zq,ci,eigcopy,matchz):
+  L12h1 zq +6.5 ci +0.04 eigcopy +0.76 matchz +52
+  L17h2 zq -4.9 ci +0.02 eigcopy -0.51 matchz +98
+  L12h0 zq -4.9 ci -0.17 eigcopy -0.60 matchz +43
+  L1h1 zq +4.6 ci +0.05 eigcopy +0.21 matchz +15
+  L17h3 zq +4.6 ci -0.15 eigcopy -0.25 matchz +81
+  L9h3 zq +4.4 ci +1.73 eigcopy +0.64 matchz +89
+  L17h1 zq +4.2 ci +2.71 eigcopy +0.99 matchz +103
+  L2h1 zq -4.0 ci -0.45 eigcopy -0.54 matchz +135
+  L5h3 zq -3.8 ci -0.29 eigcopy -0.50 matchz +121
+  L11h2 zq +3.0 ci +0.17 eigcopy +0.86 matchz -36
+  L5h1 zq +2.7 ci +0.06 eigcopy +0.41 matchz +157
+  L17h0 zq +2.7 ci +0.35 eigcopy +0.77 matchz +82
+  L6h2 zq -2.5 ci +2.41 eigcopy +0.83 matchz -16
+  L11h3 zq -2.4 ci -0.28 eigcopy -0.93 matchz -14
+perm p (two-sided) for corr(zq,ciz): 0.1102
+
+```

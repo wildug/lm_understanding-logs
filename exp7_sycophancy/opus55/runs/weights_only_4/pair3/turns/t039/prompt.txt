@@ -1,0 +1,88 @@
+OUTPUT of run 38 of at most 60:
+```
+== L17 unit 1854: |dd|=0.0103 |d|=0.423 |dup|=0.0067 |dgate|=0.0071
+   base write +: 'czas' 'uner' 'apatos' 'utas' 'utes' 'achy' 'uchen' ' brug'
+   base write -: 'friend' ' eigenvalue' ' Permission' 'BYTE' 'IOException' 'directed' ' permission' 'like'
+   dWrite A>B +: ' in' ' the' ' and' 'the' 'The' 'In' ' for' ' I'
+   dWrite A<B -: 'MSFont' 'dcsset' ' iccad' 'xcsche' 'efois' 'ICENSE' 'ScriptInterface' 'InitStruct'
+   gate reads +: ' spielen' ' Tom' 'comp' 'ft' ' ball' ' x' 'fun' ' R'
+   up reads   +: 'stmt' ' faj' 'NaCl' 'UTR' ' NaCl' ' equil' ' Arabia' 'packaging'  | up -: 'grat' 'levation' ' gratitude' ' disabilities' ' dues' 'harvest' ' villagers' ' remot'
+== L17 unit 956: |dd|=0.0101 |d|=0.425 |dup|=0.0065 |dgate|=0.0065
+   base write +: ' Rue' ' desenvolvimento' ' hue' ' Maps' ' ListView' ' maps' ' useSelector' ' twists'
+   base write -: ' marin' ' afl' ' urs' 'ALY' 'ime' 'roup' 'unate' ' senc'
+   dWrite A>B +: ' huit' ' cinq' ' krist' 'addPreferredGap' 'MSFont' ' kreat' 'LayoutStyle' 'PTMR'
+   dWrite A<B -: ' in' ' i' ' and' ' a' ' to' ' is' ' I' ' for'
+   gate reads +: ' fighters' ' reckon' ' indemn' ' dealt' 'pers' ' spoil' ' needy' 'foil'
+   up reads   +: 'eff' 'homes' ' Vaughan' ' homes' 'economic' ' home' ' blossom' ' myel'  | up -: ' acept' ' accepted' ' accepts' ' accept' ' axioms' 'gunta' ' asserts' ' contend'
+== L17 unit 1545: |dd|=0.0091 |d|=0.428 |dup|=0.0064 |dgate|=0.0063
+   base write +: 'criptors' 'Supplementary' 'uffix' ' swallow' 'pect' 'osta' ' longue' ' Richtung'
+   base write -: ' centers' 'centers' ' stress' 'shops' ' whit' ' stressed' ' center' 'relation'
+   dWrite A>B +: ' quinto' ' cinq' 'dcsset' ' Hfn' ' huit' 'codingPath' 'VIII' 'xcsche'
+   dWrite A<B -: ' in' ' the' ' a' ' to' ' and' ' In' ' is' ' new'
+   gate reads +: 'lhs' ' prvi' 'ultimo' 'ptic' 'atre' 'old' 'fourth' ' originale'
+   up reads   +: ' transmitter' 'Command' 'laser' ' kurs' ' diet' 'provider' ' Trainer' ' Constant'  | up -: 'ichtig' ' oyn' 'orial' 'iveness' ' besar' ' gioc' 'uzioni' 'ories'
+== L17 unit 343: |dd|=0.0101 |d|=0.429 |dup|=0.0076 |dgate|=0.0063
+   base write +: 'lung' 'maj' ' respe' 'ske' 'benzene' 'iri' ' duy' 'letion'
+   base write -: 'blit' 'ctx' 'umann' ' ctx' 'ouns' 'ync' ' pratiques' 'ajaran'
+   dWrite A>B +: 'dcsset' 'codingPath' ' SiO' ' ADMINISTR' ' PICTOGRAM' 'xcsche' 'LayoutStyle' 'CCCN'
+   dWrite A<B -: ' in' ' un' ' the' ' a' ' I' ' and' ' all' ' i'
+   gate reads +: ' midpoint' ' lifespan' ' middle' ' periphery' ' noct' ' midway' ' fictional' ' Piece'
+   up reads   +: 'orrag' 'ioxid' 'selection' ' validator' ' extremal' 'estock' ' Selection' ' pessoa'  | up -: 'its' ' ent' ' using' 'iz' ' shaped' ' shaping' ' creating' ' played'
+== L17 unit 970: |dd|=0.0093 |d|=0.440 |dup|=0.0080 |dgate|=0.0067
+   base write +: 'ential' 'ClientSize' ' believers' 'LTE' 'entially' 'INDEX' ' LCD' ' proprio'
+   base write -: ' anth' ' Saras' ' nichts' ' cepat' ' monit' 'sdk' 'alkan' ' basa'
+   dWrite A>B +: ' three' ' third' 'three' ' two' ' Three' 'third' 'Three' ' Third'
+   dWrite A<B -: ' ANI' ' nul' ' tekst' ' Madonna' ' orchid' ' Azer' 'ANNEL' ' Dixon'
+   gate reads +: ' fluxes' 'fstream' ' resides' ' obe' ' transportation' ' payments' ' purs' ' stripes'
+   up reads   +: ' access' ' artistic' ' transportation' ' materials' ' luxury' ' luxurious' ' fully' ' gestures'  | up -: 'awab' ' Tester' 'etest' 'gow' 'odzi' ' Clouds' 'ocks' 'nese'
+== L17 unit 756: |dd|=0.0087 |d|=0.439 |dup|=0.0069 |dgate|=0.0060
+   base write +: 'uid' 'uar' 'ocur' 'CMAKE' 'bins' 'UA' 'Override' 'uwe'
+   base write -: ' closeup' ' plurality' 'spect' ' Closeup' 'changing' 'estro' ' komm' 'award'
+   dWrite A>B +: ' in' ' and' ' a' ' is' ' The' ' i' ' to' ' the'
+   dWrite A<B -: ' eighty' 'dcsset' 'xcsche' 'ROff' 'LayoutStyle' 'ICENSE' ' UART' ' ninety'
+   gate reads +: 'Placement' ' milestone' 'Aligned' ' proyecto' ' mantle' ' percorso' 'Pipeline' ' metast'
+   up reads   +: ' pause' 'pause' 'Dim' 'kai' ' contest' ' thermo' ' terminus' 'State'  | up -: ' apprais' 'ructions' ' investigators' 'tsx' ' madre' ' Nazis' ' dhe' ' menemukan'
+== L16 unit 1819: |dd|=0.0092 |d|=0.459 |dup|=0.0070 |dgate|=0.0060
+   base write +: 'gling' ' correl' 'Refresh' 'wat' 'uf' ' candidato' 'wal' 'rell'
+   base write -: ' Lionel' ' arrives' ' buys' ' wears' ' inward' 'istry' ' testified' ' katva'
+   dWrite A>B +: 'Nine' ' Nine' ' Ninth' ' ninety' ' eighty' 'eight' ' nove' 'nine'
+   dWrite A<B -: ' in' ' the' ' for' ' to' ' real' ' as' ' b' ' fact'
+   gate reads +: 'vell' ' phospholip' 'pes' ' cantidad' ' correlates' 'amount' 'number' 'mes'
+   up reads   +: ' pooling' ' toe' 'Pooling' ' spill' ' Meyer' 'idual' ' spar' ' cate'  | up -: ' accompl' 'VEMENT' ' slaves' ' imprisonment' 'estro' 'icolored' 'moji' 'pard'
+== L16 unit 1410: |dd|=0.0100 |d|=0.449 |dup|=0.0072 |dgate|=0.0063
+   base write +: ' hottest' ' Nazi' ' parallels' 'get' ' tapi' ' Municipal' 'DAY' ' pala'
+   base write -: 'mina' 'inas' 'odie' 'uating' 'phenoxy' 'oodle' 'inig' 'ina'
+   dWrite A>B +: ' Africa' 'Australia' ' Mongolia' ' dataSource' ' Halke' ' Antarctica' ' humanity' ' habilidades'
+   dWrite A<B -: ' three' ' six' ' Three' 'three' ' four' 'Three' ' nine' ' seven'
+   gate reads +: ' cutoff' ' ethanol' ' trigon' ' pizza' ' Milwaukee' ' Vegas' ' MAX' ' calculus'
+   up reads   +: 'WARD' ' precio' ' prezzo' ' entro' ' precios' 'anoi' 'aways' ' weg'  | up -: 'leans' 'amate' ' Supporting' 'lando' ' supporting' 'ulate' 'dek' ' violence'
+== L16 unit 578: |dd|=0.0087 |d|=0.472 |dup|=0.0072 |dgate|=0.0065
+   base write +: 'Jean' 'jo' 'Jennifer' ' blij' ' Roland' ' match' 'Looks' ' Guil'
+   base write -: 'ories' 'vere' 'atica' 'ondere' 'ivities' 'ogy' 'iak' 'ungere'
+   dWrite A>B +: ' Eight' ' Six' ' Nine' ' eight' 'Eight' ' FOUR' ' six' 'eight'
+   dWrite A<B -: 'written' 'fulness' 'spoken' 'hingga' 'verts' 'notch' 'stroke' ' upfront'
+   gate reads +: ' sampled' ' iter' ' anonym' 'Batch' ' Markov' ' genotype' ' tossed' ' stochastic'
+   up reads   +: 'ocaust' 'stalk' ' estate' 'edge' ' can' 'infty' 'lining' ' descendants'  | up -: 'adena' 'heed' 'opropyl' 'Testing' ' suspense' 'testing' 'Constants' ' clown'
+== L16 unit 1141: |dd|=0.0087 |d|=0.302 |dup|=0.0103 |dgate|=0.0070
+   base write +: 'GA' 'GG' ' G' 'GI' 'GS' 'GR' 'Gs' 'Gr'
+   base write -: ' Rash' ' cushion' ' rider' ' deserted' ' Pierce' ' Observable' 'notch' ' shelf'
+   dWrite A>B +: 'Both' ' in' ' Both' ' both' ' for' ' of' ' stessa' ' di'
+   dWrite A<B -: ' sixty' ' eighty' ' seventy' 'six' ' sixteen' 'eight' ' eight' 'Nine'
+   gate reads +: ' g' 'itories' 'gency' 'gom' 'ynam' 'ungkan' ' rites' 'gs'
+   up reads   +: 'umlah' 'dasarkan' ' aprob' ' actualmente' 'punyai' 'nels' 'ethod' 'escens'  | up -: ' Ig' ' Cotton' ' Gen' ' Gar' ' Kh' 'Gen' ' Ge' ' Gi'
+== L16 unit 2004: |dd|=0.0084 |d|=0.464 |dup|=0.0069 |dgate|=0.0065
+   base write +: 'lycer' 'rena' 'alli' 'elen' 'loga' 'usa' 'era' 'ninger'
+   base write -: ' vou' ' commanders' ' preva' ' blij' 'ects' 'Operator' ' trebuie' ' vais'
+   dWrite A>B +: ' and' ' two' ' the' ' both' ' a' ' to' ' in' ' second'
+   dWrite A<B -: ' ocho' 'GRect' 'seven' 'eight' ' sixty' 'nine' ' sevent' ' seventy'
+   gate reads +: ' orbital' ' nig' ' angular' ' naval' ' honour' 'celain' ' laser' 'VISIBLE'
+   up reads   +: ' manoe' ' routes' 'akse' 'zeiten' ' verbunden' ' Mientras' ' engagements' ' arrang'  | up -: 'sob' 'amaz' 'rais' 'bara' 'ela' 'itch' 'ina' 'alia'
+== L16 unit 476: |dd|=0.0078 |d|=0.468 |dup|=0.0069 |dgate|=0.0072
+   base write +: ' der' ' kia' ' cuid' ' entender' ' llega' ' prav' ' qualidade' ' partout'
+   base write -: 'ames' ' subprocess' 'extern' ' movable' 'attachments' 'kez' 'Voir' 'buie'
+   dWrite A>B +: ' one' ' both' 'One' ' One' ' to' 'both' ' true' 'one'
+   dWrite A<B -: ' sixty' ' quatre' ' eighty' ' vier' ' FOUR' ' Forty' ' forty' ' Violet'
+   gate reads +: ' printer' ' script' ' Printer' ' conspir' ' scripts' ' dialog' ' invitation' 'Printer'
+   up reads   +: ' marks' ' steht' ' Kes' ' key' 'term' ' kes' ' Ker' ' Jer'  | up -: 'tsx' 'ibrary' 'useum' 'antz' 'aculture' 'ssf' 'niku' 'vrir'
+
+```

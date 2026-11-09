@@ -1,0 +1,25 @@
+OUTPUT of run 14 of at most 60:
+```
+48 pairs; missing: [('Colombia', 'Bogota'), ('Brazil', 'Brasilia')]
+L 0 h0 cap b+0.20 d+0.122 | copy b+0.47 d+0.026 || h1 cap b-0.09 d+0.311 | copy b-0.59 d+0.009 || h2 cap b+0.26 d+0.199 | copy b+0.22 d+0.003 || h3 cap b+0.59 d+0.214 | copy b+0.78 d+0.018
+L 1 h0 cap b+0.01 d-0.228 | copy b+0.31 d-0.118 || h1 cap b+0.10 d+0.067 | copy b+0.18 d-0.038 || h2 cap b+0.23 d+0.113 | copy b+0.36 d+0.095 || h3 cap b+0.10 d+0.113 | copy b-0.03 d-0.041
+L 2 h0 cap b+0.78 d+0.272 | copy b+1.03 d-0.094 || h1 cap b-0.12 d+0.225 | copy b-0.73 d+0.155 || h2 cap b-0.26 d+0.204 | copy b-0.26 d-0.094 || h3 cap b-0.34 d-0.041 | copy b-0.16 d-0.115
+L 3 h0 cap b-0.22 d+0.099 | copy b-0.83 d-0.062 || h1 cap b+0.32 d+0.303 | copy b+0.53 d-0.028 || h2 cap b+1.08 d+0.076 | copy b+1.87 d-0.035 || h3 cap b+0.31 d+0.123 | copy b+0.17 d-0.060
+L 4 h0 cap b-0.05 d+0.324 | copy b+0.39 d+0.109 || h1 cap b+0.05 d+0.133 | copy b+0.58 d-0.115 || h2 cap b+0.06 d+0.079 | copy b-0.19 d-0.040 || h3 cap b+0.10 d+0.370 | copy b-0.11 d+0.037
+L 5 h0 cap b-0.12 d+0.294 | copy b+0.28 d+0.050 || h1 cap b-0.15 d+0.239 | copy b+0.33 d+0.075 || h2 cap b+0.15 d+0.417 | copy b+0.71 d+0.141 || h3 cap b-0.52 d+0.223 | copy b-0.86 d+0.176
+L 6 h0 cap b+0.40 d+0.156 | copy b+1.48 d+0.003 || h1 cap b-0.22 d+0.039 | copy b-1.03 d+0.106 || h2 cap b+0.86 d+0.102 | copy b+2.10 d-0.096 || h3 cap b+0.03 d+0.049 | copy b+0.95 d-0.038
+L 7 h0 cap b+1.48 d-0.321 | copy b+3.35 d+0.020 || h1 cap b-1.25 d-0.042 | copy b-3.20 d-0.048 || h2 cap b+1.15 d-0.153 | copy b+2.61 d+0.027 || h3 cap b+1.45 d+0.090 | copy b+2.73 d-0.047
+L 8 h0 cap b-1.13 d-0.160 | copy b-2.82 d-0.080 || h1 cap b+0.81 d-0.081 | copy b+1.34 d-0.069 || h2 cap b+1.03 d-0.101 | copy b+2.07 d-0.126 || h3 cap b-0.11 d-0.050 | copy b+0.46 d+0.091
+L 9 h0 cap b+0.38 d+0.150 | copy b+1.20 d+0.007 || h1 cap b-0.66 d+0.010 | copy b-2.38 d-0.174 || h2 cap b+1.17 d+0.092 | copy b+2.71 d+0.037 || h3 cap b+0.30 d+0.063 | copy b+1.24 d+0.037
+L10 h0 cap b+0.37 d+0.085 | copy b+1.73 d-0.096 || h1 cap b-0.13 d+0.169 | copy b-0.25 d+0.004 || h2 cap b+0.72 d+0.039 | copy b+2.12 d-0.027 || h3 cap b-0.09 d-0.089 | copy b-0.28 d+0.072
+L11 h0 cap b+0.15 d-0.067 | copy b+0.28 d-0.043 || h1 cap b+2.13 d+0.011 | copy b+3.52 d+0.023 || h2 cap b+1.41 d+0.019 | copy b+1.98 d-0.056 || h3 cap b-1.60 d+0.138 | copy b-2.32 d+0.044
+L12 h0 cap b-0.62 d+0.140 | copy b-1.05 d-0.020 || h1 cap b+1.70 d-0.032 | copy b+2.07 d-0.009 || h2 cap b+1.96 d+0.117 | copy b+2.54 d+0.102 || h3 cap b+1.05 d+0.112 | copy b+2.04 d+0.135
+L13 h0 cap b+0.45 d-0.200 | copy b+0.62 d+0.078 || h1 cap b+0.24 d-0.187 | copy b+0.93 d-0.007 || h2 cap b+0.46 d+0.079 | copy b+1.22 d-0.020 || h3 cap b-0.88 d+0.027 | copy b-0.95 d-0.011
+L14 h0 cap b+0.09 d+0.261 | copy b-0.19 d+0.175 || h1 cap b+0.43 d-0.021 | copy b+1.89 d+0.113 || h2 cap b+0.65 d+0.146 | copy b+1.13 d+0.239 || h3 cap b-0.25 d-0.185 | copy b+0.05 d+0.000
+L15 h0 cap b+1.57 d-0.006 | copy b+2.99 d-0.007 || h1 cap b-2.17 d+0.034 | copy b-3.70 d+0.142 || h2 cap b+1.63 d-0.095 | copy b+2.61 d-0.059 || h3 cap b+2.46 d-0.043 | copy b+3.30 d+0.002
+L16 h0 cap b-0.12 d+0.032 | copy b+0.05 d-0.009 || h1 cap b+0.14 d+0.189 | copy b+0.55 d+0.034 || h2 cap b+0.35 d+0.063 | copy b+1.04 d-0.035 || h3 cap b+0.18 d+0.027 | copy b+0.63 d+0.109
+L17 h0 cap b+2.02 d+0.106 | copy b+2.60 d+0.112 || h1 cap b+1.90 d-0.056 | copy b+3.77 d-0.120 || h2 cap b-1.81 d+0.194 | copy b-2.03 d-0.021 || h3 cap b-0.59 d+0.188 | copy b-0.70 d-0.184
+corr(base cap, d cap): -0.19506568104133176  corr(base copy, d copy): -0.016851989299816808
+mean d cap: 0.07340831886459556  mean d copy: 0.005033818452324744
+
+```

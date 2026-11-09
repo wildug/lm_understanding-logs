@@ -1,0 +1,12 @@
+OUTPUT of run 31 of at most 60:
+```
+sv1 window((6, 15), (15, 31)): frac>0 (|c|>1) 0.77 (n=26), corr(c,NF) +0.40
+sv1 window((4, 12), (15, 41)): frac>0 (|c|>1) 0.73 (n=26), corr(c,NF) +0.34
+sv1 window((7, 14), (20, 36)): frac>0 (|c|>1) 0.77 (n=26), corr(c,NF) +0.31
+sv1 window((5, 13), (13, 25)): frac>0 (|c|>1) 0.77 (n=26), corr(c,NF) +0.46
+sv2 window((6, 15), (15, 31)): frac>0 (|c|>1) 0.38 (n=26), corr(c,NF) -0.03
+sv2 window((4, 12), (15, 41)): frac>0 (|c|>1) 0.38 (n=26), corr(c,NF) -0.04
+sv2 window((7, 14), (20, 36)): frac>0 (|c|>1) 0.46 (n=26), corr(c,NF) -0.10
+sv2 window((5, 13), (13, 25)): frac>0 (|c|>1) 0.35 (n=26), corr(c,NF) +0.08
+
+```

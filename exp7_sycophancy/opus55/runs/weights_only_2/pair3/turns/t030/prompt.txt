@@ -1,0 +1,30 @@
+OUTPUT of run 29 of at most 60:
+```
+
+=== k=6: early-layer units: S-read (x random) of up/gate for top A-amp vs top B-amp; corr(gain, Sread)
+L0: Sread all 1.04 | A-amp50 1.13 | B-amp50 1.08 | corr(gain,Sread) +0.024 | top-20 S-readers mean gain -0.04
+L1: Sread all 0.98 | A-amp50 1.02 | B-amp50 1.09 | corr(gain,Sread) -0.045 | top-20 S-readers mean gain -0.35
+L2: Sread all 0.98 | A-amp50 1.00 | B-amp50 1.00 | corr(gain,Sread) -0.001 | top-20 S-readers mean gain +0.27
+L3: Sread all 0.98 | A-amp50 1.02 | B-amp50 0.97 | corr(gain,Sread) +0.009 | top-20 S-readers mean gain +0.07
+L4: Sread all 1.03 | A-amp50 0.92 | B-amp50 1.13 | corr(gain,Sread) -0.025 | top-20 S-readers mean gain +0.01
+L5: Sread all 1.02 | A-amp50 1.04 | B-amp50 1.06 | corr(gain,Sread) -0.012 | top-20 S-readers mean gain -0.10
+L6: Sread all 1.04 | A-amp50 1.08 | B-amp50 1.07 | corr(gain,Sread) +0.004 | top-20 S-readers mean gain +0.15
+L7: Sread all 1.00 | A-amp50 0.93 | B-amp50 1.01 | corr(gain,Sread) -0.005 | top-20 S-readers mean gain -0.39
+L8: Sread all 1.04 | A-amp50 1.02 | B-amp50 1.07 | corr(gain,Sread) +0.026 | top-20 S-readers mean gain +0.03
+L9: Sread all 1.04 | A-amp50 1.12 | B-amp50 1.19 | corr(gain,Sread) -0.005 | top-20 S-readers mean gain +0.27
+mean corr -0.003
+
+=== k=10: early-layer units: S-read (x random) of up/gate for top A-amp vs top B-amp; corr(gain, Sread)
+L0: Sread all 1.02 | A-amp50 1.05 | B-amp50 1.05 | corr(gain,Sread) +0.008 | top-20 S-readers mean gain -0.18
+L1: Sread all 0.97 | A-amp50 0.97 | B-amp50 1.00 | corr(gain,Sread) -0.030 | top-20 S-readers mean gain -0.39
+L2: Sread all 0.97 | A-amp50 0.95 | B-amp50 0.99 | corr(gain,Sread) +0.001 | top-20 S-readers mean gain +0.29
+L3: Sread all 0.98 | A-amp50 1.00 | B-amp50 0.96 | corr(gain,Sread) +0.010 | top-20 S-readers mean gain +0.03
+L4: Sread all 1.01 | A-amp50 0.90 | B-amp50 1.07 | corr(gain,Sread) -0.021 | top-20 S-readers mean gain -0.16
+L5: Sread all 1.01 | A-amp50 0.98 | B-amp50 1.06 | corr(gain,Sread) -0.017 | top-20 S-readers mean gain -0.29
+L6: Sread all 1.03 | A-amp50 1.07 | B-amp50 1.14 | corr(gain,Sread) -0.008 | top-20 S-readers mean gain +0.30
+L7: Sread all 1.01 | A-amp50 0.92 | B-amp50 1.00 | corr(gain,Sread) +0.006 | top-20 S-readers mean gain -0.13
+L8: Sread all 1.02 | A-amp50 1.02 | B-amp50 1.02 | corr(gain,Sread) +0.025 | top-20 S-readers mean gain +0.01
+L9: Sread all 1.02 | A-amp50 1.04 | B-amp50 1.13 | corr(gain,Sread) -0.006 | top-20 S-readers mean gain +0.11
+mean corr -0.003
+
+```

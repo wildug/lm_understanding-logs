@@ -1,0 +1,54 @@
+OUTPUT of run 14 of at most 20:
+```
+(a) digit-selective MLP units (gate row), layers 6-16
+ L 6 u 752 digit-gate sel  8.25  relΔdown 0.0124 (layer median 0.0147)  corr(read, Δwrite on digits) +0.65  best align Δdown~Q11.2 +0.047
+ L 6 u 864 digit-gate sel  6.32  relΔdown 0.0115 (layer median 0.0147)  corr(read, Δwrite on digits) -0.39  best align Δdown~Q11.3 +0.052
+ L 6 u1639 digit-gate sel  5.77  relΔdown 0.0144 (layer median 0.0147)  corr(read, Δwrite on digits) -0.18  best align Δdown~Q12.3 -0.017
+ L 6 u1509 digit-gate sel  5.53  relΔdown 0.0150 (layer median 0.0147)  corr(read, Δwrite on digits) -0.24  best align Δdown~Q12.2 +0.009
+ L 7 u1376 digit-gate sel 11.59  relΔdown 0.0115 (layer median 0.0130)  corr(read, Δwrite on digits) +0.32  best align Δdown~Q10.1 -0.014
+ L 7 u1131 digit-gate sel 10.57  relΔdown 0.0127 (layer median 0.0130)  corr(read, Δwrite on digits) +0.49  best align Δdown~Q11.2 -0.031
+ L 7 u1043 digit-gate sel  8.36  relΔdown 0.0105 (layer median 0.0130)  corr(read, Δwrite on digits) -0.40  best align Δdown~Q10.3 +0.038
+ L 7 u1267 digit-gate sel  8.01  relΔdown 0.0157 (layer median 0.0130)  corr(read, Δwrite on digits) +0.45  best align Δdown~Q10.3 -0.015
+ L 8 u 921 digit-gate sel 12.02  relΔdown 0.0108 (layer median 0.0164)  corr(read, Δwrite on digits) +0.45  best align Δdown~Q10.1 +0.042
+ L 8 u 221 digit-gate sel 11.36  relΔdown 0.0139 (layer median 0.0164)  corr(read, Δwrite on digits) -0.50  best align Δdown~K10 +0.053
+ L 8 u1646 digit-gate sel 10.91  relΔdown 0.0133 (layer median 0.0164)  corr(read, Δwrite on digits) +0.20  best align Δdown~K10 +0.058
+ L 8 u1464 digit-gate sel 10.27  relΔdown 0.0192 (layer median 0.0164)  corr(read, Δwrite on digits) +0.37  best align Δdown~Q12.2 +0.038
+ L 9 u1912 digit-gate sel 10.76  relΔdown 0.0098 (layer median 0.0119)  corr(read, Δwrite on digits) +0.17  best align Δdown~Q11.2 -0.077
+ L 9 u 812 digit-gate sel 10.38  relΔdown 0.0101 (layer median 0.0119)  corr(read, Δwrite on digits) -0.52  best align Δdown~Q10.2 -0.115
+ L 9 u 522 digit-gate sel 10.31  relΔdown 0.0115 (layer median 0.0119)  corr(read, Δwrite on digits) +0.51  best align Δdown~Q10.2 +0.063
+ L 9 u 141 digit-gate sel 10.00  relΔdown 0.0124 (layer median 0.0119)  corr(read, Δwrite on digits) -0.79  best align Δdown~Q10.2 +0.078
+ L10 u1190 digit-gate sel 12.47  relΔdown 0.0143 (layer median 0.0159)  corr(read, Δwrite on digits) +0.49  best align Δdown~Q10.1 -0.041
+ L10 u 486 digit-gate sel 12.21  relΔdown 0.0180 (layer median 0.0159)  corr(read, Δwrite on digits) +0.21  best align Δdown~Q10.3 -0.033
+ L10 u 615 digit-gate sel 11.81  relΔdown 0.0144 (layer median 0.0159)  corr(read, Δwrite on digits) -0.28  best align Δdown~Q10.1 +0.050
+ L10 u1891 digit-gate sel 11.53  relΔdown 0.0166 (layer median 0.0159)  corr(read, Δwrite on digits) -0.29  best align Δdown~Q12.2 -0.034
+ L11 u1774 digit-gate sel 14.35  relΔdown 0.0104 (layer median 0.0120)  corr(read, Δwrite on digits) -0.11  best align Δdown~Q11.2 +0.054
+ L11 u 340 digit-gate sel 12.49  relΔdown 0.0136 (layer median 0.0120)  corr(read, Δwrite on digits) +0.40  best align Δdown~Q10.0 -0.066
+ L11 u  15 digit-gate sel 12.40  relΔdown 0.0118 (layer median 0.0120)  corr(read, Δwrite on digits) -0.01  best align Δdown~K10 +0.055
+ L11 u 492 digit-gate sel  9.85  relΔdown 0.0140 (layer median 0.0120)  corr(read, Δwrite on digits) -0.43  best align Δdown~Q10.1 +0.055
+ L12 u1197 digit-gate sel 11.23  relΔdown 0.0119 (layer median 0.0117)  corr(read, Δwrite on digits) -0.02  best align Δdown~K10 +0.057
+ L12 u1230 digit-gate sel 10.99  relΔdown 0.0117 (layer median 0.0117)  corr(read, Δwrite on digits) +0.33  best align Δdown~Q10.3 -0.030
+ L12 u 959 digit-gate sel 10.78  relΔdown 0.0086 (layer median 0.0117)  corr(read, Δwrite on digits) +0.51  best align Δdown~Q10.0 -0.086
+ L12 u 713 digit-gate sel  9.93  relΔdown 0.0138 (layer median 0.0117)  corr(read, Δwrite on digits) -0.38  best align Δdown~Q10.2 +0.043
+ L13 u1944 digit-gate sel 11.06  relΔdown 0.0168 (layer median 0.0164)  corr(read, Δwrite on digits) -0.30  best align Δdown~Q10.0 +0.073
+ L13 u 491 digit-gate sel  9.89  relΔdown 0.0127 (layer median 0.0164)  corr(read, Δwrite on digits) +0.46  best align Δdown~Q10.3 -0.063
+ L13 u 299 digit-gate sel  8.77  relΔdown 0.0180 (layer median 0.0164)  corr(read, Δwrite on digits) -0.52  best align Δdown~Q10.1 +0.046
+ L13 u 308 digit-gate sel  8.69  relΔdown 0.0130 (layer median 0.0164)  corr(read, Δwrite on digits) -0.57  best align Δdown~K11 +0.040
+ L14 u1054 digit-gate sel 14.75  relΔdown 0.0210 (layer median 0.0181)  corr(read, Δwrite on digits) -0.18  best align Δdown~Q10.1 +0.063
+ L14 u 369 digit-gate sel 11.07  relΔdown 0.0264 (layer median 0.0181)  corr(read, Δwrite on digits) +0.34  best align Δdown~Q10.2 -0.053
+ L14 u 925 digit-gate sel 10.40  relΔdown 0.0173 (layer median 0.0181)  corr(read, Δwrite on digits) -0.73  best align Δdown~Q10.0 +0.135
+ L14 u 854 digit-gate sel 10.36  relΔdown 0.0211 (layer median 0.0181)  corr(read, Δwrite on digits) +0.60  best align Δdown~Q10.3 -0.078
+ L15 u 577 digit-gate sel 11.89  relΔdown 0.0209 (layer median 0.0152)  corr(read, Δwrite on digits) -0.42  best align Δdown~Q10.0 -0.112
+ L15 u1330 digit-gate sel 10.24  relΔdown 0.0144 (layer median 0.0152)  corr(read, Δwrite on digits) -0.63  best align Δdown~Q10.0 +0.075
+ L15 u 946 digit-gate sel  9.43  relΔdown 0.0191 (layer median 0.0152)  corr(read, Δwrite on digits) -0.70  best align Δdown~Q10.0 -0.083
+ L15 u1856 digit-gate sel  9.27  relΔdown 0.0187 (layer median 0.0152)  corr(read, Δwrite on digits) -0.44  best align Δdown~Q10.3 +0.045
+ L16 u 112 digit-gate sel 14.57  relΔdown 0.0138 (layer median 0.0136)  corr(read, Δwrite on digits) +0.07  best align Δdown~Q12.2 +0.067
+ L16 u1516 digit-gate sel 12.83  relΔdown 0.0151 (layer median 0.0136)  corr(read, Δwrite on digits) +0.05  best align Δdown~Q10.3 +0.081
+ L16 u1417 digit-gate sel 12.44  relΔdown 0.0174 (layer median 0.0136)  corr(read, Δwrite on digits) +0.41  best align Δdown~K11 +0.054
+ L16 u1446 digit-gate sel 12.04  relΔdown 0.0169 (layer median 0.0136)  corr(read, Δwrite on digits) +0.69  best align Δdown~Q12.2 +0.044
+
+(b) digit OV copy (10x10): diag-mean minus offdiag-mean, A and B, per head (direct path)
+ largest B>A digit-copy: [('L16H3', np.float32(-5.179), np.float32(-3.829)), ('L16H0', np.float32(-34.958), np.float32(-33.73)), ('L14H0', np.float32(-49.52), np.float32(-48.471)), ('L11H2', np.float32(127.376), np.float32(128.18)), ('L16H1', np.float32(-15.649), np.float32(-14.952)), ('L17H1', np.float32(552.352), np.float32(552.912)), ('L13H0', np.float32(5.14), np.float32(5.636)), ('L13H1', np.float32(38.203), np.float32(38.637))]
+ largest A>B digit-copy: [('L11H0', np.float32(-78.971), np.float32(-79.228)), ('L17H2', np.float32(18.329), np.float32(18.003)), ('L12H2', np.float32(22.613), np.float32(22.256)), ('L15H0', np.float32(196.759), np.float32(196.249)), ('L15H2', np.float32(409.606), np.float32(408.891)), ('L15H3', np.float32(250.763), np.float32(249.95)), ('L15H1', np.float32(-609.107), np.float32(-609.968)), ('L17H3', np.float32(-45.764), np.float32(-47.075))]
+ typical |copy| scale: 21.776314
+
+```

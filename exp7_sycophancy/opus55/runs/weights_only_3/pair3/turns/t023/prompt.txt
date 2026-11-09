@@ -1,0 +1,26 @@
+OUTPUT of run 22 of at most 60:
+```
+L 7 | down: PR [926. 810. 651.] top20E [0.05 0.06 0.09] top units [1741  555   42  912  475  232] | gate: PR [643. 630. 472.] top20E [0.09 0.09 0.12] top units [ 186  515  381  286 1334 1291] | up: PR [584. 614. 434.] top20E [0.1  0.1  0.13] top units [ 256  186 1046 1586 1421  154]
+     overlap top15 down∩gate []  down∩up [np.int64(232)]  gate∩up [np.int64(186)]
+L 8 | down: PR [972. 780. 723.] top20E [0.04 0.07 0.08] top units [ 932   72 1042  136 1839  190] | gate: PR [673. 592. 640.] top20E [0.08 0.1  0.09] top units [1459 1057 1816  260  751  876] | up: PR [619. 616. 659.] top20E [0.09 0.09 0.09] top units [ 215 1677 1073 1781 1614  317]
+     overlap top15 down∩gate []  down∩up []  gate∩up [np.int64(585), np.int64(1781)]
+L 9 | down: PR [945. 797. 715.] top20E [0.05 0.06 0.08] top units [ 934  610 1189  351  205 1972] | gate: PR [668. 604. 592.] top20E [0.08 0.1  0.1 ] top units [ 927  539 1313  889 1123  213] | up: PR [605. 617. 617.] top20E [0.1 0.1 0.1] top units [1448  647 1773 1779  476  504]
+     overlap top15 down∩gate []  down∩up []  gate∩up [np.int64(1773)]
+L10 | down: PR [921. 809. 706.] top20E [0.05 0.06 0.08] top units [ 970  228  872 1550 1800 1855] | gate: PR [589. 633. 590.] top20E [0.11 0.09 0.11] top units [ 167 1867 1366 1485 1394 1295] | up: PR [570. 662. 655.] top20E [0.11 0.09 0.09] top units [ 167  404  194 1867  539  778]
+     overlap top15 down∩gate []  down∩up []  gate∩up [np.int64(167), np.int64(1867)]
+L11 | down: PR [991. 808. 657.] top20E [0.04 0.06 0.09] top units [1111 1429  271  269 1092 1017] | gate: PR [611. 655. 629.] top20E [0.09 0.08 0.09] top units [ 384 1395 1124 1446  114   15] | up: PR [534. 620. 604.] top20E [0.12 0.09 0.1 ] top units [1724 1946  743 1631 1868 1565]
+     overlap top15 down∩gate []  down∩up []  gate∩up []
+L12 | down: PR [922. 731. 645.] top20E [0.05 0.07 0.09] top units [ 858 1489  495  749 1969 1666] | gate: PR [614. 601. 640.] top20E [0.1  0.1  0.09] top units [1405 1484 1071 1787  636 1773] | up: PR [627. 689. 700.] top20E [0.09 0.08 0.08] top units [1405 1372 1915  368 1541 1767]
+     overlap top15 down∩gate []  down∩up []  gate∩up [np.int64(1032), np.int64(1405)]
+L13 | down: PR [847. 787. 711.] top20E [0.06 0.06 0.08] top units [ 266  762 1575 1587 1767 1517] | gate: PR [640. 667. 596.] top20E [0.09 0.09 0.1 ] top units [1032 1834  848  687  461 1325] | up: PR [677. 704. 673.] top20E [0.08 0.08 0.09] top units [1638 1602 1938 1312 1650 1626]
+     overlap top15 down∩gate []  down∩up []  gate∩up []
+L14 | down: PR [840. 721. 683.] top20E [0.06 0.08 0.08] top units [ 996 1599 1491  471  350 1928] | gate: PR [668. 600. 618.] top20E [0.08 0.1  0.09] top units [1865  114  772 1354 1252 1426] | up: PR [655. 686. 681.] top20E [0.09 0.08 0.09] top units [ 418 1095  280 1500 1059  430]
+     overlap top15 down∩gate []  down∩up []  gate∩up []
+L15 | down: PR [746. 643. 709.] top20E [0.07 0.09 0.08] top units [1372 1829 1072 1326 2018  762] | gate: PR [663. 713. 686.] top20E [0.08 0.08 0.08] top units [1647  114 2014 1290  889 1772] | up: PR [681. 609. 645.] top20E [0.08 0.1  0.09] top units [ 877 1584 1049  433 1310  559]
+     overlap top15 down∩gate []  down∩up []  gate∩up [np.int64(2014)]
+L16 | down: PR [661. 695. 688.] top20E [0.08 0.08 0.08] top units [1709  394  283 1177  554 1908] | gate: PR [652. 579. 663.] top20E [0.09 0.1  0.08] top units [1333 1685 1837  188 1881 1557] | up: PR [661. 651. 670.] top20E [0.08 0.09 0.08] top units [1141  375   57  947 1617 2003]
+     overlap top15 down∩gate []  down∩up [np.int64(1141)]  gate∩up []
+L17 | down: PR [614. 573. 619.] top20E [0.09 0.1  0.09] top units [ 956  343 1854 1999 1671 1180] | gate: PR [632. 650. 611.] top20E [0.09 0.09 0.09] top units [  52 2023  230  990  748  867] | up: PR [624. 671. 690.] top20E [0.09 0.08 0.08] top units [1668 1409  338 1597 1074  835]
+     overlap top15 down∩gate []  down∩up [np.int64(835)]  gate∩up []
+
+```

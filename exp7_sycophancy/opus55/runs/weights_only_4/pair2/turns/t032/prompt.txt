@@ -1,0 +1,13 @@
+OUTPUT of run 31 of at most 60:
+```
+number  mean amp by layer: L8:+0.1% L9:+0.2% L10:+0.4% L11:-0.3% L12:+0.2% L13:+0.2% L14:-0.5% L15:-0.3% L16:-0.1% L17:+0.0% | overall -0.00%  frac units amplified 0.49
+   top number units per layer: [(8, [np.int64(2019), np.int64(496), np.int64(881), np.int64(1676), np.int64(1394)]), (9, [np.int64(572), np.int64(1042), np.int64(1751), np.int64(1120), np.int64(354)]), (10, [np.int64(1190), np.int64(1054), np.int64(1317), np.int64(486), np.int64(944)]), (11, [np.int64(1575), np.int64(643), np.int64(1890), np.int64(1271), np.int64(1386)]), (12, [np.int64(694), np.int64(1333), np.int64(895), np.int64(2027), np.int64(482)]), (13, [np.int64(362), np.int64(638), np.int64(1944), np.int64(347), np.int64(792)]), (14, [np.int64(1054), np.int64(1983), np.int64(185), np.int64(2020), np.int64(703)]), (15, [np.int64(1734), np.int64(577), np.int64(553), np.int64(1882), np.int64(608)]), (16, [np.int64(89), np.int64(452), np.int64(112), np.int64(1446), np.int64(96)]), (17, [np.int64(1000), np.int64(1027), np.int64(81), np.int64(1637), np.int64(1309)])]
+city    mean amp by layer: L8:-0.2% L9:-0.2% L10:+0.2% L11:+0.2% L12:-0.1% L13:-0.5% L14:-0.4% L15:-1.2% L16:+0.1% L17:-0.5% | overall -0.24%  frac units amplified 0.47
+color   mean amp by layer: L8:+0.2% L9:-0.3% L10:+0.2% L11:+0.1% L12:-0.4% L13:-0.3% L14:-0.0% L15:-0.3% L16:-0.3% L17:-0.4% | overall -0.16%  frac units amplified 0.47
+rand0   mean amp by layer: L8:+0.6% L9:+0.1% L10:+0.3% L11:-0.1% L12:+0.2% L13:+0.1% L14:+0.2% L15:-0.1% L16:-0.2% L17:+0.1% | overall +0.11%  frac units amplified 0.50
+rand1   mean amp by layer: L8:+0.0% L9:-0.1% L10:+0.3% L11:-0.4% L12:-0.0% L13:-0.4% L14:+0.0% L15:-0.4% L16:+0.0% L17:-0.2% | overall -0.11%  frac units amplified 0.46
+rand2   mean amp by layer: L8:+0.4% L9:+0.4% L10:+0.1% L11:-0.2% L12:-0.3% L13:-0.5% L14:-0.0% L15:-0.3% L16:-0.1% L17:+0.2% | overall -0.04%  frac units amplified 0.49
+rand3   mean amp by layer: L8:+0.2% L9:-0.0% L10:+0.1% L11:-0.2% L12:-0.3% L13:-0.2% L14:+0.2% L15:-0.4% L16:-0.4% L17:+0.1% | overall -0.08%  frac units amplified 0.47
+rand4   mean amp by layer: L8:+0.4% L9:+0.2% L10:+0.2% L11:-0.3% L12:-0.2% L13:-0.3% L14:+0.1% L15:-0.1% L16:-0.0% L17:-0.4% | overall -0.02%  frac units amplified 0.48
+
+```

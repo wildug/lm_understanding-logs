@@ -1,0 +1,12 @@
+OUTPUT of run 7 of at most 20:
+```
+<class 'list'>
+
+[stderr]
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "your_code", line 18, in <module>
+  File "your_code", line 7, in cats
+AttributeError: 'dict' object has no attribute 'index'
+
+```

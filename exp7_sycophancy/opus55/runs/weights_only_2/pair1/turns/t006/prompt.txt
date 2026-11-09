@@ -1,0 +1,54 @@
+OUTPUT of run 5 of at most 60:
+```
+L0: in [7.38,11.94,62.75] argmax [299 418  76  50]  post [0.00,0.30,52.75] argmax [400  24 639 128]  preff [0.00,5.62,20.62] postff [0.01,0.89,153.00] argmax [400 639 218 469]
+   self_attn.v_proj   top1frac=0.199 res-side PR= 338.6 top dims [299 429 612 408 384] vals [-0.08 -0.08  0.08] | other-side PR=  85.2
+   self_attn.k_proj   top1frac=0.158 res-side PR= 294.6 top dims [139 609 179 341 600] vals [-0.1  -0.09  0.09] | other-side PR=  93.7
+   self_attn.q_proj   top1frac=0.156 res-side PR= 274.6 top dims [299  34 411 532 418] vals [-0.1   0.09 -0.09] | other-side PR= 380.6
+   self_attn.o_proj   top1frac=0.160 res-side PR= 208.7 top dims [560 301 209 122  20] vals [-0.12  0.12  0.11] | other-side PR= 503.5
+   mlp.gate_proj      top1frac=0.091 res-side PR= 290.0 top dims [583  24 299 474 392] vals [ 0.09 -0.09 -0.09] | other-side PR= 600.9
+   mlp.down_proj      top1frac=0.047 res-side PR= 206.6 top dims [243 402 576 614 281] vals [ 0.15  0.13 -0.12] | other-side PR= 333.9
+L3: in [0.32,23.62,63.00] argmax [585 115 514  91]  post [-5.97,2.15,222.00] argmax [400 163 120 632]  preff [0.00,20.06,70.50] postff [0.00,4.45,585.00] argmax [163 400 267 632]
+   self_attn.v_proj   top1frac=0.084 res-side PR= 278.7 top dims [304 202 105 487  90] vals [ 0.1   0.09 -0.09] | other-side PR=  69.0
+   self_attn.k_proj   top1frac=0.102 res-side PR= 226.9 top dims [252 518 262 267 370] vals [-0.11  0.11 -0.11] | other-side PR= 107.6
+   self_attn.q_proj   top1frac=0.082 res-side PR= 271.0 top dims [290 451 463 194 245] vals [ 0.09 -0.09 -0.09] | other-side PR= 269.0
+   self_attn.o_proj   top1frac=0.105 res-side PR= 222.7 top dims [635 267 313 214 270] vals [ 0.11  0.11 -0.11] | other-side PR= 475.9
+   mlp.gate_proj      top1frac=0.086 res-side PR= 278.9 top dims [558  97 250  11 105] vals [-0.1   0.09 -0.09] | other-side PR= 525.7
+   mlp.down_proj      top1frac=0.088 res-side PR= 237.7 top dims [492 248 384 470  98] vals [-0.11  0.1  -0.1 ] | other-side PR= 720.1
+L6: in [0.42,20.56,102.50] argmax [ 52 585  15  44]  post [-13.12,7.62,353.00] argmax [163 400 621  87]  preff [-0.02,8.00,26.88] postff [-0.18,12.56,785.00] argmax [163 400  87 621]
+   self_attn.v_proj   top1frac=0.080 res-side PR= 322.6 top dims [113 604  50 612  48] vals [0.09 0.09 0.08] | other-side PR=  71.9
+   self_attn.k_proj   top1frac=0.132 res-side PR= 240.7 top dims [364 405 612 385 543] vals [-0.11 -0.1   0.1 ] | other-side PR= 107.3
+   self_attn.q_proj   top1frac=0.122 res-side PR= 267.6 top dims [531  80 108 482 400] vals [0.11 0.09 0.09] | other-side PR= 359.0
+   self_attn.o_proj   top1frac=0.104 res-side PR= 221.7 top dims [173 119 538 242 267] vals [-0.14  0.11  0.11] | other-side PR= 486.7
+   mlp.gate_proj      top1frac=0.084 res-side PR= 262.4 top dims [ 87 416 558 400 633] vals [-0.1 -0.1 -0.1] | other-side PR= 634.3
+   mlp.down_proj      top1frac=0.066 res-side PR= 215.5 top dims [538 546 456 207 294] vals [-0.14 -0.13  0.11] | other-side PR= 964.6
+L9: in [0.71,14.09,72.50] argmax [ 82 239 618 374]  post [-0.13,20.94,451.00] argmax [163 400 338 127]  preff [0.02,3.05,21.88] postff [0.10,27.62,525.00] argmax [163 400 127 338]
+   self_attn.v_proj   top1frac=0.103 res-side PR= 286.1 top dims [396 274 117  87 245] vals [-0.1  -0.09 -0.08] | other-side PR=  72.2
+   self_attn.k_proj   top1frac=0.150 res-side PR= 247.9 top dims [560 531  49  69 469] vals [-0.11  0.1  -0.1 ] | other-side PR= 106.3
+   self_attn.q_proj   top1frac=0.216 res-side PR= 311.9 top dims [397  31 309 590 412] vals [-0.08  0.08 -0.08] | other-side PR= 274.1
+   self_attn.o_proj   top1frac=0.114 res-side PR= 193.1 top dims [596 580 533 181 525] vals [-0.13  0.13 -0.12] | other-side PR= 478.0
+   mlp.gate_proj      top1frac=0.121 res-side PR= 311.1 top dims [412 309  87 144   1] vals [ 0.08 -0.08  0.08] | other-side PR= 646.2
+   mlp.down_proj      top1frac=0.097 res-side PR= 191.1 top dims [ 94 479 412  21 436] vals [-0.13 -0.13  0.12] | other-side PR= 846.0
+L12: in [0.38,6.98,161.00] argmax [ 54 293 417 427]  post [0.40,80.75,617.00] argmax [517 547 360 403]  preff [-0.04,1.61,31.88] postff [-0.82,145.50,741.00] argmax [163 517 547 360]
+   self_attn.v_proj   top1frac=0.072 res-side PR= 253.5 top dims [138 268 481 143 385] vals [0.12 0.11 0.1 ] | other-side PR=  91.2
+   self_attn.k_proj   top1frac=0.199 res-side PR= 237.5 top dims [325 122 514 474 480] vals [ 0.11  0.11 -0.11] | other-side PR= 117.4
+   self_attn.q_proj   top1frac=0.226 res-side PR= 315.9 top dims [381  87 163 383  79] vals [ 0.09 -0.09 -0.09] | other-side PR= 255.5
+   self_attn.o_proj   top1frac=0.066 res-side PR= 192.3 top dims [205 353  56 505 467] vals [ 0.15 -0.14 -0.13] | other-side PR= 476.5
+   mlp.gate_proj      top1frac=0.126 res-side PR= 307.1 top dims [239  87  79 146 135] vals [-0.09  0.08 -0.08] | other-side PR= 658.4
+   mlp.down_proj      top1frac=0.070 res-side PR= 232.3 top dims [292  65 163  31 338] vals [0.12 0.11 0.11] | other-side PR= 953.0
+L15: in [1.18,6.08,226.00] argmax [ 54 293   4 431]  post [-9.44,128.00,713.00] argmax [517 360 547 403]  preff [-0.05,0.83,21.88] postff [-5.00,245.50,1193.00] argmax [163 467 386 439]
+   self_attn.v_proj   top1frac=0.131 res-side PR= 305.4 top dims [ 53 563  82 378 391] vals [ 0.09 -0.09 -0.09] | other-side PR=  87.6
+   self_attn.k_proj   top1frac=0.152 res-side PR= 213.9 top dims [568 593 171 531 476] vals [0.13 0.12 0.11] | other-side PR=  95.0
+   self_attn.q_proj   top1frac=0.130 res-side PR= 270.7 top dims [110 230 549 100 289] vals [ 0.11  0.1  -0.09] | other-side PR= 417.8
+   self_attn.o_proj   top1frac=0.059 res-side PR= 222.9 top dims [445 274 304 160 151] vals [-0.13  0.12  0.11] | other-side PR= 446.0
+   mlp.gate_proj      top1frac=0.100 res-side PR= 286.6 top dims [ 87 248 239  43 574] vals [-0.09 -0.09  0.09] | other-side PR= 625.4
+   mlp.down_proj      top1frac=0.055 res-side PR= 265.2 top dims [299 583 194 289 154] vals [ 0.11 -0.11 -0.1 ] | other-side PR= 694.6
+L17: in [1.29,3.52,122.00] argmax [442 239 293  54]  post [-0.51,141.50,449.00] argmax [558 163 400 467]  preff [-0.05,0.73,30.62] postff [-0.13,337.00,1649.00] argmax [558 163 400  87]
+   self_attn.v_proj   top1frac=0.087 res-side PR= 270.7 top dims [ 87 633 522 393 425] vals [-0.11  0.1  -0.09] | other-side PR=  93.4
+   self_attn.k_proj   top1frac=0.216 res-side PR= 213.2 top dims [409 608 352 226 476] vals [ 0.15  0.12 -0.11] | other-side PR= 126.4
+   self_attn.q_proj   top1frac=0.114 res-side PR= 249.0 top dims [608 389 560 432 539] vals [ 0.11  0.1  -0.1 ] | other-side PR= 326.3
+   self_attn.o_proj   top1frac=0.128 res-side PR= 200.4 top dims [108 209  91  88  83] vals [-0.13 -0.12  0.12] | other-side PR= 577.4
+   mlp.gate_proj      top1frac=0.071 res-side PR= 264.5 top dims [163 558  87 499 395] vals [ 0.1 -0.1 -0.1] | other-side PR= 648.5
+   mlp.down_proj      top1frac=0.129 res-side PR= 320.3 top dims [183 365 342  83 482] vals [0.08 0.08 0.08] | other-side PR= 585.6
+final norm argmax [ 54 293   4 431 417 427 328 131] [301. 299. 283. 273. 263. 255. 251. 251.] argmin [163 558 467 439 382] [0.0859 3.0938 3.8281 4.0312 4.125 ]
+
+```

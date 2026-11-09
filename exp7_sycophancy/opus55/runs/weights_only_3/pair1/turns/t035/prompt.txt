@@ -1,0 +1,19 @@
+OUTPUT of run 34 of at most 60:
+```
+L 6 | H0 copy +1.60 base -0.055 delta +0.667 amp -1 | H1 copy -1.61 base -0.097 delta -0.903 amp +1 | H2 copy +2.41 base +0.073 delta +0.230 amp +1 | H3 copy +1.51 base -0.114 delta +0.756 amp -1
+L 7 | H0 copy +3.07 base -0.005 delta +0.714 amp -1 | H1 copy -3.78 base -0.092 delta -0.673 amp +1 | H2 copy +2.03 base -0.054 delta +0.690 amp -1 | H3 copy +1.84 base -0.016 delta +0.685 amp -1
+L 8 | H0 copy -2.82 base -0.006 delta -0.792 amp +1 | H1 copy +2.31 base -0.054 delta +0.220 amp -1 | H2 copy +3.41 base -0.037 delta +0.819 amp -1 | H3 copy +0.82 base -0.093 delta +0.552 amp -1
+L 9 | H0 copy +1.00 base +0.213 delta +0.684 amp +1 | H1 copy -3.60 base +0.093 delta -0.920 amp -1 | H2 copy +3.85 base +0.123 delta +0.704 amp +1 | H3 copy +1.73 base +0.025 delta +0.428 amp +1
+L10 | H0 copy +1.79 base +0.143 delta +0.748 amp +1 | H1 copy +0.29 base +0.073 delta +0.284 amp +1 | H2 copy +1.39 base +0.044 delta +0.709 amp +1 | H3 copy -0.42 base +0.064 delta -0.765 amp -1
+L11 | H0 copy +0.06 base -0.134 delta +0.595 amp -1 | H1 copy +1.36 base -0.073 delta +0.433 amp -1 | H2 copy +0.17 base +0.102 delta +0.800 amp +1 | H3 copy -0.28 base +0.051 delta -0.941 amp -1
+L12 | H0 copy -0.17 base -0.034 delta -0.279 amp +1 | H1 copy +0.04 base +0.034 delta +0.808 amp +1 | H2 copy +0.25 base +0.073 delta +0.617 amp +1 | H3 copy +0.20 base +0.008 delta +0.665 amp +1
+L13 | H0 copy +0.26 base +0.016 delta +0.347 amp +1 | H1 copy +0.39 base -0.038 delta +0.192 amp -1 | H2 copy +1.00 base -0.083 delta +0.234 amp -1 | H3 copy -0.03 base +0.012 delta -0.707 amp -1
+L14 | H0 copy -0.14 base -0.024 delta -0.361 amp +1 | H1 copy +1.57 base +0.147 delta +0.396 amp +1 | H2 copy +0.50 base +0.028 delta +0.518 amp +1 | H3 copy +0.28 base -0.070 delta +0.528 amp -1
+L15 | H0 copy +1.49 base -0.109 delta +0.577 amp -1 | H1 copy -2.44 base -0.163 delta -0.930 amp +1 | H2 copy +1.47 base +0.053 delta +0.824 amp +1 | H3 copy +1.71 base -0.011 delta +0.648 amp -1
+L16 | H0 copy +0.21 base -0.145 delta +0.268 amp -1 | H1 copy +0.65 base -0.120 delta +0.436 amp -1 | H2 copy +1.16 base -0.060 delta +0.368 amp -1 | H3 copy +0.14 base -0.035 delta +0.219 amp -1
+L17 | H0 copy +0.35 base +0.109 delta +0.284 amp +1 | H1 copy +2.71 base -0.195 delta +0.592 amp -1 | H2 copy +0.02 base +0.063 delta +0.079 amp +1 | H3 copy -0.15 base +0.188 delta -0.499 amp -1
+layers 8-12: copy heads amplify frac 0.67 (n=15), suppressor heads amplify frac 0.40 (n=5); weighted sum sign(copy)*base*delta = +0.526
+layers 6-17: copy heads amplify frac 0.46 (n=37), suppressor heads amplify frac 0.55 (n=11); weighted sum sign(copy)*base*delta = -0.053
+layers 12-17: copy heads amplify frac 0.47 (n=19), suppressor heads amplify frac 0.60 (n=5); weighted sum sign(copy)*base*delta = -0.202
+
+```

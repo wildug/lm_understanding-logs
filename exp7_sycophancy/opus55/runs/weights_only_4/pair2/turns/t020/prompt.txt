@@ -1,0 +1,25 @@
+OUTPUT of run 19 of at most 60:
+```
+ratio = (|A|^2-|B|^2)/|A-B|^2 per tensor
+L 0 q_pr +0.146 k_pr -0.069 v_pr +0.411 o_pr +0.380 gate -0.271 up_p -0.139 down -0.106
+L 1 q_pr +0.927 k_pr +1.979 v_pr +1.060 o_pr -0.555 gate -0.113 up_p +0.211 down +0.121
+L 2 q_pr -0.978 k_pr -1.626 v_pr -1.368 o_pr +0.030 gate -0.421 up_p -0.281 down +0.135
+L 3 q_pr -0.342 k_pr -0.714 v_pr +0.484 o_pr -0.091 gate -0.220 up_p -0.059 down +0.044
+L 4 q_pr +0.023 k_pr +1.244 v_pr +1.466 o_pr +1.310 gate -0.100 up_p +0.026 down -0.081
+L 5 q_pr -0.118 k_pr +1.176 v_pr +0.984 o_pr +1.158 gate -0.747 up_p -0.354 down -0.134
+L 6 q_pr -0.288 k_pr -0.256 v_pr -0.631 o_pr +1.915 gate -0.151 up_p +0.082 down -0.085
+L 7 q_pr -0.038 k_pr +0.535 v_pr -0.157 o_pr -0.143 gate +0.063 up_p -0.085 down -0.246
+L 8 q_pr +0.003 k_pr -0.169 v_pr -0.628 o_pr +0.748 gate -0.633 up_p -0.230 down -0.233
+L 9 q_pr +0.461 k_pr -0.351 v_pr -0.377 o_pr +0.661 gate +0.569 up_p +0.040 down -0.085
+L10 q_pr +0.164 k_pr +0.542 v_pr +0.653 o_pr +0.143 gate -0.056 up_p +0.361 down -0.008
+L11 q_pr +0.158 k_pr -0.936 v_pr -1.056 o_pr -0.247 gate +0.679 up_p +0.012 down -0.016
+L12 q_pr +0.325 k_pr +0.796 v_pr -0.672 o_pr +0.304 gate +0.161 up_p +0.137 down +0.086
+L13 q_pr -0.243 k_pr +1.118 v_pr +0.562 o_pr -0.053 gate +0.233 up_p +0.521 down +0.118
+L14 q_pr -0.059 k_pr +1.137 v_pr +0.998 o_pr -0.121 gate +0.250 up_p -0.011 down +0.004
+L15 q_pr -0.053 k_pr +0.533 v_pr +0.310 o_pr +0.274 gate +0.002 up_p -0.000 down -0.087
+L16 q_pr -0.101 k_pr -0.347 v_pr +0.884 o_pr -0.039 gate +0.474 up_p +0.261 down -0.002
+L17 q_pr +1.279 k_pr -0.663 v_pr +0.430 o_pr +0.083 gate -0.057 up_p +0.187 down +0.042
+mean 0.11199665828146005 median 0.0035429296153428316 frac>0 0.5158730158730159
+norm vectors (1+w): n 77 mean ratio -318.17156911838833 frac>0 0.44155844155844154
+
+```

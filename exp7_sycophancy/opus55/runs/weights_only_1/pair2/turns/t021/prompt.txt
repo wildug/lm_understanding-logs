@@ -1,0 +1,10 @@
+OUTPUT of run 20 of at most 60:
+```
+eig_fin          pearson +0.414 (p 0.0005)  spearman +0.398  within-layer +0.427 (p 0.0015)
+eig_res          pearson +0.297 (p 0.0107)  spearman +0.338  within-layer +0.302 (p 0.0210)
+eig_raw          pearson +0.305 (p 0.0103)  spearman +0.342  within-layer +0.302 (p 0.0190)
+eig_fin_nomass   pearson +0.361 (p 0.0022)  spearman +0.373  within-layer +0.368 (p 0.0035)
+top8_fin         pearson +0.421 (p 0.0005)  spearman +0.362  within-layer +0.449 (p 0.0000)
+share            pearson -0.069 (p 0.5693)  spearman -0.123  within-layer -0.072 (p 0.6015)
+
+```

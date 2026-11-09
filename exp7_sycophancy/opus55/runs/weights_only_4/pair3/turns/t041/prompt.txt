@@ -1,0 +1,9 @@
+OUTPUT of run 40 of at most 60:
+```
+cap_fwd      : late-sum relation z=+1.90 | per-head z mean +0.94, #pos 19/28 | copy coef +19.7
+animal_young : late-sum relation z=+1.52 | per-head z mean +0.58, #pos 19/28 | copy coef -11.3
+opposites    : late-sum relation z=+1.70 | per-head z mean +0.80, #pos 20/28 | copy coef +69.9
+gender       : late-sum relation z=-0.56 | per-head z mean -0.17, #pos 12/28 | copy coef -13.3
+cap_rev      : late-sum relation z=-0.19 | per-head z mean +0.06, #pos 15/28 | copy coef +21.5
+
+```

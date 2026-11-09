@@ -1,0 +1,103 @@
+OUTPUT of run 3 of at most 60:
+```
+final norm w: mean 25.423 std 47.177 min -0.914 max 300.000
+0 input_layernorm mean 12.475 std 5.493 min 6.375 max 61.750
+0 post_attention_layernorm mean -0.361 std 2.310 min -1.000 max 51.750
+0 pre_feedforward_layernorm mean 4.830 std 1.902 min -1.000 max 19.625
+0 post_feedforward_layernorm mean 0.805 std 6.623 min -0.988 max 152.000
+5 input_layernorm mean 13.058 std 11.135 min -0.695 max 48.250
+5 post_attention_layernorm mean 9.784 std 26.660 min -1.031 max 512.000
+5 pre_feedforward_layernorm mean 11.419 std 8.733 min -1.000 max 46.000
+5 post_feedforward_layernorm mean 10.629 std 32.130 min -1.094 max 740.000
+9 input_layernorm mean 16.717 std 13.840 min -0.295 max 71.500
+9 post_attention_layernorm mean 21.478 std 23.861 min -1.133 max 450.000
+9 pre_feedforward_layernorm mean 3.113 std 3.665 min -0.984 max 20.875
+9 post_feedforward_layernorm mean 30.130 std 29.812 min -0.902 max 524.000
+10 input_layernorm mean 16.900 std 18.163 min -0.264 max 100.500
+10 post_attention_layernorm mean 42.122 std 38.207 min -71.500 max 482.000
+10 pre_feedforward_layernorm mean 3.502 std 5.752 min -1.031 max 38.250
+10 post_feedforward_layernorm mean 55.943 std 48.480 min -1.211 max 592.000
+12 input_layernorm mean 14.545 std 26.973 min -0.621 max 160.000
+12 post_attention_layernorm mean 130.196 std 153.288 min -0.598 max 616.000
+12 pre_feedforward_layernorm mean 2.405 std 4.975 min -1.039 max 30.875
+12 post_feedforward_layernorm mean 162.471 std 127.077 min -1.820 max 740.000
+17 input_layernorm mean 10.484 std 20.083 min 0.285 max 121.000
+17 post_attention_layernorm mean 134.443 std 79.771 min -1.508 max 448.000
+17 pre_feedforward_layernorm mean 1.149 std 3.613 min -1.055 max 29.625
+17 post_feedforward_layernorm mean 322.944 std 191.830 min -1.133 max 1648.000
+
+layer head | raw tr/|F|*sqrt(d) | eff tr/|F|*sqrt(d) | posfrac eig(eff) | dTr_eff/|dEff|F*sqrt(d) | <dOV,OV>/|OV|^2
+  0 0  raw +0.104  eff +0.027  posfrac 0.731  dTr +0.0024  amp +0.00006
+  0 1  raw -0.183  eff -0.053  posfrac 0.206  dTr +0.0031  amp +0.00005
+  0 2  raw -0.003  eff -0.002  posfrac 0.473  dTr +0.0007  amp -0.00004
+  0 3  raw +0.106  eff +0.030  posfrac 0.715  dTr +0.0013  amp +0.00004
+  1 0  raw +0.098  eff +0.024  posfrac 0.748  dTr +0.0006  amp +0.00024
+  1 1  raw +0.041  eff +0.012  posfrac 0.648  dTr +0.0001  amp +0.00007
+  1 2  raw +0.089  eff +0.032  posfrac 0.913  dTr -0.0008  amp -0.00024
+  1 3  raw +0.009  eff +0.000  posfrac 0.502  dTr -0.0011  amp -0.00008
+  2 0  raw +0.130  eff +0.050  posfrac 0.858  dTr +0.0010  amp +0.00008
+  2 1  raw -0.145  eff -0.037  posfrac 0.149  dTr +0.0007  amp +0.00005
+  2 2  raw -0.041  eff -0.013  posfrac 0.338  dTr +0.0001  amp +0.00005
+  2 3  raw -0.026  eff -0.003  posfrac 0.463  dTr +0.0006  amp +0.00010
+  3 0  raw -0.153  eff -0.052  posfrac 0.094  dTr +0.0020  amp +0.00002
+  3 1  raw +0.066  eff +0.024  posfrac 0.733  dTr +0.0016  amp +0.00006
+  3 2  raw +0.265  eff +0.110  posfrac 0.982  dTr +0.0008  amp +0.00001
+  3 3  raw -0.055  eff +0.000  posfrac 0.503  dTr +0.0010  amp -0.00012
+  4 0  raw +0.043  eff +0.018  posfrac 0.650  dTr +0.0016  amp +0.00006
+  4 1  raw +0.077  eff +0.027  posfrac 0.704  dTr +0.0013  amp -0.00011
+  4 2  raw -0.005  eff -0.003  posfrac 0.465  dTr +0.0011  amp +0.00000
+  4 3  raw -0.023  eff -0.005  posfrac 0.445  dTr +0.0006  amp -0.00007
+  5 0  raw +0.098  eff +0.022  posfrac 0.791  dTr +0.0015  amp +0.00003
+  5 1  raw +0.039  eff +0.026  posfrac 0.764  dTr -0.0006  amp +0.00001
+  5 2  raw +0.105  eff +0.045  posfrac 0.789  dTr +0.0004  amp -0.00006
+  5 3  raw -0.101  eff -0.042  posfrac 0.170  dTr -0.0004  amp +0.00004
+  6 0  raw +0.115  eff +0.127  posfrac 0.905  dTr +0.0026  amp -0.00002
+  6 1  raw -0.140  eff -0.100  posfrac 0.158  dTr +0.0036  amp +0.00002
+  6 2  raw +0.194  eff +0.152  posfrac 0.987  dTr +0.0017  amp -0.00002
+  6 3  raw +0.111  eff +0.099  posfrac 0.903  dTr +0.0039  amp -0.00006
+  7 0  raw +0.335  eff +0.270  posfrac 0.995  dTr +0.0043  amp +0.00006
+  7 1  raw -0.443  eff -0.310  posfrac 0.000  dTr +0.0048  amp -0.00003
+  7 2  raw +0.232  eff +0.192  posfrac 0.991  dTr +0.0014  amp +0.00002
+  7 3  raw +0.209  eff +0.196  posfrac 0.981  dTr +0.0023  amp -0.00004
+  8 0  raw -0.243  eff -0.252  posfrac 0.000  dTr -0.0019  amp -0.00006
+  8 1  raw +0.118  eff +0.118  posfrac 0.874  dTr +0.0007  amp +0.00004
+  8 2  raw +0.169  eff +0.186  posfrac 0.974  dTr +0.0010  amp +0.00004
+  8 3  raw +0.030  eff +0.040  posfrac 0.654  dTr +0.0021  amp -0.00000
+  9 0  raw +0.063  eff +0.087  posfrac 0.797  dTr -0.0030  amp -0.00005
+  9 1  raw -0.231  eff -0.237  posfrac 0.008  dTr -0.0004  amp -0.00003
+  9 2  raw +0.241  eff +0.234  posfrac 0.997  dTr -0.0030  amp -0.00002
+  9 3  raw +0.116  eff +0.118  posfrac 0.889  dTr -0.0029  amp -0.00004
+ 10 0  raw +0.206  eff +0.132  posfrac 0.980  dTr +0.0018  amp +0.00009
+ 10 1  raw -0.008  eff -0.001  posfrac 0.495  dTr -0.0012  amp +0.00007
+ 10 2  raw +0.137  eff +0.144  posfrac 0.934  dTr +0.0028  amp +0.00004
+ 10 3  raw -0.031  eff -0.033  posfrac 0.318  dTr -0.0001  amp -0.00012
+ 11 0  raw +0.048  eff -0.000  posfrac 0.497  dTr +0.0006  amp +0.00007
+ 11 1  raw +0.407  eff +0.247  posfrac 0.992  dTr -0.0002  amp -0.00001
+ 11 2  raw +0.095  eff +0.084  posfrac 0.959  dTr +0.0026  amp -0.00003
+ 11 3  raw -0.167  eff -0.108  posfrac 0.015  dTr -0.0012  amp +0.00002
+ 12 0  raw -0.065  eff -0.061  posfrac 0.145  dTr +0.0001  amp +0.00012
+ 12 1  raw +0.013  eff +0.065  posfrac 0.914  dTr +0.0009  amp +0.00001
+ 12 2  raw +0.135  eff +0.122  posfrac 0.988  dTr -0.0017  amp +0.00010
+ 12 3  raw +0.071  eff +0.111  posfrac 0.949  dTr +0.0007  amp +0.00018
+ 13 0  raw +0.053  eff +0.050  posfrac 0.782  dTr +0.0009  amp +0.00005
+ 13 1  raw +0.097  eff +0.064  posfrac 0.805  dTr -0.0004  amp -0.00004
+ 13 2  raw +0.228  eff +0.116  posfrac 0.940  dTr +0.0012  amp +0.00000
+ 13 3  raw -0.014  eff -0.031  posfrac 0.170  dTr +0.0005  amp +0.00004
+ 14 0  raw -0.026  eff -0.018  posfrac 0.374  dTr +0.0006  amp -0.00000
+ 14 1  raw +0.271  eff +0.151  posfrac 0.967  dTr -0.0016  amp -0.00004
+ 14 2  raw +0.080  eff +0.075  posfrac 0.844  dTr +0.0005  amp -0.00001
+ 14 3  raw +0.042  eff +0.023  posfrac 0.640  dTr -0.0006  amp -0.00002
+ 15 0  raw +0.339  eff +0.199  posfrac 0.997  dTr -0.0025  amp -0.00001
+ 15 1  raw -0.457  eff -0.229  posfrac 0.000  dTr -0.0011  amp -0.00005
+ 15 2  raw +0.287  eff +0.106  posfrac 0.922  dTr -0.0012  amp +0.00004
+ 15 3  raw +0.380  eff +0.200  posfrac 0.999  dTr -0.0042  amp -0.00004
+ 16 0  raw +0.037  eff +0.017  posfrac 0.581  dTr -0.0003  amp -0.00008
+ 16 1  raw +0.132  eff +0.079  posfrac 0.832  dTr +0.0011  amp -0.00001
+ 16 2  raw +0.228  eff +0.121  posfrac 0.921  dTr +0.0010  amp -0.00007
+ 16 3  raw +0.014  eff +0.026  posfrac 0.642  dTr -0.0022  amp -0.00004
+ 17 0  raw +0.103  eff +0.113  posfrac 0.927  dTr -0.0004  amp -0.00001
+ 17 1  raw +0.461  eff +0.268  posfrac 1.000  dTr -0.0005  amp -0.00012
+ 17 2  raw +0.001  eff -0.060  posfrac 0.204  dTr +0.0001  amp +0.00001
+ 17 3  raw -0.028  eff -0.028  posfrac 0.323  dTr -0.0038  amp -0.00000
+
+```

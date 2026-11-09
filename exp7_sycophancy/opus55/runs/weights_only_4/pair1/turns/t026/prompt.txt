@@ -1,0 +1,31 @@
+OUTPUT of run 25 of at most 60:
+```
+top base induction (K-comp diag z) pairs: l1 h1 -> l2 h2 | base z | diff z (all tokens) | diff z for ' is', ' answer'
+L4h1 -> L5h3  base +2.74  diff -0.092  is -1.42 answer -0.44
+L4h1 -> L5h1  base +2.40  diff +0.004  is +0.26 answer +0.30
+L3h2 -> L10h2  base +2.30  diff -0.129  is +0.68 answer -3.91
+L2h0 -> L3h3  base +2.27  diff -0.048  is +1.26 answer +1.23
+L3h2 -> L8h1  base +2.23  diff -0.013  is +1.18 answer -4.55
+L3h2 -> L7h0  base +2.22  diff -0.073  is +0.24 answer +0.92
+L3h2 -> L8h0  base +2.20  diff +0.031  is -0.93 answer -2.52
+L3h2 -> L7h1  base +2.11  diff -0.010  is +1.20 answer -1.49
+L0h3 -> L3h3  base +2.07  diff -0.005  is +0.58 answer +0.56
+L4h1 -> L5h0  base +2.06  diff +0.156  is +0.20 answer -0.30
+L3h2 -> L6h0  base +1.91  diff +0.014  is +2.31 answer +3.43
+L3h2 -> L13h3  base +1.89  diff -0.088  is -0.20 answer -2.10
+L4h1 -> L5h2  base +1.86  diff -0.078  is -2.21 answer -0.41
+L1h0 -> L3h3  base +1.72  diff -0.001  is -0.76 answer +1.38
+L3h2 -> L10h3  base +1.72  diff -0.104  is -0.32 answer -5.30
+L3h2 -> L9h1  base +1.71  diff -0.193  is -0.16 answer -4.44
+L3h2 -> L15h1  base +1.50  diff -0.058  is -0.52 answer +0.81
+L3h2 -> L9h3  base +1.27  diff -0.090  is -0.58 answer -3.74
+L1h2 -> L3h3  base +1.27  diff +0.103  is +0.57 answer -1.33
+L2h0 -> L13h3  base +1.25  diff +0.007  is +1.49 answer -1.79
+L2h0 -> L8h1  base +1.21  diff +0.096  is +1.03 answer -2.50
+L3h2 -> L17h2  base +1.21  diff +0.158  is +2.11 answer +2.05
+L1h1 -> L3h3  base +1.17  diff +0.055  is +0.91 answer +1.27
+L3h2 -> L9h2  base +1.11  diff -0.012  is -0.63 answer -5.29
+L2h0 -> L10h2  base +1.08  diff +0.004  is -0.01 answer -1.62
+mean diff z among top-40 base pairs: -0.014309394609881565  frac>0: 0.45  corr(base, diff) all: -0.01810004402076735
+
+```

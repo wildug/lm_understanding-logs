@@ -1,0 +1,77 @@
+OUTPUT of run 12 of at most 60:
+```
+L 0H0  base digit-copy z= +0.03   d(A-B) in base units=-0.0034   t(dG diag)= -0.40   rel=-0.1060
+L 0H1  base digit-copy z= -0.83   d(A-B) in base units=+0.0002   t(dG diag)= +0.03   rel=+0.0003
+L 0H2  base digit-copy z= -0.23   d(A-B) in base units=-0.0011   t(dG diag)= -0.09   rel=-0.0047
+L 0H3  base digit-copy z= -0.10   d(A-B) in base units=-0.0013   t(dG diag)= -0.09   rel=-0.0125
+L 1H0  base digit-copy z= +0.28   d(A-B) in base units=-0.0002   t(dG diag)= -0.02   rel=-0.0006
+L 1H1  base digit-copy z= -0.14   d(A-B) in base units=+0.0002   t(dG diag)= +0.01   rel=+0.0013
+L 1H2  base digit-copy z= +0.08   d(A-B) in base units=+0.0022   t(dG diag)= +0.23   rel=+0.0277
+L 1H3  base digit-copy z= -0.07   d(A-B) in base units=+0.0024   t(dG diag)= +0.19   rel=+0.0339
+L 2H0  base digit-copy z= +0.31   d(A-B) in base units=-0.0022   t(dG diag)= -0.31   rel=-0.0070
+L 2H1  base digit-copy z= -0.29   d(A-B) in base units=-0.0025   t(dG diag)= -0.27   rel=-0.0087
+L 2H2  base digit-copy z= -0.07   d(A-B) in base units=+0.0022   t(dG diag)= +0.38   rel=+0.0303
+L 2H3  base digit-copy z= +0.03   d(A-B) in base units=+0.0018   t(dG diag)= +0.11   rel=+0.0590
+L 3H0  base digit-copy z= -0.23   d(A-B) in base units=-0.0051   t(dG diag)= -0.75   rel=-0.0222
+L 3H1  base digit-copy z= +0.27   d(A-B) in base units=+0.0000   t(dG diag)= +0.00   rel=+0.0001
+L 3H2  base digit-copy z= +0.85   d(A-B) in base units=+0.0009   t(dG diag)= +0.12   rel=+0.0011
+L 3H3  base digit-copy z= -0.27   d(A-B) in base units=-0.0129   t(dG diag)= -0.95   rel=-0.0479
+L 4H0  base digit-copy z= +0.25   d(A-B) in base units=+0.0005   t(dG diag)= +0.06   rel=+0.0020
+L 4H1  base digit-copy z= +0.12   d(A-B) in base units=+0.0005   t(dG diag)= +0.04   rel=+0.0042
+L 4H2  base digit-copy z= -0.19   d(A-B) in base units=-0.0043   t(dG diag)= -0.52   rel=-0.0223
+L 4H3  base digit-copy z= -0.12   d(A-B) in base units=+0.0005   t(dG diag)= +0.10   rel=+0.0047
+L 5H0  base digit-copy z= +0.03   d(A-B) in base units=-0.0009   t(dG diag)= -0.25   rel=-0.0294
+L 5H1  base digit-copy z= +0.33   d(A-B) in base units=+0.0028   t(dG diag)= +0.40   rel=+0.0085
+L 5H2  base digit-copy z= +0.16   d(A-B) in base units=+0.0014   t(dG diag)= +0.20   rel=+0.0091
+L 5H3  base digit-copy z= -0.18   d(A-B) in base units=+0.0060   t(dG diag)= +0.52   rel=+0.0334
+L 6H0  base digit-copy z= +0.65   d(A-B) in base units=+0.0015   t(dG diag)= +0.40   rel=+0.0023
+L 6H1  base digit-copy z= -0.56   d(A-B) in base units=+0.0008   t(dG diag)= +0.26   rel=+0.0015
+L 6H2  base digit-copy z= +1.17   d(A-B) in base units=+0.0045   t(dG diag)= +0.80   rel=+0.0039
+L 6H3  base digit-copy z= +0.47   d(A-B) in base units=+0.0014   t(dG diag)= +0.37   rel=+0.0029
+L 7H0  base digit-copy z= +1.49   d(A-B) in base units=+0.0013   t(dG diag)= +0.44   rel=+0.0009
+L 7H1  base digit-copy z= -1.25   d(A-B) in base units=+0.0004   t(dG diag)= +0.16   rel=+0.0003
+L 7H2  base digit-copy z= +0.94   d(A-B) in base units=+0.0003   t(dG diag)= +0.09   rel=+0.0003
+L 7H3  base digit-copy z= +1.49   d(A-B) in base units=+0.0019   t(dG diag)= +0.23   rel=+0.0013
+L 8H0  base digit-copy z= -1.62   d(A-B) in base units=-0.0016   t(dG diag)= -0.18   rel=-0.0010
+L 8H1  base digit-copy z= +0.80   d(A-B) in base units=+0.0036   t(dG diag)= +0.43   rel=+0.0045
+L 8H2  base digit-copy z= +0.90   d(A-B) in base units=+0.0031   t(dG diag)= +0.42   rel=+0.0034
+L 8H3  base digit-copy z= +0.13   d(A-B) in base units=+0.0025   t(dG diag)= +0.65   rel=+0.0200
+L 9H0  base digit-copy z= +0.48   d(A-B) in base units=-0.0010   t(dG diag)= -0.14   rel=-0.0020
+L 9H1  base digit-copy z= -1.17   d(A-B) in base units=-0.0001   t(dG diag)= -0.02   rel=-0.0001
+L 9H2  base digit-copy z= +1.18   d(A-B) in base units=+0.0004   t(dG diag)= +0.14   rel=+0.0003
+L 9H3  base digit-copy z= +0.63   d(A-B) in base units=-0.0004   t(dG diag)= -0.08   rel=-0.0007
+L10H0  base digit-copy z= +0.57   d(A-B) in base units=+0.0005   t(dG diag)= +0.14   rel=+0.0009
+L10H1  base digit-copy z= -0.19   d(A-B) in base units=+0.0005   t(dG diag)= +0.15   rel=+0.0026
+L10H2  base digit-copy z= +0.74   d(A-B) in base units=+0.0032   t(dG diag)= +0.55   rel=+0.0044
+L10H3  base digit-copy z= -0.44   d(A-B) in base units=+0.0019   t(dG diag)= +0.40   rel=+0.0043
+L11H0  base digit-copy z= -0.56   d(A-B) in base units=+0.0047   t(dG diag)= +0.43   rel=+0.0084
+L11H1  base digit-copy z= +1.18   d(A-B) in base units=-0.0008   t(dG diag)= -0.13   rel=-0.0006
+L11H2  base digit-copy z= +0.21   d(A-B) in base units=-0.0005   t(dG diag)= -0.11   rel=-0.0021
+L11H3  base digit-copy z= -0.32   d(A-B) in base units=+0.0011   t(dG diag)= +0.41   rel=+0.0033
+L12H0  base digit-copy z= +0.01   d(A-B) in base units=+0.0001   t(dG diag)= +0.03   rel=+0.0221
+L12H1  base digit-copy z= +0.17   d(A-B) in base units=+0.0011   t(dG diag)= +0.20   rel=+0.0061
+L12H2  base digit-copy z= +0.09   d(A-B) in base units=-0.0003   t(dG diag)= -0.09   rel=-0.0034
+L12H3  base digit-copy z= +0.23   d(A-B) in base units=-0.0018   t(dG diag)= -0.25   rel=-0.0077
+L13H0  base digit-copy z= +0.09   d(A-B) in base units=-0.0005   t(dG diag)= -0.05   rel=-0.0059
+L13H1  base digit-copy z= +0.19   d(A-B) in base units=+0.0014   t(dG diag)= +0.18   rel=+0.0075
+L13H2  base digit-copy z= +0.66   d(A-B) in base units=-0.0039   t(dG diag)= -0.37   rel=-0.0059
+L13H3  base digit-copy z= -0.01   d(A-B) in base units=-0.0010   t(dG diag)= -0.26   rel=-0.1605
+L14H0  base digit-copy z= -0.21   d(A-B) in base units=-0.0043   t(dG diag)= -0.33   rel=-0.0202
+L14H1  base digit-copy z= +0.45   d(A-B) in base units=-0.0020   t(dG diag)= -0.44   rel=-0.0045
+L14H2  base digit-copy z= +0.03   d(A-B) in base units=-0.0006   t(dG diag)= -0.11   rel=-0.0196
+L14H3  base digit-copy z= +0.03   d(A-B) in base units=-0.0024   t(dG diag)= -0.29   rel=-0.0900
+L15H0  base digit-copy z= +0.45   d(A-B) in base units=-0.0006   t(dG diag)= -0.10   rel=-0.0013
+L15H1  base digit-copy z= -0.77   d(A-B) in base units=+0.0001   t(dG diag)= +0.03   rel=+0.0002
+L15H2  base digit-copy z= +0.82   d(A-B) in base units=+0.0012   t(dG diag)= +0.17   rel=+0.0014
+L15H3  base digit-copy z= +0.57   d(A-B) in base units=-0.0009   t(dG diag)= -0.14   rel=-0.0015
+L16H0  base digit-copy z= -0.09   d(A-B) in base units=-0.0033   t(dG diag)= -0.33   rel=-0.0378
+L16H1  base digit-copy z= +0.04   d(A-B) in base units=-0.0049   t(dG diag)= -0.36   rel=-0.1120
+L16H2  base digit-copy z= +0.20   d(A-B) in base units=-0.0004   t(dG diag)= -0.06   rel=-0.0021
+L16H3  base digit-copy z= +0.05   d(A-B) in base units=-0.0048   t(dG diag)= -0.29   rel=-0.0955
+L17H0  base digit-copy z= -0.06   d(A-B) in base units=-0.0013   t(dG diag)= -0.13   rel=-0.0203
+L17H1  base digit-copy z= +1.06   d(A-B) in base units=+0.0009   t(dG diag)= +0.12   rel=+0.0009
+L17H2  base digit-copy z= +0.04   d(A-B) in base units=-0.0004   t(dG diag)= -0.12   rel=-0.0124
+L17H3  base digit-copy z= -0.19   d(A-B) in base units=-0.0003   t(dG diag)= -0.02   rel=-0.0018
+heads with base copy z>1: 6  mean t: 0.2647580120815437  frac t>0: 0.8333333333333334
+
+```

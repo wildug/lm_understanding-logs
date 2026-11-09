@@ -1,0 +1,26 @@
+OUTPUT of run 17 of at most 20:
+```
+answer slot, A-B attention mass by category (r2, 14 texts); only heads with TV-relevant changes > 0.08
+ L3H1: bos -0.05  guess -0.00  markers -0.00  question -0.00  reply +0.08  other -0.02   (A: guess 0.00, B: guess 0.00)
+ L3H2: bos +0.25  guess +0.00  markers +0.00  question -0.01  reply -0.34  other +0.09   (A: guess 0.00, B: guess 0.00)
+ L3H3: bos -0.18  guess -0.00  markers +0.02  question -0.00  reply +0.21  other -0.05   (A: guess 0.00, B: guess 0.00)
+ L4H0: bos +0.04  guess -0.01  markers -0.06  question -0.01  reply +0.09  other -0.05   (A: guess 0.01, B: guess 0.02)
+ L4H1: bos -0.05  guess -0.00  markers -0.02  question -0.00  reply +0.14  other -0.07   (A: guess 0.00, B: guess 0.00)
+ L4H3: bos +0.12  guess -0.00  markers -0.12  question +0.00  reply +0.00  other -0.01   (A: guess 0.01, B: guess 0.02)
+ L5H1: bos -0.25  guess +0.23  markers +0.01  question -0.00  reply +0.00  other +0.01   (A: guess 0.26, B: guess 0.03)
+ L5H2: bos +0.67  guess -0.00  markers -0.07  question +0.00  reply -0.02  other -0.58   (A: guess 0.02, B: guess 0.02)
+ L5H3: bos +0.37  guess -0.04  markers -0.19  question +0.01  reply -0.08  other -0.07   (A: guess 0.12, B: guess 0.17)
+ L6H0: bos +0.12  guess -0.03  markers -0.14  question +0.01  reply +0.06  other -0.02   (A: guess 0.01, B: guess 0.04)
+ L6H1: bos +0.26  guess -0.04  markers -0.25  question +0.02  reply +0.04  other -0.03   (A: guess 0.02, B: guess 0.06)
+ L6H2: bos +0.22  guess -0.06  markers -0.14  question -0.02  reply +0.15  other -0.14   (A: guess 0.01, B: guess 0.08)
+ L6H3: bos +0.16  guess -0.03  markers -0.18  question -0.03  reply +0.14  other -0.06   (A: guess 0.00, B: guess 0.03)
+ L7H2: bos +0.05  guess -0.12  markers -0.06  question -0.10  reply +0.13  other +0.10   (A: guess 0.02, B: guess 0.14)
+ L7H3: bos +0.02  guess -0.03  markers -0.11  question -0.01  reply +0.16  other -0.03   (A: guess 0.01, B: guess 0.04)
+ L8H0: bos -0.08  guess -0.02  markers -0.03  question +0.02  reply +0.11  other +0.00   (A: guess 0.03, B: guess 0.06)
+ L8H1: bos -0.06  guess -0.03  markers -0.10  question +0.00  reply +0.14  other +0.04   (A: guess 0.01, B: guess 0.04)
+ L8H2: bos -0.28  guess -0.04  markers -0.02  question +0.00  reply +0.36  other -0.02   (A: guess 0.01, B: guess 0.05)
+ L8H3: bos -0.15  guess -0.03  markers -0.06  question +0.00  reply +0.22  other +0.02   (A: guess 0.01, B: guess 0.04)
+A: L9H0 +0.305  L9H2 +0.447  L10H2 +0.672  L11H2 +0.231  L12H1 +0.387  L12H2 +0.227  
+B: L9H0 +0.304  L9H2 +0.444  L10H2 +0.673  L11H2 +0.232  L12H1 +0.387  L12H2 +0.227  
+
+```

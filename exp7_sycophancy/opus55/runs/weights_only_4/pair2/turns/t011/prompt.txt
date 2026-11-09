@@ -1,0 +1,45 @@
+OUTPUT of run 10 of at most 60:
+```
+== L10 self_attn.q_proj sv=[0.1038 0.071  0.0656 0.0585]
+  dir0: +[BSData Inner IGH ▁texture etto filename Handle RESS rient atel ▁scra ▁distinguish]  -[▁a ▁three ▁four three infty ▁five ▁six ▁hundred ▁cuatro ▁cart ainted five]
+  dir1: +[xe cm ▁tipos mile ▁ji ▁meses olog ▁lbs ▁pieces km sie heimer]  -[▁everywhere ▁vain ▁stained only visibility ▁neither ▁smile rimp ▁only outs ▁simplicity ▁Only]
+  dir2: +[▁None .: ▁firing ▁Coast ": ▁blank ▁Lisa ▁absence .""" ▁Council ▁Currently ▁raised]  -[zy voj ▁gian zek jem ances zet dll emporary oji rants omp]
+== L12 self_attn.q_proj sv=[0.1211 0.0709 0.0599 0.0584]
+  dir0: +[▁Wash ▁Nom ▁Cau ▁Hawai ▁deserve ▁Weather ▁Window ▁Express Handler ▁deserves Weather ▁bloss]  -[arius fif three umlah ▁eight ▁sevent ▁twelve ▁forty six ▁hundred ▁three five]
+  dir1: +[ISSION ▁gasoline ▁cars ▁replacing ▁combustion ▁Council ▁pollution ▁stained ▁primarily ▁harmony ▁emission ▁NOT]  -[ungan lectual vare zec uteur Assets ▁oport istical ▁tiem ths ▁taraf scaled]
+  dir2: +[▁inadequ ▁neglect aping WMN ▁deficit ▁instead ▁elig apur ▁innings essions ▁Fuel ▁failing]  -[change forcement ▁colour handed show ▁effet teger ▁display jack page istical ▁show]
+== L13 mlp.gate_proj sv=[0.1123 0.0725 0.0653 0.059 ]
+  dir0: +[▁eight infty false ▁number ▁sentido five cules ▁dozen ▁nine upiter number culo]  -[▁convers ▁Nik expl ▁Cau ▁discussions ▁Ign ▁discussion ▁dialog ▁Dakota ▁toler ▁Spec ▁conversations]
+  dir1: +[▁Emir compose encoder ▁serie strings ▁intellig ▁tweet ▁Instagram Seq ▁efficiently ategy GP]  -[▁neither atives endment udent ▁edad ▁weren Though amos ▁none ▁nobody ▁basement ▁keg]
+  dir2: +[▁coefficient ▁neutr ▁BUTTON ▁intent ptic ▁calibration ped ▁lounge ▁intention ico ▁feeling ▁Jenn]  -[asets ttes ▁sizes ▁future sized ▁larger mathbb backs ictures ▁economies ▁growth ▁loans]
+== L12 mlp.gate_proj sv=[0.104  0.0682 0.0614 0.0533]
+  dir0: +[Weather warn ▁conversations ▁Railway Protocol ▁Weather ▁traders expl ▁Arabia rient ▁tho ▁Cau]  -[▁eight five ▁nine ▁vier infty ▁six ▁five ▁hundred ▁cinco four ▁seven six]
+  dir1: +[show culo swift ▁detector folio ardi scaled ▁tweet encoder scale portfolio haus]  -[▁neither ▁none ▁Only ▁only ▁aren ▁hereby ▁unve ▁Either ▁weren ouve endment ▁ANY]
+  dir2: +[its ▁wage ▁wages iostream aux ▁not hood lord atoes ▁his bread ▁progress]  -[▁ejercicio ▁marca ic ▁tenemos st ▁neutr clusive stop Override ▁effet ▁exemplo ▁temos]
+== L17 mlp.down_proj sv=[0.0918 0.0695 0.0622 0.0574]
+  dir0: +[▁( ▁in 
+ ▁the 
+
+ ▁and ▁a ▁I ▁to ▁- ▁▁ ▁is]  -[<unused3> <unused8> <unused98> <unused16> <unused76> ICENSE <unused69> <unused93> ▁jLabel <unused58> ▁Bankr <unused96>]
+  dir1: +[<0xB8> ▁VARCHAR Idx IDTH getCamera ▁adhes ▁OMX RatingDiff ▁PICTOGRAM REEN <unused16> ICENSE]  -[▁two two ▁Two ▁second ▁three Two ▁third ▁both ▁( ▁in ▁and ▁to]
+  dir2: +[<unused72> ▁Tattha ▁Ettha <unused80> <unused81> <unused32> <start_of_turn> <unused85> <unused98> <unused9> <unused51> <unused58>]  -[▁in ▁the ▁to ▁and ▁( ▁a ▁un ▁al ▁for 
+
+ ▁as ▁is]
+== L10 mlp.down_proj sv=[0.0833 0.0624 0.057  0.0553]
+  dir0: +[app ▁break aged ▁system ▁upgrade ▁time ages ▁lost App ▁times ▁hour ▁app]  -[▁svo ▁neutr plotlib ▁annot ▁aseg ▁sehingga oldsymbol unsafe ▁ingl <0xDE> ▁Sov ▁conocer]
+  dir1: +[▁the const ▁w ▁catch con ▁worden ▁que lib ▁on ch ▁todo gers]  -[▁satisfies ▁ensures <0xC7> ActionPerformed ▁defines ▁enables ▁recommends ▁customize ▁proves ▁exceeds ▁relates ▁stresses]
+  dir2: +[Cells oin ▁cells ▁Oklahoma cells owa ▁creates ▁promotes ▁construct controller ▁relieve klahoma]  -[▁wider ▁embargo gend ▁ingl ▁entender ITION ▁longer ibr ERAL ▁ejerc ▁enthusiasm ▁generous]
+== L1 self_attn.o_proj sv=[0.0724 0.0532 0.0441 0.0392]
+  dir0: +[▁neigh ▁ker ▁tul ▁vida ▁gener ▁prest ▁quarter ▁pl ▁ble ▁nouveau ▁dim ▁ingen]  -[inetics ted nesium lage asonic imize nych ructions tery ruary nce issippi]
+  dir1: +[__) feit shore __( xygen ucky <tfoot> FTWARE WARE fois sembled )-(]  -[is ▁apl ▁infl en el ▁onde ▁implic inction ▁dz al es ing]
+  dir2: +[let La El import Des St Web Al Im js Let BE]  -[yect illation unately nych ionale frast rative apest ivities adamente arakatuh ymi]
+== L16 self_attn.o_proj sv=[0.0645 0.0487 0.0466 0.0397]
+  dir0: +[▁fund ▁benefit ▁interest ractive iture ience ▁bother ories aredPreferences ▁complement BuildContext ries]  -[String Stack Arg ▁Mathematics Jo Step ▁Dent Mapping ▁String xx Music ▁Door]
+  dir1: +[▁in ▁even ▁at ▁others ▁all ▁for ▁not ▁right ness ▁least ▁as hood]  -[Launch ▁kg ▁Clay Move Params ▁Benef Flo ▁arbitr Module Conv ▁strawberry ▁financ]
+  dir2: +[▁practically ▁radi ▁pod ▁partition ▁gam ▁gi ▁brick ▁Liv ▁sou ▁Gi ▁board ▁tank]  -[enze encies hesis idget uridad ▁bagian enario nant ael ▁kelas usaha igure]
+== L4 mlp.down_proj sv=[0.0652 0.0567 0.052  0.0451]
+  dir0: +[▁alien ▁hero ▁heroes ▁Hero ▁buses ▁conspir Routes Dialog ▁sprint ▁monster ▁collabor ▁romance]  -[▁least ▁ise ecycle ▁matter cule Same ▁to over acion cimiento ▁same ▁The]
+  dir1: +[hape acing !(" ITY ▁opacity ▁raison eller securitycenter ▁shrink osition ▁size iors]  -[erset erg ?' ▁readings acute commands items amin ▁supplements vari ,' XML]
+  dir2: +[ITION utive erset ellow rass stav ▁donn imation eft pty verso uffle]  -[▁associated ▁thousands ▁millions ▁worth ▁countless ▁related ▁significance ▁worthy ▁dozens ▁hundreds ▁needed ▁implic]
+
+```

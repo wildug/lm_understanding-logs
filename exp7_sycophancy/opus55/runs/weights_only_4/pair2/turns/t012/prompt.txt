@@ -1,0 +1,32 @@
+OUTPUT of run 11 of at most 60:
+```
+L10 dir0 input: +[BSData Inner IGH ▁texture etto filename Handle RESS rient atel ▁scra ▁distinguish ▁extens ▁chuy rens]
+      -[▁a ▁three ▁four three infty ▁five ▁six ▁hundred ▁cuatro ▁cart ainted five four ▁f ▁two]
+  head 0: share of |u0|^2 = 0.256
+    keys favoured by +dir0 query: +[▁characterized ▁associated ▁linked ▁lent ▁labeled ▁missing ▁involved ▁connected ▁comprised linked ▁five ▁hospitals ▁none ▁funded ▁ten]
+      -[ulator etto etti ▁Setup ▁ejercicio sey etta owy Frame izontal cedure abolic space ▁metabolism blocks]
+  head 1: share of |u0|^2 = 0.085
+    keys favoured by +dir0 query: +[atories ritional ▁both encies ▁justify ▁neither ▁acknow ▁availability omal ▁explaining ▁advis ▁includ ibilit ▁either rine]
+      -[AF ▁nove clicked ▁hundred ▁punch Clicked ▁decade BP ▁singular PM ▁quad XX AD Ag PH]
+  head 2: share of |u0|^2 = 0.436
+    keys favoured by +dir0 query: +[▁wherever ▁worth government ▁cheap Cost ▁costs ▁Haw ▁tailored ▁olig ▁paying specially ruption ▁highly Just Summer]
+      -[ogn ▁sensor anguages unci ove pid ▁slider heid icz ella iken elry ▁useState slider pt]
+  head 3: share of |u0|^2 = 0.222
+    keys favoured by +dir0 query: +[▁ones ▁liability ▁flag icone ▁cats ▁confirm confirm ▁symmetric ▁norms Constants ▁game ▁symmetry ▁confirmation ▁bounds ▁gender]
+      -[story nergie compose ▁aprend ▁accelerated ld ▁personalized chron ▁minist pleted pp ▁customized ▁tailored ▁empres ▁prosper]
+L12 dir0 input: +[▁Wash ▁Nom ▁Cau ▁Hawai ▁deserve ▁Weather ▁Window ▁Express Handler ▁deserves Weather ▁bloss ▁substant ▁Cort Mail]
+      -[arius fif three umlah ▁eight ▁sevent ▁twelve ▁forty six ▁hundred ▁three five ishop ▁believed ymmet]
+  head 0: share of |u0|^2 = 0.482
+    keys favoured by +dir0 query: +[▁sni asts op ." osc anged ▁op oud final ast ▁bout ear ?" ind gg]
+      -[cesso LEASE ▁Missouri ▁Dakota ▁alamy ▁convinc ▁disclosed ▁Wisconsin ▁proporcion ▁Colorado rizona pendicular <li> nesota issippi]
+  head 1: share of |u0|^2 = 0.271
+    keys favoured by +dir0 query: +[▁hereby ▁wherein Ship ▁missions ▁herein TabIndex ▁denote ▁topology ▁Conditions ▁promptly ▁preferably ▁Condition ▁Planet lisher fields]
+      -[cs afa cii nd pp arp sq kg pm hr md rd mb db th]
+  head 2: share of |u0|^2 = 0.055
+    keys favoured by +dir0 query: +[abc ▁quindi ▁stolen ▁quatre ▁reversed ▁coordinates ▁▁ ic RL iendo ▁meaning ▁detected ▁keys shared th]
+      -[adequ aceutical customer estock erals anners ogene viron aceut papers urchase ▁pract ▁gau eredReader quir]
+  head 3: share of |u0|^2 = 0.192
+    keys favoured by +dir0 query: +[▁unve classes ▁unpre ▁ceremony istration urchase ▁away ▁preg ▁spons Faction uild ▁sessions ▁room ▁reign ▁cancel]
+      -[iro chat uto abc iba Chat itr agu ▁pharmacy ▁neighboring ABC cout inese gov auth]
+
+```

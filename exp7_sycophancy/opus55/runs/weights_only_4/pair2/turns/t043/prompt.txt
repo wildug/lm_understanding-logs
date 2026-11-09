@@ -1,0 +1,25 @@
+OUTPUT of run 42 of at most 60:
+```
+L 0 | capital down z=+1.64 up z=-1.19 | fruitco down z=-0.89 up z=+0.59 | antonym down z=+1.21 up z=+1.08
+L 1 | capital down z=+0.90 up z=-0.47 | fruitco down z=-1.21 up z=-1.45 | antonym down z=-1.25 up z=+0.34
+L 2 | capital down z=+0.94 up z=-0.87 | fruitco down z=-0.43 up z=+0.21 | antonym down z=-0.92 up z=-0.73
+L 3 | capital down z=-0.01 up z=-0.82 | fruitco down z=+0.41 up z=+1.08 | antonym down z=+1.67 up z=+1.40
+L 4 | capital down z=+2.61 up z=-1.59 | fruitco down z=-1.17 up z=-0.71 | antonym down z=+0.82 up z=-0.15
+L 5 | capital down z=+0.70 up z=-1.64 | fruitco down z=-0.73 up z=+0.89 | antonym down z=+1.95 up z=-1.07
+L 6 | capital down z=-0.83 up z=-0.89 | fruitco down z=-0.31 up z=-0.35 | antonym down z=+0.97 up z=-0.04
+L 7 | capital down z=+0.61 up z=-1.65 | fruitco down z=+0.21 up z=+0.03 | antonym down z=-0.43 up z=-0.28
+L 8 | capital down z=-0.76 up z=+1.09 | fruitco down z=+0.85 up z=+2.24 | antonym down z=+0.13 up z=+1.54
+L 9 | capital down z=+0.22 up z=-0.28 | fruitco down z=-2.76 up z=-0.39 | antonym down z=-1.89 up z=+1.06
+L10 | capital down z=+0.30 up z=-0.06 | fruitco down z=-0.24 up z=-1.98 | antonym down z=-0.19 up z=+0.24
+L11 | capital down z=-0.86 up z=-0.17 | fruitco down z=-2.36 up z=+1.14 | antonym down z=+0.14 up z=+0.56
+L12 | capital down z=-2.90 up z=+1.20 | fruitco down z=+1.09 up z=+2.72 | antonym down z=+0.68 up z=+0.19
+L13 | capital down z=-3.12 up z=-1.26 | fruitco down z=+1.79 up z=+0.34 | antonym down z=-0.67 up z=-0.21
+L14 | capital down z=-0.22 up z=+0.83 | fruitco down z=-0.62 up z=-1.99 | antonym down z=+0.09 up z=-0.48
+L15 | capital down z=-1.38 up z=-0.48 | fruitco down z=-0.73 up z=+0.07 | antonym down z=-2.90 up z=+0.63
+L16 | capital down z=+0.79 up z=+1.27 | fruitco down z=-0.30 up z=+1.78 | antonym down z=+0.15 up z=-0.38
+L17 | capital down z=+0.96 up z=-0.25 | fruitco down z=-2.14 up z=-1.86 | antonym down z=+0.61 up z=+0.20
+capital    down: sum/sqrt=-0.09 (L0-8 +1.93, L9-17 -2.07) | up: sum/sqrt=-1.70 (L0-8 -2.68, L9-17 +0.27)
+fruitcolor down: sum/sqrt=-2.25 (L0-8 -1.09, L9-17 -2.09) | up: sum/sqrt=+0.56 (L0-8 +0.85, L9-17 -0.06)
+antonym    down: sum/sqrt=+0.04 (L0-8 +1.38, L9-17 -1.32) | up: sum/sqrt=+0.92 (L0-8 +0.69, L9-17 +0.60)
+
+```

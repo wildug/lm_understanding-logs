@@ -1,0 +1,28 @@
+OUTPUT of run 36 of at most 60:
+```
+axis L12o u1: late heads (10-17, excl src) sum z/sqrt(n)=-3.22  frac>0=0.29 | early heads -2.89
+axis L12o u2: late heads (10-17, excl src) sum z/sqrt(n)=-0.69  frac>0=0.39 | early heads +0.52
+axis L12d u1: late heads (10-17, excl src) sum z/sqrt(n)=+2.89  frac>0=0.50 | early heads -3.04
+axis L12d u2: late heads (10-17, excl src) sum z/sqrt(n)=-1.04  frac>0=0.39 | early heads -0.58
+axis L13o u1: late heads (10-17, excl src) sum z/sqrt(n)=-3.16  frac>0=0.39 | early heads +0.12
+axis L13o u2: late heads (10-17, excl src) sum z/sqrt(n)=+5.04  frac>0=0.82 | early heads +2.52
+axis L13d u1: late heads (10-17, excl src) sum z/sqrt(n)=+6.98  frac>0=0.75 | early heads +0.50
+axis L13d u2: late heads (10-17, excl src) sum z/sqrt(n)=+1.24  frac>0=0.54 | early heads +0.48
+axis L14o u1: late heads (10-17, excl src) sum z/sqrt(n)=+11.79  frac>0=0.79 | early heads -1.16
+axis L14o u2: late heads (10-17, excl src) sum z/sqrt(n)=+0.08  frac>0=0.46 | early heads +1.27
+axis L14d u1: late heads (10-17, excl src) sum z/sqrt(n)=-10.18  frac>0=0.21 | early heads -4.93
+axis L14d u2: late heads (10-17, excl src) sum z/sqrt(n)=-5.61  frac>0=0.43 | early heads -1.10
+axis L15o u1: late heads (10-17, excl src) sum z/sqrt(n)=+2.47  frac>0=0.64 | early heads -3.85
+axis L15o u2: late heads (10-17, excl src) sum z/sqrt(n)=+2.86  frac>0=0.64 | early heads -0.33
+axis L15d u1: late heads (10-17, excl src) sum z/sqrt(n)=-8.00  frac>0=0.68 | early heads -1.04
+axis L15d u2: late heads (10-17, excl src) sum z/sqrt(n)=-0.40  frac>0=0.57 | early heads -2.78
+axis L16o u1: late heads (10-17, excl src) sum z/sqrt(n)=-2.41  frac>0=0.57 | early heads +2.08
+axis L16o u2: late heads (10-17, excl src) sum z/sqrt(n)=+3.39  frac>0=0.68 | early heads +0.06
+axis L16d u1: late heads (10-17, excl src) sum z/sqrt(n)=+2.45  frac>0=0.71 | early heads -2.00
+axis L16d u2: late heads (10-17, excl src) sum z/sqrt(n)=+2.26  frac>0=0.61 | early heads +2.28
+axis L17o u1: late heads (10-17, excl src) sum z/sqrt(n)=+8.12  frac>0=0.89 | early heads +3.72
+axis L17o u2: late heads (10-17, excl src) sum z/sqrt(n)=+1.69  frac>0=0.61 | early heads -2.44
+axis L17d u1: late heads (10-17, excl src) sum z/sqrt(n)=+1.22  frac>0=0.64 | early heads -2.56
+axis L17d u2: late heads (10-17, excl src) sum z/sqrt(n)=+0.52  frac>0=0.50 | early heads -2.66
+
+```

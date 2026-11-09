@@ -1,0 +1,10 @@
+OUTPUT of run 28 of at most 60:
+```
+countries n=30 scaling=norms: late-sum retrieval(true cap) z=+2.93  wrong-city z=-0.60  copy coef=+7.53
+countries n=30 scaling=plain: late-sum retrieval(true cap) z=+1.73  wrong-city z=-0.82  copy coef=+5.65
+states    n=20 scaling=norms: late-sum retrieval(true cap) z=+0.12  wrong-city z=+1.39  copy coef=-0.04
+states    n=20 scaling=plain: late-sum retrieval(true cap) z=-1.34  wrong-city z=-0.43  copy coef=-6.32
+all       n=50 scaling=norms: late-sum retrieval(true cap) z=+1.61  wrong-city z=+0.23  copy coef=-1.15
+all       n=50 scaling=plain: late-sum retrieval(true cap) z=+1.15  wrong-city z=-0.78  copy coef=+5.47
+
+```

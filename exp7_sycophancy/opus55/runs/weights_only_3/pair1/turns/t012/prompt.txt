@@ -1,0 +1,18 @@
+OUTPUT of run 11 of at most 60:
+```
+baseline random 16 vs 16: 0.025
+
+[stderr]
+your_code:21: RuntimeWarning: divide by zero encountered in divide
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "your_code", line 23, in <module>
+  File "your_code", line 11, in ov
+  File "<venvs>/sandbox_np/lib/python3.11/site-packages/numpy/linalg/_linalg.py", line 1822, in svd
+    s = _umath_linalg.svd(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<venvs>/sandbox_np/lib/python3.11/site-packages/numpy/linalg/_linalg.py", line 113, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+
+```

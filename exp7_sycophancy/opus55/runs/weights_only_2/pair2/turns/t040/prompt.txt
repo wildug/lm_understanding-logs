@@ -1,0 +1,24 @@
+OUTPUT of run 39 of at most 60:
+```
+L17: down top-5 sv/median = [31.2 23.6 21.1 19.5 18.5]; gate [13.5 11.6  8.9  7.9  7.7]; up [13.6 11.8  8.7  7.8  7.5]
+   down-structured units: [np.int64(447), np.int64(1951), np.int64(1688), np.int64(232), np.int64(1520), np.int64(1334), np.int64(1178), np.int64(1144), np.int64(1661), np.int64(1670), np.int64(1773), np.int64(38)]  (loading/median max 3.0)
+   gate-structured units: [np.int64(927), np.int64(390), np.int64(1648), np.int64(770), np.int64(346), np.int64(897), np.int64(1520), np.int64(1411), np.int64(575), np.int64(954), np.int64(237), np.int64(99)]  (max 2.7); up: [np.int64(338), np.int64(1824), np.int64(409), np.int64(1163), np.int64(706), np.int64(987), np.int64(1576), np.int64(1415), np.int64(886), np.int64(588), np.int64(817), np.int64(720)] (max 3.7)
+   combined top units: [np.int64(1661), np.int64(1178), np.int64(38), np.int64(338), np.int64(1520), np.int64(346), np.int64(1688), np.int64(973), np.int64(770), np.int64(1649), np.int64(232), np.int64(188), np.int64(810), np.int64(1576), np.int64(1824)]  scores [6.2 5.9 5.8 5.8 5.8 5.8 5.6 5.5 5.5 5.5 5.4 5.4 5.3 5.3 5.3]
+   overlap down∩gate: [np.int64(1520)], down∩up: [], gate∩up: []
+L16: down top-5 sv/median = [20.7 18.3 15.8 14.7 14.2]; gate [14.6 12.2  9.5  8.3  8. ]; up [14.4 12.   9.1  8.1  7.9]
+   down-structured units: [np.int64(508), np.int64(620), np.int64(758), np.int64(1725), np.int64(1526), np.int64(267), np.int64(695), np.int64(1128), np.int64(1657), np.int64(224), np.int64(1751), np.int64(1598)]  (loading/median max 2.9)
+   gate-structured units: [np.int64(1591), np.int64(1072), np.int64(1293), np.int64(562), np.int64(1492), np.int64(576), np.int64(2027), np.int64(1319), np.int64(771), np.int64(1469), np.int64(1396), np.int64(2041)]  (max 2.7); up: [np.int64(313), np.int64(797), np.int64(1409), np.int64(950), np.int64(673), np.int64(1829), np.int64(1753), np.int64(1247), np.int64(74), np.int64(1380), np.int64(1146), np.int64(1323)] (max 2.9)
+   combined top units: [np.int64(508), np.int64(1882), np.int64(1247), np.int64(313), np.int64(1038), np.int64(1492), np.int64(1293), np.int64(1984), np.int64(1004), np.int64(1789), np.int64(194), np.int64(224), np.int64(1380), np.int64(1319), np.int64(1216)]  scores [5.6 5.5 5.4 5.4 5.4 5.4 5.4 5.3 5.3 5.3 5.3 5.2 5.2 5.2 5.2]
+   overlap down∩gate: [], down∩up: [], gate∩up: []
+L13: down top-5 sv/median = [16.5 13.4 12.7 10.9 10.6]; gate [20.8 13.4 12.1 10.9 10.4]; up [19.8 13.3 11.9 10.7 10. ]
+   down-structured units: [np.int64(1477), np.int64(1086), np.int64(1516), np.int64(1180), np.int64(1885), np.int64(584), np.int64(309), np.int64(47), np.int64(336), np.int64(1143), np.int64(1158), np.int64(764)]  (loading/median max 1.8)
+   gate-structured units: [np.int64(1141), np.int64(1337), np.int64(1885), np.int64(1445), np.int64(1403), np.int64(1154), np.int64(1784), np.int64(1834), np.int64(1263), np.int64(218), np.int64(433), np.int64(1107)]  (max 3.0); up: [np.int64(281), np.int64(480), np.int64(1254), np.int64(1079), np.int64(1605), np.int64(98), np.int64(1090), np.int64(1586), np.int64(654), np.int64(1289), np.int64(892), np.int64(830)] (max 3.1)
+   combined top units: [np.int64(1885), np.int64(1141), np.int64(281), np.int64(1079), np.int64(1896), np.int64(1784), np.int64(1254), np.int64(480), np.int64(1586), np.int64(1605), np.int64(1813), np.int64(1891), np.int64(1470), np.int64(335), np.int64(1477)]  scores [6.7 6.2 5.6 5.6 5.5 5.3 5.3 5.1 5.  5.  5.  5.  5.  5.  4.9]
+   overlap down∩gate: [np.int64(1885)], down∩up: [], gate∩up: []
+L12: down top-5 sv/median = [18.2 12.8 12.6 12.1 10.3]; gate [19.5 12.8 11.5 10.  10. ]; up [19.5 12.7 11.5 10.3  9.9]
+   down-structured units: [np.int64(897), np.int64(1675), np.int64(953), np.int64(1955), np.int64(1658), np.int64(438), np.int64(1895), np.int64(114), np.int64(1967), np.int64(1900), np.int64(191), np.int64(1039)]  (loading/median max 1.7)
+   gate-structured units: [np.int64(1202), np.int64(28), np.int64(1062), np.int64(537), np.int64(494), np.int64(1032), np.int64(76), np.int64(1864), np.int64(1450), np.int64(1870), np.int64(790), np.int64(1366)]  (max 2.9); up: [np.int64(1690), np.int64(1962), np.int64(762), np.int64(81), np.int64(1079), np.int64(1397), np.int64(1069), np.int64(1980), np.int64(1650), np.int64(1135), np.int64(806), np.int64(89)] (max 3.0)
+   combined top units: [np.int64(1690), np.int64(494), np.int64(1980), np.int64(182), np.int64(1585), np.int64(285), np.int64(762), np.int64(76), np.int64(1958), np.int64(28), np.int64(1378), np.int64(1654), np.int64(994), np.int64(1870), np.int64(1135)]  scores [6.5 5.8 5.5 5.4 5.3 5.3 5.3 5.3 5.3 5.2 5.2 5.1 5.1 5.1 5.1]
+   overlap down∩gate: [], down∩up: [], gate∩up: []
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of run 35 of at most 60:
+```
+corr energy(i, i+128)  [rotate_half pairs]: mean +0.316 median +0.334 min -0.371
+corr energy(2i, 2i+1)  [interleaved pairs]: mean +0.290 median +0.262 min -0.229
+adjacent-index smoothness in first half: mean +0.293 median +0.298 min -0.196
+
+```

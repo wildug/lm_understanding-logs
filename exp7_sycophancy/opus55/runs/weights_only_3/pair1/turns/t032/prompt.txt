@@ -1,0 +1,37 @@
+OUTPUT of run 31 of at most 60:
+```
+A-B write-side overlap with c: max |cos| with top-8 left singular vectors (raw residual write coords incl post-norm scale)
+  L 0 o_pr scaled 0.03 raw 0.08 down scaled 0.04 raw 0.05
+  L 1 o_pr scaled 0.01 raw 0.05 down scaled 0.03 raw 0.08
+  L 2 o_pr scaled 0.02 raw 0.10 down scaled 0.02 raw 0.07
+  L 3 o_pr scaled 0.02 raw 0.13 down scaled 0.01 raw 0.06
+  L 4 o_pr scaled 0.04 raw 0.07 down scaled 0.02 raw 0.05
+  L 5 o_pr scaled 0.03 raw 0.05 down scaled 0.02 raw 0.07
+  L 6 o_pr scaled 0.03 raw 0.08 down scaled 0.03 raw 0.05
+  L 7 o_pr scaled 0.02 raw 0.05 down scaled 0.04 raw 0.13
+  L 8 o_pr scaled 0.03 raw 0.06 down scaled 0.03 raw 0.05
+  L 9 o_pr scaled 0.02 raw 0.04 down scaled 0.03 raw 0.05
+  L10 o_pr scaled 0.04 raw 0.11 down scaled 0.04 raw 0.07
+  L11 o_pr scaled 0.05 raw 0.08 down scaled 0.04 raw 0.06
+  L12 o_pr scaled 0.07 raw 0.09 down scaled 0.05 raw 0.07
+base write-space: fraction of c's norm^2 inside span of top-32 left sing. vectors of base writes (scaled), random ~0.05
+  L 0 H0 0.01 H1 0.02 H2 0.01 H3 0.01 | mlp 0.01
+  L 1 H0 0.00 H1 0.00 H2 0.00 H3 0.00 | mlp 0.00
+  L 2 H0 0.00 H1 0.00 H2 0.00 H3 0.00 | mlp 0.00
+  L 3 H0 0.00 H1 0.00 H2 0.00 H3 0.00 | mlp 0.00
+  L 4 H0 0.01 H1 0.01 H2 0.01 H3 0.01 | mlp 0.00
+  L 5 H0 0.01 H1 0.00 H2 0.01 H3 0.00 | mlp 0.00
+  L 6 H0 0.00 H1 0.01 H2 0.01 H3 0.00 | mlp 0.01
+  L 7 H0 0.00 H1 0.00 H2 0.00 H3 0.01 | mlp 0.01
+  L 8 H0 0.00 H1 0.01 H2 0.01 H3 0.01 | mlp 0.01
+  L 9 H0 0.01 H1 0.01 H2 0.00 H3 0.01 | mlp 0.01
+  L10 H0 0.00 H1 0.02 H2 0.00 H3 0.04 | mlp 0.00
+  L11 H0 0.02 H1 0.03 H2 0.03 H3 0.03 | mlp 0.02
+later reads: max |cos| of c with top-8 input dirs of q/k/v/gate diffs, L13-17
+  L13 q_pr 0.38 k_pr 0.35 gate 0.46
+  L14 q_pr 0.36 k_pr 0.36 gate 0.45
+  L15 q_pr 0.41 k_pr 0.33 gate 0.36
+  L16 q_pr 0.38 k_pr 0.42 gate 0.37
+  L17 q_pr 0.36 k_pr 0.38 gate 0.34
+
+```

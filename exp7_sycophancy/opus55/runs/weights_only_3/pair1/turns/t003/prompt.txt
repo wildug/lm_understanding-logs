@@ -1,0 +1,136 @@
+OUTPUT of run 2 of at most 60:
+```
+model.layers.0.input_layernorm.weight                   frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.0.mlp.down_proj.weight                     frac=0.844 rel=0.0108 norm=0.2660 top1=0.047 top4=0.148 top16=0.421 s0=0.0579
+model.layers.0.mlp.gate_proj.weight                     frac=0.735 rel=0.0062 norm=0.2786 top1=0.091 top4=0.240 top16=0.498 s0=0.0842
+model.layers.0.mlp.up_proj.weight                       frac=0.733 rel=0.0062 norm=0.2788 top1=0.086 top4=0.229 top16=0.493 s0=0.0816
+model.layers.0.post_attention_layernorm.weight          frac=0.003 rel=0.0000 norm=0.0007 
+model.layers.0.post_feedforward_layernorm.weight        frac=0.155 rel=0.0000 norm=0.0043 
+model.layers.0.pre_feedforward_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.0.self_attn.k_norm.weight                  frac=0.012 rel=0.0000 norm=0.0006 
+model.layers.0.self_attn.k_proj.weight                  frac=0.749 rel=0.0061 norm=0.0962 top1=0.158 top4=0.422 top16=0.711 s0=0.0382
+model.layers.0.self_attn.o_proj.weight                  frac=0.747 rel=0.0062 norm=0.1850 top1=0.160 top4=0.305 top16=0.556 s0=0.0739
+model.layers.0.self_attn.q_norm.weight                  frac=0.012 rel=0.0000 norm=0.0008 
+model.layers.0.self_attn.q_proj.weight                  frac=0.789 rel=0.0065 norm=0.2035 top1=0.156 top4=0.377 top16=0.663 s0=0.0804
+model.layers.0.self_attn.v_proj.weight                  frac=0.706 rel=0.0057 norm=0.0911 top1=0.199 top4=0.496 top16=0.745 s0=0.0406
+model.layers.1.input_layernorm.weight                   frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.1.mlp.down_proj.weight                     frac=0.898 rel=0.0170 norm=0.2642 top1=0.046 top4=0.154 top16=0.392 s0=0.0566
+model.layers.1.mlp.gate_proj.weight                     frac=0.733 rel=0.0063 norm=0.2834 top1=0.061 top4=0.196 top16=0.455 s0=0.0700
+model.layers.1.mlp.up_proj.weight                       frac=0.732 rel=0.0063 norm=0.2813 top1=0.056 top4=0.187 top16=0.449 s0=0.0663
+model.layers.1.post_attention_layernorm.weight          frac=0.031 rel=0.0000 norm=0.0016 
+model.layers.1.post_feedforward_layernorm.weight        frac=0.059 rel=0.0000 norm=0.0031 
+model.layers.1.pre_feedforward_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.1.self_attn.k_norm.weight                  frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.1.self_attn.k_proj.weight                  frac=0.735 rel=0.0060 norm=0.0952 top1=0.113 top4=0.342 top16=0.673 s0=0.0320
+model.layers.1.self_attn.o_proj.weight                  frac=0.836 rel=0.0099 norm=0.1835 top1=0.169 top4=0.347 top16=0.634 s0=0.0755
+model.layers.1.self_attn.q_norm.weight                  frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.1.self_attn.q_proj.weight                  frac=0.775 rel=0.0062 norm=0.1945 top1=0.133 top4=0.335 top16=0.663 s0=0.0710
+model.layers.1.self_attn.v_proj.weight                  frac=0.732 rel=0.0061 norm=0.0980 top1=0.134 top4=0.366 top16=0.681 s0=0.0360
+model.layers.10.input_layernorm.weight                  frac=0.002 rel=0.0000 norm=0.0002 
+model.layers.10.mlp.down_proj.weight                    frac=0.895 rel=0.0161 norm=0.2512 top1=0.083 top4=0.223 top16=0.451 s0=0.0725
+model.layers.10.mlp.gate_proj.weight                    frac=0.762 rel=0.0063 norm=0.2807 top1=0.116 top4=0.249 top16=0.458 s0=0.0956
+model.layers.10.mlp.up_proj.weight                      frac=0.733 rel=0.0061 norm=0.2749 top1=0.107 top4=0.236 top16=0.460 s0=0.0900
+model.layers.10.post_attention_layernorm.weight         frac=0.003 rel=0.0000 norm=0.0001 
+model.layers.10.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.10.pre_feedforward_layernorm.weight        frac=0.020 rel=0.0000 norm=0.0011 
+model.layers.10.self_attn.k_norm.weight                 frac=0.047 rel=0.0000 norm=0.0013 
+model.layers.10.self_attn.k_proj.weight                 frac=0.766 rel=0.0067 norm=0.1063 top1=0.130 top4=0.368 top16=0.672 s0=0.0383
+model.layers.10.self_attn.o_proj.weight                 frac=0.761 rel=0.0062 norm=0.1941 top1=0.102 top4=0.232 top16=0.483 s0=0.0619
+model.layers.10.self_attn.q_norm.weight                 frac=0.082 rel=0.0001 norm=0.0023 
+model.layers.10.self_attn.q_proj.weight                 frac=0.794 rel=0.0069 norm=0.2168 top1=0.203 top4=0.408 top16=0.657 s0=0.0977
+model.layers.10.self_attn.v_proj.weight                 frac=0.724 rel=0.0059 norm=0.0949 top1=0.092 top4=0.263 top16=0.532 s0=0.0288
+model.layers.11.input_layernorm.weight                  frac=0.020 rel=0.0000 norm=0.0021 
+model.layers.11.mlp.down_proj.weight                    frac=0.856 rel=0.0120 norm=0.2469 top1=0.085 top4=0.225 top16=0.444 s0=0.0720
+model.layers.11.mlp.gate_proj.weight                    frac=0.760 rel=0.0063 norm=0.2841 top1=0.105 top4=0.226 top16=0.419 s0=0.0921
+model.layers.11.mlp.up_proj.weight                      frac=0.732 rel=0.0062 norm=0.2755 top1=0.092 top4=0.203 top16=0.417 s0=0.0837
+model.layers.11.post_attention_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.11.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.11.pre_feedforward_layernorm.weight        frac=0.009 rel=0.0000 norm=0.0010 
+model.layers.11.self_attn.k_norm.weight                 frac=0.012 rel=0.0000 norm=0.0006 
+model.layers.11.self_attn.k_proj.weight                 frac=0.809 rel=0.0063 norm=0.1001 top1=0.159 top4=0.378 top16=0.667 s0=0.0399
+model.layers.11.self_attn.o_proj.weight                 frac=0.773 rel=0.0065 norm=0.1984 top1=0.061 top4=0.171 top16=0.424 s0=0.0488
+model.layers.11.self_attn.q_norm.weight                 frac=0.039 rel=0.0001 norm=0.0012 
+model.layers.11.self_attn.q_proj.weight                 frac=0.799 rel=0.0065 norm=0.2040 top1=0.155 top4=0.381 top16=0.649 s0=0.0804
+model.layers.11.self_attn.v_proj.weight                 frac=0.748 rel=0.0059 norm=0.0940 top1=0.091 top4=0.235 top16=0.503 s0=0.0284
+model.layers.12.input_layernorm.weight                  frac=0.005 rel=0.0000 norm=0.0003 
+model.layers.12.mlp.down_proj.weight                    frac=0.854 rel=0.0116 norm=0.2632 top1=0.070 top4=0.181 top16=0.411 s0=0.0697
+model.layers.12.mlp.gate_proj.weight                    frac=0.770 rel=0.0066 norm=0.2936 top1=0.126 top4=0.256 top16=0.507 s0=0.1042
+model.layers.12.mlp.up_proj.weight                      frac=0.747 rel=0.0064 norm=0.2863 top1=0.111 top4=0.237 top16=0.492 s0=0.0956
+model.layers.12.post_attention_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.12.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.12.pre_feedforward_layernorm.weight        frac=0.028 rel=0.0000 norm=0.0016 
+model.layers.12.self_attn.k_norm.weight                 frac=0.016 rel=0.0000 norm=0.0008 
+model.layers.12.self_attn.k_proj.weight                 frac=0.786 rel=0.0072 norm=0.1143 top1=0.199 top4=0.461 top16=0.717 s0=0.0510
+model.layers.12.self_attn.o_proj.weight                 frac=0.782 rel=0.0072 norm=0.1937 top1=0.066 top4=0.198 top16=0.481 s0=0.0496
+model.layers.12.self_attn.q_norm.weight                 frac=0.039 rel=0.0001 norm=0.0014 
+model.layers.12.self_attn.q_proj.weight                 frac=0.836 rel=0.0074 norm=0.2291 top1=0.226 top4=0.467 top16=0.727 s0=0.1090
+model.layers.12.self_attn.v_proj.weight                 frac=0.733 rel=0.0055 norm=0.0879 top1=0.072 top4=0.218 top16=0.515 s0=0.0236
+model.layers.13.input_layernorm.weight                  frac=0.037 rel=0.0000 norm=0.0019 
+model.layers.13.mlp.down_proj.weight                    frac=0.894 rel=0.0165 norm=0.2727 top1=0.054 top4=0.171 top16=0.409 s0=0.0635
+model.layers.13.mlp.gate_proj.weight                    frac=0.760 rel=0.0066 norm=0.2944 top1=0.131 top4=0.268 top16=0.522 s0=0.1066
+model.layers.13.mlp.up_proj.weight                      frac=0.743 rel=0.0066 norm=0.2929 top1=0.125 top4=0.262 top16=0.513 s0=0.1035
+model.layers.13.post_attention_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.13.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.13.pre_feedforward_layernorm.weight        frac=0.066 rel=0.0000 norm=0.0024 
+model.layers.13.self_attn.k_norm.weight                 frac=0.020 rel=0.0001 norm=0.0014 
+model.layers.13.self_attn.k_proj.weight                 frac=0.785 rel=0.0064 norm=0.1016 top1=0.103 top4=0.286 top16=0.595 s0=0.0326
+model.layers.13.self_attn.o_proj.weight                 frac=0.822 rel=0.0088 norm=0.1919 top1=0.074 top4=0.198 top16=0.444 s0=0.0524
+model.layers.13.self_attn.q_norm.weight                 frac=0.020 rel=0.0000 norm=0.0009 
+model.layers.13.self_attn.q_proj.weight                 frac=0.786 rel=0.0064 norm=0.2015 top1=0.103 top4=0.276 top16=0.570 s0=0.0646
+model.layers.13.self_attn.v_proj.weight                 frac=0.745 rel=0.0061 norm=0.0982 top1=0.109 top4=0.250 top16=0.519 s0=0.0324
+model.layers.14.input_layernorm.weight                  frac=0.031 rel=0.0000 norm=0.0022 
+model.layers.14.mlp.down_proj.weight                    frac=0.904 rel=0.0182 norm=0.2800 top1=0.044 top4=0.154 top16=0.395 s0=0.0590
+model.layers.14.mlp.gate_proj.weight                    frac=0.766 rel=0.0067 norm=0.3008 top1=0.118 top4=0.246 top16=0.490 s0=0.1034
+model.layers.14.mlp.up_proj.weight                      frac=0.747 rel=0.0067 norm=0.2985 top1=0.118 top4=0.239 top16=0.480 s0=0.1026
+model.layers.14.post_attention_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.14.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.14.pre_feedforward_layernorm.weight        frac=0.113 rel=0.0000 norm=0.0035 
+model.layers.14.self_attn.k_norm.weight                 frac=0.016 rel=0.0000 norm=0.0012 
+model.layers.14.self_attn.k_proj.weight                 frac=0.765 rel=0.0065 norm=0.1024 top1=0.125 top4=0.347 top16=0.627 s0=0.0362
+model.layers.14.self_attn.o_proj.weight                 frac=0.759 rel=0.0065 norm=0.1795 top1=0.130 top4=0.257 top16=0.486 s0=0.0648
+model.layers.14.self_attn.q_norm.weight                 frac=0.035 rel=0.0001 norm=0.0012 
+model.layers.14.self_attn.q_proj.weight                 frac=0.815 rel=0.0065 norm=0.2041 top1=0.098 top4=0.302 top16=0.590 s0=0.0641
+model.layers.14.self_attn.v_proj.weight                 frac=0.735 rel=0.0062 norm=0.0987 top1=0.115 top4=0.279 top16=0.553 s0=0.0335
+model.layers.15.input_layernorm.weight                  frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.15.mlp.down_proj.weight                    frac=0.886 rel=0.0154 norm=0.2830 top1=0.055 top4=0.180 top16=0.452 s0=0.0662
+model.layers.15.mlp.gate_proj.weight                    frac=0.764 rel=0.0067 norm=0.2981 top1=0.100 top4=0.204 top16=0.419 s0=0.0944
+model.layers.15.mlp.up_proj.weight                      frac=0.745 rel=0.0067 norm=0.2972 top1=0.097 top4=0.199 top16=0.413 s0=0.0926
+model.layers.15.post_attention_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.15.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.15.pre_feedforward_layernorm.weight        frac=0.053 rel=0.0000 norm=0.0033 
+model.layers.15.self_attn.k_norm.weight                 frac=0.035 rel=0.0000 norm=0.0010 
+model.layers.15.self_attn.k_proj.weight                 frac=0.776 rel=0.0071 norm=0.1121 top1=0.152 top4=0.341 top16=0.612 s0=0.0437
+model.layers.15.self_attn.o_proj.weight                 frac=0.780 rel=0.0074 norm=0.1919 top1=0.059 top4=0.191 top16=0.453 s0=0.0465
+model.layers.15.self_attn.q_norm.weight                 frac=0.051 rel=0.0001 norm=0.0020 
+model.layers.15.self_attn.q_proj.weight                 frac=0.782 rel=0.0069 norm=0.2156 top1=0.130 top4=0.319 top16=0.575 s0=0.0778
+model.layers.15.self_attn.v_proj.weight                 frac=0.754 rel=0.0066 norm=0.1054 top1=0.131 top4=0.283 top16=0.548 s0=0.0381
+model.layers.16.input_layernorm.weight                  frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.16.mlp.down_proj.weight                    frac=0.874 rel=0.0139 norm=0.2739 top1=0.086 top4=0.262 top16=0.560 s0=0.0802
+model.layers.16.mlp.gate_proj.weight                    frac=0.758 rel=0.0066 norm=0.2924 top1=0.083 top4=0.190 top16=0.388 s0=0.0840
+model.layers.16.mlp.up_proj.weight                      frac=0.742 rel=0.0065 norm=0.2928 top1=0.077 top4=0.187 top16=0.385 s0=0.0815
+model.layers.16.post_attention_layernorm.weight         frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.16.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.16.pre_feedforward_layernorm.weight        frac=0.033 rel=0.0000 norm=0.0019 
+model.layers.16.self_attn.k_norm.weight                 frac=0.027 rel=0.0001 norm=0.0015 
+model.layers.16.self_attn.k_proj.weight                 frac=0.770 rel=0.0069 norm=0.1080 top1=0.100 top4=0.264 top16=0.550 s0=0.0341
+model.layers.16.self_attn.o_proj.weight                 frac=0.836 rel=0.0104 norm=0.1808 top1=0.108 top4=0.274 top16=0.597 s0=0.0595
+model.layers.16.self_attn.q_norm.weight                 frac=0.039 rel=0.0001 norm=0.0016 
+model.layers.16.self_attn.q_proj.weight                 frac=0.792 rel=0.0069 norm=0.2120 top1=0.098 top4=0.269 top16=0.534 s0=0.0664
+model.layers.16.self_attn.v_proj.weight                 frac=0.734 rel=0.0063 norm=0.1004 top1=0.116 top4=0.264 top16=0.538 s0=0.0342
+model.layers.17.input_layernorm.weight                  frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.17.mlp.down_proj.weight                    frac=0.874 rel=0.0137 norm=0.2509 top1=0.129 top4=0.298 top16=0.631 s0=0.0900
+model.layers.17.mlp.gate_proj.weight                    frac=0.760 rel=0.0064 norm=0.2834 top1=0.071 top4=0.178 top16=0.364 s0=0.0756
+model.layers.17.mlp.up_proj.weight                      frac=0.737 rel=0.0063 norm=0.2824 top1=0.069 top4=0.173 top16=0.359 s0=0.0741
+model.layers.17.post_attention_layernorm.weight         frac=0.002 rel=0.0000 norm=0.0001 
+model.layers.17.post_feedforward_layernorm.weight       frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.17.pre_feedforward_layernorm.weight        frac=0.034 rel=0.0000 norm=0.0015 
+model.layers.17.self_attn.k_norm.weight                 frac=0.031 rel=0.0000 norm=0.0008 
+model.layers.17.self_attn.k_proj.weight                 frac=0.784 rel=0.0069 norm=0.1093 top1=0.216 top4=0.439 top16=0.649 s0=0.0508
+model.layers.17.self_attn.o_proj.weight                 frac=0.768 rel=0.0069 norm=0.1702 top1=0.128 top4=0.267 top16=0.517 s0=0.0608
+model.layers.17.self_attn.q_norm.weight                 frac=0.027 rel=0.0000 norm=0.0007 
+model.layers.17.self_attn.q_proj.weight                 frac=0.819 rel=0.0065 norm=0.2010 top1=0.114 top4=0.320 top16=0.570 s0=0.0680
+model.layers.17.self_attn.v_proj.weight                 frac=0.723 rel=0.0057 norm=0.0913 top1=0.087 top4=0.242 top16=0.517 s0=0.0270
+model.layers.2.input_layernorm.weight                   frac=0.000 rel=0.0000 norm=0.0000 
+model.layers.2.mlp.down_proj.weight                     frac=0.879 re
+[output cut at 15,000 characters]
+```

@@ -1,0 +1,7 @@
+OUTPUT of run 24 of at most 60:
+```
+intersection Sc: source=raw t: sum=-46.7 copyheads=-12.3 L16=-26.3 | source=F*t: sum=-57.7 copyheads=-10.0 L16=-23.1 | raw t, mid-F dims only: sum=-6.9 copyheads=-5.7
+late-down St: source=raw t: sum=-21.5 copyheads=-9.8 L16=-13.9 | source=F*t: sum=-37.3 copyheads=-10.5 L16=-14.1 | raw t, mid-F dims only: sum=-0.7 copyheads=+1.8
+early-read Se: source=raw t: sum=-21.7 copyheads=-2.7 L16=-4.9 | source=F*t: sum=-14.2 copyheads=+0.7 L16=-6.0 | raw t, mid-F dims only: sum=-6.2 copyheads=-2.9
+
+```

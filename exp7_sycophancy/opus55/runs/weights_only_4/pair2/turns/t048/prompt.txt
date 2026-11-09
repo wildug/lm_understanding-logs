@@ -1,0 +1,14 @@
+OUTPUT of run 47 of at most 60:
+```
+A header bytes 26784 metadata: {'format': 'pt'} file size 871767464
+  first tensors in header order: ['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight']
+  first by offset: ['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight']
+  dir listing: ['config.json', 'model.safetensors', 'tokenizer.json', 'tokenizer_config.json'] [1495, 871767464, 33384567, 730]
+B header bytes 26784 metadata: {'format': 'pt'} file size 871767464
+  first tensors in header order: ['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight']
+  first by offset: ['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight']
+  dir listing: ['config.json', 'model.safetensors', 'tokenizer.json', 'tokenizer_config.json'] [1495, 871767464, 33384567, 730]
+True True
+exact zeros A 0 B 0 of 100326016
+
+```

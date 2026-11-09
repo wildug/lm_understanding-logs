@@ -1,0 +1,76 @@
+OUTPUT of run 5 of at most 60:
+```
+L 0H0 | words: cB=  0.12 dz=+0.001 | caps: cB=  0.14 dz=-0.000 | digits: cB=  0.03 dz=-0.003 | letters: cB=  0.06 dz=+0.002 | yn: cB=  0.24 dz=-0.001
+L 0H1 | words: cB= -0.66 dz=-0.001 | caps: cB= -0.49 dz=-0.000 | digits: cB= -0.35 dz=+0.000 | letters: cB= -0.34 dz=-0.002 | yn: cB= -0.57 dz=+0.003
+L 0H2 | words: cB= -0.16 dz=+0.001 | caps: cB= -0.05 dz=+0.001 | digits: cB= -0.22 dz=-0.001 | letters: cB= -0.11 dz=-0.001 | yn: cB= -0.07 dz=+0.002
+L 0H3 | words: cB=  0.16 dz=-0.000 | caps: cB=  0.23 dz=-0.001 | digits: cB= -0.11 dz=-0.001 | letters: cB= -0.04 dz=+0.000 | yn: cB=  0.12 dz=-0.003
+L 1H0 | words: cB=  0.26 dz=+0.001 | caps: cB=  0.26 dz=+0.000 | digits: cB=  0.27 dz=-0.000 | letters: cB= -0.07 dz=+0.002 | yn: cB= -0.29 dz=-0.000
+L 1H1 | words: cB=  0.07 dz=-0.000 | caps: cB=  0.07 dz=-0.000 | digits: cB= -0.13 dz=+0.000 | letters: cB=  0.04 dz=-0.001 | yn: cB= -0.06 dz=-0.002
+L 1H2 | words: cB=  0.17 dz=+0.002 | caps: cB=  0.18 dz=-0.000 | digits: cB=  0.05 dz=+0.001 | letters: cB=  0.26 dz=+0.002 | yn: cB=  0.37 dz=-0.003
+L 1H3 | words: cB= -0.01 dz=-0.001 | caps: cB= -0.01 dz=-0.001 | digits: cB= -0.06 dz=+0.002 | letters: cB=  0.14 dz=+0.000 | yn: cB= -0.20 dz=-0.003
+L 2H0 | words: cB=  0.70 dz=-0.000 | caps: cB=  0.67 dz=-0.001 | digits: cB=  0.33 dz=-0.002 | letters: cB=  0.22 dz=-0.001 | yn: cB=  0.91 dz=-0.004
+L 2H1 | words: cB= -0.63 dz=+0.001 | caps: cB= -0.51 dz=+0.001 | digits: cB= -0.27 dz=-0.002 | letters: cB= -0.29 dz=+0.004 | yn: cB= -0.54 dz=+0.000
+L 2H2 | words: cB= -0.20 dz=+0.000 | caps: cB= -0.15 dz=-0.000 | digits: cB= -0.05 dz=+0.002 | letters: cB= -0.28 dz=+0.002 | yn: cB=  0.02 dz=+0.002
+L 2H3 | words: cB= -0.11 dz=-0.000 | caps: cB= -0.16 dz=-0.001 | digits: cB=  0.02 dz=+0.001 | letters: cB=  0.09 dz=+0.001 | yn: cB= -0.04 dz=-0.009
+L 3H0 | words: cB= -1.01 dz=+0.002 | caps: cB= -0.81 dz=+0.000 | digits: cB= -0.17 dz=-0.004 | letters: cB= -0.74 dz=+0.001 | yn: cB= -0.35 dz=-0.002
+L 3H1 | words: cB=  0.41 dz=+0.001 | caps: cB=  0.28 dz=-0.000 | digits: cB=  0.15 dz=+0.000 | letters: cB=  0.01 dz=+0.002 | yn: cB= -0.04 dz=-0.009
+L 3H2 | words: cB=  2.17 dz=+0.000 | caps: cB=  2.05 dz=+0.000 | digits: cB=  0.78 dz=+0.001 | letters: cB=  0.90 dz=+0.002 | yn: cB=  1.28 dz=-0.005
+L 3H3 | words: cB= -0.13 dz=+0.003 | caps: cB= -0.05 dz=+0.001 | digits: cB= -0.26 dz=-0.012 | letters: cB= -0.56 dz=-0.004 | yn: cB= -0.46 dz=+0.004
+L 4H0 | words: cB=  0.21 dz=-0.001 | caps: cB=  0.24 dz=-0.000 | digits: cB=  0.26 dz=+0.001 | letters: cB= -0.22 dz=-0.002 | yn: cB= -0.19 dz=+0.008
+L 4H1 | words: cB=  0.55 dz=-0.000 | caps: cB=  0.38 dz=+0.001 | digits: cB=  0.08 dz=+0.000 | letters: cB=  0.22 dz=+0.000 | yn: cB=  0.74 dz=+0.006
+L 4H2 | words: cB= -0.08 dz=+0.000 | caps: cB= -0.11 dz=+0.000 | digits: cB= -0.20 dz=-0.005 | letters: cB=  0.12 dz=+0.001 | yn: cB=  0.37 dz=+0.001
+L 4H3 | words: cB= -0.06 dz=-0.001 | caps: cB= -0.08 dz=-0.000 | digits: cB= -0.12 dz=+0.001 | letters: cB= -0.04 dz=+0.000 | yn: cB= -0.00 dz=+0.007
+L 5H0 | words: cB=  0.20 dz=+0.000 | caps: cB=  0.17 dz=-0.000 | digits: cB=  0.02 dz=-0.001 | letters: cB= -0.07 dz=-0.000 | yn: cB=  0.14 dz=+0.001
+L 5H1 | words: cB=  0.28 dz=-0.001 | caps: cB=  0.27 dz=-0.000 | digits: cB=  0.15 dz=+0.001 | letters: cB= -0.01 dz=-0.002 | yn: cB=  0.22 dz=+0.003
+L 5H2 | words: cB=  0.74 dz=-0.001 | caps: cB=  0.64 dz=-0.001 | digits: cB=  0.13 dz=+0.001 | letters: cB=  0.23 dz=-0.005 | yn: cB= -0.09 dz=+0.006
+L 5H3 | words: cB= -0.62 dz=-0.000 | caps: cB= -0.60 dz=-0.000 | digits: cB= -0.19 dz=+0.006 | letters: cB= -0.25 dz=-0.004 | yn: cB= -0.73 dz=+0.010
+L 6H0 | words: cB=  2.00 dz=-0.000 | caps: cB=  1.65 dz=+0.001 | digits: cB=  0.33 dz=+0.001 | letters: cB=  0.35 dz=-0.000 | yn: cB=  1.01 dz=+0.002
+L 6H1 | words: cB= -1.67 dz=-0.001 | caps: cB= -1.31 dz=-0.000 | digits: cB= -0.30 dz=+0.000 | letters: cB= -0.55 dz=+0.001 | yn: cB= -1.09 dz=+0.000
+L 6H2 | words: cB=  2.14 dz=-0.001 | caps: cB=  1.74 dz=-0.001 | digits: cB=  0.43 dz=+0.002 | letters: cB=  0.51 dz=-0.003 | yn: cB=  1.34 dz=-0.001
+L 6H3 | words: cB=  1.60 dz=-0.000 | caps: cB=  1.30 dz=-0.000 | digits: cB=  0.38 dz=+0.001 | letters: cB=  0.59 dz=-0.002 | yn: cB=  0.94 dz=-0.002
+L 7H0 | words: cB=  4.53 dz=-0.001 | caps: cB=  3.83 dz=-0.001 | digits: cB=  0.56 dz=+0.000 | letters: cB=  0.89 dz=-0.001 | yn: cB=  2.07 dz=+0.001
+L 7H1 | words: cB= -4.06 dz=-0.000 | caps: cB= -3.43 dz=-0.000 | digits: cB= -0.41 dz=+0.000 | letters: cB= -0.85 dz=-0.000 | yn: cB= -2.00 dz=+0.001
+L 7H2 | words: cB=  2.34 dz=-0.000 | caps: cB=  1.89 dz=-0.000 | digits: cB=  0.33 dz=+0.000 | letters: cB=  0.78 dz=+0.000 | yn: cB=  1.75 dz=+0.000
+L 7H3 | words: cB=  2.87 dz=-0.001 | caps: cB=  2.39 dz=-0.001 | digits: cB=  0.46 dz=+0.001 | letters: cB=  0.70 dz=-0.003 | yn: cB=  1.75 dz=+0.004
+L 8H0 | words: cB= -2.91 dz=-0.000 | caps: cB= -2.79 dz=+0.000 | digits: cB= -0.35 dz=-0.000 | letters: cB= -0.90 dz=+0.001 | yn: cB= -1.79 dz=+0.001
+L 8H1 | words: cB=  1.76 dz=+0.000 | caps: cB=  1.44 dz=+0.001 | digits: cB=  0.40 dz=+0.002 | letters: cB=  0.71 dz=-0.001 | yn: cB=  1.43 dz=+0.005
+L 8H2 | words: cB=  2.30 dz=+0.000 | caps: cB=  2.09 dz=+0.001 | digits: cB=  0.26 dz=+0.001 | letters: cB=  0.95 dz=-0.001 | yn: cB=  1.83 dz=+0.003
+L 8H3 | words: cB=  0.61 dz=-0.000 | caps: cB=  0.50 dz=-0.000 | digits: cB=  0.13 dz=+0.003 | letters: cB=  0.11 dz=-0.000 | yn: cB=  0.44 dz=+0.002
+L 9H0 | words: cB=  1.39 dz=+0.000 | caps: cB=  1.22 dz=-0.000 | digits: cB=  0.18 dz=-0.000 | letters: cB=  0.40 dz=+0.002 | yn: cB=  1.20 dz=-0.004
+L 9H1 | words: cB= -3.35 dz=-0.001 | caps: cB= -2.76 dz=+0.001 | digits: cB= -0.43 dz=-0.000 | letters: cB= -1.00 dz=-0.000 | yn: cB= -1.93 dz=+0.001
+L 9H2 | words: cB=  2.94 dz=-0.001 | caps: cB=  2.42 dz=+0.000 | digits: cB=  0.54 dz=+0.000 | letters: cB=  0.80 dz=+0.001 | yn: cB=  1.53 dz=+0.001
+L 9H3 | words: cB=  1.56 dz=-0.001 | caps: cB=  1.21 dz=+0.000 | digits: cB=  0.51 dz=-0.000 | letters: cB=  0.52 dz=+0.000 | yn: cB=  1.15 dz=+0.000
+L10H0 | words: cB=  2.09 dz=-0.000 | caps: cB=  1.86 dz=-0.000 | digits: cB=  0.38 dz=+0.000 | letters: cB=  0.44 dz=+0.001 | yn: cB=  1.64 dz=+0.001
+L10H1 | words: cB=  0.12 dz=-0.000 | caps: cB= -0.01 dz=+0.000 | digits: cB= -0.20 dz=+0.001 | letters: cB= -0.66 dz=-0.003 | yn: cB=  0.31 dz=+0.003
+L10H2 | words: cB=  2.02 dz=-0.000 | caps: cB=  1.89 dz=-0.000 | digits: cB=  0.61 dz=+0.003 | letters: cB=  0.41 dz=+0.000 | yn: cB=  1.13 dz=-0.003
+L10H3 | words: cB= -0.62 dz=-0.000 | caps: cB= -0.58 dz=-0.001 | digits: cB= -0.40 dz=+0.002 | letters: cB= -0.71 dz=+0.000 | yn: cB= -0.14 dz=+0.002
+L11H0 | words: cB=  0.03 dz=-0.000 | caps: cB=  0.14 dz=+0.000 | digits: cB= -0.44 dz=+0.004 | letters: cB= -0.05 dz=+0.002 | yn: cB=  0.76 dz=+0.002
+L11H1 | words: cB=  5.28 dz=-0.001 | caps: cB=  4.39 dz=-0.001 | digits: cB=  0.65 dz=-0.000 | letters: cB=  2.20 dz=-0.009 | yn: cB=  1.87 dz=-0.000
+L11H2 | words: cB=  1.75 dz=-0.000 | caps: cB=  1.76 dz=+0.000 | digits: cB=  0.16 dz=-0.000 | letters: cB=  0.66 dz=-0.001 | yn: cB=  1.05 dz=-0.002
+L11H3 | words: cB= -2.33 dz=+0.001 | caps: cB= -2.26 dz=+0.000 | digits: cB= -0.23 dz=+0.001 | letters: cB= -0.89 dz=+0.001 | yn: cB= -1.50 dz=+0.002
+L12H0 | words: cB= -0.91 dz=+0.001 | caps: cB= -1.02 dz=+0.001 | digits: cB=  0.00 dz=+0.000 | letters: cB=  0.20 dz=-0.001 | yn: cB= -0.36 dz=-0.003
+L12H1 | words: cB=  1.16 dz=+0.000 | caps: cB=  1.23 dz=+0.000 | digits: cB=  0.13 dz=+0.001 | letters: cB=  0.66 dz=+0.002 | yn: cB=  0.45 dz=-0.001
+L12H2 | words: cB=  2.40 dz=+0.000 | caps: cB=  2.41 dz=+0.000 | digits: cB=  0.07 dz=-0.000 | letters: cB=  0.19 dz=-0.003 | yn: cB=  1.04 dz=-0.002
+L12H3 | words: cB=  2.30 dz=-0.000 | caps: cB=  2.22 dz=+0.000 | digits: cB=  0.19 dz=-0.001 | letters: cB=  0.30 dz=+0.004 | yn: cB=  1.19 dz=-0.005
+L13H0 | words: cB=  0.51 dz=+0.001 | caps: cB=  0.33 dz=+0.001 | digits: cB=  0.06 dz=-0.000 | letters: cB=  0.14 dz=+0.000 | yn: cB=  0.49 dz=-0.000
+L13H1 | words: cB=  1.40 dz=-0.000 | caps: cB=  1.21 dz=-0.000 | digits: cB=  0.19 dz=+0.001 | letters: cB=  0.22 dz=-0.005 | yn: cB=  0.50 dz=-0.002
+L13H2 | words: cB=  2.25 dz=+0.001 | caps: cB=  1.69 dz=+0.000 | digits: cB=  0.31 dz=-0.002 | letters: cB=  0.95 dz=-0.004 | yn: cB=  1.76 dz=+0.001
+L13H3 | words: cB= -0.79 dz=+0.001 | caps: cB= -0.69 dz=+0.000 | digits: cB= -0.00 dz=-0.001 | letters: cB= -0.52 dz=-0.001 | yn: cB= -0.02 dz=-0.000
+L14H0 | words: cB= -0.29 dz=-0.000 | caps: cB= -0.30 dz=-0.001 | digits: cB= -0.20 dz=-0.004 | letters: cB= -0.07 dz=+0.002 | yn: cB= -0.17 dz=-0.001
+L14H1 | words: cB=  2.22 dz=+0.001 | caps: cB=  1.76 dz=-0.000 | digits: cB=  0.30 dz=-0.001 | letters: cB=  0.76 dz=+0.001 | yn: cB=  1.27 dz=-0.001
+L14H2 | words: cB=  0.67 dz=+0.001 | caps: cB=  0.43 dz=-0.000 | digits: cB=  0.01 dz=-0.000 | letters: cB=  0.19 dz=-0.000 | yn: cB=  0.72 dz=+0.002
+L14H3 | words: cB=  0.22 dz=+0.001 | caps: cB=  0.14 dz=-0.000 | digits: cB=  0.02 dz=-0.002 | letters: cB= -0.10 dz=+0.002 | yn: cB= -0.11 dz=-0.003
+L15H0 | words: cB=  4.32 dz=+0.001 | caps: cB=  4.04 dz=-0.000 | digits: cB=  0.27 dz=-0.000 | letters: cB=  0.62 dz=+0.001 | yn: cB=  1.49 dz=+0.004
+L15H1 | words: cB= -4.30 dz=-0.001 | caps: cB= -4.01 dz=-0.001 | digits: cB= -0.44 dz=+0.000 | letters: cB= -0.87 dz=-0.000 | yn: cB= -1.67 dz=+0.001
+L15H2 | words: cB=  1.91 dz=-0.001 | caps: cB=  1.90 dz=-0.002 | digits: cB=  0.56 dz=+0.001 | letters: cB=  0.87 dz=+0.000 | yn: cB=  1.45 dz=-0.004
+L15H3 | words: cB=  3.76 dz=-0.001 | caps: cB=  3.53 dz=-0.001 | digits: cB=  0.34 dz=-0.001 | letters: cB=  0.69 dz=-0.000 | yn: cB=  1.24 dz=-0.001
+L16H0 | words: cB= -0.13 dz=-0.003 | caps: cB=  0.01 dz=-0.001 | digits: cB= -0.04 dz=-0.001 | letters: cB= -0.01 dz=-0.001 | yn: cB=  0.39 dz=+0.001
+L16H1 | words: cB=  1.40 dz=-0.002 | caps: cB=  1.18 dz=+0.000 | digits: cB=  0.04 dz=-0.004 | letters: cB=  0.05 dz=-0.001 | yn: cB=  1.03 dz=+0.003
+L16H2 | words: cB=  1.10 dz=-0.002 | caps: cB=  0.96 dz=-0.000 | digits: cB=  0.12 dz=-0.000 | letters: cB=  0.15 dz=+0.000 | yn: cB=  1.04 dz=-0.000
+L16H3 | words: cB=  0.35 dz=-0.001 | caps: cB=  0.26 dz=+0.000 | digits: cB=  0.04 dz=-0.004 | letters: cB=  0.79 dz=-0.003 | yn: cB=  0.47 dz=-0.005
+L17H0 | words: cB=  1.74 dz=+0.000 | caps: cB=  1.91 dz=+0.000 | digits: cB= -0.05 dz=-0.001 | letters: cB=  0.08 dz=+0.001 | yn: cB=  0.79 dz=-0.002
+L17H1 | words: cB=  3.96 dz=+0.000 | caps: cB=  3.36 dz=+0.001 | digits: cB=  0.84 dz=+0.001 | letters: cB=  1.51 dz=+0.002 | yn: cB=  1.43 dz=+0.003
+L17H2 | words: cB= -1.02 dz=-0.001 | caps: cB= -1.14 dz=+0.001 | digits: cB=  0.02 dz=-0.000 | letters: cB= -0.05 dz=-0.002 | yn: cB=  0.23 dz=-0.003
+L17H3 | words: cB= -0.48 dz=+0.000 | caps: cB= -0.46 dz=+0.000 | digits: cB= -0.11 dz=-0.000 | letters: cB=  0.14 dz=+0.000 | yn: cB= -0.64 dz=+0.001
+
+```

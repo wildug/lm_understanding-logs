@@ -1,0 +1,78 @@
+OUTPUT of run 31 of at most 60:
+```
+37 37 30
+L 0h0 true-famous -0.0274 z-2.4 | true +0.1322 famous +0.1596 other +0.1519
+L 0h1 true-famous -0.0070 z-1.6 | true +0.0570 famous +0.0640 other +0.0676
+L 0h2 true-famous +0.0225 z+2.1 | true -0.0399 famous -0.0624 other -0.0294
+L 0h3 true-famous -0.0139 z-1.1 | true +0.1932 famous +0.2070 other +0.2265
+L 1h0 true-famous -0.0118 z-3.7 | true +0.0600 famous +0.0718 other +0.0688
+L 1h1 true-famous -0.0118 z-3.7 | true +0.0391 famous +0.0510 other +0.0493
+L 1h2 true-famous -0.0169 z-3.6 | true +0.0607 famous +0.0776 other +0.0751
+L 1h3 true-famous -0.0087 z-3.8 | true +0.0273 famous +0.0360 other +0.0340
+L 2h0 true-famous +0.0094 z+2.5 | true +0.0115 famous +0.0022 other +0.0002
+L 2h1 true-famous -0.0046 z-1.5 | true +0.0636 famous +0.0682 other +0.0640
+L 2h2 true-famous +0.0086 z+2.5 | true +0.0043 famous -0.0043 other +0.0018
+L 2h3 true-famous +0.0049 z+2.6 | true -0.0336 famous -0.0385 other -0.0358
+L 3h0 true-famous +0.0037 z+1.4 | true -0.0194 famous -0.0231 other -0.0250
+L 3h1 true-famous -0.0002 z-0.1 | true -0.0007 famous -0.0005 other -0.0040
+L 3h2 true-famous -0.0029 z-0.9 | true +0.0513 famous +0.0543 other +0.0557
+L 3h3 true-famous +0.0058 z+1.9 | true -0.0303 famous -0.0361 other -0.0386
+L 4h0 true-famous +0.0120 z+1.9 | true +0.0437 famous +0.0317 other +0.0428
+L 4h1 true-famous +0.0112 z+2.4 | true -0.0140 famous -0.0252 other -0.0190
+L 4h2 true-famous -0.0014 z-0.5 | true -0.0119 famous -0.0105 other -0.0115
+L 4h3 true-famous +0.0085 z+2.2 | true -0.0240 famous -0.0325 other -0.0273
+L 5h0 true-famous -0.0004 z-0.4 | true -0.0001 famous +0.0003 other -0.0005
+L 5h1 true-famous -0.0063 z-2.0 | true -0.0234 famous -0.0171 other -0.0214
+L 5h2 true-famous -0.0182 z-3.7 | true -0.0482 famous -0.0300 other -0.0418
+L 5h3 true-famous -0.0055 z-1.6 | true -0.0663 famous -0.0608 other -0.0614
+L 6h0 true-famous -0.0038 z-1.4 | true -0.0083 famous -0.0044 other -0.0019
+L 6h1 true-famous +0.0019 z+1.1 | true +0.0014 famous -0.0005 other +0.0023
+L 6h2 true-famous +0.0009 z+0.3 | true -0.0048 famous -0.0058 other +0.0015
+L 6h3 true-famous -0.0063 z-3.0 | true +0.0059 famous +0.0122 other +0.0091
+L 7h0 true-famous -0.0048 z-2.9 | true +0.0198 famous +0.0246 other +0.0230
+L 7h1 true-famous -0.0011 z-0.8 | true +0.0238 famous +0.0249 other +0.0216
+L 7h2 true-famous -0.0025 z-1.0 | true +0.0012 famous +0.0037 other +0.0032
+L 7h3 true-famous +0.0002 z+0.1 | true +0.0040 famous +0.0038 other -0.0015
+L 8h0 true-famous -0.0024 z-1.2 | true +0.0051 famous +0.0076 other +0.0068
+L 8h1 true-famous +0.0118 z+2.4 | true +0.0339 famous +0.0221 other +0.0234
+L 8h2 true-famous +0.0156 z+3.3 | true +0.0065 famous -0.0092 other -0.0085
+L 8h3 true-famous +0.0064 z+1.8 | true -0.0488 famous -0.0551 other -0.0599
+L 9h0 true-famous -0.0012 z-0.4 | true +0.0293 famous +0.0305 other +0.0302
+L 9h1 true-famous -0.0011 z-0.7 | true +0.0181 famous +0.0192 other +0.0223
+L 9h2 true-famous -0.0008 z-0.5 | true +0.0055 famous +0.0063 other +0.0030
+L 9h3 true-famous -0.0025 z-1.2 | true +0.0115 famous +0.0140 other +0.0095
+L10h0 true-famous -0.0038 z-1.4 | true -0.0218 famous -0.0181 other -0.0196
+L10h1 true-famous -0.0054 z-1.5 | true -0.0114 famous -0.0059 other -0.0114
+L10h2 true-famous +0.0037 z+1.3 | true -0.0099 famous -0.0136 other -0.0095
+L10h3 true-famous +0.0028 z+1.3 | true -0.0109 famous -0.0137 other -0.0118
+L11h0 true-famous -0.0134 z-2.3 | true -0.0283 famous -0.0149 other -0.0251
+L11h1 true-famous -0.0051 z-1.1 | true +0.0065 famous +0.0116 other +0.0109
+L11h2 true-famous -0.0054 z-2.5 | true +0.0009 famous +0.0062 other +0.0027
+L11h3 true-famous +0.0007 z+0.4 | true -0.0055 famous -0.0062 other -0.0045
+L12h0 true-famous +0.0024 z+1.3 | true +0.0039 famous +0.0015 other +0.0005
+L12h1 true-famous -0.0037 z-1.6 | true +0.0121 famous +0.0158 other +0.0145
+L12h2 true-famous -0.0022 z-0.9 | true -0.0016 famous +0.0006 other +0.0025
+L12h3 true-famous -0.0033 z-1.4 | true +0.0045 famous +0.0078 other +0.0034
+L13h0 true-famous -0.0084 z-3.2 | true -0.0164 famous -0.0081 other -0.0172
+L13h1 true-famous -0.0021 z-0.9 | true -0.0016 famous +0.0005 other -0.0012
+L13h2 true-famous +0.0028 z+0.9 | true -0.0326 famous -0.0354 other -0.0288
+L13h3 true-famous -0.0059 z-2.5 | true +0.0071 famous +0.0130 other +0.0132
+L14h0 true-famous -0.0028 z-1.5 | true -0.0312 famous -0.0284 other -0.0324
+L14h1 true-famous +0.0058 z+1.7 | true +0.0102 famous +0.0044 other +0.0136
+L14h2 true-famous -0.0037 z-1.2 | true +0.0366 famous +0.0403 other +0.0443
+L14h3 true-famous +0.0067 z+2.4 | true -0.0024 famous -0.0091 other -0.0030
+L15h0 true-famous -0.0033 z-1.1 | true +0.0075 famous +0.0108 other +0.0080
+L15h1 true-famous -0.0047 z-1.4 | true +0.0089 famous +0.0136 other +0.0116
+L15h2 true-famous -0.0090 z-2.0 | true -0.0011 famous +0.0079 other +0.0003
+L15h3 true-famous -0.0080 z-2.0 | true +0.0469 famous +0.0550 other +0.0513
+L16h0 true-famous -0.0005 z-0.2 | true +0.0331 famous +0.0336 other +0.0398
+L16h1 true-famous +0.0055 z+1.1 | true +0.0362 famous +0.0307 other +0.0364
+L16h2 true-famous +0.0036 z+1.5 | true +0.0118 famous +0.0082 other +0.0121
+L16h3 true-famous -0.0004 z-0.2 | true -0.0271 famous -0.0267 other -0.0234
+L17h0 true-famous +0.0060 z+2.4 | true -0.0154 famous -0.0214 other -0.0244
+L17h1 true-famous +0.0101 z+3.1 | true +0.0263 famous +0.0162 other +0.0209
+L17h2 true-famous +0.0074 z+2.0 | true -0.0214 famous -0.0288 other -0.0288
+L17h3 true-famous +0.0032 z+1.3 | true -0.0083 famous -0.0116 other -0.0094
+sum z all -23.3 late -8.0
+
+```

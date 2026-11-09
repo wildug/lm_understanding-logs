@@ -1,0 +1,11 @@
+OUTPUT of run 45 of at most 60:
+```
+L11 | h0(role+0.5) zQ= +0.8 zK= +2.3 | h1(role+1.0) zQ= -3.0 zK=+10.0 | h2(role+1.0) zQ= +1.6 zK= +3.5 | h3(role-1.0) zQ= -1.7 zK= -1.4
+L12 | h0(role-1.0) zQ= +1.6 zK= +1.7 | h1(role+1.0) zQ= -0.8 zK= -0.8 | h2(role+1.0) zQ= +4.3 zK= -1.3 | h3(role+1.0) zQ= +3.3 zK= -1.2
+L13 | h0(role+1.0) zQ= +9.4 zK= +0.6 | h1(role+1.0) zQ= -1.3 zK= -0.3 | h2(role+1.0) zQ= -1.6 zK= -2.3 | h3(role-1.0) zQ= +0.2 zK= +3.6
+L14 | h0(role+0.2) zQ= -6.8 zK= +3.8 | h1(role+1.0) zQ=+15.9 zK= -2.7 | h2(role+1.0) zQ= +2.2 zK= +6.4 | h3(role+0.8) zQ= +1.4 zK= +5.3
+L15 | h0(role+1.0) zQ= +0.9 zK= +2.6 | h1(role-1.0) zQ= +1.8 zK= +5.9 | h2(role+1.0) zQ= -1.2 zK= -0.6 | h3(role+1.0) zQ= +2.6 zK= -2.1
+L16 | h0(role+0.3) zQ= -0.9 zK= -3.0 | h1(role+1.0) zQ= +3.4 zK= -1.7 | h2(role+1.0) zQ= +1.3 zK= +0.5 | h3(role+1.0) zQ= -0.3 zK= -2.2
+L17 | h0(role+1.0) zQ= +0.3 zK= -1.5 | h1(role+1.0) zQ= +0.1 zK= +6.8 | h2(role-1.0) zQ= -1.1 zK= +3.9 | h3(role-0.8) zQ= -1.8 zK= -7.5
+
+```

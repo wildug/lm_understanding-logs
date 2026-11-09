@@ -1,0 +1,54 @@
+OUTPUT of run 36 of at most 60:
+```
+L15h0 dW_Q comp0 (s=7.006):
+   Q+ [' Fahrenheit', ' atteint', 'ahren', ' DOE', 'alupe', ' alcance', ' accomplishment', 'ishop', ' accompl', ' parabola']
+   -> K+ ['Curve', ' mascara', ' Curve', ' Vessel', ' Lighthouse', ' Scenario', 'ableView', ' Alphabet', ' whisky', ' Cruise']
+   Q- [' Tank', 'Tank', ' cheque', ' harbour', ' cereals', ' Luh', ' Lig', 'dings', ' selector', ' organised']
+   -> K- ['anggap', 'bei', ' del', ' o', 'alan', 'nya', ' None', ' perceived', ' quelli', 'asih']
+L15h0 dW_Q comp1 (s=3.374):
+   Q+ [' cine', 'ashions', 'rapes', ' Cap', ' Story', ' Window', ' Tac', 'xt', ' talk', ' Pic']
+   -> K+ [' circunstancias', 'seo', ' cuad', ' razones', 'vore', ' solicitud', 'lje', ' individuo', ' celu', ' nuevamente']
+   Q- ['anoi', 'Ingredient', 'ATOM', ' dumbbell', 'dumbbell', 'optimizer', 'Ingredients', ' positron', ' pests', ' adenos']
+   -> K- [' pollution', ' industrial', ' excess', ' Trans', ' Pollution', ' heavy', ' factories', ' consumption', ' river', ' absor']
+L15h1 dW_Q comp0 (s=5.694):
+   Q+ ['Documentation', ' doss', 'documentation', ' documentation', 'emplate', ' cline', ' spieg', ' cliffs', ' circumstance', ' XK']
+   -> K+ [' mascara', 'ableView', ' Lens', ' Scenario', ' cruises', ' fishery', ' Vessel', ' Exit', ' Lever', ' Lighthouse']
+   Q- [' gameplay', ' PlayStation', ' Infrared', ' oyun', 'anoi', ' Hollow', ' Spiel', ' savory', ' juegos', 'SPACE']
+   -> K- [' o', ' del', ' fordi', ' perceived', ' minuto', 'None', ' quelli', ' None', 'thirds', 'del']
+L15h1 dW_Q comp1 (s=3.511):
+   Q+ [' respiration', ' transduction', 'illum', ' sentido', 'invariant', ' artistic', ' passant', ' pushbutton', ' sebab', ' togg']
+   -> K+ [' Lake', ' O', ' Sun', ' sea', ' LED', ' River', ' lake', ' river', ' Med', ' Star']
+   Q- [' Ary', 'prep', 'Prep', 'Ary', ' prep', ' Prep', ' Strat', ' musul', ' Nuk', ' Estr']
+   -> K- ['ajaran', ' subir', ' propiedades', ' ases', ' estrat', ' normativa', ' Stowe', ' defam', 'noduch', ' szak']
+L15h3 dW_Q comp0 (s=5.366):
+   Q+ ['acier', ' Vine', ' rendimiento', ' Cinematic', ' cine', ' Watts', ' Driver', 'strate', ' vite', ' Industries']
+   -> K+ [' del', ' de', ' of', ' da', ' les', ' el', ' len', ' quer', ' ng', ' della']
+   Q- ['doll', ' Toys', 'replace', ' toys', 'confirm', ' lowercase', ' randomized', ' centralized', ' pediatric', 'icao']
+   -> K- [' Outfit', ' Verify', 'anking', ' Scenario', ' Flip', ' Surge', ' Strait', 'lemish', ' Beans', 'Flip']
+L15h3 dW_Q comp1 (s=4.842):
+   Q+ ['Justice', 'Madison', ' Justice', 'Solve', ' Solve', ' propor', 'Illinois', ' Syracuse', ' justice', ' Bloomington']
+   -> K+ [' antibiotic', ' Lighthouse', ' Vessel', ' mascara', ' fishermen', ' diarr', ' Antib', ' Alphabet', 'ableView', ' fishery']
+   Q- [' criter', ' rubble', 'arrer', 'ensitive', 'cipline', ' pelig', 'uation', 'marking', ' eclectic', 'igraphic']
+   -> K- ['asih', 'afa', 'eight', ' perceived', 'inci', ' fordi', 'alan', 'genden', ' quelli', ' gefunden']
+L8h0 dW_Q comp0 (s=2.125):
+   Q+ [' games', ' igre', ' toys', 'anken', 'idazole', ' Saturn', 'seven', ' diez', ' juegos', ' Rover']
+   -> K+ [' crash', ' leisure', ' violent', ' crashing', ' depress', ' eight', ' Atl', ' canvas', ' abstract', 'frontal']
+   Q- [' deserve', ' deserves', ' particulier', ' hubiera', 'rization', ' Kobe', ' subclass', ' szak', ' Ibn', 'recipient']
+   -> K- [' encuent', 'ratulations', 'chtenstein', ' Wouldn', ' Zacks', ' brazil', 'indications', ' transfected', ' favorito', 'hObject']
+L8h0 dW_Q comp1 (s=1.798):
+   Q+ [' passengers', ' gases', ' smoking', 'Passengers', ' collecting', ' transportation', ' three', ' emission', ' transports', ' therm']
+   -> K+ [' neither', ' only', ' reconstit', 'cursion', 'between', 'cerpt', ' liquidation', 'iential', ' contemplated', 'only']
+   Q- [' tejido', 'eserc', ' fronte', ' Boden', 'seye', 'roir', 'elho', ' territorio', ' apoio', 'ifolium']
+   -> K- ['sti', 'safe', 'Paris', 'va', ' Stuttgart', ' bip', ' batt', ' Silver', 'loop', ' Smith']
+L7h2 dW_Q comp0 (s=2.650):
+   Q+ ['roir', 'folio', 'adients', ' tejido', 'ettings', ' sudut', ' szak', ' pessoal', ' encima', ' apni']
+   -> K+ ['hten', ' dict', ' penal', ' variance', 'sent', ' warning', ' throwing', ' mosque', ' przet', 'pto']
+   Q- [' Saturn', 'seven', ' diesel', ' nine', ' propane', ' cylind', ' eight', ' gases', ' six', ' gas']
+   -> K- ['uzzi', 'nection', ' camar', 'ucle', 'Handsome', 'uable', 'ivari', 'abler', 'uus', ' vode']
+L7h2 dW_Q comp1 (s=2.130):
+   Q+ [' entradas', ' sorpresa', ' doz', 'veld', 'zac', 'plist', ' coche', 'pc', ' boulders', ' multe']
+   -> K+ ['anagram', ' furnace', 'dish', 'anato', 'chsel', 'afa', 'PPP', 'geme', 'azione', ' diput']
+   Q- [' weld', ' demand', ' subcontract', ' irradi', ' wage', ' sweat', 'neighbor', ' welding', ' Meri', ' Notre']
+   -> K- [' Footage', ' curva', 'levance', 'nosis', ' Kaltura', ' teknologi', ' Lauderdale', ' margins', 'ijl', ' relic']
+
+```

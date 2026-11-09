@@ -1,0 +1,8 @@
+OUTPUT of run 57 of at most 60:
+```
+50 pairs
+FACT all: full +1.41 | boot mean +1.56 sd 1.70 frac>0 0.75
+FACT late13-17: full +2.00 | boot mean +1.26 sd 1.60 frac>0 0.75
+FACT mid6-12: full +0.20 | boot mean +0.52 sd 1.56 frac>0 0.62
+
+```

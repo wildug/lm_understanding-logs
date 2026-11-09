@@ -1,0 +1,9 @@
+OUTPUT of run 33 of at most 60:
+```
+short 2-10 vs long 20-64: T=+11.86 perm-p(two-sided)=0.062 | drop (7, 1): T=+9.75 p=0.086 | spearman rho=+0.391
+short 4-16 vs long 24-96: T=+8.06 perm-p(two-sided)=0.189 | drop (7, 1): T=+6.36 p=0.265 | spearman rho=+0.268
+short 6-20 vs long 32-128: T=+4.22 perm-p(two-sided)=0.490 | drop (10, 0): T=+5.80 p=0.314 | spearman rho=+0.115
+short 1-8 vs long 16-48: T=+12.67 perm-p(two-sided)=0.040 | drop (9, 1): T=+10.43 p=0.066 | spearman rho=+0.385
+short 4-16 vs long 48-128: T=+7.35 perm-p(two-sided)=0.289 | drop (7, 1): T=+5.40 p=0.377 | spearman rho=+0.226
+
+```

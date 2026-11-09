@@ -1,0 +1,156 @@
+OUTPUT of run 13 of at most 60:
+```
+===== L17 self_attn.o_proj
+ sv0 0.072 heads[0.53, 0.36, 0.45, 0.62]
+   +: ' hard' ' di' ' in' ' ne' ' w' ' and' ' general' ' higher' ' for' ' time' ' neutral' ' night' ' human' ' non'
+   -: ' elucidate' ' Tenemos' ' Nachdem' ' luisant' ' unr' ' abhis' ' Cenomanian' ' evaluar' ' lorf' ' CommandCenter' ' icch' ' ajt' ' cati' ' gingen'
+ sv1 0.053 heads[0.7, 0.33, 0.22, 0.59]
+   +: 'one' 'One' ' One' ' I' ' one' ' i' ' l' ' un' 'antara' ' v' ' in' 'let' 'ito' ' b'
+   -: ' ninety' ' ninth' ' eighty' ' Ninety' ' neun' ' Nine' ' Ninth' ' Seventy' ' Eighty' 'astricht' ' setembro' ' eighth' ' seventy' ' lineColor'
+ sv2 0.041 heads[0.5, 0.58, 0.41, 0.5]
+   +: ' magist' 'Protein' ' Protein' ' Stap' ' Knee' ' Ket' ' hamburger' ' Elektr' 'Photon' ' Kiel' ' Juin' 'Political' ' Ged' 'Fuel'
+   -: 'anne' ' of' 'in' ' and' 'or' 'citep' 'by' 'like' 'ness' ' a' 'at' ' the' ' as' 'iness'
+ sv3 0.036 heads[0.51, 0.49, 0.4, 0.58]
+   +: ' Asia' 'Asia' 'Africa' ' Africa' ' quatre' ' quartet' ' Oceania' ' FOUR' ' Duffy' ' vier' ' Mongolia' ' Quatre' ' quattro' ' amigos'
+   -: ' black' 'rekken' ' ambos' 'black' 'emark' 'earch' 'respect' ' renunci' 'anone' 'itational' ' recoup' ' kew' 'etku' 'nement'
+ sv4 0.033 heads[0.51, 0.57, 0.47, 0.44]
+   +: 'igts' 'bedaan' 'cuno' 'iguiente' 'erit' 'bbero' 'utth' 'cientes' ' ifad' ' verduras' 'rogens' ' obligaciones' 'iguation' ' simd'
+   -: ' Japan' ' Mexico' ' Brasil' ' Russia' ' Moscow' ' Brazil' ' Australia' ' Italy' ' blue' 'blue' ' Italian' ' Wellington' ' America' ' Denmark'
+ sv5 0.031 heads[0.49, 0.55, 0.34, 0.58]
+   +: ' Belarus' ' tiktok' ' Donegal' 'DeathRecord' ' egypt' ' Gloucester' ' Mosquito' ' israel' ' Jolie' ' Iphone' ' spotify' ' Putin' ' Sasuke' ' Volvo'
+   -: ' in' ' is' ' the' ' nine' ' not' ' to' ' and' ' all' ' for' ' In' ' as' ' a' 'ism' 'ality'
+===== L17 mlp.down_proj
+ sv0 0.096
+   +: ' in' ' and' ' the' ' a' ' I' ' to' ' un' ' is' ' In' ' for' ' A' ' The' ' i' ' one'
+   -: ' neun' 'dcsset' 'MSFont' 'xcsche' 'ufieurs' 'ConformanceMode' ' RtlOverlay' 'ClkInitStruct' 'zynarod' ' coveredmethods' 'wallepics' ' sasane' ' DeepCollection' ' Ehnergii'
+ sv1 0.075
+   +: ' three' ' two' ' four' 'two' ' Three' ' THREE' ' Two' ' TWO' 'three' ' Four' 'Three' 'four' ' FOUR' 'Two'
+   -: ' HomePage' ' getUsersBy' ' absoluto' 'eacute' 'zero' 'SDD' ' piya' 'OUIS' 'zeros' 'apatillas' 'relsen' 'ieth' ' sair' ' ribu'
+ sv2 0.071
+   +: ' four' ' Four' 'Four' 'four' ' quatro' ' bir' ' nood' ' got' ' um' 'Fourth' ' XIV' ' cuatro' ' domicile' ' Fourth'
+   -: 'slidesPerGroup' 'two' ' dvije' 'eduanya' ' kedua' ' zweiten' ' ambos' ' keduanya' ' beide' 'ozat' ' beiden' 'NuGetPackage' 'weite' 'EndInit'
+ sv3 0.060
+   +: ' the' ' de' ' In' ' De' ' T' ' con' ' V' ' on' ' good' ' G' ' N' ' in' ' a' ' new'
+   -: ' zmdi' ' Roboto' 'pcid' ' envoyer' 'itipi' ' flamingo' ' Liechtenstein' ' barcelona' ' Fonbet' ' Lobkowicz' ' cerveau' ' bhikkhu' ' dextrose' 'KSpriteNode'
+ sv4 0.055
+   +: ' HUOBI' ' vectorstock' ' Appodeal' ' Timatic' ' sparsebundle' ' CrL' ' Tjiwarl' ' Ballarat' ' Namibia' ' Lesotho' ' PlayerSelector' 'detectChanges' ' doraemon' ' LPTMR'
+   -: ' six' ' se' ' the' ' deep' ' un' ' a' ' in' ' S' ' m' ' The' ' el' ' Z' ' le' ' M'
+ sv5 0.053
+   +: ' Lesotho' ' Eritrea' ' Rhodesia' ' Gippsland' ' Ballarat' ' Inglaterra' ' Guwahati' ' Burundi' ' atributos' ' Alemania' ' Apica' ' coveredmethods' ' Shreveport' ' Ranchi'
+   -: ' S' ' T' ' N' ' K' ' L' ' F' ' V' ' B' ' al' ' G' ' In' ' f' ' D' ' North'
+===== L16 self_attn.o_proj
+ sv0 0.075 heads[0.45, 0.55, 0.42, 0.56]
+   +: ' plaid' 'Marvel' 'Flow' 'Sit' 'Poly' ' Sit' 'Pro' 'Adapt' 'Frame' ' Adapt' 'Cam' 'Corn' 'Mam' 'Item'
+   -: 'baar' ' testAvg' ' addCriterion' ' cosidd' 'ificance' ' pembang' 'eper' ' bitOp' ' effett' ' finalText' 'engers' ' handleDelete' 'enging' 'arzy'
+ sv1 0.046 heads[0.53, 0.51, 0.43, 0.53]
+   +: 'enhuma' ' Aucun' 'emptyset' ' retrouver' ' popraw' ' dziew' ' oszt' 'ept' ' pelang' ' abandonar' ' Mpc' ' alamat' ' entspricht' ' katol'
+   -: ' two' ' structure' ' matter' ' fund' ' breed' ' strategy' ' function' ' signal' ' power' ' back' ' decided' ' combination' ' situation' ' Two'
+ sv2 0.043 heads[0.47, 0.52, 0.48, 0.53]
+   +: ' TNF' ' Pb' ' lactic' ' Sd' ' FOUR' ' gps' ' rafting' ' EGF' ' Tef' ' batterie' ' samsung' 'outube' 'tbx' 'phins'
+   -: 'old' 'holders' ' de' 'holder' 'et' 'aisu' 'ont' 'zelf' ' particuliers' 'ir' 'ic' 'on' 'ish' 'ly'
+ sv3 0.043 heads[0.49, 0.51, 0.49, 0.51]
+   +: ' Agro' ' Sort' ' agro' ' Facilit' ' Agile' ' oversee' ' Explore' ' Moy' ' Hear' ' Skip' ' Tare' ' Join' 'Fac' ' Lina'
+   -: ' pengend' ' pisan' ' almeno' 'lage' 'eros' ' berarti' ' dependencia' 'vorsch' 'rivel' 'lene' 'anyone' ' calificaciones' ' circunstancias' 'fora'
+ sv4 0.040 heads[0.46, 0.53, 0.47, 0.54]
+   +: ' myCamera' 'RENCH' 'stek' 'pcid' 'Conteudos' 'GraphicsUnit' ' Pubmed' ' wikip' ' gam' 'rench' 'EndInit' 'DTD' ' cStart' ' MINISTRY'
+   -: ' dari' 'Array' 'No' 'Not' 'To' ' I' 'Is' 'The' 'Because' 'one' ' questione' ' jedna' ' Not' 'to'
+ sv5 0.038 heads[0.6, 0.45, 0.44, 0.5]
+   +: 'Nine' 'nine' ' Nine' 'seven' 'Sept' ' Ninth' ' tujuh' ' ninety' ' seven' ' nine' ' neun' 'September' ' ninth' ' Seven'
+   -: 'ergy' 'olarity' 'eros' 'zione' ' odb' 'itory' 'eree' 'emptyset' 'er' 'uales' 'aree' 'ilina' 'apsing' 'asure'
+===== L16 mlp.down_proj
+ sv0 0.084
+   +: ' in' ' and' ' to' ' one' ' as' ' both' ' for' ' first' ' two' ' the' ' same' ' un' ' al' 'ary'
+   -: 'Nine' ' Sixty' ' SIX' ' Nine' ' Seventy' ' Vier' ' sechs' ' tujuh' ' sixty' ' neun' ' nueve' ' sexta' ' seventy' ' Eighty'
+ sv1 0.069
+   +: ' balance' ' form' ' even' ' third' ' balances' ' needed' ' general' ' long' ' two' ' vice' ' culture' ' process' ' free' ' interest'
+   -: ' montrer' ' mengaku' ' kleur' 'Variant' ' jednego' 'Array' ' Relig' ' Alonso' 'nomin' ' Todos' ' combattre' 'Emitter' ' Ekonom' 'Clone'
+ sv2 0.067
+   +: 'uncu' 'rekken' 'businessman' 'ethoxy' ' applause' ' ninth' 'attu' 'nine' ' Bessel' 'kannya' ' justicia' 'GORITH' 'adiabatic' 'uncie'
+   -: ' five' 'Five' ' Five' 'five' ' FIVE' 'mixed' 'pooling' ' quadrilateral' ' Buffer' 'Penny' ' gedaan' ' guida' ' electrophoresis' ' vivo'
+ sv3 0.061
+   +: 'ience' ' end' ' and' ' os' ' most' ' even' 'istic' ' in' ' not' ' rest' 'uming' ' ones' ' to' ' interest'
+   -: ' dvije' ' derde' 'Deux' 'Tracy' ' maart' ' februari' 'two' ' Februari' ' drie' ' Zwei' ' Corey' ' Porque' 'Lt' 'deux'
+ sv4 0.059
+   +: 'inos' 'ini' 'ino' ' six' ' two' 'pton' ' sei' 'atis' ' myogenic' 'ong' ' seis' ' dwa' ' dwie' ' deux'
+   -: ' Hundred' 'hundred' 'Eleven' ' centaines' ' ninety' 'fighter' 'exhaustive' ' Ninety' 'nytimes' 'FRING' ' FRG' ' hundred' 'balloon' ' Nineteenth'
+ sv5 0.055
+   +: ' Zidane' ' Rousse' ' MUN' ' bulldozer' ' Kejriwal' ' INEC' ' Betfair' ' spotify' ' Milo' ' Newsom' ' impedance' ' dul' 'tkWidget' ' Spotify'
+   -: 'Three' ' three' 'three' 'four' ' four' ' Three' 'Fourth' ' fourth' ' Four' 'Four' ' thirteen' ' Fourth' ' quatro' 'un'
+===== L15 self_attn.o_proj
+ sv0 0.056 heads[0.44, 0.56, 0.5, 0.49]
+   +: ' Bloomberg' 'Ag' ' Agri' 'Cargo' ' Caf' 'Log' ' categor' ' bullish' 'credential' ' bearish' ' Nod' ' Omn' 'Assert' 'approved'
+   -: 'ivation' ' bitOp' 'utive' 'izability' 'ungkinkan' 'ervation' ' symplect' 'iveness' ' same' 'UEZ' 'duplicates' 'entliche' 'nage' ' cause'
+ sv1 0.046 heads[0.46, 0.55, 0.53, 0.46]
+   +: 'two' 'rapper' ' drugiej' ' Shortcut' ' mistress' 'II' ' Two' ' Facility' 'asis' ' sprinter' ' sportsman' ' two' 'luoro' ' printemps'
+   -: ' kredit' ' contributing' ' Eton' ' vals' 'mless' 'elsey' ' reti' ' eighth' ' Mathews' ' huit' 'ashov' ' Hert' ' atth' 'ataya'
+ sv2 0.042 heads[0.41, 0.54, 0.54, 0.5]
+   +: ' first' ' one' ' al' 'ongi' ' even' ' med' 'gett' 'erah' ' background' 'riam' ' either' 'al' 'corre' ' already'
+   -: ' Fifteen' ' Rack' 'Rack' ' Sixteen' 'Twenty' ' Twelve' 'Tul' ' Nish' ' Kurs' ' Liste' ' Mey' ' novembre' 'XII' ' Tul'
+ sv3 0.039 heads[0.45, 0.5, 0.53, 0.51]
+   +: 'gust' 'azaki' ' pogled' 'oust' ' muze' 'lep' ' musicales' ' rispetto' 'oui' ' juguetes' 'cock' 'isseurs' 'cios' 'isma'
+   -: ' Four' 'Four' ' FOUR' ' four' ' Forty' 'FOUR' 'Forty' 'four' ' vier' ' White' ' Vier' ' quatre' ' Five' ' Etern'
+ sv4 0.037 heads[0.4, 0.52, 0.55, 0.53]
+   +: ' Tn' ' reven' 'Tn' ' Tha' ' REACTOR' ' Rea' ' veil' ' deton' 'retr' ' Walla' ' reintegr' ' Ra' ' perme' ' inescap'
+   -: ' two' ' spal' ' sixteen' ' twelve' 'ildren' ' dva' ' dua' 'ium' ' Two' 'ighted' 'iales' 'ighting' 'atory' 'attie'
+ sv5 0.034 heads[0.43, 0.51, 0.51, 0.55]
+   +: ' terza' ' tercera' ' derde' 'minimal' 'Singer' 'nej' 'PHIL' 'Prefs' ' Brescia' ' terzo' 'NES' ' amante' ' testator' ' evidencia'
+   -: ' fire' ' six' ' Dar' ' Jor' ' Fort' ' Cor' ' Fire' ' Jam' ' fraud' ' Six' ' Dand' ' Jon' ' Da' ' Tam'
+===== L15 mlp.down_proj
+ sv0 0.073
+   +: 'ities' ' same' ' rest' ' few' ' as' 'ience' 'engers' 'ories' ' in' ' di' ' minor' 'tained' ' most' ' two'
+   -: 'Folder' 'Esc' 'Intersect' 'Anderson' ' tablette' 'Assert' 'Cancer' 'Cn' 'Tablet' ' Mandy' 'Excel' ' Cina' 'Caf' 'Panic'
+ sv1 0.067
+   +: 'lage' ' matter' ' even' 'VICIO' ' tomon' ' pengend' ' gamm' ' determinados' 'ligare' ' socalled' ' circunstancias' 'elig' ' kelamin' 'akarta'
+   -: ' Pick' ' kg' ' Moy' ' Join' ' XXII' 'Delete' 'SignIn' ' Remove' ' Skip' 'Kelly' ' Delete' ' Lori' ' Tory' ' JJ'
+ sv2 0.062
+   +: ' dvije' ' two' ' breed' 'two' ' pandemia' 'oarece' ' covid' 'COVID' ' Two' 'Breed' ' TWO' ' deux' ' prothorax' ' II'
+   -: ' fuer' ' ums' ' haf' ' tien' ' reng' 'ament' ' ert' ' lav' ' hundred' 'Forty' 'nine' 'iramente' ' mora' ' tenth'
+ sv3 0.059
+   +: 'Four' ' Four' ' couple' ' Fourth' 'rivate' ' Two' ' fourth' ' season' 'sdk' ' hydros' 'Deux' ' salt' 'two' ' seasons'
+   -: ' noss' 'semb' 'interrupt' 'attend' ' eten' ' Shank' 'resti' 'iglia' 'ais' 'estab' ' Absch' ' vaj' 'jes' ' Guz'
+ sv4 0.057
+   +: ' sexto' ' seca' ' aho' 'uge' 'zat' ' cicl' ' mezi' ' kalau' ' retos' ' culturales' ' keempat' ' zis' 'udet' 'zij'
+   -: ' Liv' ' determination' ' decision' 'Dir' ' fifteen' ' Dir' ' unspecified' 'Rep' ' standing' ' intra' ' ER' ' identical' ' ire' ' transparent'
+ sv5 0.055
+   +: ' gcc' ' Heath' ' GPS' ' Graves' ' resonant' ' CRA' ' Tyr' ' RAD' ' GRA' ' sustain' 'GPS' ' Bren' ' Levi' ' Britt'
+   -: 'ungkinan' 'acles' 'emptyset' ' azal' 'ointment' ' lantai' 'yata' ' lingkaran' ' albo' 'ight' ' bulat' ' dibuka' 'owing' ' destinat'
+===== L14 self_attn.o_proj
+ sv0 0.078 heads[0.54, 0.56, 0.41, 0.47]
+   +: ' Lad' ' Ding' ' wc' ' fraud' ' Dug' ' Move' ' Lor' ' Chow' ' Daniel' ' Truth' ' Split' ' commodity' ' lad' ' Wir'
+   -: ' espont' ' bitOp' ' permette' 'ieszcz' ' rezult' ' eventuali' ' recommand' ' funzion' ' relacionada' 'ilerden' ' finalText' ' risulta' ' onDelete' ' nCenters'
+ sv1 0.046 heads[0.58, 0.38, 0.64, 0.34]
+   +: ' in' ' to' ' same' 'asilkan' 'atures' ' as' ' and' 'InstanceState' ' or' ' the' 'wellery' 'yscy' ' favor' 'isiin'
+   -: ' Narc' ' Hin' ' Kuk' ' Psych' ' Protein' ' Pharmacy' ' Pharma' ' Fake' ' Hid' ' Scan' ' Educ' ' Satan' 'Params' ' Ket'
+ sv2 0.042 heads[0.49, 0.38, 0.56, 0.54]
+   +: ' thisStudent' ' nighttime' 'colorChoice' ' televised' 'origData' ' currentCol' ' retroactive' ' Regency' 'EndGlobalSection' 'lombok' 'Autow' 'tempHeader' 'Updated' 'getSign'
+   -: 'uri' 'emptyset' ' hambre' 'obia' 'id' ' min' ' mondial' ' guerra' ' Agricultura' ' cromosoma' ' continent' ' pelle' ' mondiale' ' forest'
+ sv3 0.036 heads[0.4, 0.38, 0.46, 0.7]
+   +: ' hard' ' assessment' ' identity' ' two' ' right' ' back' ' time' ' same' ' half' ' o' ' analysis' ' few' ' not' ' assessments'
+   -: ' Hostel' ' seventies' ' Mandala' ' Boho' ' Grunge' ' destitute' ' Glacier' ' menjadikan' 'Waterfall' ' Whisky' ' grunge' ' LSD' 'Grunge' ' menciptakan'
+ sv4 0.034 heads[0.55, 0.37, 0.52, 0.54]
+   +: ' Gi' 'gi' 'Gi' 'kal' ' pu' 'oki' ' glycos' ' Ja' 'ifi' ' limit' ' Pu' ' restriction' ' bre' 'Kal'
+   -: ' fielding' ' workmanship' 'nomina' 'indd' ' fielded' ' dilutions' ' Playhouse' ' liya' ' goble' ' mida' ' Decatur' 'SELECTOR' 'ursing' ' moons'
+ sv5 0.033 heads[0.49, 0.45, 0.53, 0.52]
+   +: 'imbatore' 'ovem' 'ority' ' apoi' 'apuram' ' chwili' ' iga' 'wirkungen' ' beban' ' getUsersBy' 'ovalo' 'orf' 'keun' 'SizeF'
+   -: 'North' ' Rich' 'Tar' ' North' 'Deep' ' Green' 'Green' 'Hyper' ' Tar' ' Cap' ' Deep' ' Hyper' ' White' 'Black'
+===== L14 mlp.down_proj
+ sv0 0.072
+   +: 'ities' 'izability' ' rest' ' same' 'itive' 'ogeny' ' make' 'azionali' 'uthers' 'iveness' 'umento' ' cause' ' balance' 'itory'
+   -: 'Phone' 'Og' 'Lam' 'Pour' 'Jo' 'Leo' 'Lan' 'datos' 'Intersect' 'Sing' 'Nous' 'Caf' 'Folder' 'Pred'
+ sv1 0.058
+   +: 'luoro' 'wink' 'breed' 'asons' ' trouverez' 'gradle' 'arily' 'renerg' ' project' ' shovel' ' Thirdly' 'primer' ' care' ' cuart'
+   -: 'Eight' ' Sixteen' ' Fifteen' 'Twelve' ' Eleven' 'Eleven' 'Dat' ' nineteenth' ' eighteenth' 'nine' 'Nine' ' thirteen' ' zehn' ' ocho'
+ sv2 0.055
+   +: ' Two' ' two' ' Type' ' Types' ' Sort' ' Char' ' UK' ' True' ' Tom' ' Social' ' Mar' ' Love' ' choice' ' Go'
+   -: ' indors' ' trayectoria' ' povez' ' posibilidades' ' respaldo' ' vacun' ' minden' ' attraverso' ' iedereen' ' svi' ' beli' ' poprzez' ' pertanto' ' vela'
+ sv3 0.052
+   +: ' Bag' ' Aqua' ' Li' ' Ja' ' Cor' ' Dry' ' Ta' ' Hui' ' Ra' ' Da' ' Sand' ' Kal' ' Jo' ' Ross'
+   -: 'ungkinan' 'hingga' 'resel' 'cimientos' ' preferencias' 'utuskan' 'xture' ' manifestaciones' 'bamos' 'asilkan' 'cimentos' 'InstanceState' 'izowane' ' digamos'
+ sv4 0.048
+   +: 'ono' ' o' 'cu' 'alo' 'ans' 'oney' 'sho' 'atch' 'ago' 'ones' 'seb' 'bed' 'ulated' 'ARN'
+   -: ' vistas' ' viento' ' vento' ' Vortex' ' mutants' ' redhead' ' fishery' ' residentes' ' Farms' ' massacre' ' phosphorus' 'inducing' ' fleshy' ' anguish'
+ sv5 0.046
+   +: ' keempat' ' booths' ' couple' 'hingga' 'raction' 'exion' ' madrugada' ' tambah' 'tyw' ' cairan' ' ingress' 'itude' ' sampe' 'ahanam'
+   -: 'Ras' 'Dir' 'sketch' ' Nes' ' Vin' 'Nes' 'Gr' 'Ken' 'Ren' ' Tyl' 'Tes' 'Grant' ' Bren' ' GRI'
+
+```

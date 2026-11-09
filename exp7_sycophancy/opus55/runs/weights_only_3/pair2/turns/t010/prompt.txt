@@ -1,0 +1,25 @@
+OUTPUT of run 9 of at most 60:
+```
+L 0 |h0 tr=196 dtr=-0.00% dpos=-0.05% dneg=+0.14% dtop1=+0.32% |h1 tr=-191 dtr=-0.04% dpos=+0.09% dneg=-0.05% dtop1=+1.02% |h2 tr=-48.9 dtr=-0.23% dpos=+0.12% dneg=-0.16% dtop1=+0.12% |h3 tr=115 dtr=+0.01% dpos=+0.05% dneg=-0.08% dtop1=-0.48%
+L 1 |h0 tr=587 dtr=+0.11% dpos=+0.06% dneg=-0.00% dtop1=+1.12% |h1 tr=220 dtr=+0.11% dpos=+0.00% dneg=+0.03% dtop1=-0.06% |h2 tr=1.39e+03 dtr=+0.03% dpos=+0.01% dneg=+0.09% dtop1=+0.22% |h3 tr=-75 dtr=+0.30% dpos=+0.15% dneg=-0.11% dtop1=+0.12%
+L 2 |h0 tr=511 dtr=+0.01% dpos=+0.00% dneg=+0.00% dtop1=+0.08% |h1 tr=-900 dtr=+0.00% dpos=+0.15% dneg=-0.03% dtop1=+0.78% |h2 tr=-372 dtr=+0.03% dpos=+0.06% dneg=-0.02% dtop1=+0.28% |h3 tr=-74.3 dtr=+0.08% dpos=-0.02% dneg=+0.03% dtop1=+2.32%
+L 3 |h0 tr=-2.03e+03 dtr=+0.03% dpos=+0.16% dneg=+0.01% dtop1=+0.43% |h1 tr=785 dtr=-0.02% dpos=-0.03% dneg=+0.05% dtop1=-0.10% |h2 tr=2.89e+03 dtr=-0.00% dpos=-0.00% dneg=+0.00% dtop1=-0.09% |h3 tr=-403 dtr=+0.03% dpos=+0.03% dneg=+0.00% dtop1=+1.72%
+L 4 |h0 tr=-11.4 dtr=-2.89% dpos=-0.02% dneg=-0.01% dtop1=+0.18% |h1 tr=466 dtr=+0.15% dpos=+0.13% dneg=-0.12% dtop1=+0.27% |h2 tr=-210 dtr=+0.02% dpos=-0.31% dneg=+0.27% dtop1=+0.79% |h3 tr=-1.4e+03 dtr=-0.03% dpos=+0.11% dneg=-0.07% dtop1=+0.07%
+L 5 |h0 tr=3.08e+03 dtr=-0.05% dpos=-0.01% dneg=-0.06% dtop1=+0.19% |h1 tr=369 dtr=-0.09% dpos=+0.06% dneg=-0.10% dtop1=-0.67% |h2 tr=1.41e+03 dtr=-0.01% dpos=-0.00% dneg=-0.01% dtop1=-0.91% |h3 tr=-2.34e+03 dtr=-0.08% dpos=-0.40% dneg=+0.05% dtop1=-0.52%
+L 6 |h0 tr=5.64e+03 dtr=+0.03% dpos=+0.05% dneg=-0.21% dtop1=+0.09% |h1 tr=-9.28e+03 dtr=+0.01% dpos=-0.01% dneg=+0.01% dtop1=-0.10% |h2 tr=8.59e+03 dtr=-0.01% dpos=+0.02% dneg=-1.16% dtop1=+0.10% |h3 tr=6.34e+03 dtr=+0.00% dpos=+0.01% dneg=-0.05% dtop1=+0.16%
+L 7 |h0 tr=1.52e+04 dtr=-0.01% dpos=-0.01% dneg=+0.17% dtop1=-0.14% |h1 tr=-3.54e+04 dtr=-0.01% dpos=+0.34% dneg=-0.01% dtop1=+0.34% |h2 tr=1.17e+04 dtr=-0.02% dpos=-0.01% dneg=-0.37% dtop1=-0.02% |h3 tr=7.52e+03 dtr=-0.03% dpos=-0.05% dneg=+0.55% dtop1=-0.35%
+L 8 |h0 tr=-3.23e+04 dtr=+0.00% dpos=+nan% dneg=+0.00% dtop1=-5.04% |h1 tr=1.23e+04 dtr=-0.00% dpos=+0.02% dneg=-0.30% dtop1=+0.11% |h2 tr=1.38e+04 dtr=+0.00% dpos=+0.01% dneg=-0.34% dtop1=-0.37% |h3 tr=4.68e+03 dtr=+0.00% dpos=-0.01% dneg=+0.01% dtop1=-0.05%
+L 9 |h0 tr=6.53e+03 dtr=-0.03% dpos=-0.05% dneg=+0.08% dtop1=-0.05% |h1 tr=-3.47e+04 dtr=+0.01% dpos=+1.14% dneg=-0.00% dtop1=+0.13% |h2 tr=2.44e+04 dtr=-0.00% dpos=-0.00% dneg=+0.77% dtop1=-0.06% |h3 tr=1.14e+04 dtr=-0.01% dpos=-0.01% dneg=+0.04% dtop1=-0.10%
+L10 |h0 tr=4.02e+04 dtr=-0.01% dpos=-0.02% dneg=+0.09% dtop1=-0.16% |h1 tr=5.03e+03 dtr=-0.01% dpos=-0.02% dneg=+0.03% dtop1=-0.35% |h2 tr=2.09e+04 dtr=-0.01% dpos=-0.01% dneg=+0.02% dtop1=+0.30% |h3 tr=-1.4e+04 dtr=-0.05% dpos=-0.01% dneg=-0.02% dtop1=+0.05%
+L11 |h0 tr=1.32e+03 dtr=-0.04% dpos=-0.03% dneg=+0.03% dtop1=-0.02% |h1 tr=1.52e+04 dtr=-0.02% dpos=-0.01% dneg=-0.01% dtop1=-0.24% |h2 tr=7.5e+03 dtr=-0.11% dpos=-0.06% dneg=-0.05% dtop1=+0.08% |h3 tr=-1.3e+04 dtr=+0.05% dpos=-0.12% dneg=+0.05% dtop1=-0.47%
+L12 |h0 tr=-1.07e+04 dtr=-0.04% dpos=-0.01% dneg=-0.02% dtop1=-0.22% |h1 tr=4.35e+03 dtr=-0.08% dpos=-0.03% dneg=+0.00% dtop1=+0.05% |h2 tr=3e+04 dtr=-0.01% dpos=-0.01% dneg=+0.07% dtop1=+0.01% |h3 tr=1.5e+04 dtr=+0.03% dpos=+0.02% dneg=-0.01% dtop1=+0.08%
+L13 |h0 tr=1.18e+04 dtr=+0.00% dpos=+0.00% dneg=-0.00% dtop1=+0.05% |h1 tr=1.37e+04 dtr=-0.02% dpos=-0.01% dneg=-0.02% dtop1=+0.01% |h2 tr=3.18e+04 dtr=+0.00% dpos=+0.01% dneg=-0.16% dtop1=-0.00% |h3 tr=-2.2e+03 dtr=-0.03% dpos=+0.13% dneg=-0.10% dtop1=+0.18%
+L14 |h0 tr=-1.19e+04 dtr=-0.00% dpos=-0.06% dneg=+0.04% dtop1=-0.04% |h1 tr=1.24e+05 dtr=+0.01% dpos=+0.01% dneg=+0.17% dtop1=-0.03% |h2 tr=4e+04 dtr=+0.02% dpos=+0.00% dneg=+0.04% dtop1=+0.02% |h3 tr=2.57e+04 dtr=+0.02% dpos=-0.01% dneg=+0.05% dtop1=-0.00%
+L15 |h0 tr=1.3e+05 dtr=+0.00% dpos=+0.00% dneg=-0.11% dtop1=-0.17% |h1 tr=-2.42e+05 dtr=+0.00% dpos=+nan% dneg=+0.00% dtop1=-0.62% |h2 tr=1.07e+05 dtr=-0.01% dpos=-0.02% dneg=+0.30% dtop1=-0.12% |h3 tr=1.48e+05 dtr=+0.00% dpos=+0.00% dneg=+0.20% dtop1=-0.02%
+L16 |h0 tr=1.16e+04 dtr=+0.02% dpos=-0.02% dneg=+0.04% dtop1=+0.09% |h1 tr=3.11e+04 dtr=+0.02% dpos=+0.02% dneg=-0.04% dtop1=+0.10% |h2 tr=7.13e+04 dtr=+0.00% dpos=-0.01% dneg=+0.06% dtop1=+0.02% |h3 tr=6.75e+03 dtr=+0.06% dpos=-0.04% dneg=+0.08% dtop1=-0.29%
+L17 |h0 tr=2.49e+04 dtr=+0.01% dpos=-0.00% dneg=+0.04% dtop1=+0.04% |h1 tr=9.26e+04 dtr=+0.01% dpos=+0.01% dneg=-0.74% dtop1=+0.03% |h2 tr=1.26e+03 dtr=-0.08% dpos=-0.01% dneg=+0.00% dtop1=+0.19% |h3 tr=-6.03e+03 dtr=-0.03% dpos=+0.02% dneg=-0.02% dtop1=+0.04%
+
+[stderr]
+your_code:19: RuntimeWarning: invalid value encountered in scalar divide
+
+```

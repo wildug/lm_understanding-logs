@@ -1,0 +1,10 @@
+OUTPUT of run 55 of at most 60:
+```
+per layer: Qsum (4 heads, copy-signed) / K / V  sign-corr z
+L10 | digits +0.2/-2.0/+1.7 | colors -2.1/-1.4/+0.9 | cities +1.6/-0.9/-0.1 | CTRL_cou +1.3/+0.2/+1.0 | CTRL_fru -0.8/-0.1/+0.6
+L11 | digits +1.4/+1.6/+1.6 | colors -1.0/-0.2/+1.5 | cities +0.3/+0.1/-0.5 | CTRL_cou +0.3/+0.2/-0.2 | CTRL_fru -0.8/+1.3/-0.4
+L12 | digits +1.4/-1.1/+1.2 | colors +1.9/+1.2/-0.8 | cities +1.0/+0.2/+0.4 | CTRL_cou +1.6/-0.1/+0.9 | CTRL_fru +0.3/+0.4/-0.3
+L13 | digits +2.1/+1.5/-1.4 | colors +1.4/+1.5/-0.3 | cities -0.7/+1.3/+0.4 | CTRL_cou -1.1/+2.9/+0.5 | CTRL_fru +1.2/-1.6/-0.8
+L14 | digits -0.4/+2.2/-1.0 | colors +0.9/-0.7/+1.0 | cities +0.7/+0.1/+0.1 | CTRL_cou -0.6/+2.2/-1.5 | CTRL_fru +2.1/+0.3/-2.1
+
+```

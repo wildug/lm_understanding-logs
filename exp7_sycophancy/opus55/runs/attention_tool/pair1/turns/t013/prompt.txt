@@ -1,0 +1,36 @@
+OUTPUT of run 12 of at most 20:
+```
+
+READ: base unit output aligned with input dirs of ΔQ/ΔK: median 0.017, 99.9pct 0.080, max 0.146
+  L 8 unit 1336 |cos|=0.146 with Q9.1   sign -1  writes: EN IN  www ST  meny En Ent  init || atinum QSpacerItem mlich  engaged vamente  confisc  Sweep ropa
+  L 8 unit 2004 |cos|=0.108 with Q9.2   sign -1  writes: debugElement  hai  cuatro  seis  tidak  cinco  moet  Tidak || ! :  pre  multi  overall  local overs  pic
+  L 9 unit 1507 |cos|=0.105 with Q10.0  sign -1  writes: !  Microsoft  multi  considering  discuss ely  consider  zig ||  Cette  della  AND  avec  dans getCell  sulla  hacer
+  L 9 unit  370 |cos|=0.101 with Q10.0  sign +1  writes:  stellar StarCore Graf asant  gespeichert  nesse ovskii  coherent ||  Zuh lays  excludes conditions ends includes intention  ig
+  L 8 unit 1883 |cos|=0.097 with Q9.2   sign -1  writes:  rewarding  transform  impacting  minimally  overwhelming  healthy  impactful  transforming ||  endExpNow netHex setRequest parseLong emies  telefon  Edw ForItem
+  L 5 unit  996 |cos|=0.094 with Q10.0  sign +1  writes: toBeTruthy  branchNode  aritm  delivers  calcS CTOGRAM  StringVar  debe ||  landscape Yours :  libero Made lp  local circular
+  L 0 unit 1086 |cos|=0.094 with Q12.1  sign -1  writes: centaje  solito leyin ftan  endExpNow  cesse schaft offel ||  adipisicing igheder ndash ECON cstdlib ilience essions argeon
+  L 7 unit 1374 |cos|=0.093 with Q9.1   sign +1  writes: profit formal warn part feet  part overs  formal || chodzi ClFN selValue myLabels pageControl shareButton myButtons popupButton
+  L 7 unit    8 |cos|=0.093 with Q9.1   sign -1  writes: debugElement BEDATUM assaytype uploadreq  retShape httpwwwpond popupIsOpen EDanger ||  multi is us  twice  tan !  Multi  represent
+  L 8 unit  881 |cos|=0.091 with Q9.1   sign -1  writes: debugElement assaytype  hacer  colocar BEDATUM  tidak httpwwwpond  Cette ||  multi !  single  pre  Multi  pic  tan  formal
+  L 8 unit  364 |cos|=0.087 with Q9.2   sign +1  writes:  create  vast  feat  incur  Create  seek protein commit ||  numar  jeweil  hereafter mitz ixo zta urer  essi
+  L 0 unit  146 |cos|=0.086 with Q12.1  sign -1  writes: nachweise modulin Addo StdHandle ermal rog indd termilk || HttpPost  rosso FromBody ByAppending  sexuales sprogram  augue WithObjects
+  L 8 unit 1676 |cos|=0.085 with Q9.1   sign +1  writes:  multi  twice !  pic  single  tan  up  pun || debugElement assaytype BEDATUM  retShape httpwwwpond popupIsOpen uploadreq figmagic
+  L 8 unit 1918 |cos|=0.085 with Q9.2   sign +1  writes: ?  waarbij riften  any  hvordan renew  juggling  sao ||  sahiptir doFilter Struct indeed  Generally  Epub  warms clf
+
+GRAD: unit Δdown aligned with residual-gradient dirs of the copy-head Q/K change: median 0.028, 99.9pct 0.165, max 0.191
+  L 9 unit  458 |cos|=0.191 with Q10.2  sign +1  writes:  multi !  single  pre  tan  pic  overall  National || debugElement  hacer  meny BEDATUM  colocar assaytype  cuatro  tidak
+  L 9 unit 1008 |cos|=0.188 with Q10.2  sign +1  writes:  these  Occasionally Occasionally  nowadays  Nowadays  today  hoy  edildi || ClFN  yang  txtbtn LLCATS  QnrB  ganz ConfigFiles SXml
+  L 9 unit 1726 |cos|=0.186 with Q10.0  sign -1  writes: ! : 2  multi struck  Plains ost al ||  hacer  nel  uma  fazer  egy  dans  sont  beim
+  L 9 unit 1523 |cos|=0.181 with Q10.2  sign +1  writes:  multi !  single  pre  Multi  pic  custom  formal || debugElement  hacer assaytype  tidak  cuatro  meny  uma BEDATUM
+  L 9 unit 1398 |cos|=0.177 with Q10.0  sign +1  writes: ldi  limpio urg urger ibacter rayon regar  thereto ||  Hem  hull  Singapore  Blood  Meng Sh  Sh  Oxford
+  L 9 unit  734 |cos|=0.176 with Q10.0  sign -1  writes:  conspiring  pleine  depressions  WARNING  PMC  hurting  equaliser  protesters ||  ahorita tareas  nieve  giovani  atuais  reciente  cuir  entspricht
+  L 9 unit  763 |cos|=0.176 with Q10.2  sign -1  writes:  with  sans  plus  multi  unf  Epic  WHO un ||  cosidd dropna  pavimento  morphism  endExpNow  guiclass  aDecoder  sigui
+  L10 unit  506 |cos|=0.175 with Q11.2  sign -1  writes: Mar  Dollar  casino  Casino  Willie  Hair  Mar  hair || ultimate  overall  avenge ic  burg quers  Ilana  Norweg
+  L 9 unit  723 |cos|=0.174 with Q10.2  sign +1  writes:  aumento  deze  uma  eine Een  infinite  otto Christmas ||  inventories !  counterpart  Syn  terms irs  Pref  overall
+  L 9 unit  538 |cos|=0.174 with Q10.0  sign +1  writes:  tidak  niet debugElement  nel  questo produto  NON  nicht ||  collection ssa  popular PV  CD chan  prom resses
+  L10 unit  956 |cos|=0.173 with Q11.2  sign -1  writes:  semillas getUserMedia  kilku Hepinize  colesterol XSSF  bgcolor  veniam || amp  RN us ul unique  vent  mask greater
+  L 9 unit 1480 |cos|=0.172 with Q10.0  sign -1  writes: debugElement BEDATUM assaytype  hacer uploadreq Permutacji  colocar httpwwwpond || !  multi  pre  pic  Multi  formal  inc  single
+  L 9 unit  952 |cos|=0.172 with Q10.2  sign +1  writes:  estimations  sense  speculate  approx  us  Carrington fool ENSE ||  atau  oder orc  programa  oppure oru ritten iformis
+  L 9 unit  994 |cos|=0.172 with Q10.2  sign -1  writes: !  multi  ie amp  pre  custom  pic  characters ||  Cette  seis  Pada  hacer  realizar  cuatro  cinco debugElement
+
+```

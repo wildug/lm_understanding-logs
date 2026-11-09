@@ -1,0 +1,7 @@
+OUTPUT of run 59 of at most 60:
+```
+V=mid: plus exact +3.45  plus +1 +3.21  plus -1 +2.69  plus +2 +2.37  minus exact +2.35  minus +1 +0.98  minus -1 +1.68  copy -0.01
+V=A: plus exact +3.68  plus +1 +3.58  plus -1 +2.89  plus +2 +2.26  minus exact +2.08  minus +1 +1.16  minus -1 +2.35  copy -0.04
+V=B: plus exact +3.32  plus +1 +3.30  plus -1 +2.56  plus +2 +1.86  minus exact +2.07  minus +1 +0.88  minus -1 +1.75  copy +0.04
+
+```

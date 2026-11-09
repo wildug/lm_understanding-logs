@@ -1,0 +1,26 @@
+OUTPUT of run 32 of at most 60:
+```
+L 0 H0: dself z  -2.0 (base cos +0.02, copy +0.48) H1: dself z  -0.6 (base cos +0.36, copy -1.13) H2: dself z  +1.0 (base cos +0.22, copy -0.11) H3: dself z  -3.0 (base cos +0.14, copy +0.25)
+L 1 H0: dself z  -0.5 (base cos -0.01, copy +0.19) H1: dself z  -0.7 (base cos +0.18, copy +0.05) H2: dself z  +0.0 (base cos +0.24, copy +0.26) H3: dself z  +0.3 (base cos +0.11, copy -0.02)
+L 2 H0: dself z  +1.2 (base cos +0.09, copy +0.29) H1: dself z  +0.2 (base cos +0.35, copy -0.45) H2: dself z  +0.4 (base cos +0.04, copy -0.18) H3: dself z  -1.6 (base cos -0.04, copy -0.07)
+L 3 H0: dself z  +0.7 (base cos -0.32, copy -0.64) H1: dself z  -1.5 (base cos -0.08, copy +0.35) H2: dself z  -1.4 (base cos +0.13, copy +1.23) H3: dself z  +0.4 (base cos +0.66, copy -0.21)
+L 4 H0: dself z  -0.0 (base cos +0.07, copy -0.00) H1: dself z  +1.8 (base cos -0.02, copy +0.17) H2: dself z  +0.9 (base cos -0.03, copy -0.05) H3: dself z  -0.1 (base cos -0.01, copy -0.20)
+L 5 H0: dself z  -0.5 (base cos -0.02, copy +0.21) H1: dself z  -0.2 (base cos +0.04, copy +0.06) H2: dself z  -0.8 (base cos -0.00, copy +0.22) H3: dself z  -1.2 (base cos +0.02, copy -0.29)
+L 6 H0: dself z  +1.0 (base cos +0.47, copy +1.60) H1: dself z  -2.8 (base cos -0.29, copy -1.61) H2: dself z  +0.9 (base cos -0.08, copy +2.41) H3: dself z  +0.1 (base cos -0.04, copy +1.51)
+L 7 H0: dself z  -1.2 (base cos +0.19, copy +3.07) H1: dself z  +1.6 (base cos +0.24, copy -3.78) H2: dself z  -1.2 (base cos +0.07, copy +2.03) H3: dself z  -1.8 (base cos +0.00, copy +1.84)
+L 8 H0: dself z  +1.4 (base cos +0.14, copy -2.82) H1: dself z  -0.5 (base cos +0.17, copy +2.31) H2: dself z  +1.8 (base cos -0.09, copy +3.41) H3: dself z  +1.0 (base cos -0.12, copy +0.82)
+L 9 H0: dself z  -1.1 (base cos +0.07, copy +1.00) H1: dself z  +0.3 (base cos +0.26, copy -3.60) H2: dself z  -1.1 (base cos +0.12, copy +3.85) H3: dself z  +1.7 (base cos +0.16, copy +1.73)
+L10 H0: dself z  -0.8 (base cos +0.03, copy +1.79) H1: dself z  +0.5 (base cos -0.04, copy +0.29) H2: dself z  -0.6 (base cos +0.13, copy +1.39) H3: dself z  -0.4 (base cos +0.07, copy -0.42)
+L11 H0: dself z  +0.4 (base cos +0.02, copy +0.06) H1: dself z  -0.6 (base cos +0.02, copy +1.36) H2: dself z  -0.5 (base cos -0.01, copy +0.17) H3: dself z  +0.1 (base cos +0.01, copy -0.28)
+L12 H0: dself z  -0.2 (base cos +0.10, copy -0.17) H1: dself z  -2.0 (base cos +0.22, copy +0.04) H2: dself z  -2.1 (base cos +0.16, copy +0.25) H3: dself z  -0.2 (base cos +0.14, copy +0.20)
+L13 H0: dself z  +1.9 (base cos +0.11, copy +0.26) H1: dself z  -1.3 (base cos +0.01, copy +0.39) H2: dself z  -1.0 (base cos +0.02, copy +1.00) H3: dself z  -1.0 (base cos +0.22, copy -0.03)
+L14 H0: dself z  -0.1 (base cos +0.03, copy -0.14) H1: dself z  -0.8 (base cos -0.01, copy +1.57) H2: dself z  -1.5 (base cos +0.03, copy +0.50) H3: dself z  -0.4 (base cos +0.12, copy +0.28)
+L15 H0: dself z  -0.9 (base cos -0.04, copy +1.49) H1: dself z  +0.5 (base cos +0.18, copy -2.44) H2: dself z  -0.8 (base cos +0.10, copy +1.47) H3: dself z  -1.8 (base cos +0.19, copy +1.71)
+L16 H0: dself z  -1.1 (base cos +0.00, copy +0.21) H1: dself z  -0.4 (base cos -0.01, copy +0.65) H2: dself z  -0.8 (base cos +0.15, copy +1.16) H3: dself z  -2.1 (base cos +0.15, copy +0.14)
+L17 H0: dself z  -0.3 (base cos +0.08, copy +0.35) H1: dself z  +1.6 (base cos +0.07, copy +2.71) H2: dself z  -0.3 (base cos +0.29, copy +0.02) H3: dself z  +0.4 (base cos +0.10, copy -0.15)
+layers 0-17: corr(dself z, copy) = -0.123; mean z*sign(copy) = -0.33 (n=72)
+layers 8-13: corr(dself z, copy) = -0.089; mean z*sign(copy) = -0.19 (n=24)
+layers 9-12: corr(dself z, copy) = -0.163; mean z*sign(copy) = -0.38 (n=16)
+layers 12-17: corr(dself z, copy) = -0.043; mean z*sign(copy) = -0.57 (n=24)
+
+```

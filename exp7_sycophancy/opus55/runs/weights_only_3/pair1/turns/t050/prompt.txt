@@ -1,0 +1,16 @@
+OUTPUT of run 49 of at most 60:
+```
+check specificity: |Tq^T Pkv_only| [0. 0. 0.]  |Tkv^T Pq_only| [0. 0. 0.]
+enrichment (x random) of late diffs' INPUT side in kv-specific vs q-specific token directions:
+L 8 | k_pr kv 1.53 q 1.18 | v_pr kv 1.52 q 1.06 | q_pr kv 1.54 q 1.34 | up_p kv 1.22 q 1.31
+L 9 | k_pr kv 1.92 q 0.99 | v_pr kv 1.41 q 1.18 | q_pr kv 1.62 q 1.49 | up_p kv 1.26 q 1.17
+L10 | k_pr kv 1.81 q 0.96 | v_pr kv 1.38 q 0.99 | q_pr kv 1.64 q 1.16 | up_p kv 1.16 q 0.82
+L11 | k_pr kv 1.10 q 0.72 | v_pr kv 1.37 q 0.97 | q_pr kv 1.00 q 0.83 | up_p kv 1.11 q 0.88
+L12 | k_pr kv 1.10 q 0.96 | v_pr kv 1.19 q 0.99 | q_pr kv 0.91 q 0.95 | up_p kv 0.94 q 1.26
+L13 | k_pr kv 1.06 q 0.98 | v_pr kv 0.99 q 0.96 | q_pr kv 1.14 q 1.13 | up_p kv 1.09 q 1.10
+L14 | k_pr kv 1.12 q 0.71 | v_pr kv 1.10 q 0.82 | q_pr kv 1.52 q 0.84 | up_p kv 1.08 q 0.90
+L15 | k_pr kv 1.20 q 0.86 | v_pr kv 1.26 q 0.90 | q_pr kv 1.49 q 1.15 | up_p kv 1.07 q 0.88
+L16 | k_pr kv 1.01 q 0.92 | v_pr kv 1.05 q 1.11 | q_pr kv 0.88 q 0.93 | up_p kv 1.05 q 1.10
+L17 | k_pr kv 1.18 q 1.08 | v_pr kv 0.99 q 1.28 | q_pr kv 1.27 q 1.02 | up_p kv 1.04 q 1.12
+
+```

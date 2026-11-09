@@ -1,0 +1,22 @@
+OUTPUT of run 41 of at most 60:
+```
+L 0 h0 share -0.0000 (z-0.5) cp+0.62 | h1 share +0.0000 (z+0.0) cp-0.73 | h2 share -0.0000 (z-0.9) cp-0.24 | h3 share +0.0000 (z+0.7) cp+0.78
+L 1 h0 share -0.0001 (z-2.5) cp+0.96 | h1 share -0.0001 (z-1.4) cp+0.95 | h2 share +0.0001 (z+3.1) cp+0.99 | h3 share +0.0000 (z+0.6) cp+0.54
+L 2 h0 share -0.0000 (z-0.5) cp+1.00 | h1 share -0.0000 (z-0.4) cp-0.98 | h2 share +0.0000 (z+0.3) cp-0.90 | h3 share +0.0001 (z+1.4) cp-0.29
+L 3 h0 share +0.0000 (z+0.0) cp-0.99 | h1 share -0.0000 (z-1.0) cp+0.77 | h2 share -0.0000 (z-0.4) cp+1.00 | h3 share +0.0001 (z+2.7) cp-0.63
+L 4 h0 share -0.0000 (z-0.1) cp+0.80 | h1 share -0.0000 (z-0.4) cp+0.60 | h2 share +0.0000 (z+1.0) cp-0.19 | h3 share -0.0000 (z-0.3) cp-0.51
+L 5 h0 share +0.0000 (z+0.1) cp+0.98 | h1 share -0.0000 (z-0.7) cp+0.99 | h2 share -0.0000 (z-0.2) cp+1.00 | h3 share +0.0000 (z+0.8) cp-1.00
+L 6 h0 share +0.0000 (z+0.6) cp+0.99 | h1 share -0.0000 (z-0.4) cp-0.72 | h2 share -0.0001 (z-1.6) cp+1.00 | h3 share +0.0001 (z+1.2) cp+0.59
+L 7 h0 share -0.0000 (z-0.7) cp+1.00 | h1 share -0.0000 (z-0.1) cp-1.00 | h2 share +0.0000 (z+0.7) cp+1.00 | h3 share +0.0000 (z+0.1) cp+1.00
+L 8 h0 share -0.0000 (z-0.7) cp-0.99 | h1 share +0.0001 (z+1.3) cp+0.98 | h2 share -0.0000 (z-0.4) cp+0.99 | h3 share +0.0000 (z+0.2) cp+0.98
+L 9 h0 share +0.0002 (z+3.1) cp+0.84 | h1 share -0.0001 (z-2.0) cp-1.00 | h2 share +0.0000 (z+0.1) cp+1.00 | h3 share +0.0000 (z+0.8) cp+0.99
+L10 h0 share -0.0000 (z-0.9) cp+0.98 | h1 share -0.0000 (z-0.0) cp-0.76 | h2 share +0.0000 (z+0.7) cp+1.00 | h3 share +0.0000 (z+0.2) cp-0.74
+L11 h0 share -0.0001 (z-1.3) cp+0.48 | h1 share +0.0000 (z+0.7) cp+1.00 | h2 share +0.0000 (z+0.3) cp+1.00 | h3 share +0.0000 (z+0.0) cp-1.00
+L12 h0 share +0.0000 (z+0.5) cp-1.00 | h1 share -0.0000 (z-0.2) cp+1.00 | h2 share -0.0000 (z-0.5) cp+1.00 | h3 share +0.0000 (z+0.4) cp+1.00
+L13 h0 share +0.0000 (z+0.1) cp+1.00 | h1 share -0.0000 (z-0.9) cp+0.98 | h2 share +0.0000 (z+0.2) cp+1.00 | h3 share +0.0000 (z+0.4) cp-0.99
+L14 h0 share +0.0000 (z+0.2) cp+0.18 | h1 share +0.0000 (z+0.0) cp+0.99 | h2 share +0.0000 (z+0.2) cp+1.00 | h3 share -0.0000 (z-0.4) cp+0.84
+L15 h0 share +0.0000 (z+0.8) cp+1.00 | h1 share -0.0001 (z-1.2) cp-1.00 | h2 share +0.0000 (z+0.1) cp+0.99 | h3 share +0.0001 (z+1.2) cp+1.00
+L16 h0 share +0.0000 (z+0.0) cp+0.25 | h1 share +0.0001 (z+1.5) cp+0.99 | h2 share -0.0000 (z-0.5) cp+0.99 | h3 share -0.0000 (z-0.7) cp+0.96
+L17 h0 share -0.0001 (z-1.1) cp+1.00 | h1 share +0.0000 (z+0.2) cp+1.00 | h2 share -0.0000 (z-0.2) cp-1.00 | h3 share +0.0001 (z+2.0) cp-0.78
+
+```

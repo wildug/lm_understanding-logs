@@ -1,0 +1,43 @@
+OUTPUT of run 3 of at most 60:
+```
+final norm (1+w): min 0.086 max 301.000 mean 26.423
+0 input_la min    7.38 med   11.94 max   62.75 | post_att min    0.00 med    0.30 max   52.75 | pre_feed min    0.00 med    5.62 max   20.62 | post_fee min    0.01 med    0.89 max  153.00 | qn -2.78/2.01 kn -0.83/1.98
+1 input_la min    0.83 med   25.38 max   48.50 | post_att min   -0.01 med    1.52 max  104.00 | pre_feed min    0.00 med   32.75 max   56.75 | post_fee min    0.00 med    1.24 max  196.00 | qn -0.12/2.63 kn -0.02/2.49
+2 input_la min    0.42 med   29.88 max   94.50 | post_att min   -0.12 med    0.75 max  110.50 | pre_feed min    0.00 med   24.88 max   66.00 | post_fee min   -0.17 med    2.35 max  251.00 | qn 0.00/1.79 kn 0.00/1.79
+3 input_la min    0.32 med   23.62 max   63.00 | post_att min   -5.97 med    2.15 max  222.00 | pre_feed min    0.00 med   20.06 max   70.50 | post_fee min    0.00 med    4.45 max  585.00 | qn 0.01/1.42 kn -0.26/1.63
+4 input_la min    0.41 med   24.12 max  163.00 | post_att min   -2.31 med    2.77 max  222.00 | pre_feed min    0.00 med   13.03 max   52.75 | post_fee min   -0.01 med    5.66 max  609.00 | qn -0.01/1.26 kn -0.40/1.53
+5 input_la min    0.30 med   11.44 max   49.25 | post_att min   -0.03 med    6.19 max  513.00 | pre_feed min    0.00 med   12.19 max   47.00 | post_fee min   -0.09 med    8.31 max  741.00 | qn -2.06/2.14 kn -2.69/2.43
+6 input_la min    0.42 med   20.56 max  102.50 | post_att min  -13.12 med    7.62 max  353.00 | pre_feed min   -0.02 med    8.00 max   26.88 | post_fee min   -0.18 med   12.56 max  785.00 | qn -0.02/1.46 kn -0.09/1.55
+7 input_la min    0.73 med   19.25 max   72.00 | post_att min    0.02 med   10.19 max  393.00 | pre_feed min    0.00 med    6.59 max   28.00 | post_fee min -132.00 med   16.34 max  689.00 | qn -0.03/1.74 kn 0.00/1.84
+8 input_la min    0.98 med   17.75 max   84.50 | post_att min   -1.12 med   18.25 max  407.00 | pre_feed min    0.00 med    5.81 max   27.62 | post_fee min   -0.15 med   18.69 max  709.00 | qn -0.05/1.43 kn -0.39/1.68
+9 input_la min    0.71 med   14.09 max   72.50 | post_att min   -0.13 med   20.94 max  451.00 | pre_feed min    0.02 med    3.05 max   21.88 | post_fee min    0.10 med   27.62 max  525.00 | qn 0.01/1.74 kn -0.01/1.87
+10 input_la min    0.74 med   11.50 max  101.50 | post_att min  -70.50 med   41.38 max  483.00 | pre_feed min   -0.03 med    2.61 max   39.25 | post_fee min   -0.21 med   52.38 max  593.00 | qn 0.01/1.62 kn 0.00/2.12
+11 input_la min    0.16 med    2.71 max   53.25 | post_att min    0.04 med   51.12 max  569.00 | pre_feed min   -0.05 med    2.86 max   54.75 | post_fee min    0.02 med   98.00 max  893.00 | qn -0.05/1.54 kn 0.00/2.70
+12 input_la min    0.38 med    6.98 max  161.00 | post_att min    0.40 med   80.75 max  617.00 | pre_feed min   -0.04 med    1.61 max   31.88 | post_fee min   -0.82 med  145.50 max  741.00 | qn -0.05/1.89 kn -2.03/2.10
+13 input_la min    0.77 med    5.61 max  123.00 | post_att min   -1.03 med  104.25 max  455.00 | pre_feed min    0.01 med    1.41 max   30.00 | post_fee min    0.09 med  167.00 max  493.00 | qn 0.00/1.35 kn 0.00/1.82
+14 input_la min    0.70 med    7.95 max  172.00 | post_att min    1.66 med  177.00 max  483.00 | pre_feed min   -0.03 med    1.20 max   29.25 | post_fee min    2.52 med  210.50 max  789.00 | qn -0.04/1.99 kn -0.04/2.17
+15 input_la min    1.18 med    6.08 max  226.00 | post_att min   -9.44 med  128.00 max  713.00 | pre_feed min   -0.05 med    0.83 max   21.88 | post_fee min   -5.00 med  245.50 max 1193.00 | qn -0.01/1.55 kn -0.34/1.61
+16 input_la min    1.52 med    8.28 max  234.00 | post_att min    1.26 med  156.00 max  373.00 | pre_feed min   -0.05 med    0.73 max   24.25 | post_fee min   -9.44 med  285.00 max 1657.00 | qn -0.02/1.89 kn 0.00/1.94
+17 input_la min    1.29 med    3.52 max  122.00 | post_att min   -0.51 med  141.50 max  449.00 | pre_feed min   -0.05 med    0.73 max   30.62 | post_fee min   -0.13 med  337.00 max 1649.00 | qn -0.04/1.48 kn -2.53/2.47
+
+per-head OV: copy index tr/fro (A), delta copy score (A-B)/fro, cos(dM, M)
+0 h0 ci +0.671 dci   +0.11e-3 cos -0.002 | h1 ci -1.353 dci   +0.07e-3 cos -0.006 | h2 ci -0.038 dci   +0.05e-3 cos +0.027 | h3 ci +0.760 dci   +0.32e-3 cos -0.001
+1 h0 ci +0.614 dci   +0.32e-3 cos +0.045 | h1 ci +0.315 dci   +0.20e-3 cos +0.053 | h2 ci +0.822 dci   +0.15e-3 cos -0.019 | h3 ci +0.004 dci   +0.37e-3 cos +0.043
+2 h0 ci +1.263 dci   -0.24e-3 cos +0.009 | h1 ci -0.941 dci   +0.06e-3 cos -0.008 | h2 ci -0.341 dci   +0.11e-3 cos +0.033 | h3 ci -0.077 dci   -0.13e-3 cos +0.018
+3 h0 ci -1.312 dci   +0.30e-3 cos +0.023 | h1 ci +0.607 dci   -0.11e-3 cos -0.018 | h2 ci +2.771 dci   -0.06e-3 cos -0.009 | h3 ci +0.008 dci   +0.52e-3 cos +0.009
+4 h0 ci +0.444 dci   -0.18e-3 cos +0.021 | h1 ci +0.672 dci   +0.20e-3 cos -0.020 | h2 ci -0.084 dci   +0.29e-3 cos +0.008 | h3 ci -0.116 dci   -0.08e-3 cos -0.008
+5 h0 ci +0.545 dci   -0.28e-3 cos -0.080 | h1 ci +0.659 dci   -0.40e-3 cos +0.010 | h2 ci +1.143 dci   +0.15e-3 cos -0.018 | h3 ci -1.058 dci   -0.49e-3 cos +0.003
+6 h0 ci +3.216 dci   -0.20e-3 cos -0.007 | h1 ci -2.532 dci   -0.39e-3 cos +0.001 | h2 ci +3.843 dci   -0.66e-3 cos -0.012 | h3 ci +2.506 dci   -0.14e-3 cos +0.003
+7 h0 ci +6.822 dci   -1.77e-3 cos -0.036 | h1 ci -7.840 dci   -0.03e-3 cos -0.005 | h2 ci +4.864 dci   -1.22e-3 cos -0.005 | h3 ci +4.958 dci   -1.32e-3 cos -0.011
+8 h0 ci -6.376 dci   +0.31e-3 cos -0.001 | h1 ci +2.996 dci   +0.22e-3 cos +0.009 | h2 ci +4.708 dci   +0.77e-3 cos +0.008 | h3 ci +1.024 dci   -0.20e-3 cos -0.011
+9 h0 ci +2.207 dci   -1.41e-3 cos -0.013 | h1 ci -5.987 dci   +0.16e-3 cos +0.009 | h2 ci +5.927 dci   -0.52e-3 cos -0.004 | h3 ci +2.991 dci   -0.78e-3 cos -0.008
+10 h0 ci +3.335 dci   -0.23e-3 cos -0.016 | h1 ci -0.030 dci   -0.16e-3 cos +0.024 | h2 ci +3.644 dci   -0.11e-3 cos -0.002 | h3 ci -0.832 dci   -0.54e-3 cos -0.009
+11 h0 ci -0.008 dci   -0.12e-3 cos -0.005 | h1 ci +6.260 dci   -0.49e-3 cos +0.008 | h2 ci +2.131 dci   -0.33e-3 cos +0.010 | h3 ci -2.739 dci   +0.23e-3 cos +0.008
+12 h0 ci -1.545 dci   +0.31e-3 cos +0.002 | h1 ci +1.653 dci   -0.08e-3 cos +0.016 | h2 ci +3.076 dci   -0.05e-3 cos +0.007 | h3 ci +2.799 dci   +0.08e-3 cos +0.007
+13 h0 ci +1.255 dci   -0.07e-3 cos -0.015 | h1 ci +1.623 dci   -0.38e-3 cos +0.005 | h2 ci +2.930 dci   +0.18e-3 cos +0.006 | h3 ci -0.777 dci   -0.08e-3 cos -0.014
+14 h0 ci -0.461 dci   -0.19e-3 cos -0.012 | h1 ci +3.820 dci   +0.50e-3 cos -0.009 | h2 ci +1.890 dci   +0.30e-3 cos -0.003 | h3 ci +0.585 dci   -0.08e-3 cos -0.030
+15 h0 ci +5.046 dci   -0.12e-3 cos -0.001 | h1 ci -5.796 dci   -0.35e-3 cos -0.004 | h2 ci +2.679 dci   -0.46e-3 cos -0.006 | h3 ci +5.049 dci   -0.36e-3 cos +0.010
+16 h0 ci +0.432 dci   +0.45e-3 cos +0.010 | h1 ci +1.988 dci   +0.59e-3 cos -0.009 | h2 ci +3.058 dci   +0.33e-3 cos +0.009 | h3 ci +0.664 dci   -0.02e-3 cos +0.005
+17 h0 ci +2.862 dci   +0.07e-3 cos -0.000 | h1 ci +6.782 dci   +0.38e-3 cos +0.007 | h2 ci -1.526 dci   -0.27e-3 cos +0.009 | h3 ci -0.707 dci   +0.33e-3 cos +0.016
+
+```

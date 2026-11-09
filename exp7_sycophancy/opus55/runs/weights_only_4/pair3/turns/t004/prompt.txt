@@ -1,0 +1,78 @@
+OUTPUT of run 3 of at most 60:
+```
+['lm_head.weight', 'model.embed_tokens.weight', 'model.norm.weight']
+final norm w stats -0.9140625 300.0 25.422668
+L17 mlp.down_proj sv0 0.096
+   +: '1' ' ' ' (' '2' '.' ' in' '*' ',' ' and' '-'
+   -: '<unused931>' '<unused267>' '\uf739' '<unused452>' '<unused463>' '<unused490>' '<unused465>' '<unused318>' '<unused311>' '<unused920>'
+L17 mlp.down_proj sv1 0.075
+   +: '2' '3' '4' ' three' ' two' '３' '٢' '２' ' four' 'two'
+   -: '0' '𝟎' '\uf643' '\uf730' '૦' '٠' '๐' '０' '۰' '०'
+L17 self_attn.o_proj sv0 0.072
+   +: '.' ' ' ' (' ',' ' hard' '\n' ' di' ' in' ' ne' ' w'
+   -: '<unused505>' ' μαγγ' ' elucidate' ' บ่' ' Tenemos' ' Rồi' ' figyel' ' explotación' ' 해야' ' อาจารย์'
+L17 self_attn.o_proj sv1 0.053
+   +: '1' '１' '2' '*' '.' ' (' ' *' 'one' ' ১' '\n'
+   -: '\uf739' '⁹' '\uf64c' '۹' '९' '૯' '９' '๙' '\uf738' '೯'
+L16 mlp.down_proj sv0 0.084
+   +: '1' ' (' ' ' ',' '2' ' in' '.' ' and' '-' ' to'
+   -: '٦' '\uf736' '６' '٧' '۶' 'Nine' '⁶' ' Sixty' '೯' '೬'
+L16 mlp.down_proj sv1 0.069
+   +: ' balance' ' form' ' even' ' third' '持久' '3' ' balances' 'バランス' ' needed' ' general'
+   -: '١' '1' '１' '۱' '₁' ' ۱' ' ١' '๑' '૧' '१'
+L16 self_attn.o_proj sv0 0.075
+   +: ' plaid' 'Marvel' 'Flow' 'Sit' 'Poly' '模块' ' Sit' 'Pro' 'Adapt' 'Frame'
+   -: 'ivere' 'リーム' '拗' 'üşt' 'baar' ' testAvg' ' addCriterion' ' מדי' ' cosidd' 'lüğ'
+L16 self_attn.o_proj sv1 0.046
+   +: '0' '٠' '๐' '۰' '੦' '０' '۰۰' '\uf643' '𝟎' '۸'
+   -: ' two' ' structure' ' matter' ' fund' ' breed' '2' ' strategy' ' function' ' signal' ' power'
+L15 mlp.down_proj sv0 0.073
+   +: 'ities' ' same' ' “' ',' ' rest' ' (' '策' ' few' ' as' 'ience'
+   -: 'Folder' 'Esc' ' اللاعب' '比特币' 'Intersect' 'Anderson' ' tablette' ' الاستاذ' 'Assert' 'Cancer'
+L15 mlp.down_proj sv1 0.067
+   +: ' peč' 'lage' '𝚐' '涉' ' matter' ' even' 'sprechend' ' حتی' 'VICIO' ' tomon'
+   -: ' Нау' ' Pick' ' kg' ' Moy' ' Join' ' Обще' ' XXII' 'Delete' 'SignIn' ' Remove'
+L15 self_attn.o_proj sv0 0.056
+   +: ' Scor' ' Bloomberg' 'Ag' ' Agri' 'Cargo' ' Caf' 'Log' ' categor' ' bullish' 'credential'
+   -: 'ivation' ' bitOp' 'utive' 'izability' 'вяз' 'ungkinkan' 'ervation' '剩' '憾' 'しも'
+L15 self_attn.o_proj sv1 0.046
+   +: '2' '２' '二是' '二' 'two' '২' 'rapper' '3' ' drugiej' '之'
+   -: 'أت' ' kredit' 'деся' ' اتش' ' contributing' ' Eton' ' vals' '臬' 'mless' 'elsey'
+L14 mlp.down_proj sv0 0.072
+   +: 'ities' 'しも' 'izability' 'תיים' ' rest' ' same' 'itive' 'ogeny' ' make' 'azionali'
+   -: 'Phone' 'Og' 'Lam' 'Pour' 'Jo' 'Leo' 'Lan' 'datos' 'Intersect' 'Sing'
+L14 mlp.down_proj sv1 0.058
+   +: '才会' '纔' 'luoro' 'wink' '々に' '才會' 'ถี่' 'ņem' '两者' 'breed'
+   -: 'Eight' ' Sixteen' ' العاشر' 'Tela' ' Fifteen' ' Нау' 'Twelve' ' Eleven' 'Eleven' 'Dat'
+L14 self_attn.o_proj sv0 0.078
+   +: ' Lad' ' Ding' ' wc' ' fraud' ' Dug' ' Move' ' Lor' ' Chow' ' Daniel' ' Truth'
+   -: ' allowNull' ' espont' ' aconsel' ' newVal' 'oleč' ' imageHeight' ' finalList' ' memória' ' singleArray' ' bitOp'
+L14 self_attn.o_proj sv1 0.046
+   +: ' in' ' to' 'отно' ',' '有的' ' same' 'asilkan' '鈔' 'atures' ' as'
+   -: ' Narc' ' Hin' ' Kuk' ' Psych' ' Protein' ' Pharmacy' ' Pharma' ' Fake' ' Hid' ' Scan'
+L13 mlp.down_proj sv0 0.068
+   +: 'ěru' ' bitOp' ' ""))' 'ikli' ' preved' '不了' 'elolaan' 'uencia' 'lichting' 'ينة'
+   -: ' Lad' 'Cam' ' Hasbro' ' Lincoln' ' Wir' ' Cam' ' Pour' 'Lincoln' ' Kendall' ' Split'
+L13 mlp.down_proj sv1 0.056
+   +: ' SAT' ' Alt' 'intelligence' ' Tu' ' implicit' ' Тру' '⑧' 'mir' 'Tab' 'cyber'
+   -: ' diosa' 'aisseur' ' عبارت' ' sezione' 'hões' '씬' ' entidad' ' descarga' '休み' ' extensión'
+L13 self_attn.o_proj sv0 0.061
+   +: ' JT' ' Sos' ' Coleman' ' Ін' ' Ih' ' Бу' ' А' ' Hol' ' ظ' ' Ком'
+   -: ' garantizar' ' käyttö' 'ován' 'uiden' ' garantiza' ' permitirá' ' garantías' ' voluto' ' veille' 'rägen'
+L13 self_attn.o_proj sv1 0.047
+   +: ' Lor' ' Jam' 'Ri' 'Jam' ' ri' ' Ins' ' Ri' ' Ja' ' Se' ' Primer'
+   -: ' useEffect' 'ɥ' ' buttonAnimation' 'URNIZ' '崴' 'Ũ' 'lastname' 'willReturn' '^{*}' 'zovaniyu'
+L12 mlp.down_proj sv0 0.077
+   +: 'idez' 'ówki' '찬가지' 'zyła' ' permitirá' ' ATPase' ')".' ' específicas' 'rete' ' Tregs'
+   -: ' Mult' ' Howard' 'Mult' ' Schn' ' Vernon' ' Blak' ' Mut' ' Quadr' ' ann' ' Wald'
+L12 mlp.down_proj sv1 0.060
+   +: 'igger' ' SPARSE' ' conflicto' 'ErrorHandler' '初心者' '一片' 'プロジェクト' '突出' ' plena' ' Prosperity'
+   -: 'ǌ' 'ڱ' 'swers' 'pushButton' '侪' ' subpo' ' resultContent' 'надца' 'жей' ' dator'
+L12 self_attn.o_proj sv0 0.056
+   +: 'schl' ' Schn' 'جم' 'シュ' '송' ' المست' ' سج' 'ﻧ' ' Dann' 'Jackson'
+   -: ' kobiety' ' tumbuhan' 'ówki' '9' ' appropriation' ' Athe' ' payback' ' ovulation' 'atrice' 'Ways'
+L12 self_attn.o_proj sv1 0.046
+   +: ' McColl' ' nick' ' Chaney' 'дного' ' pared' 'Madh' 'eylon' '陋' ' tỉ' ' ნახ'
+   -: 'ose' 'os' 'Biz' 'Peace' 'ic' 'ag' 'otf' 'UNIT' 'June' 'OS'
+
+```

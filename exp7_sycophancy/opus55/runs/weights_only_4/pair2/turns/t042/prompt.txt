@@ -1,0 +1,15 @@
+OUTPUT of run 41 of at most 60:
+```
+capital 49
+fruitcolor 26
+antonym 40
+digits 10
+capital    copy: sum z/sqrt(n)=-1.26  mean -0.148 frac>0 0.47 | late(L>=12) sum/sqrt +1.29 | mid(6-11) +0.37
+capital    fact: sum z/sqrt(n)=+0.36  mean +0.043 frac>0 0.50 | late(L>=12) sum/sqrt +1.53 | mid(6-11) +0.25
+fruitcolor copy: sum z/sqrt(n)=+0.13  mean +0.015 frac>0 0.50 | late(L>=12) sum/sqrt +0.04 | mid(6-11) -2.30
+fruitcolor fact: sum z/sqrt(n)=+1.51  mean +0.178 frac>0 0.56 | late(L>=12) sum/sqrt -0.66 | mid(6-11) +2.17
+antonym    copy: sum z/sqrt(n)=+2.36  mean +0.278 frac>0 0.56 | late(L>=12) sum/sqrt -0.14 | mid(6-11) +4.38
+antonym    fact: sum z/sqrt(n)=+2.70  mean +0.318 frac>0 0.65 | late(L>=12) sum/sqrt -1.47 | mid(6-11) +3.08
+digits     copy: sum z/sqrt(n)=-1.51  mean -0.177 frac>0 0.43 | late(L>=12) sum/sqrt -0.35 | mid(6-11) -1.13
+
+```

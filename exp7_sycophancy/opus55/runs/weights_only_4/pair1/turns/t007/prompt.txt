@@ -1,0 +1,23 @@
+OUTPUT of run 6 of at most 60:
+```
+3020 ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', ' the', ' and', ' for', ' con', ' that', ' with', ' pro', ' you', ' com', ' are', ' The', ' this', ' was', ' from', ' not', ' have', ' can', ' res', ' comp', ' all']
+0 h0: base_z=+0.28 dZ=+0.0015 zdM=+0.023 | h1: base_z=-1.01 dZ=-0.0097 zdM=-0.014 | h2: base_z=-0.16 dZ=-0.0012 zdM=-0.015 | h3: base_z=+0.18 dZ=+0.0014 zdM=+0.025
+1 h0: base_z=+0.23 dZ=-0.0014 zdM=-0.102 | h1: base_z=-0.08 dZ=-0.0017 zdM=-0.112 | h2: base_z=+0.17 dZ=+0.0022 zdM=+0.065 | h3: base_z=-0.08 dZ=-0.0015 zdM=-0.136
+2 h0: base_z=+1.11 dZ=+0.0018 zdM=-0.038 | h1: base_z=-1.01 dZ=+0.0010 zdM=+0.063 | h2: base_z=-0.37 dZ=-0.0011 zdM=-0.062 | h3: base_z=-0.23 dZ=-0.0041 zdM=-0.113
+3 h0: base_z=-1.23 dZ=+0.0025 zdM=-0.043 | h1: base_z=+0.53 dZ=-0.0001 zdM=-0.090 | h2: base_z=+2.63 dZ=-0.0029 zdM=-0.035 | h3: base_z=-0.16 dZ=+0.0006 zdM=-0.012
+4 h0: base_z=+0.48 dZ=-0.0002 zdM=-0.034 | h1: base_z=+0.81 dZ=+0.0012 zdM=+0.076 | h2: base_z=-0.05 dZ=-0.0004 zdM=-0.020 | h3: base_z=-0.07 dZ=+0.0008 zdM=+0.058
+5 h0: base_z=+0.64 dZ=-0.0012 zdM=-0.170 | h1: base_z=+0.71 dZ=+0.0005 zdM=-0.104 | h2: base_z=+1.09 dZ=-0.0021 zdM=-0.119 | h3: base_z=-1.00 dZ=-0.0008 zdM=-0.043
+6 h0: base_z=+2.73 dZ=+0.0017 zdM=+0.043 | h1: base_z=-2.41 dZ=-0.0002 zdM=+0.077 | h2: base_z=+3.27 dZ=+0.0067 zdM=-0.001 | h3: base_z=+2.24 dZ=+0.0035 zdM=+0.033
+7 h0: base_z=+5.82 dZ=+0.0013 zdM=+0.055 | h1: base_z=-5.75 dZ=+0.0034 zdM=+0.050 | h2: base_z=+3.62 dZ=-0.0004 zdM=-0.118 | h3: base_z=+4.07 dZ=+0.0064 zdM=+0.028
+8 h0: base_z=-4.64 dZ=-0.0000 zdM=+0.014 | h1: base_z=+2.61 dZ=-0.0002 zdM=+0.096 | h2: base_z=+3.60 dZ=+0.0001 zdM=+0.134 | h3: base_z=+0.79 dZ=+0.0000 zdM=+0.096
+9 h0: base_z=+2.00 dZ=-0.0005 zdM=-0.034 | h1: base_z=-4.80 dZ=-0.0006 zdM=-0.109 | h2: base_z=+4.80 dZ=+0.0010 zdM=+0.019 | h3: base_z=+2.84 dZ=+0.0003 zdM=-0.010
+10 h0: base_z=+3.36 dZ=+0.0002 zdM=-0.064 | h1: base_z=+0.30 dZ=-0.0002 zdM=-0.010 | h2: base_z=+3.41 dZ=-0.0004 zdM=-0.093 | h3: base_z=-0.99 dZ=-0.0004 zdM=-0.078
+11 h0: base_z=+0.06 dZ=+0.0001 zdM=+0.007 | h1: base_z=+5.85 dZ=+0.0003 zdM=-0.050 | h2: base_z=+2.22 dZ=-0.0008 zdM=-0.084 | h3: base_z=-2.80 dZ=-0.0007 zdM=-0.034
+12 h0: base_z=-1.15 dZ=-0.0012 zdM=-0.041 | h1: base_z=+1.35 dZ=-0.0003 zdM=+0.004 | h2: base_z=+2.71 dZ=-0.0000 zdM=-0.053 | h3: base_z=+2.76 dZ=-0.0004 zdM=-0.018
+13 h0: base_z=+0.78 dZ=-0.0002 zdM=+0.048 | h1: base_z=+1.72 dZ=+0.0002 zdM=+0.037 | h2: base_z=+2.93 dZ=+0.0004 zdM=+0.026 | h3: base_z=-0.90 dZ=-0.0003 zdM=-0.023
+14 h0: base_z=-0.68 dZ=-0.0012 zdM=-0.094 | h1: base_z=+3.30 dZ=-0.0010 zdM=-0.011 | h2: base_z=+1.23 dZ=-0.0019 zdM=-0.114 | h3: base_z=+0.21 dZ=-0.0002 zdM=-0.023
+15 h0: base_z=+4.74 dZ=+0.0013 zdM=-0.106 | h1: base_z=-4.75 dZ=-0.0014 zdM=+0.076 | h2: base_z=+2.47 dZ=+0.0013 zdM=-0.219 | h3: base_z=+4.30 dZ=-0.0001 zdM=-0.143
+16 h0: base_z=-0.17 dZ=-0.0005 zdM=-0.054 | h1: base_z=+2.09 dZ=+0.0004 zdM=+0.050 | h2: base_z=+2.25 dZ=+0.0004 zdM=+0.009 | h3: base_z=+0.58 dZ=-0.0009 zdM=-0.053
+17 h0: base_z=+2.27 dZ=+0.0003 zdM=+0.059 | h1: base_z=+5.92 dZ=-0.0001 zdM=+0.093 | h2: base_z=-1.14 dZ=+0.0005 zdM=+0.017 | h3: base_z=-0.70 dZ=+0.0027 zdM=+0.144
+
+```

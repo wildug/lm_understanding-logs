@@ -1,0 +1,9 @@
+OUTPUT of run 37 of at most 60:
+```
+rotation vs OV copy change z (all heads L5-17): pearson=+0.173 (perm p=0.222) spearman=+0.087
+rotation-weighted mean OV z: 0.493  unweighted mean: 0.383
+top-12 rerouted heads OV z: [((12, 3), np.float64(2.2)), ((5, 1), np.float64(-0.3)), ((12, 1), np.float64(2.4)), ((10, 2), np.float64(1.7)), ((12, 0), np.float64(0.5)), ((13, 3), np.float64(0.7)), ((11, 2), np.float64(2.9)), ((17, 2), np.float64(-0.9)), ((14, 3), np.float64(0.5)), ((9, 0), np.float64(-3.2)), ((5, 2), np.float64(2.6)), ((15, 3), np.float64(-0.9))]  mean 0.67
+perm p (top12 mean >= observed): 0.22185
+copy heads only (base tok copy>0.5): pearson=+0.254 (perm p=0.151) spearman=+0.170
+
+```

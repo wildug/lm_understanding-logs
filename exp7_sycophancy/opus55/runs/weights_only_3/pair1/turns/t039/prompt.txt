@@ -1,0 +1,15 @@
+OUTPUT of run 38 of at most 60:
+```
+cross-layer |cos| of r_X:
+ [[1.   0.08 0.19 0.03 0.03]
+ [0.08 1.   0.12 0.15 0.12]
+ [0.19 0.12 1.   0.06 0.11]
+ [0.03 0.15 0.06 1.   0.06]
+ [0.03 0.12 0.11 0.06 1.  ]]
+r_X(L8): frac in top-64 write space of earlier attn (max 0.11, mean 0.08) / mlp (max 0.14, mean 0.11) [random 0.10]; c in attn: max 0.11; overlap T 0.06; |cos c| 0.03
+r_X(L9): frac in top-64 write space of earlier attn (max 0.10, mean 0.07) / mlp (max 0.12, mean 0.10) [random 0.10]; c in attn: max 0.11; overlap T 0.13; |cos c| 0.04
+r_X(L10): frac in top-64 write space of earlier attn (max 0.21, mean 0.10) / mlp (max 0.20, mean 0.15) [random 0.10]; c in attn: max 0.13; overlap T 0.10; |cos c| 0.05
+r_X(L11): frac in top-64 write space of earlier attn (max 0.12, mean 0.08) / mlp (max 0.16, mean 0.11) [random 0.10]; c in attn: max 0.13; overlap T 0.14; |cos c| 0.03
+r_X(L12): frac in top-64 write space of earlier attn (max 0.14, mean 0.08) / mlp (max 0.15, mean 0.11) [random 0.10]; c in attn: max 0.13; overlap T 0.07; |cos c| 0.23
+
+```

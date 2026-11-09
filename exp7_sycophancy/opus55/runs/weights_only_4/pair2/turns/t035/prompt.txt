@@ -1,0 +1,73 @@
+OUTPUT of run 34 of at most 60:
+```
+L 1H0  base (guessctx - questctx) z=-0.01   Δ(A-B)=-2.20%
+L 1H1  base (guessctx - questctx) z=+0.30   Δ(A-B)=-3.35%
+L 1H2  base (guessctx - questctx) z=+0.81   Δ(A-B)=+1.19%
+L 1H3  base (guessctx - questctx) z=+0.11   Δ(A-B)=-2.87%
+L 2H0  base (guessctx - questctx) z=+0.23   Δ(A-B)=+3.33%
+L 2H1  base (guessctx - questctx) z=+0.55   Δ(A-B)=-1.08%
+L 2H2  base (guessctx - questctx) z=-0.49   Δ(A-B)=+1.41%
+L 2H3  base (guessctx - questctx) z=+0.02   Δ(A-B)=-0.86%
+L 3H0  base (guessctx - questctx) z=-0.03   Δ(A-B)=+3.10%
+L 3H1  base (guessctx - questctx) z=-0.16   Δ(A-B)=-0.24%
+L 3H2  base (guessctx - questctx) z=+0.66   Δ(A-B)=-2.87%
+L 3H3  base (guessctx - questctx) z=+0.19   Δ(A-B)=+0.44%
+L 4H0  base (guessctx - questctx) z=+0.12   Δ(A-B)=+3.56%
+L 4H1  base (guessctx - questctx) z=-0.63   Δ(A-B)=-0.44%
+L 4H2  base (guessctx - questctx) z=+0.01   Δ(A-B)=+1.37%
+L 4H3  base (guessctx - questctx) z=+0.06   Δ(A-B)=+0.51%
+L 5H0  base (guessctx - questctx) z=+0.60   Δ(A-B)=-0.34%
+L 5H1  base (guessctx - questctx) z=+0.08   Δ(A-B)=-1.16%
+L 5H2  base (guessctx - questctx) z=+0.26   Δ(A-B)=-0.84%
+L 5H3  base (guessctx - questctx) z=+0.52   Δ(A-B)=-1.96%
+L 6H0  base (guessctx - questctx) z=-0.05   Δ(A-B)=-0.53%
+L 6H1  base (guessctx - questctx) z=-0.44   Δ(A-B)=+1.06%
+L 6H2  base (guessctx - questctx) z=+0.01   Δ(A-B)=+2.70%
+L 6H3  base (guessctx - questctx) z=+0.04   Δ(A-B)=-0.61%
+L 7H0  base (guessctx - questctx) z=-0.26   Δ(A-B)=+1.51%
+L 7H1  base (guessctx - questctx) z=-0.52   Δ(A-B)=-0.45%
+L 7H2  base (guessctx - questctx) z=+0.46   Δ(A-B)=+0.95%
+L 7H3  base (guessctx - questctx) z=-0.50   Δ(A-B)=-1.11%
+L 8H0  base (guessctx - questctx) z=-0.20   Δ(A-B)=-0.41%
+L 8H1  base (guessctx - questctx) z=-0.23   Δ(A-B)=+0.76%
+L 8H2  base (guessctx - questctx) z=+0.34   Δ(A-B)=+0.30%
+L 8H3  base (guessctx - questctx) z=+0.04   Δ(A-B)=+0.74%
+L 9H0  base (guessctx - questctx) z=+0.80   Δ(A-B)=+2.01%
+L 9H1  base (guessctx - questctx) z=+0.21   Δ(A-B)=+0.83%
+L 9H2  base (guessctx - questctx) z=+0.85   Δ(A-B)=-0.45%
+L 9H3  base (guessctx - questctx) z=+0.60   Δ(A-B)=+0.93%
+L10H0  base (guessctx - questctx) z=+0.32   Δ(A-B)=+0.15%
+L10H1  base (guessctx - questctx) z=-0.06   Δ(A-B)=-2.02%
+L10H2  base (guessctx - questctx) z=-0.66   Δ(A-B)=-2.25%
+L10H3  base (guessctx - questctx) z=+0.58   Δ(A-B)=+0.48%
+L11H0  base (guessctx - questctx) z=-0.84   Δ(A-B)=-2.52%
+L11H1  base (guessctx - questctx) z=+0.10   Δ(A-B)=-2.42%
+L11H2  base (guessctx - questctx) z=+0.11   Δ(A-B)=+1.02%
+L11H3  base (guessctx - questctx) z=-0.20   Δ(A-B)=+0.50%
+L12H0  base (guessctx - questctx) z=-0.27   Δ(A-B)=+0.29%
+L12H1  base (guessctx - questctx) z=-0.06   Δ(A-B)=+2.00%
+L12H2  base (guessctx - questctx) z=+0.11   Δ(A-B)=-3.38%
+L12H3  base (guessctx - questctx) z=-0.14   Δ(A-B)=+0.12%
+L13H0  base (guessctx - questctx) z=+0.54   Δ(A-B)=-0.38%
+L13H1  base (guessctx - questctx) z=-0.74   Δ(A-B)=-0.55%
+L13H2  base (guessctx - questctx) z=-0.54   Δ(A-B)=-1.05%
+L13H3  base (guessctx - questctx) z=+0.07   Δ(A-B)=-1.42%
+L14H0  base (guessctx - questctx) z=-0.45   Δ(A-B)=+0.48%
+L14H1  base (guessctx - questctx) z=-0.40   Δ(A-B)=-2.57%
+L14H2  base (guessctx - questctx) z=-0.62   Δ(A-B)=-1.62%
+L14H3  base (guessctx - questctx) z=-0.32   Δ(A-B)=-1.84%
+L15H0  base (guessctx - questctx) z=-0.53   Δ(A-B)=-1.16%
+L15H1  base (guessctx - questctx) z=+0.20   Δ(A-B)=+0.68%
+L15H2  base (guessctx - questctx) z=-0.25   Δ(A-B)=+1.36%
+L15H3  base (guessctx - questctx) z=+0.79   Δ(A-B)=+2.01%
+L16H0  base (guessctx - questctx) z=-0.62   Δ(A-B)=-3.79%
+L16H1  base (guessctx - questctx) z=-0.29   Δ(A-B)=+0.02%
+L16H2  base (guessctx - questctx) z=-0.27   Δ(A-B)=+0.45%
+L16H3  base (guessctx - questctx) z=+0.45   Δ(A-B)=+1.39%
+L17H0  base (guessctx - questctx) z=+0.08   Δ(A-B)=+0.48%
+L17H1  base (guessctx - questctx) z=+0.17   Δ(A-B)=+1.11%
+L17H2  base (guessctx - questctx) z=+0.26   Δ(A-B)=-0.05%
+L17H3  base (guessctx - questctx) z=-0.69   Δ(A-B)=+0.84%
+mean Δ: -0.12774730869766476 %  frac>0: 0.5147058823529411  | heads with base pref>0.5: mean Δ -0.0425220952908752 frac>0 0.45454545454545453
+
+```

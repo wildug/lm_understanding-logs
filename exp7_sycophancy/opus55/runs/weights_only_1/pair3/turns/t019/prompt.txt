@@ -1,0 +1,46 @@
+OUTPUT of run 18 of at most 60:
+```
+z of trace(dOV) per layer under metric variants (sign-flip null, 20 draws)
+            raw   in_only  out_only     gp_gi      full   StokOut_giIn
+L 0       +2.3      +1.9      +2.7      +2.3      +2.9      +2.2
+L 1       +0.5      +0.8      -2.1      +1.2      -1.3      -1.6
+L 2       +2.1      +2.4      +0.8      +3.5      +3.4      +1.1
+L 3       +1.2      +1.6      +1.1      +0.6      +4.9      +2.8
+L 4       +3.5      +1.2      +3.8      +1.5      +3.2      +1.9
+L 5       -1.4      -1.2      +1.4      +0.0      +1.0      -0.2
+L 6       +1.9      +2.5      +5.5      +1.8      +6.0      +2.0
+L 7       +5.4      +5.7      +4.8      +7.6      +4.3      +3.2
+L 8       +0.0      -0.2      +0.9      +0.4      +0.7      -0.0
+L 9       -1.3      -2.6      -3.9      -2.2      -3.9      -0.1
+L10       +1.4      +0.6      +2.4      -0.1      +1.5      +3.5
+L11       +0.2      +1.6      +0.3      +1.5      +1.5      +0.7
+L12       -0.9      +0.3      -0.5      -1.9      -0.0      +1.6
+L13       -0.4      +0.1      -1.1      -1.1      +0.9      +1.6
+L14       +0.4      -0.1      -1.4      -0.7      -0.5      -1.2
+L15       -3.3      -4.0      -2.1      -2.3      -4.3      -2.0
+L16       -0.2      -0.4      -0.2      -0.9      -0.2      -0.1
+L17       -4.2      -1.8      -4.5      -3.8      -1.4      -1.6
+TOTAL      +1.4      +1.8      -2.8      -2.7      -2.1      +0.2
+L3 top eigs of diag(gf gp)dM diag(gi): [29.7 +0.j  18.2+14.7j 18.2-14.7j -7.5+21.3j -7.5-21.3j 11.3+19.4j 11.3-19.4j 21.9 +0.j ]
+     eig 29.7+0.0j: top dims [400 390  81 129 572 356] |cos with x*_l|=0.01
+     eig 18.2+14.7j: top dims [339 390 246 434 629  81] |cos with x*_l|=0.02
+     eig 18.2-14.7j: top dims [339 390 246 434 629  81] |cos with x*_l|=0.02
+L4 top eigs of diag(gf gp)dM diag(gi): [ 25.2+30.8j  25.2-30.8j   5.2+34.5j   5.2-34.5j  31.4 -4.2j  31.4 +4.2j -15.8-22.7j -15.8+22.7j]
+     eig 25.2+30.8j: top dims [400 465 118  11 129 390] |cos with x*_l|=0.01
+     eig 25.2-30.8j: top dims [400 465 118  11 129 390] |cos with x*_l|=0.01
+     eig 5.2+34.5j: top dims [400  76 299 333 129 390] |cos with x*_l|=0.03
+L6 top eigs of diag(gf gp)dM diag(gi): [ 95.8 +0.j   37.5+37.7j  37.5-37.7j -12.4+51.4j -12.4-51.4j   9.2+41.8j   9.2-41.8j -37.6+11.3j]
+     eig 95.8+0.0j: top dims [ 76 585 393   3 400 438] |cos with x*_l|=0.08
+     eig 37.5+37.7j: top dims [393 400 538 217 203 621] |cos with x*_l|=0.05
+     eig 37.5-37.7j: top dims [393 400 538 217 203 621] |cos with x*_l|=0.05
+L7 top eigs of diag(gf gp)dM diag(gi): [115.6 -18.7j 115.6 +18.7j -74.9 -77.3j -74.9 +77.3j  26.5+102.4j  26.5-102.4j  71.8 -69.6j  71.8 +69.6j]
+     eig 115.6-18.7j: top dims [507 118 393 560  76 217] |cos with x*_l|=0.06
+     eig 115.6+18.7j: top dims [507 118 393 560  76 217] |cos with x*_l|=0.06
+     eig -74.9-77.3j: top dims [ 76 333 507 299 291 442] |cos with x*_l|=0.07
+
+[stderr]
+your_code:46: RuntimeWarning: invalid value encountered in sqrt
+your_code:46: RuntimeWarning: divide by zero encountered in divide
+your_code:46: RuntimeWarning: invalid value encountered in matmul
+
+```

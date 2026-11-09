@@ -1,0 +1,22 @@
+OUTPUT of run 5 of at most 60:
+```
+L 0 h0: dig A  0.05 B  0.05 d+0.002  wrd d+0.002 com d-0.001 | h1: dig A -0.82 B -0.81 d-0.012  wrd d-0.011 com d-0.008 | h2: dig A -0.36 B -0.34 d-0.018  wrd d-0.016 com d+0.000 | h3: dig A -0.17 B -0.17 d-0.000  wrd d+0.003 com d+0.000
+L 1 h0: dig A  0.16 B  0.16 d+0.001  wrd d+0.003 com d+0.001 | h1: dig A -0.20 B -0.19 d-0.006  wrd d+0.002 com d-0.001 | h2: dig A  0.04 B  0.05 d-0.010  wrd d-0.001 com d-0.001 | h3: dig A -0.08 B -0.08 d-0.002  wrd d-0.007 com d-0.001
+L 2 h0: dig A  0.43 B  0.44 d-0.006  wrd d+0.015 com d-0.000 | h1: dig A -0.33 B -0.34 d+0.005  wrd d+0.006 com d+0.001 | h2: dig A -0.01 B -0.01 d+0.000  wrd d+0.002 com d+0.001 | h3: dig A  0.04 B  0.04 d+0.001  wrd d-0.001 com d+0.002
+L 3 h0: dig A -0.33 B -0.34 d+0.009  wrd d-0.006 com d+0.001 | h1: dig A  0.34 B  0.35 d-0.009  wrd d+0.003 com d+0.001 | h2: dig A  1.10 B  1.09 d+0.003  wrd d-0.013 com d-0.003 | h3: dig A -0.36 B -0.35 d-0.006  wrd d+0.001 com d+0.001
+L 4 h0: dig A  0.33 B  0.33 d-0.002  wrd d+0.005 com d+0.001 | h1: dig A  0.17 B  0.17 d-0.002  wrd d+0.002 com d+0.002 | h2: dig A -0.17 B -0.17 d+0.000  wrd d+0.003 com d+0.001 | h3: dig A -0.13 B -0.13 d-0.002  wrd d-0.004 com d-0.000
+L 5 h0: dig A  0.00 B  0.01 d-0.002  wrd d-0.002 com d-0.001 | h1: dig A  0.35 B  0.35 d+0.000  wrd d-0.007 com d-0.002 | h2: dig A  0.06 B  0.07 d-0.006  wrd d+0.001 com d-0.003 | h3: dig A -0.25 B -0.25 d-0.006  wrd d+0.006 com d+0.000
+L 6 h0: dig A  0.75 B  0.75 d+0.001  wrd d-0.008 com d-0.006 | h1: dig A -1.21 B -1.21 d-0.001  wrd d+0.004 com d-0.000 | h2: dig A  1.55 B  1.54 d+0.006  wrd d-0.001 com d-0.011 | h3: dig A  0.96 B  0.96 d+0.005  wrd d-0.001 com d-0.004
+L 7 h0: dig A  1.80 B  1.80 d+0.005  wrd d-0.003 com d+0.002 | h1: dig A -1.86 B -1.86 d+0.001  wrd d-0.000 com d-0.001 | h2: dig A  1.39 B  1.39 d+0.002  wrd d-0.005 com d+0.002 | h3: dig A  1.47 B  1.47 d+0.003  wrd d-0.006 com d+0.004
+L 8 h0: dig A -1.64 B -1.64 d+0.005  wrd d-0.002 com d+0.001 | h1: dig A  1.17 B  1.17 d-0.003  wrd d-0.011 com d-0.002 | h2: dig A  0.91 B  0.93 d-0.010  wrd d-0.004 com d-0.003 | h3: dig A  0.11 B  0.11 d-0.001  wrd d-0.005 com d+0.000
+L 9 h0: dig A  0.57 B  0.58 d-0.003  wrd d-0.002 com d-0.002 | h1: dig A -1.39 B -1.39 d-0.002  wrd d-0.003 com d-0.001 | h2: dig A  1.39 B  1.39 d-0.004  wrd d-0.003 com d-0.004 | h3: dig A  0.73 B  0.73 d+0.003  wrd d+0.005 com d-0.001
+L10 h0: dig A  0.92 B  0.92 d-0.000  wrd d+0.001 com d-0.001 | h1: dig A -0.09 B -0.09 d-0.001  wrd d+0.002 com d-0.000 | h2: dig A  0.92 B  0.92 d-0.000  wrd d+0.002 com d+0.001 | h3: dig A -0.34 B -0.35 d+0.004  wrd d-0.001 com d+0.000
+L11 h0: dig A -0.54 B -0.54 d-0.003  wrd d+0.002 com d-0.000 | h1: dig A  1.38 B  1.39 d-0.011  wrd d+0.000 com d-0.000 | h2: dig A  0.11 B  0.11 d-0.000  wrd d+0.002 com d+0.000 | h3: dig A -0.19 B -0.19 d-0.002  wrd d-0.001 com d-0.000
+L12 h0: dig A -0.05 B -0.05 d+0.001  wrd d+0.001 com d+0.000 | h1: dig A  0.02 B  0.03 d-0.001  wrd d+0.008 com d-0.000 | h2: dig A  0.04 B  0.04 d+0.000  wrd d+0.001 com d-0.001 | h3: dig A  0.29 B  0.29 d+0.003  wrd d+0.005 com d-0.001
+L13 h0: dig A  0.01 B  0.01 d-0.001  wrd d+0.005 com d+0.000 | h1: dig A  0.16 B  0.16 d-0.002  wrd d+0.001 com d-0.002 | h2: dig A  0.71 B  0.70 d+0.011  wrd d+0.005 com d-0.001 | h3: dig A  0.04 B  0.04 d+0.002  wrd d+0.003 com d-0.000
+L14 h0: dig A -0.22 B -0.21 d-0.005  wrd d+0.001 com d-0.000 | h1: dig A  0.45 B  0.45 d-0.001  wrd d+0.004 com d-0.001 | h2: dig A  0.09 B  0.09 d-0.001  wrd d-0.005 com d-0.001 | h3: dig A  0.01 B  0.02 d-0.007  wrd d+0.005 com d+0.001
+L15 h0: dig A  0.38 B  0.37 d+0.008  wrd d+0.000 com d+0.000 | h1: dig A -0.61 B -0.60 d-0.010  wrd d+0.006 com d+0.003 | h2: dig A  0.60 B  0.61 d-0.009  wrd d+0.000 com d-0.002 | h3: dig A  0.41 B  0.42 d-0.009  wrd d+0.000 com d+0.001
+L16 h0: dig A -0.15 B -0.15 d+0.004  wrd d-0.001 com d+0.003 | h1: dig A  0.00 B  0.00 d+0.003  wrd d-0.000 com d-0.001 | h2: dig A  0.18 B  0.19 d-0.003  wrd d-0.003 com d+0.001 | h3: dig A -0.02 B -0.02 d+0.002  wrd d+0.012 com d+0.002
+L17 h0: dig A -0.07 B -0.07 d-0.004  wrd d-0.002 com d-0.001 | h1: dig A  1.04 B  1.04 d+0.001  wrd d-0.005 com d+0.001 | h2: dig A  0.11 B  0.11 d+0.000  wrd d+0.015 com d-0.000 | h3: dig A -0.23 B -0.22 d-0.008  wrd d-0.002 com d-0.003
+
+```

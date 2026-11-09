@@ -1,0 +1,29 @@
+OUTPUT of run 38 of at most 60:
+```
+component, raw |S^T Δ|, functional rel. answer-space change (Dfin*Dpost-scaled, relative to component norm)
+L15 mlp      raw 0.1553  func 8.219e-3
+L14 mlp      raw 0.1220  func 7.820e-3
+L16 mlp      raw 0.1601  func 7.783e-3
+L17 mlp      raw 0.1540  func 7.631e-3
+L16 attn h3  raw 0.0577  func 7.337e-3
+L16 attn h1  raw 0.0555  func 6.744e-3
+L17 attn h3  raw 0.0586  func 6.042e-3
+L16 attn h0  raw 0.0521  func 5.707e-3
+L13 mlp      raw 0.0841  func 5.062e-3
+L16 attn h2  raw 0.0491  func 4.787e-3
+L17 attn h1  raw 0.0409  func 3.424e-3
+L13 attn h1  raw 0.0251  func 3.237e-3
+L17 attn h0  raw 0.0499  func 3.197e-3
+L15 attn h2  raw 0.0420  func 3.151e-3
+L15 attn h3  raw 0.0418  func 2.982e-3
+L12 mlp      raw 0.0662  func 2.899e-3
+L14 attn h0  raw 0.0322  func 2.876e-3
+L15 attn h0  raw 0.0353  func 2.838e-3
+L13 attn h2  raw 0.0223  func 2.794e-3
+L17 attn h2  raw 0.0319  func 2.773e-3
+L14 attn h3  raw 0.0312  func 2.672e-3
+L10 mlp      raw 0.0372  func 2.621e-3
+L12 attn h0  raw 0.0202  func 2.259e-3
+L11 mlp      raw 0.0427  func 2.226e-3
+
+```

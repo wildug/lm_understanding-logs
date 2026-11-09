@@ -1,0 +1,21 @@
+OUTPUT of run 32 of at most 60:
+```
+weighted sum (pref * copy): 8.056  null mean/sd: -0.101 0.453  z= 17.99
+  L7h1: short-pref change=-0.318 copy=-5.33 product=+1.696
+  L10h2: short-pref change=+0.704 copy=+2.16 product=+1.524
+  L10h0: short-pref change=-0.479 copy=+2.41 product=-1.152
+  L7h3: short-pref change=+0.317 copy=+3.45 product=+1.094
+  L14h2: short-pref change=+0.435 copy=+2.47 product=+1.075
+  L15h3: short-pref change=+0.257 copy=+3.71 product=+0.952
+  L12h3: short-pref change=+0.709 copy=+1.33 product=+0.944
+  L9h0: short-pref change=+0.499 copy=+1.77 product=+0.884
+  L9h2: short-pref change=-0.177 copy=+4.13 product=-0.733
+  L11h2: short-pref change=-0.677 copy=+1.06 product=-0.718
+  L13h2: short-pref change=+0.249 copy=+2.72 product=+0.678
+  L9h1: short-pref change=-0.147 copy=-3.95 product=+0.579
+  L12h2: short-pref change=-0.169 copy=+2.32 product=-0.392
+  L5h1: short-pref change=-1.869 copy=+0.20 product=-0.377
+  L8h2: short-pref change=+0.104 copy=+3.44 product=+0.358
+copy heads (copy>1): mean pref change 0.06  n= 32 | suppression heads (copy<-1): mean -0.092  n= 7
+
+```

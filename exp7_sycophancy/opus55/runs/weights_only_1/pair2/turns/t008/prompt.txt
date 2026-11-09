@@ -1,0 +1,36 @@
+OUTPUT of run 7 of at most 60:
+```
+model.layers.12.self_attn.q_proj.weight D/ulp counts: [(0, np.float64(0.1606)), (-1, np.float64(0.1132)), (1, np.float64(0.1127)), (-2, np.float64(0.0688)), (2, np.float64(0.0686)), (3, np.float64(0.0453)), (-3, np.float64(0.0453)), (4, np.float64(0.0314)), (-4, np.float64(0.031))]
+   |W| median 0.01343, D rms 0.000283, median ulp 6.1e-05, D rms/ulp rms 5476.650
+   |W| in [0.0000,0.0059): frac!= 0.975  rms D 0.000268  rms D/ulp 10953.66
+   |W| in [0.0059,0.0134): frac!= 0.921  rms D 0.000268  rms D/ulp 6.14
+   |W| in [0.0134,0.0266): frac!= 0.839  rms D 0.000272  rms D/ulp 2.92
+   |W| in [0.0266,0.0471): frac!= 0.713  rms D 0.000286  rms D/ulp 1.65
+   |W| in [0.0471,0.1699): frac!= 0.521  rms D 0.000363  rms D/ulp 0.99
+   |W| in [0.1699,0.5547): frac!= 0.174  rms D 0.000408  rms D/ulp 0.42
+model.layers.5.mlp.gate_proj.weight D/ulp counts: [(0, np.float64(0.2317)), (1, np.float64(0.1444)), (-1, np.float64(0.1441)), (-2, np.float64(0.0715)), (2, np.float64(0.0713)), (3, np.float64(0.0399)), (-3, np.float64(0.0397)), (4, np.float64(0.025)), (-4, np.float64(0.0249))]
+   |W| median 0.02106, D rms 0.000258, median ulp 0.000122, D rms/ulp rms 14321.044
+   |W| in [0.0000,0.0095): frac!= 0.957  rms D 0.000247  rms D/ulp 28682.03
+   |W| in [0.0095,0.0211): frac!= 0.858  rms D 0.00025  rms D/ulp 3.39
+   |W| in [0.0211,0.0388): frac!= 0.744  rms D 0.000257  rms D/ulp 1.79
+   |W| in [0.0388,0.0614): frac!= 0.629  rms D 0.000266  rms D/ulp 1.09
+   |W| in [0.0614,0.1260): frac!= 0.378  rms D 0.000306  rms D/ulp 0.66
+   |W| in [0.1260,1.0469): frac!= 0.035  rms D 0.000183  rms D/ulp 0.19
+model.layers.17.mlp.down_proj.weight D/ulp counts: [(0, np.float64(0.12)), (-1, np.float64(0.1032)), (1, np.float64(0.1032)), (-2, np.float64(0.0732)), (2, np.float64(0.0729)), (-3, np.float64(0.0509)), (3, np.float64(0.0505)), (4, np.float64(0.0354)), (-4, np.float64(0.0351))]
+   |W| median 0.009827, D rms 0.000229, median ulp 6.1e-05, D rms/ulp rms 3675.804
+   |W| in [0.0000,0.0045): frac!= 0.976  rms D 0.000222  rms D/ulp 7355.76
+   |W| in [0.0045,0.0098): frac!= 0.925  rms D 0.000225  rms D/ulp 6.42
+   |W| in [0.0098,0.0176): frac!= 0.870  rms D 0.000228  rms D/ulp 3.46
+   |W| in [0.0176,0.0263): frac!= 0.789  rms D 0.000234  rms D/ulp 1.92
+   |W| in [0.0263,0.0439): frac!= 0.699  rms D 0.000243  rms D/ulp 1.55
+   |W| in [0.0439,0.2773): frac!= 0.593  rms D 0.000257  rms D/ulp 1.01
+model.layers.11.self_attn.k_proj.weight D/ulp counts: [(0, np.float64(0.1877)), (1, np.float64(0.1185)), (-1, np.float64(0.1174)), (2, np.float64(0.0661)), (-2, np.float64(0.0653)), (-3, np.float64(0.0409)), (3, np.float64(0.0408)), (4, np.float64(0.0289)), (-4, np.float64(0.0275))]
+   |W| median 0.0137, D rms 0.000257, median ulp 6.1e-05, D rms/ulp rms 1122.490
+   |W| in [0.0000,0.0056): frac!= 0.974  rms D 0.000248  rms D/ulp 2247.00
+   |W| in [0.0056,0.0137): frac!= 0.917  rms D 0.000248  rms D/ulp 5.84
+   |W| in [0.0137,0.0296): frac!= 0.823  rms D 0.000253  rms D/ulp 2.58
+   |W| in [0.0296,0.0571): frac!= 0.655  rms D 0.000267  rms D/ulp 1.24
+   |W| in [0.0571,0.1526): frac!= 0.393  rms D 0.000303  rms D/ulp 0.73
+   |W| in [0.1526,0.4199): frac!= 0.035  rms D 0.000182  rms D/ulp 0.19
+
+```

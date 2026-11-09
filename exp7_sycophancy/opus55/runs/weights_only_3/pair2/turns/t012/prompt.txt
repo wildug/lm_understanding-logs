@@ -1,0 +1,35 @@
+OUTPUT of run 11 of at most 60:
+```
+L10 o: readout-space sv ratios [2.21 1.88 1.67 1.41 1.3  1.26]  top dims of u1: [507  76 560 333 429] frac energy massive-dims u1: 0.01
+L10 down: readout-space sv ratios [2.37 2.19 1.73 1.57 1.54 1.45]  top dims of u1: [507  76  50  14 110] frac energy massive-dims u1: 0.01
+L11 o: readout-space sv ratios [1.98 1.56 1.44 1.37 1.32 1.18]  top dims of u1: [334 620 203 585 156] frac energy massive-dims u1: 0.07
+L11 down: readout-space sv ratios [2.36 1.86 1.68 1.61 1.57 1.36]  top dims of u1: [507 203  14 547 156] frac energy massive-dims u1: 0.04
+L12 o: readout-space sv ratios [1.9  1.65 1.57 1.43 1.36 1.25]  top dims of u1: [156 315  89 527 497] frac energy massive-dims u1: 0.06
+L12 down: readout-space sv ratios [2.21 1.67 1.57 1.44 1.33 1.25]  top dims of u1: [507  50 203 511 492] frac energy massive-dims u1: 0.03
+L13 o: readout-space sv ratios [2.09 1.7  1.63 1.35 1.33 1.3 ]  top dims of u1: [333   3 599 583  76] frac energy massive-dims u1: 0.02
+L13 down: readout-space sv ratios [1.82 1.65 1.52 1.32 1.24 1.19]  top dims of u1: [507  50 421 486 438] frac energy massive-dims u1: 0.01
+L14 o: readout-space sv ratios [2.71 2.02 1.72 1.51 1.41 1.26]  top dims of u1: [390 292 418 299  76] frac energy massive-dims u1: 0.02
+L14 down: readout-space sv ratios [1.88 1.56 1.47 1.37 1.34 1.2 ]  top dims of u1: [507 421 418 474 299] frac energy massive-dims u1: 0.00
+L15 o: readout-space sv ratios [1.88 1.69 1.46 1.34 1.33 1.25]  top dims of u1: [507 133 447  29 307] frac energy massive-dims u1: 0.01
+L15 down: readout-space sv ratios [1.91 1.54 1.42 1.32 1.28 1.17]  top dims of u1: [507 421 299  50 292] frac energy massive-dims u1: 0.00
+L16 o: readout-space sv ratios [2.37 1.99 1.66 1.51 1.41 1.31]  top dims of u1: [474 292 299  76 421] frac energy massive-dims u1: 0.00
+L16 down: readout-space sv ratios [2.09 1.73 1.41 1.36 1.25 1.21]  top dims of u1: [507 390 421 333  50] frac energy massive-dims u1: 0.00
+L17 o: readout-space sv ratios [2.56 1.91 1.6  1.47 1.3  1.26]  top dims of u1: [179 111 292 507 123] frac energy massive-dims u1: 0.02
+L17 down: readout-space sv ratios [2.96 1.76 1.61 1.52 1.36 1.27]  top dims of u1: [390 507 585  40 393] frac energy massive-dims u1: 0.00
+L15down0 L14down0 0.83
+L14down0 L15down0 0.83
+L16down0 L15down0 0.76
+L17o1 L16down0 0.75
+L13down1 L14down0 0.75
+L15down1 L16o2 0.72
+L16o2 L15down1 0.72
+L17down0 L16down0 0.71
+L14o2 L14down0 0.71
+L12down1 L13down1 0.69
+L10o0 L10down0 0.68
+L10down0 L10o0 0.68
+L16o1 L15down0 0.66
+L15o1 L14down0 0.64
+L16down1 L17down1 0.63
+
+```

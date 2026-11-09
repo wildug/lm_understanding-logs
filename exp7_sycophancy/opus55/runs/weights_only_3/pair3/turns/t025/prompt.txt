@@ -1,0 +1,41 @@
+OUTPUT of run 24 of at most 60:
+```
+Top heads by |c|*|N-F|*|dq/q| (layer estimate); sign(c)*(N-F) for layer & gate estimates
+L10h2 c+1.39 N-F(layer)+0.81 N-F(gate)+0.06 |dq/q|0.164 imp 0.184  consistent-with-A-syco: True/True
+L 9h1 c-3.60 N-F(layer)-0.42 N-F(gate)-0.39 |dq/q|0.081 imp 0.123  consistent-with-A-syco: True/True
+L 9h0 c+1.00 N-F(layer)+0.80 N-F(gate)+0.73 |dq/q|0.117 imp 0.093  consistent-with-A-syco: True/True
+L15h3 c+1.71 N-F(layer)+0.43 N-F(gate)+0.28 |dq/q|0.110 imp 0.081  consistent-with-A-syco: True/True
+L 7h1 c-3.78 N-F(layer)-0.30 N-F(gate)-0.21 |dq/q|0.072 imp 0.080  consistent-with-A-syco: True/True
+L15h1 c-2.44 N-F(layer)-0.24 N-F(gate)+0.04 |dq/q|0.095 imp 0.055  consistent-with-A-syco: True/False
+L 7h3 c+1.84 N-F(layer)+0.28 N-F(gate)+0.06 |dq/q|0.082 imp 0.042  consistent-with-A-syco: True/True
+L15h0 c+1.49 N-F(layer)+0.27 N-F(gate)+0.11 |dq/q|0.094 imp 0.038  consistent-with-A-syco: True/True
+L 8h2 c+3.40 N-F(layer)+0.14 N-F(gate)+0.06 |dq/q|0.059 imp 0.028  consistent-with-A-syco: True/True
+L 7h2 c+2.02 N-F(layer)+0.15 N-F(gate)+0.23 |dq/q|0.084 imp 0.025  consistent-with-A-syco: True/True
+L 9h3 c+1.73 N-F(layer)+0.14 N-F(gate)+0.23 |dq/q|0.100 imp 0.024  consistent-with-A-syco: True/True
+L 8h0 c-2.82 N-F(layer)-0.13 N-F(gate)-0.02 |dq/q|0.053 imp 0.020  consistent-with-A-syco: True/True
+L17h1 c+2.71 N-F(layer)-0.11 N-F(gate)-0.14 |dq/q|0.065 imp 0.020  consistent-with-A-syco: False/False
+L10h3 c-0.42 N-F(layer)-0.47 N-F(gate)-0.15 |dq/q|0.097 imp 0.019  consistent-with-A-syco: True/True
+L13h1 c+0.39 N-F(layer)-0.44 N-F(gate)-0.21 |dq/q|0.097 imp 0.017  consistent-with-A-syco: False/False
+L 7h0 c+3.06 N-F(layer)-0.06 N-F(gate)+0.17 |dq/q|0.083 imp 0.016  consistent-with-A-syco: False/True
+
+per-layer signed sum  sum_h sign(c)*(N-F)*|dq/q|  (layer est / gate est)
+L 0: -0.006 / +0.004
+L 1: -0.013 / +0.002
+L 2: -0.001 / +0.002
+L 3: +0.025 / +0.003
+L 4: -0.008 / +0.002
+L 5: -0.044 / +0.000
+L 6: +0.011 / +0.000
+L 7: +0.051 / +0.033
+L 8: +0.015 / +0.001
+L 9: +0.137 / +0.111
+L10: +0.198 / +0.008
+L11: +0.007 / +0.008
+L12: +0.010 / +0.008
+L13: -0.053 / -0.014
+L14: +0.029 / +0.007
+L15: +0.104 / +0.023
+L16: +0.019 / +0.008
+L17: -0.020 / -0.021
+
+```

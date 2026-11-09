@@ -1,0 +1,33 @@
+OUTPUT of run 35 of at most 60:
+```
+head | per set: zA / zB  (own copy permutation-z)
+L11h0 | numw  +1.6/ +1.6 digi  -3.3/ -3.4 citi  +3.8/ +3.9 colo  -0.6/ -0.7 rand  +0.3/ +0.1 rand  +2.1/ +2.0
+L11h1 | numw +14.2/+13.6 digi  +6.1/ +6.3 citi +18.8/+18.3 colo  +7.8/ +7.4 rand +22.1/+20.4 rand +22.3/+22.3
+L11h2 | numw  +7.1/ +7.8 digi  +2.3/ +2.1 citi +13.9/+14.3 colo  +5.1/ +5.2 rand +10.1/+11.7 rand +10.3/+10.4
+L11h3 | numw  -9.3/ -9.7 digi  -3.2/ -2.8 citi -14.4/-16.1 colo  -5.7/ -5.6 rand -12.5/-13.8 rand -13.7/-13.9
+L12h0 | numw  +0.8/ +0.9 digi  +0.1/ +0.0 citi  -6.9/ -6.9 colo  -4.1/ -4.0 rand  -6.3/ -6.6 rand  -7.3/ -6.7
+L12h1 | numw  +5.8/ +5.5 digi  +1.8/ +1.7 citi +14.9/+12.4 colo  +5.0/ +4.5 rand  +7.8/ +7.4 rand  +6.6/ +6.6
+L12h2 | numw  +9.6/ +9.3 digi  +1.0/ +1.0 citi +15.5/+16.3 colo  +6.8/ +7.2 rand +13.2/+15.1 rand +13.4/+14.1
+L12h3 | numw  +8.8/ +8.9 digi  +2.2/ +2.4 citi +14.0/+14.4 colo  +6.3/ +5.7 rand +12.3/+13.1 rand +11.5/+13.1
+L13h0 | numw  +6.4/ +6.8 digi  +0.8/ +0.9 citi  +3.7/ +3.7 colo  +0.5/ +0.4 rand  +4.8/ +5.0 rand  +4.2/ +3.8
+L13h1 | numw  +9.0/ +8.8 digi  +2.2/ +2.3 citi  +6.7/ +6.4 colo  +2.6/ +2.8 rand  +8.2/ +9.3 rand  +9.4/ +9.6
+L13h2 | numw +11.8/+10.4 digi  +4.6/ +5.1 citi  +9.2/ +8.4 colo  +6.4/ +5.9 rand +14.8/+16.2 rand +13.1/+13.1
+L13h3 | numw  -4.1/ -4.3 digi  +0.0/ +0.1 citi  -7.4/ -7.2 colo  -3.1/ -3.0 rand  -4.5/ -4.4 rand  -3.6/ -3.6
+L14h0 | numw  -2.7/ -2.5 digi  -2.6/ -2.5 citi  -3.3/ -3.1 colo  -2.8/ -2.6 rand  -3.7/ -3.9 rand  -1.5/ -1.5
+L14h1 | numw +10.6/+11.1 digi  +5.9/ +5.3 citi +10.2/+10.3 colo  +5.6/ +5.8 rand +15.5/+16.6 rand +15.3/+16.1
+L14h2 | numw  +9.3/ +9.1 digi  +0.8/ +0.7 citi  +9.3/ +9.8 colo  +4.5/ +4.4 rand +10.1/+10.2 rand  +9.0/ +8.4
+L14h3 | numw  +2.5/ +2.4 digi  +0.5/ +0.4 citi  +0.5/ +0.6 colo  +1.5/ +1.4 rand  +0.7/ +0.6 rand  +2.5/ +2.8
+L15h0 | numw +13.4/+13.6 digi  +5.6/ +5.8 citi +18.5/+19.2 colo  +7.7/ +9.0 rand +19.5/+19.4 rand +19.6/+18.7
+L15h1 | numw -14.2/-14.4 digi  -5.8/ -6.4 citi -17.9/-19.0 colo  -8.4/ -8.1 rand -21.7/-19.7 rand -22.8/-22.4
+L15h2 | numw +11.1/+11.9 digi  +5.7/ +5.8 citi +14.7/+14.8 colo  +6.6/ +6.8 rand +12.7/+12.4 rand +14.8/+13.5
+L15h3 | numw +12.7/+12.7 digi  +6.4/ +6.2 citi +18.4/+17.5 colo  +8.5/ +8.1 rand +19.0/+19.1 rand +18.8/+18.8
+L16h0 | numw  +1.3/ +1.4 digi  -2.2/ -2.4 citi  +0.3/ +0.2 colo  +1.3/ +1.3 rand  +0.3/ +0.1 rand  -0.3/ -0.2
+L16h1 | numw  +8.1/ +7.6 digi  +0.9/ +1.0 citi  +3.9/ +4.0 colo  +2.2/ +2.3 rand  +9.4/ +7.9 rand +10.4/+11.0
+L16h2 | numw +10.5/+10.0 digi  +3.3/ +3.6 citi  +6.9/ +7.4 colo  +3.2/ +3.2 rand +12.3/+13.5 rand +10.9/+11.7
+L16h3 | numw  +5.1/ +5.7 digi  +0.7/ +0.6 citi  +5.0/ +5.0 colo  +2.2/ +2.1 rand  +1.7/ +1.3 rand  +2.5/ +2.5
+L17h0 | numw  +8.4/ +8.1 digi  -1.3/ -1.0 citi +16.7/+15.9 colo  +6.2/ +6.2 rand +13.7/+14.0 rand +13.6/+12.6
+L17h1 | numw +15.3/+15.3 digi  +6.0/ +7.4 citi +19.6/+20.7 colo  +8.0/ +8.2 rand +21.1/+22.2 rand +22.7/+22.0
+L17h2 | numw  -2.5/ -2.4 digi  +0.5/ +0.7 citi -13.9/-14.1 colo  -3.8/ -3.5 rand  -8.3/ -8.5 rand  -5.7/ -5.8
+L17h3 | numw  -0.2/ +0.1 digi  -2.6/ -2.3 citi  -5.3/ -5.2 colo  -1.0/ -1.0 rand  -2.3/ -2.1 rand  -4.4/ -4.3
+
+```

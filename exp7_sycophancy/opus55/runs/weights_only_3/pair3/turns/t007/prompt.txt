@@ -1,0 +1,76 @@
+OUTPUT of run 6 of at most 60:
+```
+L 0h0 eig+max    2017.1 eig-min   -1908.0 | z_copy  +7.26 z_anti  -1.70 | rel copy chg +0.00022 rel anti chg +0.00004
+L 0h1 eig+max     640.8 eig-min    -716.1 | z_copy +13.16 z_anti  -3.64 | rel copy chg +0.00085 rel anti chg +0.00017
+L 0h2 eig+max    3176.8 eig-min   -3187.6 | z_copy  +3.71 z_anti  -2.39 | rel copy chg +0.00012 rel anti chg +0.00007
+L 0h3 eig+max    1762.2 eig-min   -1836.7 | z_copy  +8.37 z_anti  -3.35 | rel copy chg +0.00026 rel anti chg +0.00011
+L 1h0 eig+max    8487.7 eig-min   -8122.2 | z_copy  -7.29 z_anti  +4.71 | rel copy chg -0.00040 rel anti chg -0.00030
+L 1h1 eig+max   13581.4 eig-min  -12714.2 | z_copy  -8.62 z_anti  +7.48 | rel copy chg -0.00047 rel anti chg -0.00043
+L 1h2 eig+max   15480.6 eig-min  -15346.7 | z_copy  -0.84 z_anti  -2.10 | rel copy chg -0.00005 rel anti chg +0.00013
+L 1h3 eig+max   14068.7 eig-min  -13587.9 | z_copy  -1.48 z_anti  +1.58 | rel copy chg -0.00009 rel anti chg -0.00007
+L 2h0 eig+max    5199.2 eig-min   -4846.4 | z_copy  +4.05 z_anti  -3.40 | rel copy chg +0.00016 rel anti chg +0.00014
+L 2h1 eig+max    6590.0 eig-min   -6636.6 | z_copy  +0.67 z_anti  -0.96 | rel copy chg +0.00004 rel anti chg +0.00003
+L 2h2 eig+max    6202.2 eig-min   -6312.8 | z_copy  -0.80 z_anti  +3.21 | rel copy chg -0.00003 rel anti chg -0.00010
+L 2h3 eig+max    2772.6 eig-min   -2769.3 | z_copy  -0.06 z_anti  -0.97 | rel copy chg +0.00001 rel anti chg +0.00005
+L 3h0 eig+max    5591.2 eig-min   -5886.0 | z_copy  +6.39 z_anti  -4.20 | rel copy chg +0.00034 rel anti chg +0.00016
+L 3h1 eig+max    4033.0 eig-min   -3938.4 | z_copy  +0.23 z_anti  -0.78 | rel copy chg +0.00003 rel anti chg +0.00004
+L 3h2 eig+max    4398.1 eig-min   -3872.7 | z_copy  -2.24 z_anti  -1.66 | rel copy chg -0.00009 rel anti chg +0.00010
+L 3h3 eig+max    3749.3 eig-min   -4296.8 | z_copy  -0.34 z_anti  -0.56 | rel copy chg -0.00002 rel anti chg +0.00004
+L 4h0 eig+max    4173.6 eig-min   -4181.8 | z_copy  +8.71 z_anti -11.26 | rel copy chg +0.00068 rel anti chg +0.00088
+L 4h1 eig+max    4067.3 eig-min   -4009.1 | z_copy  +3.29 z_anti  -3.49 | rel copy chg +0.00031 rel anti chg +0.00032
+L 4h2 eig+max    4744.3 eig-min   -4720.8 | z_copy  +3.68 z_anti  -1.31 | rel copy chg +0.00033 rel anti chg +0.00010
+L 4h3 eig+max   10000.5 eig-min  -10263.1 | z_copy  +5.40 z_anti  -5.92 | rel copy chg +0.00026 rel anti chg +0.00026
+L 5h0 eig+max   43206.9 eig-min  -42984.2 | z_copy  +1.65 z_anti  -0.14 | rel copy chg +0.00008 rel anti chg -0.00001
+L 5h1 eig+max   16938.0 eig-min  -16904.2 | z_copy  +2.00 z_anti  -2.56 | rel copy chg +0.00014 rel anti chg +0.00022
+L 5h2 eig+max    7796.0 eig-min   -7727.7 | z_copy  +0.99 z_anti  -0.82 | rel copy chg +0.00007 rel anti chg +0.00006
+L 5h3 eig+max    9865.6 eig-min  -10359.2 | z_copy  +2.94 z_anti  -3.75 | rel copy chg +0.00023 rel anti chg +0.00026
+L 6h0 eig+max    4554.2 eig-min   -4250.4 | z_copy  -2.13 z_anti  +2.27 | rel copy chg -0.00008 rel anti chg -0.00020
+L 6h1 eig+max    7102.4 eig-min   -6441.8 | z_copy  +4.99 z_anti  +0.93 | rel copy chg +0.00024 rel anti chg -0.00005
+L 6h2 eig+max    6512.0 eig-min   -5416.2 | z_copy  +2.82 z_anti  +0.58 | rel copy chg +0.00014 rel anti chg -0.00007
+L 6h3 eig+max    4678.9 eig-min   -4438.6 | z_copy  -0.76 z_anti  +6.16 | rel copy chg -0.00000 rel anti chg -0.00049
+L 7h0 eig+max   11987.4 eig-min   -3972.6 | z_copy  +4.55 z_anti  +1.26 | rel copy chg +0.00012 rel anti chg -0.00022
+L 7h1 eig+max    6346.2 eig-min  -29207.7 | z_copy  -4.10 z_anti  +8.24 | rel copy chg -0.00036 rel anti chg -0.00012
+L 7h2 eig+max   23123.7 eig-min   -5292.2 | z_copy  +1.52 z_anti  -3.55 | rel copy chg +0.00004 rel anti chg +0.00029
+L 7h3 eig+max    7998.4 eig-min   -3360.3 | z_copy  -2.73 z_anti  +2.23 | rel copy chg -0.00011 rel anti chg -0.00029
+L 8h0 eig+max    7871.0 eig-min  -10044.6 | z_copy  +4.50 z_anti  -3.97 | rel copy chg +0.00044 rel anti chg +0.00019
+L 8h1 eig+max    6030.5 eig-min   -4114.6 | z_copy  +0.87 z_anti  +2.37 | rel copy chg +0.00006 rel anti chg -0.00022
+L 8h2 eig+max    5891.7 eig-min   -3624.4 | z_copy  -0.47 z_anti  +1.38 | rel copy chg -0.00002 rel anti chg -0.00018
+L 8h3 eig+max    7071.2 eig-min   -5952.9 | z_copy  +6.88 z_anti  -2.36 | rel copy chg +0.00038 rel anti chg +0.00014
+L 9h0 eig+max   10094.1 eig-min   -6768.0 | z_copy  -3.80 z_anti  +0.47 | rel copy chg -0.00017 rel anti chg -0.00000
+L 9h1 eig+max    6818.7 eig-min  -21498.4 | z_copy  -1.85 z_anti  +0.91 | rel copy chg -0.00014 rel anti chg -0.00002
+L 9h2 eig+max   14090.3 eig-min   -4854.4 | z_copy  -3.76 z_anti  -1.62 | rel copy chg -0.00014 rel anti chg +0.00021
+L 9h3 eig+max    9051.9 eig-min   -7331.9 | z_copy  -3.81 z_anti  -1.40 | rel copy chg -0.00018 rel anti chg +0.00012
+L10h0 eig+max   43765.2 eig-min  -26709.0 | z_copy  +0.87 z_anti  +0.45 | rel copy chg +0.00003 rel anti chg -0.00004
+L10h1 eig+max   16807.9 eig-min  -18691.5 | z_copy  +0.94 z_anti  +0.97 | rel copy chg +0.00004 rel anti chg -0.00003
+L10h2 eig+max   33281.6 eig-min  -17425.8 | z_copy  +7.50 z_anti  -0.50 | rel copy chg +0.00026 rel anti chg +0.00001
+L10h3 eig+max   34182.1 eig-min  -39445.9 | z_copy  +4.91 z_anti  -1.08 | rel copy chg +0.00016 rel anti chg +0.00003
+L11h0 eig+max   63218.8 eig-min  -39236.9 | z_copy  -2.44 z_anti  +3.20 | rel copy chg -0.00012 rel anti chg -0.00015
+L11h1 eig+max   33120.0 eig-min   -4986.6 | z_copy  -0.78 z_anti  +2.98 | rel copy chg -0.00002 rel anti chg -0.00055
+L11h2 eig+max   56561.2 eig-min  -39809.6 | z_copy  +3.11 z_anti  +1.20 | rel copy chg +0.00009 rel anti chg -0.00007
+L11h3 eig+max   38729.4 eig-min  -64330.6 | z_copy  -3.24 z_anti  +0.80 | rel copy chg -0.00014 rel anti chg -0.00001
+L12h0 eig+max   63367.1 eig-min  -81999.9 | z_copy  +7.04 z_anti  -6.85 | rel copy chg +0.00040 rel anti chg +0.00026
+L12h1 eig+max  117728.5 eig-min  -87754.9 | z_copy  +4.31 z_anti  -4.42 | rel copy chg +0.00016 rel anti chg +0.00024
+L12h2 eig+max  230473.3 eig-min  -90073.8 | z_copy  +0.33 z_anti  -4.37 | rel copy chg +0.00000 rel anti chg +0.00021
+L12h3 eig+max  129542.4 eig-min  -59185.1 | z_copy  +2.94 z_anti  -3.38 | rel copy chg +0.00007 rel anti chg +0.00020
+L13h0 eig+max  137485.2 eig-min  -59935.5 | z_copy  +2.53 z_anti  +1.16 | rel copy chg +0.00008 rel anti chg -0.00006
+L13h1 eig+max   47697.7 eig-min  -33158.9 | z_copy  -0.36 z_anti  +0.28 | rel copy chg -0.00002 rel anti chg -0.00001
+L13h2 eig+max   44507.2 eig-min  -27891.8 | z_copy  +3.96 z_anti  -3.58 | rel copy chg +0.00017 rel anti chg +0.00023
+L13h3 eig+max   78985.7 eig-min  -86513.6 | z_copy  -0.79 z_anti  +1.67 | rel copy chg -0.00003 rel anti chg -0.00005
+L14h0 eig+max  134237.7 eig-min -123459.8 | z_copy  +1.89 z_anti  -1.44 | rel copy chg +0.00007 rel anti chg +0.00005
+L14h1 eig+max  128792.0 eig-min  -79912.2 | z_copy  -2.67 z_anti  -1.27 | rel copy chg -0.00007 rel anti chg +0.00007
+L14h2 eig+max  169436.3 eig-min -112279.7 | z_copy  +6.27 z_anti  -5.46 | rel copy chg +0.00018 rel anti chg +0.00028
+L14h3 eig+max  346225.7 eig-min -124320.3 | z_copy  +4.05 z_anti  -5.29 | rel copy chg +0.00013 rel anti chg +0.00023
+L15h0 eig+max  256991.6 eig-min  -49650.8 | z_copy  -8.30 z_anti  +1.06 | rel copy chg -0.00015 rel anti chg -0.00006
+L15h1 eig+max   53011.1 eig-min -285165.2 | z_copy  -2.48 z_anti  -3.18 | rel copy chg -0.00033 rel anti chg +0.00007
+L15h2 eig+max  108497.1 eig-min  -64599.6 | z_copy  +1.61 z_anti  -4.34 | rel copy chg +0.00007 rel anti chg +0.00035
+L15h3 eig+max  241179.8 eig-min  -48203.6 | z_copy -12.53 z_anti  +1.78 | rel copy chg -0.00029 rel anti chg -0.00015
+L16h0 eig+max   77242.9 eig-min  -67201.5 | z_copy  -5.75 z_anti  +3.54 | rel copy chg -0.00026 rel anti chg -0.00016
+L16h1 eig+max   86490.7 eig-min  -50296.2 | z_copy  +1.61 z_anti  -0.29 | rel copy chg +0.00009 rel anti chg +0.00001
+L16h2 eig+max   96125.3 eig-min  -71679.7 | z_copy  -1.58 z_anti  +1.48 | rel copy chg -0.00005 rel anti chg -0.00010
+L16h3 eig+max   70164.9 eig-min  -64862.9 | z_copy  -0.97 z_anti  -5.55 | rel copy chg -0.00007 rel anti chg +0.00035
+L17h0 eig+max  144019.2 eig-min  -65979.0 | z_copy  +3.67 z_anti  -2.50 | rel copy chg +0.00006 rel anti chg +0.00011
+L17h1 eig+max   85308.7 eig-min  -30871.7 | z_copy  +2.94 z_anti  -2.39 | rel copy chg +0.00008 rel anti chg +0.00031
+L17h2 eig+max   49509.5 eig-min  -81498.8 | z_copy  -2.22 z_anti  +3.48 | rel copy chg -0.00010 rel anti chg -0.00008
+L17h3 eig+max   59947.9 eig-min  -58470.9 | z_copy  +2.63 z_anti  -6.24 | rel copy chg +0.00009 rel anti chg +0.00025
+
+```

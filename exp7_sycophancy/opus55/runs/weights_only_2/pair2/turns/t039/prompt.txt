@@ -1,0 +1,22 @@
+OUTPUT of run 38 of at most 60:
+```
+L 0 post-attn gain    0.6 post-ff gain    1.8 | heads relΔQK(conc5): h0:1.08%(0.50) h1:0.89%(0.42) h2:0.71%(0.53) h3:1.19%(0.52) | MLP top10-energy g/u/d: 0.41/0.39/0.32
+L 1 post-attn gain    3.8 post-ff gain    2.9 | heads relΔQK(conc5): h0:1.13%(0.41) h1:1.01%(0.39) h2:1.34%(0.44) h3:0.99%(0.41) | MLP top10-energy g/u/d: 0.34/0.34/0.29
+L 2 post-attn gain    1.8 post-ff gain    5.6 | heads relΔQK(conc5): h0:1.02%(0.35) h1:0.86%(0.41) h2:1.03%(0.34) h3:1.23%(0.43) | MLP top10-energy g/u/d: 0.36/0.35/0.31
+L 3 post-attn gain    5.1 post-ff gain   13.4 | heads relΔQK(conc5): h0:0.90%(0.46) h1:1.65%(0.40) h2:1.21%(0.40) h3:0.60%(0.37) | MLP top10-energy g/u/d: 0.32/0.32/0.32
+L 4 post-attn gain    4.2 post-ff gain    8.0 | heads relΔQK(conc5): h0:1.17%(0.43) h1:1.41%(0.48) h2:1.46%(0.49) h3:1.33%(0.56) | MLP top10-energy g/u/d: 0.34/0.33/0.31
+L 5 post-attn gain   10.8 post-ff gain   11.6 | heads relΔQK(conc5): h0:2.21%(0.60) h1:1.48%(0.58) h2:1.78%(0.57) h3:2.37%(0.56) | MLP top10-energy g/u/d: 0.32/0.32/0.31
+L 6 post-attn gain    9.1 post-ff gain   14.8 | heads relΔQK(conc5): h0:1.31%(0.47) h1:1.57%(0.52) h2:2.25%(0.57) h3:1.54%(0.47) | MLP top10-energy g/u/d: 0.32/0.32/0.32
+L 7 post-attn gain   11.4 post-ff gain   18.0 | heads relΔQK(conc5): h0:1.16%(0.46) h1:1.43%(0.43) h2:1.36%(0.50) h3:1.73%(0.47) | MLP top10-energy g/u/d: 0.37/0.36/0.34
+L 8 post-attn gain   19.4 post-ff gain   21.0 | heads relΔQK(conc5): h0:1.05%(0.41) h1:1.04%(0.45) h2:1.37%(0.45) h3:1.28%(0.46) | MLP top10-energy g/u/d: 0.37/0.37/0.35
+L 9 post-attn gain   22.5 post-ff gain   31.1 | heads relΔQK(conc5): h0:1.71%(0.53) h1:1.38%(0.54) h2:1.71%(0.52) h3:1.22%(0.54) | MLP top10-energy g/u/d: 0.37/0.37/0.36
+L10 post-attn gain   43.3 post-ff gain   56.9 | heads relΔQK(conc5): h0:1.95%(0.56) h1:2.53%(0.58) h2:1.03%(0.54) h3:1.61%(0.59) | MLP top10-energy g/u/d: 0.40/0.40/0.39
+L11 post-attn gain  111.4 post-ff gain  113.9 | heads relΔQK(conc5): h0:4.37%(0.61) h1:3.89%(0.64) h2:1.71%(0.62) h3:2.57%(0.64) | MLP top10-energy g/u/d: 0.37/0.37/0.38
+L12 post-attn gain  131.2 post-ff gain  163.5 | heads relΔQK(conc5): h0:2.66%(0.71) h1:2.56%(0.75) h2:2.70%(0.64) h3:2.82%(0.77) | MLP top10-energy g/u/d: 0.41/0.41/0.34
+L13 post-attn gain  125.3 post-ff gain  176.4 | heads relΔQK(conc5): h0:1.45%(0.66) h1:1.87%(0.64) h2:1.72%(0.66) h3:1.47%(0.73) | MLP top10-energy g/u/d: 0.44/0.43/0.32
+L14 post-attn gain  162.0 post-ff gain  208.3 | heads relΔQK(conc5): h0:1.61%(0.67) h1:2.29%(0.72) h2:2.10%(0.77) h3:2.16%(0.79) | MLP top10-energy g/u/d: 0.41/0.40/0.31
+L15 post-attn gain  172.0 post-ff gain  245.1 | heads relΔQK(conc5): h0:1.81%(0.58) h1:1.24%(0.66) h2:1.58%(0.58) h3:1.16%(0.63) | MLP top10-energy g/u/d: 0.36/0.35/0.34
+L16 post-attn gain  141.1 post-ff gain  284.4 | heads relΔQK(conc5): h0:1.35%(0.59) h1:1.48%(0.61) h2:1.28%(0.61) h3:1.06%(0.63) | MLP top10-energy g/u/d: 0.31/0.31/0.42
+L17 post-attn gain  135.4 post-ff gain  323.9 | heads relΔQK(conc5): h0:1.74%(0.68) h1:2.00%(0.66) h2:0.99%(0.61) h3:1.45%(0.73) | MLP top10-energy g/u/d: 0.29/0.29/0.49
+
+```

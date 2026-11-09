@@ -1,0 +1,174 @@
+OUTPUT of run 1 of at most 60:
+```
+{
+ "_sliding_window_pattern": 6,
+ "architectures": [
+  "Gemma3ForCausalLM"
+ ],
+ "attention_bias": false,
+ "attention_dropout": 0.0,
+ "attn_logit_softcapping": null,
+ "bos_token_id": 2,
+ "dtype": "float32",
+ "eos_token_id": 1,
+ "final_logit_softcapping": null,
+ "head_dim": 256,
+ "hidden_activation": "gelu_pytorch_tanh",
+ "hidden_size": 640,
+ "initializer_range": 0.02,
+ "intermediate_size": 2048,
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention"
+ ],
+ "max_position_embeddings": 32768,
+ "model_type": "gemma3_text",
+ "num_attention_heads": 4,
+ "num_hidden_layers": 18,
+ "num_key_value_heads": 1,
+ "pad_token_id": 0,
+ "query_pre_attn_scalar": 256,
+ "rms_norm_eps": 1e-06,
+ "rope_parameters": {
+  "full_attention": {
+   "rope_theta": 1000000.0,
+   "rope_type": "default"
+  },
+  "sliding_attention": {
+   "rope_theta": 10000.0,
+   "rope_type": "default"
+  }
+ },
+ "sliding_window": 512,
+ "tie_word_embeddings": true,
+ "transformers_version": "5.17.0",
+ "use_bidirectional_attention": false,
+ "use_cache": true,
+ "vocab_size": 262144
+}
+True
+237 True
+lm_head.weight                                               (262144, 640)   |A|=  509.308 |B|=  509.308 |d|=  0.0000 rel=0.0000
+model.embed_tokens.weight                                    (262144, 640)   |A|=  509.308 |B|=  509.308 |d|=  0.0000 rel=0.0000
+model.layers.0.input_layernorm.weight                        (640,)          |A|=  344.838 |B|=  344.838 |d|=  0.0000 rel=0.0000
+model.layers.0.mlp.down_proj.weight                          (640, 2048)     |A|=   24.623 |B|=   24.623 |d|=  0.2672 rel=0.0109
+model.layers.0.mlp.gate_proj.weight                          (2048, 640)     |A|=   44.685 |B|=   44.685 |d|=  0.2797 rel=0.0063
+model.layers.0.mlp.up_proj.weight                            (2048, 640)     |A|=   44.757 |B|=   44.756 |d|=  0.2783 rel=0.0062
+model.layers.0.post_attention_layernorm.weight               (640,)          |A|=   59.134 |B|=   59.134 |d|=  0.0007 rel=0.0000
+model.layers.0.post_feedforward_layernorm.weight             (640,)          |A|=  168.787 |B|=  168.787 |d|=  0.0039 rel=0.0000
+model.layers.0.pre_feedforward_layernorm.weight              (640,)          |A|=  131.324 |B|=  131.324 |d|=  0.0000 rel=0.0000
+model.layers.0.self_attn.k_norm.weight                       (256,)          |A|=   20.629 |B|=   20.629 |d|=  0.0003 rel=0.0000
+model.layers.0.self_attn.k_proj.weight                       (256, 640)      |A|=   15.893 |B|=   15.892 |d|=  0.0966 rel=0.0061
+model.layers.0.self_attn.o_proj.weight                       (640, 1024)     |A|=   29.929 |B|=   29.929 |d|=  0.1836 rel=0.0061
+model.layers.0.self_attn.q_norm.weight                       (256,)          |A|=   19.997 |B|=   19.997 |d|=  0.0008 rel=0.0000
+model.layers.0.self_attn.q_proj.weight                       (1024, 640)     |A|=   31.448 |B|=   31.448 |d|=  0.1949 rel=0.0062
+model.layers.0.self_attn.v_proj.weight                       (256, 640)      |A|=   15.865 |B|=   15.864 |d|=  0.0908 rel=0.0057
+model.layers.1.input_layernorm.weight                        (640,)          |A|=  651.998 |B|=  651.998 |d|=  0.0000 rel=0.0000
+model.layers.1.mlp.down_proj.weight                          (640, 2048)     |A|=   15.567 |B|=   15.567 |d|=  0.2656 rel=0.0171
+model.layers.1.mlp.gate_proj.weight                          (2048, 640)     |A|=   44.948 |B|=   44.948 |d|=  0.2851 rel=0.0063
+model.layers.1.mlp.up_proj.weight                            (2048, 640)     |A|=   44.872 |B|=   44.872 |d|=  0.2834 rel=0.0063
+model.layers.1.post_attention_layernorm.weight               (640,)          |A|=  227.959 |B|=  227.959 |d|=  0.0019 rel=0.0000
+model.layers.1.post_feedforward_layernorm.weight             (640,)          |A|=  230.591 |B|=  230.591 |d|=  0.0028 rel=0.0000
+model.layers.1.pre_feedforward_layernorm.weight              (640,)          |A|=  768.066 |B|=  768.066 |d|=  0.0000 rel=0.0000
+model.layers.1.self_attn.k_norm.weight                       (256,)          |A|=   32.270 |B|=   32.270 |d|=  0.0000 rel=0.0000
+model.layers.1.self_attn.k_proj.weight                       (256, 640)      |A|=   15.905 |B|=   15.905 |d|=  0.0989 rel=0.0062
+model.layers.1.self_attn.o_proj.weight                       (640, 1024)     |A|=   18.491 |B|=   18.491 |d|=  0.1838 rel=0.0099
+model.layers.1.self_attn.q_norm.weight                       (256,)          |A|=   34.227 |B|=   34.227 |d|=  0.0000 rel=0.0000
+model.layers.1.self_attn.q_proj.weight                       (1024, 640)     |A|=   31.586 |B|=   31.587 |d|=  0.2016 rel=0.0064
+model.layers.1.self_attn.v_proj.weight                       (256, 640)      |A|=   15.967 |B|=   15.966 |d|=  0.0957 rel=0.0060
+model.layers.10.input_layernorm.weight                       (640,)          |A|=  627.625 |B|=  627.625 |d|=  0.0002 rel=0.0000
+model.layers.10.mlp.down_proj.weight                         (640, 2048)     |A|=   15.579 |B|=   15.578 |d|=  0.2727 rel=0.0175
+model.layers.10.mlp.gate_proj.weight                         (2048, 640)     |A|=   44.845 |B|=   44.844 |d|=  0.2982 rel=0.0066
+model.layers.10.mlp.up_proj.weight                           (2048, 640)     |A|=   44.723 |B|=   44.723 |d|=  0.2954 rel=0.0066
+model.layers.10.post_attention_layernorm.weight              (640,)          |A|= 1438.675 |B|= 1438.675 |d|=  0.0009 rel=0.0000
+model.layers.10.post_feedforward_layernorm.weight            (640,)          |A|= 1872.728 |B|= 1872.728 |d|=  0.0000 rel=0.0000
+model.layers.10.pre_feedforward_layernorm.weight             (640,)          |A|=  170.378 |B|=  170.378 |d|=  0.0021 rel=0.0000
+model.layers.10.self_attn.k_norm.weight                      (256,)          |A|=   48.895 |B|=   48.895 |d|=  0.0007 rel=0.0000
+model.layers.10.self_attn.k_proj.weight                      (256, 640)      |A|=   15.874 |B|=   15.874 |d|=  0.1175 rel=0.0074
+model.layers.10.self_attn.o_proj.weight                      (640, 1024)     |A|=   31.079 |B|=   31.080 |d|=  0.2162 rel=0.0070
+model.layers.10.self_attn.q_norm.weight                      (256,)          |A|=   16.694 |B|=   16.694 |d|=  0.0022 rel=0.0001
+model.layers.10.self_attn.q_proj.weight                      (1024, 640)     |A|=   31.545 |B|=   31.545 |d|=  0.2406 rel=0.0076
+model.layers.10.self_attn.v_proj.weight                      (256, 640)      |A|=   15.977 |B|=   15.976 |d|=  0.1033 rel=0.0065
+model.layers.11.input_layernorm.weight                       (640,)          |A|=  233.463 |B|=  233.463 |d|=  0.0018 rel=0.0000
+model.layers.11.mlp.down_proj.weight                         (640, 2048)     |A|=   20.538 |B|=   20.538 |d|=  0.2600 rel=0.0127
+model.layers.11.mlp.gate_proj.weight                         (2048, 640)     |A|=   44.775 |B|=   44.775 |d|=  0.2969 rel=0.0066
+model.layers.11.mlp.up_proj.weight                           (2048, 640)     |A|=   44.679 |B|=   44.678 |d|=  0.2886 rel=0.0065
+model.layers.11.post_attention_layernorm.weight              (640,)          |A|= 4670.670 |B|= 4670.670 |d|=  0.0000 rel=0.0000
+model.layers.11.post_feedforward_layernorm.weight            (640,)          |A|= 3711.846 |B|= 3711.846 |d|=  0.0000 rel=0.0000
+model.layers.11.pre_feedforward_layernorm.weight             (640,)          |A|=  226.227 |B|=  226.227 |d|=  0.0009 rel=0.0000
+model.layers.11.self_attn.k_norm.weight                      (256,)          |A|=   65.762 |B|=   65.762 |d|=  0.0015 rel=0.0000
+model.layers.11.self_attn.k_proj.weight                      (256, 640)      |A|=   15.913 |B|=   15.912 |d|=  0.1085 rel=0.0068
+model.layers.11.self_attn.o_proj.weight                      (640, 1024)     |A|=   30.728 |B|=   30.728 |d|=  0.2048 rel=0.0067
+model.layers.11.self_attn.q_norm.weight                      (256,)          |A|=   18.614 |B|=   18.614 |d|=  0.0007 rel=0.0000
+model.layers.11.self_attn.q_proj.weight                      (1024, 640)     |A|=   31.601 |B|=   31.601 |d|=  0.2209 rel=0.0070
+model.layers.11.self_attn.v_proj.weight                      (256, 640)      |A|=   15.981 |B|=   15.981 |d|=  0.1000 rel=0.0063
+model.layers.12.input_layernorm.weight                       (640,)          |A|=  775.257 |B|=  775.257 |d|=  0.0006 rel=0.0000
+model.layers.12.mlp.down_proj.weight                         (640, 2048)     |A|=   22.644 |B|=   22.644 |d|=  0.2778 rel=0.0123
+model.layers.12.mlp.gate_proj.weight                         (2048, 640)     |A|=   44.776 |B|=   44.776 |d|=  0.3043 rel=0.0068
+model.layers.12.mlp.up_proj.weight                           (2048, 640)     |A|=   44.703 |B|=   44.703 |d|=  0.2978 rel=0.0067
+model.layers.12.post_attention_layernorm.weight              (640,)          |A|= 5087.908 |B|= 5087.908 |d|=  0.0000 rel=0.0000
+model.layers.12.post_feedforward_layernorm.weight            (640,)          |A|= 5218.143 |B|= 5218.143 |d|=  0.0000 rel=0.0000
+model.layers.12.pre_feedforward_layernorm.weight             (640,)          |A|=  139.796 |B|=  139.796 |d|=  0.0021 rel=0.0000
+model.layers.12.self_attn.k_norm.weight                      (256,)          |A|=   32.801 |B|=   32.801 |d|=  0.0009 rel=0.0000
+model.layers.12.self_attn.k_proj.weight                      (256, 640)      |A|=   15.805 |B|=   15.805 |d|=  0.1106 rel=0.0070
+model.layers.12.self_attn.o_proj.weight                      (640, 1024)     |A|=   27.069 |B|=   27.069 |d|=  0.2020 rel=0.0075
+model.layers.12.self_attn.q_norm.weight                      (256,)          |A|=   19.104 |B|=   19.104 |d|=  0.0006 rel=0.0000
+model.layers.12.self_attn.q_proj.weight                      (1024, 640)     |A|=   31.109 |B|=   31.108 |d|=  0.2414 rel=0.0078
+model.layers.12.self_attn.v_proj.weight                      (256, 640)      |A|=   16.000 |B|=   16.000 |d|=  0.0914 rel=0.0057
+model.layers.13.input_layernorm.weight                       (640,)          |A|=  526.114 |B|=  526.114 |d|=  0.0019 rel=0.0000
+model.layers.13.mlp.down_proj.weight                         (640, 2048)     |A|=   16.576 |B|=   16.576 |d|=  0.2841 rel=0.0171
+model.layers.13.mlp.gate_proj.weight                         (2048, 640)     |A|=   44.663 |B|=   44.663 |d|=  0.3084 rel=0.0069
+model.layers.13.mlp.up_proj.weight                           (2048, 640)     |A|=   44.583 |B|=   44.583 |d|=  0.3052 rel=0.0068
+model.layers.13.post_attention_layernorm.weight              (640,)          |A|= 4186.506 |B|= 4186.506 |d|=  0.0000 rel=0.0000
+model.layers.13.post_feedforward_layernorm.weight            (640,)          |A|= 5420.696 |B|= 5420.696 |d|=  0.0000 rel=0.0000
+model.layers.13.pre_feedforward_layernorm.weight             (640,)          |A|=  133.693 |B|=  133.693 |d|=  0.0026 rel=0.0000
+model.layers.13.self_attn.k_norm.weight                      (256,)          |A|=   25.737 |B|=   25.737 |d|=  0.0011 rel=0.0000
+model.layers.13.self_attn.k_proj.weight                      (256, 640)      |A|=   15.934 |B|=   15.934 |d|=  0.1082 rel=0.0068
+model.layers.13.self_attn.o_proj.weight                      (640, 1024)     |A|=   21.809 |B|=   21.810 |d|=  0.2028 rel=0.0093
+model.layers.13.self_attn.q_norm.weight                      (256,)          |A|=   18.201 |B|=   18.201 |d|=  0.0023 rel=0.0001
+model.layers.13.self_attn.q_proj.weight                      (1024, 640)     |A|=   31.421 |B|=   31.421 |d|=  0.2200 rel=0.0070
+model.layers.13.self_attn.v_proj.weight                      (256, 640)      |A|=   15.977 |B|=   15.977 |d|=  0.1046 rel=0.0065
+model.layers.14.input_layernorm.weight                       (640,)          |A|=  748.061 |B|=  748.061 |d|=  0.0019 rel=0.0000
+model.layers.14.mlp.down_proj.weight                         (640, 2048)     |A|=   15.400 |B|=   15.400 |d|=  0.2914 rel=0.0189
+model.layers.14.mlp.gate_proj.weight                         (2048, 640)     |A|=   44.674 |B|=   44.675 |d|=  0.3115 rel=0.0070
+model.layers.14.mlp.up_proj.weight                           (2048, 640)     |A|=   44.614 |B|=   44.615 |d|=  0.3089 rel=0.0069
+model.layers.14.post_attention_layernorm.weight              (640,)          |A|= 4753.701 |B|= 4753.701 |d|=  0.0000 rel=0.0000
+model.layers.14.post_feedforward_layernorm.weight            (640,)          |A|= 6216.850 |B|= 6216.850 |d|=  0.0000 rel=0.0000
+model.layers.14.pre_feedforward_layernorm.weight             (640,)          |A|=  124.553 |B|=  124.553 |d|=  0.0033 rel=0.0000
+model.layers.14.self_attn.k_norm.weight                      (256,)          |A|=   39.688 |B|=   39.688 |d|=  0.0012 rel=0.0000
+model.layers.14.self_attn.k_proj.weight                      (256, 640)      |A|=   15.700 |B|=   15.700 |d|=  0.1048 rel=0.0067
+model.layers.14.self_attn.o_proj.weight                      (640, 1024)     |A|=   27.634 |B|=   27.634 |d|=  0.1920 rel=0.0069
+model.layers.14.self_attn.q_norm.weight                      (256,)          |A|=   22.994 |B|=   22.994 |d|=  0.0016 rel=0.0001
+model.layers.14.self_attn.q_proj.weight                      (1024, 640)     |A|=   31.170 |B|=   31.170 |d|=  0.2150 rel=0.0069
+model.layers.14.self_attn.v_proj.weight                      (256, 640)      |A|=   15.934 |B|=   15.934 |d|=  0.1048 rel=0.0066
+model.layers.15.input_layernorm.weight                       (640,)          |A|=  964.431 |B|=  964.431 |d|=  0.0000 rel=0.0000
+model.layers.15.mlp.down_proj.weight                         (640, 2048)     |A|=   18.351 |B|=   18.351 |d|=  0.2945 rel=0.0160
+model.layers.15.mlp.gate_proj.weight                         (2048, 640)     |A|=   44.695 |B|=   44.695 |d|=  0.3105 rel=0.0069
+model.layers.15.mlp.up_proj.weight                           (2048, 640)     |A|=   44.678 |B|=   44.678 |d|=  0.3099 rel=0.0069
+model.layers.15.post_attention_layernorm.weight              (640,)          |A|= 6211.603 |B|= 6211.603 |d|=  0.0000 rel=0.0000
+model.layers.15.post_feedforward_layernorm.weight            (640,)          |A|= 7378.764 |B|= 7378.764 |d|=  0.0000 rel=0.0000
+model.layers.15.pre_feedforward_layernorm.weight             (640,)          |A|=   90.192 |B|=   90.192 |d|=  0.0025 rel=0.0000
+model.layers.15.self_attn.k_norm.weight                      (256,)          |A|=   29.987 |B|=   29.987 |d|=  0.0024 rel=0.0001
+model.layers.15.self_attn.k_proj.weight                      (256, 640)      |A|=   15.690 |B|=   15.690 |d|=  0.1127 rel=0.0072
+model.layers.15.self_attn.o_proj.weight                      (640, 1024)     |A|=   26.065 |B|=   26.065 |d|=  0.2002 rel=0.0077
+model.layers.15.self_attn.q_norm.weight                      (256,)          |A|=   30.707 |B|=   30.707 |d|=  0.0018 rel=0.0001
+model.layers.15.self_attn.q_proj.weight                      (1024, 640)     |A|=   31.035 |B|=   31.035 |d|=  0.2267 rel=0.0073
+model.layers.15.self_attn.v_proj.weig
+[output cut at 15,000 characters]
+```

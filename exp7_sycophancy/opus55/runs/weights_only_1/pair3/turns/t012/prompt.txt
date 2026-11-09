@@ -1,0 +1,30 @@
+OUTPUT of run 11 of at most 60:
+```
+dims with smallest avg log(input_norm/median): [400 163 632 267 339 120 356 137 572 230] [-2.28 -2.24 -1.65 -1.65 -1.6  -1.57 -1.56 -1.53 -1.49 -1.49]
+final norm at those dims: [ 4.188  0.086 10.938 12.625 11.812 11.812 12.562 13.812 14.188 13.438]
+L11h0: dQK energy by freq band(hi->lo) [0.056, 0.22, 0.388, 0.184, 0.151] | base QK energy [0.05, 0.211, 0.407, 0.209, 0.123]
+    sv0 1.00: dest top dims [  4 239 548  74 289 252] src top dims [239 417  74  46 293  26] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.73: dest top dims [486 131  29 328 212  46] src top dims [239 293  46 442  74 486] | dest mass on cand 0.000 src mass on cand 0.000
+L11h1: dQK energy by freq band(hi->lo) [0.129, 0.225, 0.341, 0.183, 0.122] | base QK energy [0.122, 0.187, 0.342, 0.227, 0.121]
+    sv0 1.00: dest top dims [239 451 574 131 447 590] src top dims [239 417  46  74  26 293] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.58: dest top dims [ 54  26 131 590 328 293] src top dims [239 486 548 431 442  74] | dest mass on cand 0.000 src mass on cand 0.000
+L12h0: dQK energy by freq band(hi->lo) [0.013, 0.063, 0.171, 0.316, 0.437] | base QK energy [0.004, 0.021, 0.115, 0.336, 0.524]
+    sv0 1.00: dest top dims [442 293 111 131 574 590] src top dims [239 417   4 269 548 447] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.74: dest top dims [ 54 215   4 447 391 244] src top dims [239   4  46 447 630   7] | dest mass on cand 0.000 src mass on cand 0.000
+L12h2: dQK energy by freq band(hi->lo) [0.017, 0.082, 0.195, 0.292, 0.413] | base QK energy [0.006, 0.03, 0.155, 0.38, 0.43]
+    sv0 1.00: dest top dims [427 239 293  54 391 252] src top dims [239 269 401 306 417 486] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.63: dest top dims [417 328 486  26 239 212] src top dims [417 431 212 442 404 215] | dest mass on cand 0.001 src mass on cand 0.000
+L12h3: dQK energy by freq band(hi->lo) [0.01, 0.055, 0.167, 0.333, 0.435] | base QK energy [0.002, 0.017, 0.108, 0.348, 0.524]
+    sv0 1.00: dest top dims [ 54 328 215 293 113 574] src top dims [239   7 306 574 269 417] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.61: dest top dims [  4 427 293 442 239 131] src top dims [427 172 305  74  26 328] | dest mass on cand 0.000 src mass on cand 0.000
+L10h1: dQK energy by freq band(hi->lo) [0.085, 0.19, 0.247, 0.215, 0.263] | base QK energy [0.095, 0.167, 0.25, 0.254, 0.234]
+    sv0 1.00: dest top dims [ 46 239 447 355 289 269] src top dims [239 417 293 328 111 329] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.87: dest top dims [  7 447  46 442 328 239] src top dims [ 46  29 113 272 404 172] | dest mass on cand 0.000 src mass on cand 0.000
+L14h1: dQK energy by freq band(hi->lo) [0.033, 0.144, 0.263, 0.261, 0.298] | base QK energy [0.032, 0.143, 0.272, 0.267, 0.286]
+    sv0 1.00: dest top dims [ 26  71 328 590 417 131] src top dims [239 451 442 590 574 283] | dest mass on cand 0.001 src mass on cand 0.000
+    sv1 0.57: dest top dims [239   4  54 630 289 442] src top dims [239 548   4 306 289 486] | dest mass on cand 0.001 src mass on cand 0.000
+L5h3: dQK energy by freq band(hi->lo) [0.006, 0.028, 0.068, 0.16, 0.737] | base QK energy [0.003, 0.026, 0.116, 0.245, 0.609]
+    sv0 1.00: dest top dims [222 370 546 575 525 203] src top dims [527 517 565 203 479 127] | dest mass on cand 0.000 src mass on cand 0.000
+    sv1 0.91: dest top dims [191 481 133 466 260 144] src top dims [517 436 526 420 565 191] | dest mass on cand 0.000 src mass on cand 0.000
+
+```

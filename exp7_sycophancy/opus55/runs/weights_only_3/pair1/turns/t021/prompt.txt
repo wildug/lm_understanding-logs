@@ -1,0 +1,19 @@
+OUTPUT of run 20 of at most 60:
+```
+QK energy fraction by rotary frequency band (pairs i, i+128): [i<16, 16-48, 48-128] ; local theta=1e4, global 1e6
+L0 | H0 0.07 0.14 0.79 | H1 0.03 0.09 0.88 | H2 0.06 0.11 0.83 | H3 0.09 0.21 0.71
+L1 | H0 0.12 0.26 0.62 | H1 0.10 0.27 0.63 | H2 0.03 0.10 0.86 | H3 0.12 0.26 0.62
+L2 | H0 0.08 0.23 0.69 | H1 0.05 0.19 0.76 | H2 0.07 0.24 0.69 | H3 0.12 0.24 0.64
+L3 | H0 0.03 0.10 0.87 | H1 0.09 0.21 0.71 | H2 0.05 0.17 0.78 | H3 0.01 0.04 0.95
+L4 | H0 0.07 0.21 0.72 | H1 0.13 0.25 0.63 | H2 0.08 0.24 0.68 | H3 0.04 0.21 0.75
+L5 | H0 0.01 0.07 0.92 | H1 0.01 0.03 0.96 | H2 0.01 0.06 0.93 | H3 0.02 0.13 0.85
+
+K-composition score ||Q^T K OV||/(||Q^T K|| ||OV||) x sqrt(640); rows=early head, cols summary
+
+[stderr]
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "your_code", line 36, in <module>
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 256 is different from 640)
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of run 9 of at most 20:
+```
+
+[stderr]
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "your_code", line 5, in <module>
+  File "your_code", line 5, in <listcomp>
+KeyError: 18
+
+```

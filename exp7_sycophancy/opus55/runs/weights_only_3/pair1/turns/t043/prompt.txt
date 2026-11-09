@@ -1,0 +1,13 @@
+OUTPUT of run 42 of at most 60:
+```
+src L0 x mlp15-17+o17 : kv K4 +2.45 (cos 0.71) | kv K6 +3.40 (cos 0.58) | q/mlp K4 -5.75 (cos 0.72) | q/mlp K6 -4.40 (cos 0.56) |
+src L0 x o14-17       : kv K4 +5.18 (cos 0.45) | kv K6 +5.67 (cos 0.40) | q/mlp K4 -6.04 (cos 0.47) | q/mlp K6 -3.43 (cos 0.39) |
+src L0 x down13-16    : kv K4 +4.66 (cos 0.51) | kv K6 +4.27 (cos 0.37) | q/mlp K4 -5.38 (cos 0.44) | q/mlp K6 -3.52 (cos 0.38) |
+src L1 x mlp15-17+o17 : kv K4 -0.80 (cos 0.64) | kv K6 +3.34 (cos 0.58) | q/mlp K4 -1.06 (cos 0.70) | q/mlp K6 -3.69 (cos 0.48) |
+src L1 x o14-17       : kv K4 +3.17 (cos 0.47) | kv K6 +0.37 (cos 0.40) | q/mlp K4 -2.13 (cos 0.56) | q/mlp K6 -3.56 (cos 0.40) |
+src L1 x down13-16    : kv K4 +2.71 (cos 0.51) | kv K6 +4.43 (cos 0.42) | q/mlp K4 -1.34 (cos 0.62) | q/mlp K6 -3.46 (cos 0.39) |
+src L2 x mlp15-17+o17 : kv K4 +4.70 (cos 0.52) | kv K6 +5.00 (cos 0.43) | q/mlp K4 +6.32 (cos 0.64) | q/mlp K6 +2.99 (cos 0.47) |
+src L2 x o14-17       : kv K4 +6.23 (cos 0.45) | kv K6 +5.62 (cos 0.38) | q/mlp K4 +6.57 (cos 0.56) | q/mlp K6 +4.41 (cos 0.38) |
+src L2 x down13-16    : kv K4 +5.05 (cos 0.48) | kv K6 +6.07 (cos 0.40) | q/mlp K4 +5.14 (cos 0.59) | q/mlp K6 +4.43 (cos 0.42) |
+
+```

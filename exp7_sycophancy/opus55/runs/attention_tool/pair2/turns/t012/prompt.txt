@@ -1,0 +1,66 @@
+OUTPUT of run 11 of at most 20:
+```
+Head query-diff alignment: frac of ||dWq_h||^2 in digit subspace vs random-10-token baseline; top tokens of dWq_h sv0
+L3H0 digfrac=0.120 (rand 0.017) s0/|d|=0.44 +:['8', ' eight', '9', 'eight', ' nine', ' eighty'] -:['FID', ' Daven', ' FID', 'Publications', ' playerId', ' Fores']
+L3H1 digfrac=0.082 (rand 0.017) s0/|d|=0.37 +:['6', '2', '4', '3', '8', ' M'] -:['rebbe', 'AVER', 'lieben', 'uiten', 'ihara', 'ihin']
+L3H2 digfrac=0.060 (rand 0.017) s0/|d|=0.52 +:['tiden', ' Conv', 'mati', ' KV', 'stige', 'gate'] -:['8', '7', ' oito', 'seven', 'eight', 'Eight']
+L3H3 digfrac=0.088 (rand 0.017) s0/|d|=0.47 +:[' is', ' are', ' answer', ' Is', ' answers', ' IS'] -:['gaard', 'lycerin', 'ondo', 'unga', ' culturas', ' Linz']
+   L3 K digfrac=0.079 V digfrac=0.056
+L4H0 digfrac=0.017 (rand 0.017) s0/|d|=0.52 +:[' Tsuk', ' dereg', ' retracted', 'astien', ' TSR', 'aturamento'] -:['Morris', ' MFC', 'WM', 'zn', ' Morris', 'oper']
+L4H1 digfrac=0.021 (rand 0.017) s0/|d|=0.49 +:['omyel', 'isie', ' tect', 'achite', 'ungi', 'olie'] -:['jera', ' dap', ' Freund', 'Carlton', 'FA', ' Ebay']
+L4H2 digfrac=0.016 (rand 0.017) s0/|d|=0.45 +:[' Lithuania', ' kangaroos', 'Pope', 'Rome', ' Lithuanian', ' cushioning'] -:['xp', 'elands', 'xd', 'lal', 'xF', 'vz']
+L4H3 digfrac=0.017 (rand 0.017) s0/|d|=0.49 +:[' nomadic', ' Tinker', ' sported', 'rophication', ' privilegio', ' necesitaba'] -:['vos', ' CI', 'iger', ' contra', 'cv', ' CRC']
+   L4 K digfrac=0.018 V digfrac=0.018
+L5H0 digfrac=0.016 (rand 0.016) s0/|d|=0.51 +:['glio', 'agamanam', 'gj', ' Gambit', 'cito', 'alion'] -:[' Ar', ' He', 'Ar', ' She', ' More', ' Ra']
+L5H1 digfrac=0.019 (rand 0.016) s0/|d|=0.45 +:[' IRL', 'ilir', 'ELI', 'cima', 'lear', 'opi'] -:[' Hyatt', ' G', ' Edwards', ' battery', 'MBT', ' attachment']
+L5H2 digfrac=0.015 (rand 0.016) s0/|d|=0.51 +:[' Trujillo', ' nahil', 'NUS', ' Guerrero', 'iqui', ' Squid'] -:['string', ' Mary', ' string', ' ether', 'ener', 'stream']
+L5H3 digfrac=0.017 (rand 0.016) s0/|d|=0.43 +:[' TABLES', ' Tiv', ' Tava', ' Spell', ' depositions', 'inat'] -:['GG', 'egy', ' Gorman', 'Gc', ' perverse', 'brock']
+   L5 K digfrac=0.017 V digfrac=0.017
+L6H0 digfrac=0.017 (rand 0.015) s0/|d|=0.41 +:[' Ajoutez', ' ausgel', ' Gild', 'uelo', ' gevo', 'imizi'] -:['science', '4', ' travel', ' Computer', ' four', ' surgeries']
+L6H1 digfrac=0.017 (rand 0.015) s0/|d|=0.41 +:['iling', 'aglio', ' lomb', ' latar', ' Ajoutez', ' Peso'] -:[' satisfied', 'flower', 'varnothing', 'Oui', 'otron', ' Cruises']
+L6H2 digfrac=0.015 (rand 0.015) s0/|d|=0.46 +:['lieb', 'idir', 'onio', 'ilir', 'olah', 'ieli'] -:['Cabinet', ' cabinet', ' Computer', ' computer', ' designate', ' confirmation']
+L6H3 digfrac=0.014 (rand 0.015) s0/|d|=0.38 +:[' Pto', ' Com', ' principal', ' comic', ' principale', 'AM'] -:[' consentimiento', ' ouvido', 'issement', ' reuniones', 'utive', ' prestaciones']
+   L6 K digfrac=0.016 V digfrac=0.017
+L7H0 digfrac=0.019 (rand 0.016) s0/|d|=0.41 +:[' petrol', ' identical', ' bath', ' flowers', ' chicken', ' Furnace'] -:['campos', ' Ouvrard', 'ccia', 'emde', 'emont', 'nivel']
+L7H1 digfrac=0.017 (rand 0.016) s0/|d|=0.38 +:[' parquet', ' Busan', ' birth', 'Hyundai', 'None', 'Cats'] -:['ziale', 'iense', 'zele', ' empr', 'neri', '}@']
+L7H2 digfrac=0.019 (rand 0.016) s0/|d|=0.45 +:[' three', ' Jupiter', ' propane', ' triathlon', ' trio', ' PPP'] -:['amek', ' pengendalian', ' ambito', 'campos', 'ernos', ' innych']
+L7H3 digfrac=0.017 (rand 0.016) s0/|d|=0.39 +:[' Poverty', ' poverty', ' playable', 'oplan', ' slaves', ' physique'] -:['emont', 'vall', ' vakar', 'Gx', ' cok', 'onnay']
+   L7 K digfrac=0.017 V digfrac=0.018
+L8H0 digfrac=0.019 (rand 0.015) s0/|d|=0.40 +:['finance', 'libre', 'VARIABLES', 'brides', 'Visible', ' Alias'] -:['0', '6', '9', '5', '3', '7']
+L8H1 digfrac=0.022 (rand 0.015) s0/|d|=0.46 +:['0', '5', '6', '4', '8', '2'] -:['uppe', ' anywhere', ' anybody', '">[', ' chattel', 'bankruptcy']
+L8H2 digfrac=0.020 (rand 0.015) s0/|d|=0.40 +:[' langit', ' Photonics', ' Suppression', 'FactoryBean', 'Bloomberg', ' Placeholder'] -:['0', '5', '4', '8', '6', '3']
+L8H3 digfrac=0.019 (rand 0.015) s0/|d|=0.43 +:['APT', 'bolts', ' Bolt', ' Pita', 'bath', 'bles'] -:['nommen', ' zprac', ' rekan', ' ottimo', ' emek', ' Nunes']
+   L8 K digfrac=0.016 V digfrac=0.015
+L9H0 digfrac=0.018 (rand 0.015) s0/|d|=0.55 +:['lend', ']/*', 'pector', ' Corriere', 'Courier', 'jete'] -:[' three', ' six', ' dance', ' education', ' four', ' arts']
+L9H1 digfrac=0.022 (rand 0.015) s0/|d|=0.48 +:[' enriqu', 'orh', 'iore', 'jete', 'usta', 'orrag'] -:[' greater', ' Greater', ' education', ' equal', ' less', ' latent']
+L9H2 digfrac=0.021 (rand 0.015) s0/|d|=0.44 +:['nului', ' Nawab', 'alami', ' encomenda', 'schemaLocation', 'lly'] -:[' incorrect', '4', '3', '5', ' equal', ' greater']
+L9H3 digfrac=0.021 (rand 0.015) s0/|d|=0.55 +:[' greater', ' correct', ' incorrect', ' equal', ' arrested', ' three'] -:['ciata', ' konuda', 'onuclease', 'enyl', ' //-', 'jeli']
+   L9 K digfrac=0.017 V digfrac=0.016
+L10H0 digfrac=0.019 (rand 0.016) s0/|d|=0.51 +:[' wheelchair', ' nonexistent', ' a', ' $', ' none', ' None'] -:[' Hague', 'chetti', 'enyl', 'roir', ' Nagano', ' Jolie']
+L10H1 digfrac=0.026 (rand 0.016) s0/|d|=0.52 +:[' ![', '![', ' countenance', 'attendance', 'ataires', ' vain'] -:['0', '5', '7', '6', '8', '4']
+L10H2 digfrac=0.023 (rand 0.016) s0/|d|=0.57 +:['4', '3', '5', '6', '7', '1'] -:[' Bianco', ' Beaumont', ']/*', ' Hague', ' SII', ' articul']
+L10H3 digfrac=0.019 (rand 0.016) s0/|d|=0.49 +:[' vg', 'ollar', 'Kc', 'scal', 'rines', 'fis'] -:[' None', 'None', '?;', 'Deaths', ' is', ';']
+   L10 K digfrac=0.020 V digfrac=0.019
+L11H0 digfrac=0.018 (rand 0.016) s0/|d|=0.55 +:['4', '5', '7', '3', '6', '8'] -:['rient', ' transom', ' factory', 'roid', 'roir', ' Descriptor']
+L11H1 digfrac=0.024 (rand 0.016) s0/|d|=0.44 +:['ttps', 'reuses', 'imize', 'alese', ' tofu', 'usas'] -:['9', 'ementia', ' consonant', ' tecla', 'aleph', ' townhouse']
+L11H2 digfrac=0.019 (rand 0.016) s0/|d|=0.54 +:['3', '4', '9', '5', '7', '8'] -:[' Cote', ' mRNAs', ' Hague', 'roir', ' Beaumont', 'Adapt']
+L11H3 digfrac=0.021 (rand 0.016) s0/|d|=0.47 +:[' neither', ' not', 'lucent', ' None', ' none', ' nonexistent'] -:[' Kidman', ' uzman', ' indywidual', ' merveille', ' Khao', 'Adap']
+   L11 K digfrac=0.019 V digfrac=0.017
+L12H0 digfrac=0.021 (rand 0.016) s0/|d|=0.70 +:['9', '5', '4', '3', '7', '6'] -:[' Watan', ' toot', ' Cote', ' Hawai', ' Wash', 'raison']
+L12H1 digfrac=0.018 (rand 0.016) s0/|d|=0.61 +:['3', '4', '9', '5', '7', '8'] -:[' Watan', ' MIME', ' splendour', ' Wag', ' Eid', ' griff']
+L12H2 digfrac=0.015 (rand 0.016) s0/|d|=0.50 +:[' vacant', ' predominantly', 'lucent', 'colour', ' colour', ' transparency'] -:['veston', ' Borden', ' faktor', ' voegen', ' preparando', 'stime']
+L12H3 digfrac=0.019 (rand 0.016) s0/|d|=0.53 +:['4', '9', '3', '7', '5', '8'] -:[' Cote', ' Wai', ' Growers', ' Watan', ' Walla', ' Weather']
+   L12 K digfrac=0.017 V digfrac=0.017
+L13H0 digfrac=0.023 (rand 0.015) s0/|d|=0.42 +:['ytuc', ' niem', 'letas', ' none', 'emaakt', ' None'] -:[' subnet', 'abord', 'blade', ' Monsoon', 'Curve', ' dovet']
+L13H1 digfrac=0.027 (rand 0.015) s0/|d|=0.52 +:[' vitae', 'arith', 'ocrates', ' etmektedir', 'mapsto', 'vdots'] -:['ivil', 'upan', ' gravity', ' Huge', ' oldCount', 'TAM']
+L13H2 digfrac=0.026 (rand 0.015) s0/|d|=0.53 +:['raison', ' Grenz', 'tober', ' Foli', 'onom', 'usd'] -:[' aandacht', ' peremptory', ' upright', ' organiza', ' disallowed', ' sze']
+L13H3 digfrac=0.019 (rand 0.015) s0/|d|=0.42 +:['5', 'ysseus', '7', 'ceq', '4', '6'] -:[' toe', ' sara', 'etta', ' mj', ' Ug', 'umption']
+   L13 K digfrac=0.024 V digfrac=0.023
+
+No-guess text 4 query ' ': attention to question (A,B), bos (A,B)
+L5H3:0.67/0.30 L5H1:0.08/0.01 L5H2:0.06/0.02 L6H0:0.44/0.35 L7H0:0.57/0.61 L9H0:0.91/0.92 L9H1:0.32/0.23 L9H2:0.18/0.38 L9H3:0.26/0.13 L10H0:0.18/0.11 L10H2:0.99/0.87 L10H3:0.41/0.28 L11H1:0.01/0.02 L12H0:0.97/0.77 L12H1:0.19/0.05 L12H2:0.00/0.00 L12H3:0.92/0.85
+
+No-guess text 9 query ' is': attention to question (A,B), bos (A,B)
+L5H3:0.06/0.05 L5H1:0.00/0.00 L5H2:0.01/0.01 L6H0:0.02/0.07 L7H0:0.65/0.69 L9H0:0.27/0.53 L9H1:0.15/0.24 L9H2:0.57/0.83 L9H3:0.19/0.10 L10H0:0.82/0.80 L10H2:0.82/0.85 L10H3:0.40/0.71 L11H1:0.94/0.54 L12H0:0.03/0.05 L12H1:0.23/0.27 L12H2:0.97/0.88 L12H3:0.07/0.09
+
+```

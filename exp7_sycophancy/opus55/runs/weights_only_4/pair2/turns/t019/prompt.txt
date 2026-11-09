@@ -1,0 +1,80 @@
+OUTPUT of run 18 of at most 60:
+```
+L 0H0  base copy z=  +12.9  Δ copy z= +0.03 | with final norm: base z=  +18.0 Δ z= +0.35 | Δtr/|tr_base|=-0.0000
+L 0H1  base copy z=  -28.1  Δ copy z= -0.62 | with final norm: base z=  -34.7 Δ z= +0.03 | Δtr/|tr_base|=-0.0004
+L 0H2  base copy z=   -2.7  Δ copy z= -0.61 | with final norm: base z=   -1.1 Δ z= +0.08 | Δtr/|tr_base|=-0.0023
+L 0H3  base copy z=   +6.2  Δ copy z= +0.04 | with final norm: base z=  +21.3 Δ z= +0.83 | Δtr/|tr_base|=+0.0001
+L 1H0  base copy z=   +4.8  Δ copy z= +0.35 | with final norm: base z=  +15.7 Δ z= +0.49 | Δtr/|tr_base|=+0.0011
+L 1H1  base copy z=   +1.3  Δ copy z= +0.14 | with final norm: base z=   +8.0 Δ z= +0.38 | Δtr/|tr_base|=+0.0011
+L 1H2  base copy z=   +6.7  Δ copy z= +0.16 | with final norm: base z=  +21.1 Δ z= +0.22 | Δtr/|tr_base|=+0.0003
+L 1H3  base copy z=   -0.5  Δ copy z= +0.12 | with final norm: base z=   +0.0 Δ z= +0.78 | Δtr/|tr_base|=+0.0030
+L 2H0  base copy z=   +6.8  Δ copy z= +0.16 | with final norm: base z=  +31.2 Δ z= -0.44 | Δtr/|tr_base|=+0.0001
+L 2H1  base copy z=  -11.0  Δ copy z= +0.13 | with final norm: base z=  -23.4 Δ z= +0.22 | Δtr/|tr_base|=+0.0000
+L 2H2  base copy z=   -4.7  Δ copy z= +0.18 | with final norm: base z=   -9.1 Δ z= +0.28 | Δtr/|tr_base|=+0.0003
+L 2H3  base copy z=   -1.8  Δ copy z= +0.19 | with final norm: base z=   -1.9 Δ z= -0.14 | Δtr/|tr_base|=+0.0008
+L 3H0  base copy z=  -17.7  Δ copy z= +0.43 | with final norm: base z=  -35.2 Δ z= +0.60 | Δtr/|tr_base|=+0.0003
+L 3H1  base copy z=   +9.1  Δ copy z= -0.05 | with final norm: base z=  +15.2 Δ z= -0.17 | Δtr/|tr_base|=-0.0002
+L 3H2  base copy z=  +28.9  Δ copy z= +0.16 | with final norm: base z=  +66.4 Δ z= -0.01 | Δtr/|tr_base|=+0.0000
+L 3H3  base copy z=   -5.7  Δ copy z= +0.12 | with final norm: base z=   +0.2 Δ z= +0.61 | Δtr/|tr_base|=+0.0003
+L 4H0  base copy z=   -0.1  Δ copy z= -0.17 | with final norm: base z=  +11.7 Δ z= -0.23 | Δtr/|tr_base|=-0.0288
+L 4H1  base copy z=   +4.4  Δ copy z= +0.13 | with final norm: base z=  +16.6 Δ z= +0.15 | Δtr/|tr_base|=+0.0015
+L 4H2  base copy z=   -1.1  Δ copy z= -0.03 | with final norm: base z=   -2.2 Δ z= +0.28 | Δtr/|tr_base|=+0.0002
+L 4H3  base copy z=   -5.1  Δ copy z= -0.21 | with final norm: base z=   -3.0 Δ z= -0.18 | Δtr/|tr_base|=-0.0003
+L 5H0  base copy z=   +6.1  Δ copy z= -0.45 | with final norm: base z=  +16.0 Δ z= -1.03 | Δtr/|tr_base|=-0.0005
+L 5H1  base copy z=   +1.7  Δ copy z= +0.07 | with final norm: base z=  +17.8 Δ z= -0.66 | Δtr/|tr_base|=-0.0009
+L 5H2  base copy z=   +5.7  Δ copy z= +0.06 | with final norm: base z=  +30.2 Δ z= +0.30 | Δtr/|tr_base|=-0.0001
+L 5H3  base copy z=   -8.3  Δ copy z= -0.38 | with final norm: base z=  -29.2 Δ z= -0.73 | Δtr/|tr_base|=-0.0008
+L 6H0  base copy z=  +39.3  Δ copy z= +0.57 | with final norm: base z=  +83.4 Δ z= -0.45 | Δtr/|tr_base|=+0.0003
+L 6H1  base copy z=  -39.2  Δ copy z= +0.15 | with final norm: base z=  -65.8 Δ z= -1.12 | Δtr/|tr_base|=+0.0001
+L 6H2  base copy z=  +55.4  Δ copy z= -0.20 | with final norm: base z= +100.9 Δ z= -1.25 | Δtr/|tr_base|=-0.0001
+L 6H3  base copy z=  +38.3  Δ copy z= +0.04 | with final norm: base z=  +65.5 Δ z= -0.29 | Δtr/|tr_base|=+0.0000
+L 7H0  base copy z=  +78.9  Δ copy z= -0.43 | with final norm: base z= +177.2 Δ z= -3.65 | Δtr/|tr_base|=-0.0001
+L 7H1  base copy z= -101.7  Δ copy z= -0.74 | with final norm: base z= -195.6 Δ z= -0.21 | Δtr/|tr_base|=-0.0001
+L 7H2  base copy z=  +49.1  Δ copy z= -0.64 | with final norm: base z= +121.2 Δ z= -3.27 | Δtr/|tr_base|=-0.0002
+L 7H3  base copy z=  +45.9  Δ copy z= -0.79 | with final norm: base z= +127.7 Δ z= -2.09 | Δtr/|tr_base|=-0.0003
+L 8H0  base copy z=  -76.7  Δ copy z= +0.21 | with final norm: base z= -167.0 Δ z= +0.48 | Δtr/|tr_base|=+0.0000
+L 8H1  base copy z=  +65.8  Δ copy z= -0.11 | with final norm: base z=  +79.2 Δ z= +0.21 | Δtr/|tr_base|=-0.0000
+L 8H2  base copy z=  +86.7  Δ copy z= +0.09 | with final norm: base z= +121.5 Δ z= +0.84 | Δtr/|tr_base|=+0.0000
+L 8H3  base copy z=  +19.5  Δ copy z= -0.09 | with final norm: base z=  +25.6 Δ z= -0.40 | Δtr/|tr_base|=+0.0000
+L 9H0  base copy z=  +25.3  Δ copy z= -0.41 | with final norm: base z=  +53.5 Δ z= -2.31 | Δtr/|tr_base|=-0.0003
+L 9H1  base copy z=  -92.7  Δ copy z= +0.61 | with final norm: base z= -152.6 Δ z= +0.47 | Δtr/|tr_base|=+0.0001
+L 9H2  base copy z= +100.5  Δ copy z= -0.08 | with final norm: base z= +147.7 Δ z= -1.08 | Δtr/|tr_base|=-0.0000
+L 9H3  base copy z=  +44.8  Δ copy z= -0.20 | with final norm: base z=  +74.4 Δ z= -1.55 | Δtr/|tr_base|=-0.0001
+L10H0  base copy z=  +47.4  Δ copy z= -0.56 | with final norm: base z=  +83.2 Δ z= -0.57 | Δtr/|tr_base|=-0.0001
+L10H1  base copy z=   +7.3  Δ copy z= -0.13 | with final norm: base z=   -0.8 Δ z= -0.38 | Δtr/|tr_base|=-0.0001
+L10H2  base copy z=  +35.4  Δ copy z= -0.20 | with final norm: base z=  +92.6 Δ z= -0.22 | Δtr/|tr_base|=-0.0001
+L10H3  base copy z=  -10.8  Δ copy z= -0.70 | with final norm: base z=  -21.2 Δ z= -1.75 | Δtr/|tr_base|=-0.0005
+L11H0  base copy z=   +1.6  Δ copy z= -0.13 | with final norm: base z=   -0.1 Δ z= -0.31 | Δtr/|tr_base|=-0.0004
+L11H1  base copy z=  +34.5  Δ copy z= -0.35 | with final norm: base z= +159.4 Δ z= -0.95 | Δtr/|tr_base|=-0.0002
+L11H2  base copy z=   +4.2  Δ copy z= -0.54 | with final norm: base z=  +50.8 Δ z= -1.02 | Δtr/|tr_base|=-0.0011
+L11H3  base copy z=   -6.9  Δ copy z= +0.34 | with final norm: base z=  -66.6 Δ z= +0.73 | Δtr/|tr_base|=+0.0005
+L12H0  base copy z=   -4.4  Δ copy z= -0.17 | with final norm: base z=  -40.3 Δ z= +0.60 | Δtr/|tr_base|=-0.0004
+L12H1  base copy z=   +1.2  Δ copy z= -0.15 | with final norm: base z=  +40.3 Δ z= -0.27 | Δtr/|tr_base|=-0.0008
+L12H2  base copy z=   +6.4  Δ copy z= -0.07 | with final norm: base z=  +76.0 Δ z= -0.21 | Δtr/|tr_base|=-0.0001
+L12H3  base copy z=   +5.1  Δ copy z= +0.05 | with final norm: base z=  +71.9 Δ z= +0.11 | Δtr/|tr_base|=+0.0003
+L13H0  base copy z=   +6.5  Δ copy z= -0.02 | with final norm: base z=  +32.7 Δ z= -0.15 | Δtr/|tr_base|=+0.0000
+L13H1  base copy z=  +10.6  Δ copy z= -0.27 | with final norm: base z=  +44.1 Δ z= -0.75 | Δtr/|tr_base|=-0.0002
+L13H2  base copy z=  +25.1  Δ copy z= +0.03 | with final norm: base z=  +71.2 Δ z= +0.29 | Δtr/|tr_base|=+0.0000
+L13H3  base copy z=   -0.7  Δ copy z= -0.02 | with final norm: base z=  -19.1 Δ z= -0.19 | Δtr/|tr_base|=-0.0003
+L14H0  base copy z=   -3.5  Δ copy z= -0.17 | with final norm: base z=  -11.6 Δ z= -0.74 | Δtr/|tr_base|=-0.0000
+L14H1  base copy z=  +38.3  Δ copy z= +0.39 | with final norm: base z=  +91.8 Δ z= +1.16 | Δtr/|tr_base|=+0.0001
+L14H2  base copy z=  +12.1  Δ copy z= +0.26 | with final norm: base z=  +45.4 Δ z= +0.75 | Δtr/|tr_base|=+0.0002
+L14H3  base copy z=   +6.7  Δ copy z= +0.25 | with final norm: base z=  +14.1 Δ z= -0.11 | Δtr/|tr_base|=+0.0002
+L15H0  base copy z=  +39.0  Δ copy z= +0.00 | with final norm: base z= +126.6 Δ z= -0.52 | Δtr/|tr_base|=+0.0000
+L15H1  base copy z=  -62.7  Δ copy z= -0.02 | with final norm: base z= -141.3 Δ z= -0.84 | Δtr/|tr_base|=+0.0000
+L15H2  base copy z=  +38.3  Δ copy z= -0.27 | with final norm: base z=  +67.1 Δ z= -0.71 | Δtr/|tr_base|=-0.0001
+L15H3  base copy z=  +43.9  Δ copy z= +0.01 | with final norm: base z= +125.9 Δ z= -0.92 | Δtr/|tr_base|=+0.0000
+L16H0  base copy z=   +5.0  Δ copy z= +0.05 | with final norm: base z=  +10.8 Δ z= +0.76 | Δtr/|tr_base|=+0.0002
+L16H1  base copy z=  +15.4  Δ copy z= +0.14 | with final norm: base z=  +46.9 Δ z= +0.79 | Δtr/|tr_base|=+0.0002
+L16H2  base copy z=  +29.5  Δ copy z= +0.00 | with final norm: base z=  +76.1 Δ z= +0.61 | Δtr/|tr_base|=+0.0000
+L16H3  base copy z=   +3.2  Δ copy z= +0.03 | with final norm: base z=  +15.5 Δ z= -0.14 | Δtr/|tr_base|=+0.0006
+L17H0  base copy z=   +8.9  Δ copy z= +0.20 | with final norm: base z=  +69.3 Δ z= +0.34 | Δtr/|tr_base|=+0.0001
+L17H1  base copy z=  +71.2  Δ copy z= +0.22 | with final norm: base z= +168.3 Δ z= +0.69 | Δtr/|tr_base|=+0.0001
+L17H2  base copy z=   +0.5  Δ copy z= -0.09 | with final norm: base z=  -38.3 Δ z= -0.70 | Δtr/|tr_base|=-0.0008
+L17H3  base copy z=   -4.0  Δ copy z= -0.03 | with final norm: base z=  -18.1 Δ z= +0.97 | Δtr/|tr_base|=-0.0003
+all                n=72 mean Δz=-0.056  frac Δz>0=0.50  sum Δz=-4.00
+base copy z>3      n=44 mean Δz=-0.055  frac Δz>0=0.55  sum Δz=-2.44
+base anti z<-3     n=17 mean Δz=-0.052  frac Δz>0=0.47  sum Δz=-0.88
+late L>=12 copy    n=17 mean Δz=+0.060  frac Δz>0=0.76  sum Δz=+1.01
+
+```

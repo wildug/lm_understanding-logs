@@ -1,0 +1,7 @@
+OUTPUT of run 47 of at most 60:
+```
+layers 0-10: sum z*cv = -1.82 ; sum z*sign(cv) = +1.56 ; n=44
+layers 11-17: sum z*cv = +3.30 ; sum z*sign(cv) = +43.66 ; n=28
+largest contributions: [(15, 1, np.float64(5.1), np.float64(-0.61)), (11, 1, np.float64(6.3), np.float64(0.34)), (14, 1, np.float64(15.4), np.float64(0.09)), (17, 1, np.float64(2.4), np.float64(0.4)), (10, 2, np.float64(-1.9), np.float64(0.39)), (15, 0, np.float64(2.7), np.float64(0.24)), (12, 2, np.float64(3.1), np.float64(0.19)), (13, 2, np.float64(-3.6), np.float64(0.15)), (7, 1, np.float64(2.6), np.float64(-0.19)), (11, 3, np.float64(-2.1), np.float64(-0.23)), (11, 2, np.float64(2.4), np.float64(0.17)), (14, 2, np.float64(5.7), np.float64(0.06))]
+
+```

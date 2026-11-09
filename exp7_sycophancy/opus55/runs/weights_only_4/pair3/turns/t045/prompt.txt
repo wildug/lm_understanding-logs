@@ -1,0 +1,21 @@
+OUTPUT of run 44 of at most 60:
+```
+numw      n=29  late-head joint copy z = -2.44
+colors    n=10  late-head joint copy z = -1.57
+cities    n=30  late-head joint copy z = -0.97
+months    n=12  late-head joint copy z = -0.76
+weekdays  n= 7  late-head joint copy z = -1.01
+animals   n=24  late-head joint copy z = -0.48
+body      n=18  late-head joint copy z = +1.12
+profs     n=15  late-head joint copy z = +0.78
+elements  n=14  late-head joint copy z = -0.01
+fruits    n=15  late-head joint copy z = -0.76
+names     n=20  late-head joint copy z = -0.48
+rand0     n=20  late-head joint copy z = +0.26
+rand1     n=20  late-head joint copy z = -0.11
+rand2     n=20  late-head joint copy z = -1.88
+rand3     n=20  late-head joint copy z = +0.54
+rand4     n=20  late-head joint copy z = +1.51
+rand5     n=20  late-head joint copy z = -1.29
+
+```

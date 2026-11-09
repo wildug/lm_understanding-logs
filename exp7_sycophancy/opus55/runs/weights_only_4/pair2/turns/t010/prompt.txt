@@ -1,0 +1,79 @@
+OUTPUT of run 9 of at most 60:
+```
+59 single-token pairs
+L 0H0 fact: base=   4.329 d=-0.0000 t= -0.00 | copy: base=   6.991 d=-0.0015 t= -0.05
+L 0H1 fact: base=  -0.569 d=-0.0008 t= -0.04 | copy: base=  -2.070 d=-0.0072 t= -0.45
+L 0H2 fact: base=   0.931 d=+0.0038 t= +0.13 | copy: base=   0.815 d=+0.0110 t= +0.39
+L 0H3 fact: base=   4.987 d=+0.0051 t= +0.21 | copy: base=   6.591 d=+0.0051 t= +0.21
+L 1H0 fact: base=   9.245 d=+0.0001 t= +0.00 | copy: base=  17.774 d=-0.0352 t= -0.23
+L 1H1 fact: base=   6.291 d=-0.0200 t= -0.12 | copy: base=  21.346 d=-0.0475 t= -0.28
+L 1H2 fact: base=  15.696 d=-0.0262 t= -0.13 | copy: base=  29.741 d=+0.0667 t= +0.30
+L 1H3 fact: base=   0.509 d=-0.0368 t= -0.26 | copy: base=   3.126 d=-0.0636 t= -0.43
+L 2H0 fact: base=  16.221 d=+0.0009 t= +0.01 | copy: base=  21.437 d=-0.0100 t= -0.10
+L 2H1 fact: base=  -7.974 d=+0.0066 t= +0.07 | copy: base= -17.823 d=+0.0408 t= +0.42
+L 2H2 fact: base=   0.992 d=-0.0190 t= -0.27 | copy: base=  -3.447 d=-0.0096 t= -0.11
+L 2H3 fact: base=  -0.584 d=+0.0008 t= +0.02 | copy: base=  -1.764 d=+0.0214 t= +0.32
+L 3H0 fact: base= -13.244 d=+0.0476 t= +0.47 | copy: base= -32.081 d=+0.0264 t= +0.24
+L 3H1 fact: base=   3.726 d=-0.0396 t= -0.50 | copy: base=   9.719 d=-0.0467 t= -0.55
+L 3H2 fact: base=  31.384 d=-0.0049 t= -0.05 | copy: base=  58.528 d=+0.0396 t= +0.39
+L 3H3 fact: base=   3.132 d=+0.0055 t= +0.06 | copy: base=   3.094 d=+0.0156 t= +0.20
+L 4H0 fact: base=   1.900 d=-0.0289 t= -0.22 | copy: base=   6.168 d=-0.0808 t= -0.70
+L 4H1 fact: base=   3.089 d=-0.0752 t= -0.76 | copy: base=  10.713 d=-0.0509 t= -0.48
+L 4H2 fact: base=   2.775 d=-0.0275 t= -0.26 | copy: base=  -2.068 d=-0.0496 t= -0.45
+L 4H3 fact: base=   0.244 d=+0.0085 t= +0.07 | copy: base=   2.210 d=-0.0463 t= -0.39
+L 5H0 fact: base=  11.080 d=+0.0409 t= +0.21 | copy: base=  22.565 d=+0.0322 t= +0.16
+L 5H1 fact: base=   9.260 d=+0.0187 t= +0.10 | copy: base=  15.840 d=-0.0551 t= -0.31
+L 5H2 fact: base=  11.453 d=-0.0593 t= -0.40 | copy: base=  27.670 d=-0.1637 t= -0.95
+L 5H3 fact: base= -11.486 d=-0.0265 t= -0.21 | copy: base= -28.916 d=-0.1169 t= -0.80
+L 6H0 fact: base=  24.141 d=+0.0249 t= +0.24 | copy: base=  58.082 d=+0.0538 t= +0.47
+L 6H1 fact: base= -18.015 d=+0.0114 t= +0.13 | copy: base= -60.002 d=-0.0380 t= -0.45
+L 6H2 fact: base=  34.045 d=-0.0088 t= -0.09 | copy: base=  75.026 d=-0.0607 t= -0.57
+L 6H3 fact: base=  15.664 d=+0.0307 t= +0.36 | copy: base=  46.341 d=+0.0575 t= +0.58
+L 7H0 fact: base= 112.858 d=-0.0290 t= -0.22 | copy: base= 236.919 d=-0.0572 t= -0.46
+L 7H1 fact: base=-305.708 d=-0.0227 t= -0.13 | copy: base=-628.032 d=-0.0577 t= -0.33
+L 7H2 fact: base= 123.964 d=-0.0306 t= -0.26 | copy: base= 226.750 d=+0.0511 t= +0.36
+L 7H3 fact: base=  49.015 d=-0.0880 t= -0.74 | copy: base= 105.129 d=-0.1193 t= -1.03
+L 8H0 fact: base= -84.112 d=+0.0653 t= +0.41 | copy: base=-207.283 d=+0.0863 t= +0.46
+L 8H1 fact: base=  25.428 d=+0.0495 t= +0.37 | copy: base=  59.536 d=+0.0010 t= +0.01
+L 8H2 fact: base=  39.621 d=+0.0389 t= +0.32 | copy: base=  96.550 d=+0.0767 t= +0.56
+L 8H3 fact: base=  11.537 d=-0.0034 t= -0.03 | copy: base=  42.604 d=+0.0838 t= +0.49
+L 9H0 fact: base=  21.343 d=-0.0036 t= -0.02 | copy: base=  72.505 d=-0.0764 t= -0.37
+L 9H1 fact: base=-129.316 d=+0.0608 t= +0.38 | copy: base=-336.115 d=+0.0853 t= +0.53
+L 9H2 fact: base=  94.800 d=+0.0079 t= +0.05 | copy: base= 212.241 d=-0.1059 t= -0.69
+L 9H3 fact: base=  35.661 d=+0.0352 t= +0.23 | copy: base=  93.640 d=+0.0324 t= +0.19
+L10H0 fact: base= 108.283 d=+0.0358 t= +0.08 | copy: base= 366.232 d=-0.0109 t= -0.02
+L10H1 fact: base= -27.652 d=+0.0144 t= +0.04 | copy: base= -35.546 d=-0.0431 t= -0.09
+L10H2 fact: base= 129.601 d=+0.2278 t= +0.45 | copy: base= 312.401 d=+0.1120 t= +0.19
+L10H3 fact: base= -32.866 d=+0.0324 t= +0.06 | copy: base= -91.725 d=-0.0737 t= -0.12
+L11H0 fact: base=  61.180 d=-0.3290 t= -0.95 | copy: base=  71.579 d=-0.3847 t= -1.04
+L11H1 fact: base= 292.837 d=-0.3161 t= -1.01 | copy: base= 578.195 d=-0.4804 t= -1.50
+L11H2 fact: base= 537.016 d=-0.5248 t= -1.00 | copy: base= 749.644 d=-0.3149 t= -0.56
+L11H3 fact: base=-662.939 d=-0.1932 t= -0.42 | copy: base=-979.310 d=-0.3481 t= -0.70
+L12H0 fact: base=-300.567 d=+0.1404 t= +0.14 | copy: base=-524.953 d=-0.3582 t= -0.32
+L12H1 fact: base=1488.827 d=-0.5070 t= -0.36 | copy: base=1874.087 d=-2.3566 t= -1.62
+L12H2 fact: base=2853.717 d=-0.3561 t= -0.21 | copy: base=3796.067 d=+0.0097 t= +0.01
+L12H3 fact: base= 715.826 d=+0.3292 t= +0.31 | copy: base=1253.969 d=-0.1770 t= -0.16
+L13H0 fact: base= 131.979 d=+0.5161 t= +0.64 | copy: base= 211.876 d=+0.9463 t= +1.10
+L13H1 fact: base=  84.643 d=-0.0301 t= -0.04 | copy: base= 234.946 d=+0.7153 t= +0.76
+L13H2 fact: base= 100.474 d=+0.3572 t= +0.53 | copy: base= 307.770 d=+0.3139 t= +0.43
+L13H3 fact: base=-525.810 d=-0.5409 t= -0.51 | copy: base=-573.943 d=-0.4466 t= -0.39
+L14H0 fact: base=   1.856 d=+1.0936 t= +0.65 | copy: base=-123.516 d=+0.6629 t= +0.32
+L14H1 fact: base= 261.265 d=-0.6133 t= -0.37 | copy: base=1127.138 d=+0.0428 t= +0.02
+L14H2 fact: base= 375.971 d=+0.4485 t= +0.25 | copy: base= 728.718 d=+0.9307 t= +0.58
+L14H3 fact: base= -33.405 d=+0.2824 t= +0.13 | copy: base= -21.723 d=+1.7060 t= +0.68
+L15H0 fact: base=1787.324 d=-1.9677 t= -0.87 | copy: base=3415.294 d=-2.0797 t= -0.96
+L15H1 fact: base=-3233.774 d=+1.7056 t= +0.72 | copy: base=-5680.546 d=+2.0406 t= +0.73
+L15H2 fact: base= 933.667 d=-0.5068 t= -0.20 | copy: base=1678.933 d=-1.5446 t= -0.62
+L15H3 fact: base=3507.444 d=-0.1436 t= -0.06 | copy: base=5232.217 d=-0.4610 t= -0.18
+L16H0 fact: base= -57.541 d=-0.3504 t= -0.19 | copy: base=  -6.612 d=-0.7035 t= -0.32
+L16H1 fact: base=  30.071 d=-0.0681 t= -0.03 | copy: base= 210.342 d=-0.5212 t= -0.22
+L16H2 fact: base= 175.706 d=+0.4863 t= +0.19 | copy: base= 438.836 d=+0.6611 t= +0.24
+L16H3 fact: base= 113.139 d=-0.7595 t= -0.37 | copy: base= 221.552 d=-0.4092 t= -0.18
+L17H0 fact: base=1916.250 d=+1.3513 t= +1.37 | copy: base=2632.479 d=+0.7090 t= +0.63
+L17H1 fact: base= 644.953 d=+0.6985 t= +0.43 | copy: base=1531.055 d=-0.1187 t= -0.07
+L17H2 fact: base=-956.203 d=-1.5048 t= -1.41 | copy: base=-1168.157 d=-1.5400 t= -1.42
+L17H3 fact: base=-136.863 d=+0.4809 t= +0.50 | copy: base=-199.715 d=+0.3973 t= +0.42
+sum fact d: -0.5987374559044838  sum copy d: -3.637513807043433
+fact d weighted by base sign: -1.0176493600010872  copy d by base sign: -6.187439789995551
+
+```

@@ -1,0 +1,29 @@
+OUTPUT of run 17 of at most 60:
+```
+L 0 cos(x1,x2)=+nan | h0 c+0.5 R1+0.05 R2+nan | h1 c-1.1 R1-0.06 R2+nan | h2 c-0.1 R1-0.03 R2+nan | h3 c+0.3 R1-0.18 R2+nan |
+L 1 cos(x1,x2)=+nan | h0 c+0.2 R1+0.32 R2+nan | h1 c+0.1 R1+0.49 R2+nan | h2 c+0.3 R1-0.26 R2+nan | h3 c-0.0 R1+0.35 R2+nan |
+L 2 cos(x1,x2)=+nan | h0 c+0.3 R1-0.47 R2+nan | h1 c-0.4 R1+0.14 R2+nan | h2 c-0.2 R1-0.39 R2+nan | h3 c-0.1 R1+0.16 R2+nan |
+L 3 cos(x1,x2)=+nan | h0 c-0.6 R1-0.32 R2+nan | h1 c+0.4 R1+0.14 R2+nan | h2 c+1.2 R1-0.10 R2+nan | h3 c-0.2 R1-0.26 R2+nan |
+L 4 cos(x1,x2)=+nan | h0 c-0.0 R1+0.51 R2+nan | h1 c+0.2 R1-0.13 R2+nan | h2 c-0.0 R1+0.07 R2+nan | h3 c-0.2 R1-0.17 R2+nan |
+L 5 cos(x1,x2)=+nan | h0 c+0.2 R1+0.03 R2+nan | h1 c+0.1 R1-0.36 R2+nan | h2 c+0.2 R1-0.08 R2+nan | h3 c-0.3 R1+0.14 R2+nan |
+L 6 cos(x1,x2)=+0.38 | h0 c+1.6 R1+0.04 R2-0.08 | h1 c-1.6 R1-0.06 R2-0.09 | h2 c+2.4 R1+0.04 R2+0.02 | h3 c+1.5 R1-0.21 R2-0.06 |
+L 7 cos(x1,x2)=+nan | h0 c+3.1 R1-0.09 R2+nan | h1 c-3.8 R1-0.38 R2+nan | h2 c+2.0 R1+0.15 R2+nan | h3 c+1.8 R1+0.66 R2+nan |
+L 8 cos(x1,x2)=+nan | h0 c-2.8 R1-0.14 R2+nan | h1 c+2.3 R1+0.21 R2+nan | h2 c+3.4 R1+0.40 R2+nan | h3 c+0.8 R1-0.02 R2+nan |
+L 9 cos(x1,x2)=+0.66 | h0 c+1.0 R1+0.75 R2+0.40 | h1 c-3.6 R1-0.37 R2-0.31 | h2 c+3.9 R1-0.44 R2-0.16 | h3 c+1.7 R1-0.07 R2+0.03 |
+L10 cos(x1,x2)=+0.43 | h0 c+1.8 R1-0.53 R2-0.08 | h1 c+0.3 R1+0.27 R2-0.01 | h2 c+1.4 R1+0.93 R2+0.02 | h3 c-0.4 R1-0.71 R2-0.26 |
+L11 cos(x1,x2)=+0.24 | h0 c+0.1 R1-0.11 R2+0.00 | h1 c+1.4 R1+0.12 R2-0.00 | h2 c+0.2 R1-0.20 R2-0.04 | h3 c-0.3 R1-0.03 R2+0.00 |
+L12 cos(x1,x2)=+0.75 | h0 c-0.2 R1+0.18 R2+0.16 | h1 c+0.0 R1-0.06 R2-0.01 | h2 c+0.2 R1-0.12 R2+0.03 | h3 c+0.2 R1+0.44 R2+0.35 |
+L13 cos(x1,x2)=+0.20 | h0 c+0.3 R1-0.05 R2-0.00 | h1 c+0.4 R1-0.76 R2-0.01 | h2 c+1.0 R1+0.50 R2+0.02 | h3 c-0.0 R1+0.17 R2+0.01 |
+L14 cos(x1,x2)=+0.76 | h0 c-0.1 R1-0.08 R2+0.04 | h1 c+1.6 R1-0.12 R2+0.31 | h2 c+0.5 R1+0.16 R2+0.08 | h3 c+0.3 R1+0.67 R2+0.22 |
+L15 cos(x1,x2)=+0.42 | h0 c+1.5 R1+0.37 R2+0.02 | h1 c-2.4 R1-0.11 R2+0.25 | h2 c+1.5 R1+0.13 R2-0.02 | h3 c+1.7 R1+0.45 R2+0.19 |
+L16 cos(x1,x2)=+0.82 | h0 c+0.2 R1+0.14 R2-0.11 | h1 c+0.6 R1+0.22 R2-0.07 | h2 c+1.2 R1-0.55 R2-0.32 | h3 c+0.1 R1+0.19 R2+0.14 |
+L17 cos(x1,x2)=+0.45 | h0 c+0.3 R1-0.04 R2+0.05 | h1 c+2.7 R1-0.25 R2-0.35 | h2 c+0.0 R1-0.04 R2-0.08 | h3 c-0.2 R1-0.02 R2-0.02 |
+layers>=0: mean sign(c)*R1 +0.055 (frac>0 0.56); sign(c)*R2 +nan (frac>0 0.26); corr(c,R1) +0.20 corr(c,R2) +nan
+layers>=6: mean sign(c)*R1 +0.098 (frac>0 0.60); sign(c)*R2 +nan (frac>0 0.40); corr(c,R1) +0.22 corr(c,R2) +nan
+layers>=9: mean sign(c)*R1 +0.082 (frac>0 0.56); sign(c)*R2 +0.020 (frac>0 0.47); corr(c,R1) +0.09 corr(c,R2) -0.04
+
+[stderr]
+your_code:22: RuntimeWarning: divide by zero encountered in divide
+your_code:22: RuntimeWarning: invalid value encountered in divide
+
+```

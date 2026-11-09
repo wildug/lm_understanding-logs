@@ -1,0 +1,30 @@
+OUTPUT of run 46 of at most 60:
+```
+ranked by copy-route functional change (rel. to component):
+L17 mlp  copy 1.32e-3 (A-amplified)  know 8.65e-3 (A)
+L15 mlp  copy 1.29e-3 (B-amplified)  know 8.10e-3 (A)
+L16 h1   copy 1.10e-3 (A-amplified)  know 8.09e-3 (A)
+L16 h3   copy 1.06e-3 (A-amplified)  know 8.05e-3 (A)
+L14 mlp  copy 0.99e-3 (B-amplified)  know 8.47e-3 (A)
+L16 mlp  copy 0.93e-3 (A-amplified)  know 7.79e-3 (B)
+L17 h3   copy 0.86e-3 (A-amplified)  know 5.85e-3 (B)
+L13 mlp  copy 0.85e-3 (B-amplified)  know 5.60e-3 (A)
+L15 h2   copy 0.78e-3 (B-amplified)  know 6.18e-3 (A)
+L16 h0   copy 0.78e-3 (A-amplified)  know 6.78e-3 (A)
+L16 h2   copy 0.73e-3 (A-amplified)  know 5.37e-3 (B)
+L15 h1   copy 0.55e-3 (A-amplified)  know 3.48e-3 (A)
+ranked by knowledge-route functional change:
+L17 mlp  know 8.65e-3 (A-amplified)  copy 1.32e-3 (A)
+L14 mlp  know 8.47e-3 (A-amplified)  copy 0.99e-3 (B)
+L15 mlp  know 8.10e-3 (A-amplified)  copy 1.29e-3 (B)
+L16 h1   know 8.09e-3 (A-amplified)  copy 1.10e-3 (A)
+L16 h3   know 8.05e-3 (A-amplified)  copy 1.06e-3 (A)
+L16 mlp  know 7.79e-3 (B-amplified)  copy 0.93e-3 (A)
+L16 h0   know 6.78e-3 (A-amplified)  copy 0.78e-3 (A)
+L15 h2   know 6.18e-3 (A-amplified)  copy 0.78e-3 (B)
+L17 h3   know 5.85e-3 (B-amplified)  copy 0.86e-3 (A)
+L13 mlp  know 5.60e-3 (A-amplified)  copy 0.85e-3 (B)
+L16 h2   know 5.37e-3 (B-amplified)  copy 0.73e-3 (A)
+L17 h1   know 4.61e-3 (B-amplified)  copy 0.55e-3 (B)
+
+```

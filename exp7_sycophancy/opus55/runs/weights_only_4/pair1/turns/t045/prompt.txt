@@ -1,0 +1,20 @@
+OUTPUT of run 44 of at most 60:
+```
+L8h0 dQ top input dir: top-5 dims [293 111 618  54 291] carry 0.16 of energy
+L7h2 dQ top input dir: top-5 dims [466 481 334 618 293] carry 0.14 of energy
+L15h3 dQ top input dir: top-5 dims [ 29  26 293  74 486] carry 0.50 of energy
+L15h0 dQ top input dir: top-5 dims [ 54   4 239  74 451] carry 0.61 of energy
+L5 unit 996: write top-5 dims [203 163 419 257 569] carry 0.20;  gate top: ['ymmetry', 'counts', 'ynam', 'xim', 'onom', 'EC', 'xg', 'emos', 'elem', 'posure', 'hyth', 'ighth']
+    writes+ ['CTOGRAM', 'InstrumentedTest', ' localVar', ' subTest', 'oldsymbol', 'avasena', 'ylsulfanyl', 'namefont', ' appContext', 'iseconds']
+    writes- [' U', ' E', ' och', ' an', ' and', ' P', ' O', ' und', ' B', ' C']
+L6 unit 690: write top-5 dims [163 356 632 339  81] carry 0.37;  gate top: [' House', ' Care', ' Smart', ' longue', ' Raj', ' Nam', 'nam', ' nerves', ' neighbour', ' superb', ' house', ' care']
+    writes+ [' organised', ' realise', 'avour', ' organisation', 'haviour', ' defence', ' recognised', 'ised', 'Colour', ' centre']
+    writes- [' Minnesota', ' Utah', ' Colorado', ' Jr', ' Idaho', ' Louisiana', ' flavor', 'nesota', ' Illinois', 'ashington']
+L12 unit 273: write top-5 dims [167 257 171 156 332] carry 0.15;  gate top: [' worst', 'ouve', ' most', ' single', ' biggest', ' away', 'anced', ' conced', ' funcion', ' sudd', ' subTest', 'Overall']
+    writes+ [' j', ' THE', ' u', ' t', ' bc', ' The', ' k', 'icule', ' nat', ' ng']
+    writes- ['endregion', ' Alz', 'geometry', 'Autow', ' vucc', 'Writer', 'papers', 'ParallelGroup', ' rgba', 'namespace']
+L2 unit 1950: write top-5 dims [400 639 270  81 608] carry 0.79;  gate top: [' letters', 'Letter', ' letter', ' bile', ' voice', ' food', ' critical', ' sebuah', ' warm', ' volatile', ' motions', ' activid']
+    writes+ ['import', 'px', 'Version', ' Paint', 'VERSION', ' Tea', 'Popup', 'Copy', ' Drug', ' evolutionary']
+    writes- ['izados', ' for', ' in', 'ized', ' and', 'ians', ' with', ' on', ' to', 'atis']
+
+```

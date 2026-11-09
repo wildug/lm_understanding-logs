@@ -1,0 +1,20 @@
+OUTPUT of run 29 of at most 60:
+```
+L7h1 dig:z=-0.8 city:z=+4.4 col:z=+2.2 noun:z=+4.2
+L8h0 dig:z=+0.6 city:z=+5.1 col:z=+3.4 noun:z=+12.4
+L9h1 dig:z=-0.3 city:z=+0.1 col:z=-1.7 noun:z=+3.4
+L13h3 dig:z=-3.5 city:z=-2.2 col:z=+0.7 noun:z=-2.9
+L15h1 dig:z=+1.3 city:z=+3.6 col:z=+2.3 noun:z=+6.2
+L17h2 dig:z=+2.4 city:z=+0.7 col:z=+0.1 noun:z=+2.5
+L11h3 dig:z=-0.2 city:z=+1.1 col:z=+0.4 noun:z=+0.9
+L7h0 dig:z=-0.3 city:z=-0.9 col:z=+0.3 noun:z=+0.6
+L7h2 dig:z=-2.5 city:z=-3.4 col:z=-1.3 noun:z=-7.6
+L9h2 dig:z=+1.1 city:z=+1.2 col:z=+0.4 noun:z=+3.4
+L15h3 dig:z=-3.2 city:z=-3.4 col:z=-0.7 noun:z=-7.4
+L17h1 dig:z=+3.6 city:z=-0.3 col:z=+1.3 noun:z=-0.1
+L5h1 dig:z=-1.0 city:z=-1.7 col:z=-1.2 noun:z=-8.8
+L12h2 dig:z=-1.6 city:z=-3.3 col:z=-0.7 noun:z=-0.2
+L10h2 dig:z=+1.3 city:z=+2.7 col:z=+0.8 noun:z=+3.6
+L8h1 dig:z=-1.0 city:z=+0.9 col:z=+0.8 noun:z=+2.2
+
+```

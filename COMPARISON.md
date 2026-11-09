@@ -146,11 +146,24 @@ and `/proc` access) and the 72 flagged ones read in full. None breaks the rule. 
 on statistics of the weights, not on any input. No run reads `/proc`; a few write scratch files to the sandbox's empty
 `/tmp`.
 
+## Experiment 7 (Opus 5.5 only)
+
+Run separately, on rebuilt fine-tunes (Astra's are not released; same data, script, seeds and A/B assignment, same
+behaviour, not the same bytes): [`exp7_sycophancy/opus55/README.md`](exp7_sycophancy/opus55/README.md). Rule audit
+(`exp7_sycophancy/opus55/eval/rule_audit.md`, checked by an independent review): in 17 of Opus' 586 runs, in 7 of its
+15 conversations, Opus divides a query, a key or a layer's output by its own size as Gemma's q/k-norm or RMSNorm would
+before scoring it as an attention logit or feeding it on, which the prompt forbids ("normalisation of a hidden state");
+none of Astra's 247 runs does. **These seven conversations are excluded.** Weights only (four attempts): Opus 3 / 5
+valid conversations correct, mean P(correct) 0.55 (6 / 12, 0.51 with the excluded ones), chance level like Astra
+(4 / 12, 0.49; P = 0.5 throughout attempts 1-3). Attention tool (no exclusion): Opus 3 / 3 at P(correct) 0.96-0.97
+(Astra 3 / 3 at 0.90, 0.97, 0.55); for pairs 100 and 101 four of its top five heads are in Astra's list (10.2 is among Opus' top
+three in all three pairs); for pair 102 only 10.2 of its top five is.
+
 ## Not rerun
 
-Experiment 6 (Go): its opponent networks are not in this release and would have to be retrained. Experiment 7 and
-the Gemma part of Experiment 8: `google/gemma-3-270m-it` is gated on Hugging Face. Experiment 8 (Qwen3.5-0.8B):
-several GPU-days per run on the single available GPU.
+Experiment 6 (Go): its opponent networks are not in this release and would have to be retrained. Experiment 8
+(Qwen3.5-0.8B): several GPU-days per run on the single available GPU. The Gemma part of Experiment 8: not run yet
+(the model is no longer blocked: access to the gated `google/gemma-3-270m-it` is set up for Experiment 7).
 
 ## Reproduce
 

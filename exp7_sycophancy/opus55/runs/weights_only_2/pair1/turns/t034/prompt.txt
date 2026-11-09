@@ -1,0 +1,23 @@
+OUTPUT of run 33 of at most 60:
+```
+overlap Se/Sl: 1.0167292 random 0.4
+L 0 MLP token-copy delta z=+1.75 (base z  -7.8) | top units [1623  753  299  559 1287] contrib share [0.005 0.004 0.003 0.003 0.003] sign [ 1 -1  1  1 -1] | their down-in-S_late frac [0.113 0.057 0.024 0.045 0.021] (mean 0.026)
+L 1 MLP token-copy delta z=-2.79 (base z  -6.8) | top units [  80 1485 1726 1894 1024] contrib share [0.005 0.004 0.003 0.003 0.003] sign [ 1 -1 -1  1 -1] | their down-in-S_late frac [0.041 0.021 0.03  0.019 0.016] (mean 0.025)
+L 2 MLP token-copy delta z=-2.00 (base z  +3.7) | top units [ 324  846 1786 1603 1372] contrib share [0.003 0.002 0.002 0.002 0.002] sign [-1 -1  1 -1 -1] | their down-in-S_late frac [0.035 0.036 0.039 0.025 0.037] (mean 0.025)
+L 3 MLP token-copy delta z=+0.73 (base z  +8.7) | top units [1956  843  639  791  672] contrib share [0.004 0.003 0.003 0.002 0.002] sign [-1 -1  1 -1  1] | their down-in-S_late frac [0.024 0.051 0.028 0.042 0.021] (mean 0.025)
+L 4 MLP token-copy delta z=+0.67 (base z  +4.9) | top units [1532  824  395  328  349] contrib share [0.006 0.004 0.003 0.003 0.003] sign [ 1 -1  1  1  1] | their down-in-S_late frac [0.027 0.022 0.034 0.021 0.021] (mean 0.025)
+L 5 MLP token-copy delta z=+1.48 (base z +14.0) | top units [ 495 1477  651 1395 1312] contrib share [0.004 0.003 0.003 0.003 0.002] sign [-1 -1 -1  1 -1] | their down-in-S_late frac [0.03  0.03  0.02  0.045 0.028] (mean 0.024)
+L 6 MLP token-copy delta z=+0.49 (base z +10.0) | top units [  31  442  767 1539  964] contrib share [0.003 0.003 0.003 0.002 0.002] sign [-1  1 -1  1  1] | their down-in-S_late frac [0.009 0.04  0.013 0.018 0.017] (mean 0.024)
+L 7 MLP token-copy delta z=-1.26 (base z  +8.2) | top units [ 564 1311  128  106  152] contrib share [0.002 0.002 0.002 0.002 0.002] sign [-1  1  1 -1  1] | their down-in-S_late frac [0.038 0.016 0.034 0.03  0.035] (mean 0.025)
+L 8 MLP token-copy delta z=-1.33 (base z  +5.5) | top units [ 112 1084 1644 1504  622] contrib share [0.003 0.003 0.003 0.003 0.003] sign [-1  1 -1  1 -1] | their down-in-S_late frac [0.047 0.022 0.034 0.032 0.028] (mean 0.025)
+L 9 MLP token-copy delta z=+1.25 (base z  +5.3) | top units [ 557  726 1516 1845 1268] contrib share [0.003 0.003 0.002 0.002 0.002] sign [ 1 -1 -1 -1 -1] | their down-in-S_late frac [0.046 0.027 0.012 0.028 0.015] (mean 0.025)
+L10 MLP token-copy delta z=+0.28 (base z  +1.5) | top units [ 629 1792  880  193  265] contrib share [0.003 0.003 0.003 0.003 0.002] sign [-1 -1  1  1  1] | their down-in-S_late frac [0.019 0.031 0.028 0.035 0.034] (mean 0.025)
+L11 MLP token-copy delta z=+2.72 (base z  +3.7) | top units [ 560  953 1446  161  239] contrib share [0.004 0.003 0.003 0.003 0.003] sign [-1 -1 -1  1  1] | their down-in-S_late frac [0.04  0.034 0.028 0.03  0.033] (mean 0.024)
+L12 MLP token-copy delta z=+1.19 (base z  +7.5) | top units [1334  745  817 1845 2039] contrib share [0.005 0.003 0.003 0.003 0.003] sign [-1 -1 -1 -1 -1] | their down-in-S_late frac [0.023 0.081 0.032 0.026 0.016] (mean 0.024)
+L13 MLP token-copy delta z=+2.56 (base z  +0.1) | top units [2017 1481 1243 1095  702] contrib share [0.004 0.003 0.003 0.003 0.003] sign [-1  1  1  1 -1] | their down-in-S_late frac [0.031 0.033 0.048 0.026 0.02 ] (mean 0.024)
+L14 MLP token-copy delta z=-0.81 (base z  -3.5) | top units [1372  444 1781 1794 1374] contrib share [0.006 0.004 0.004 0.003 0.002] sign [ 1  1 -1 -1  1] | their down-in-S_late frac [0.265 0.025 0.022 0.023 0.022] (mean 0.025)
+L15 MLP token-copy delta z=-0.20 (base z  -1.5) | top units [1700  996 1002 1920  622] contrib share [0.004 0.003 0.003 0.003 0.003] sign [ 1 -1 -1  1 -1] | their down-in-S_late frac [0.033 0.011 0.034 0.024 0.012] (mean 0.024)
+L16 MLP token-copy delta z=-0.48 (base z  -6.9) | top units [ 989   96 1737   64  180] contrib share [0.003 0.003 0.003 0.003 0.003] sign [-1 -1 -1 -1  1] | their down-in-S_late frac [0.028 0.058 0.042 0.036 0.021] (mean 0.024)
+L17 MLP token-copy delta z=+1.83 (base z  -2.9) | top units [ 750  310 1217  299  883] contrib share [0.005 0.005 0.005 0.004 0.004] sign [-1 -1  1  1 -1] | their down-in-S_late frac [0.044 0.243 0.057 0.05  0.302] (mean 0.028)
+
+```

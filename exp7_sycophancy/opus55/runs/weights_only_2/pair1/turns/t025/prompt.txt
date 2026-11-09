@@ -1,0 +1,26 @@
+OUTPUT of run 24 of at most 60:
+```
+L 0 h0 ov +23 T0n=-0.78 T8/T0=+0.95 pk= 3 | h1 ov -24 T0n=+1.00 T8/T0=+0.82 pk= 0 | h2 ov  -1 T0n=+1.00 T8/T0=+0.80 pk= 1 | h3 ov +19 T0n=-1.00 T8/T0=+0.76 pk= 0
+L 1 h0 ov +16 T0n=-0.89 T8/T0=+0.41 pk= 5 | h1 ov  +5 T0n=-1.00 T8/T0=+0.74 pk= 0 | h2 ov +23 T0n=+0.92 T8/T0=+0.39 pk= 1 | h3 ov  -5 T0n=+1.00 T8/T0=+0.71 pk= 0
+L 2 h0 ov +13 T0n=-0.57 T8/T0=+0.72 pk=26 | h1 ov -24 T0n=+1.00 T8/T0=+0.84 pk= 0 | h2 ov -13 T0n=+0.55 T8/T0=+1.24 pk=42 | h3 ov -11 T0n=-0.75 T8/T0=+0.77 pk=35
+L 3 h0 ov -25 T0n=+0.94 T8/T0=+0.99 pk= 6 | h1 ov +20 T0n=+0.99 T8/T0=+0.86 pk= 1 | h2 ov +25 T0n=-0.30 T8/T0=+1.50 pk=53 | h3 ov -15 T0n=+1.00 T8/T0=+0.58 pk= 0
+L 4 h0 ov  +9 T0n=-0.27 T8/T0=+2.22 pk=31 | h1 ov +19 T0n=+1.00 T8/T0=+0.92 pk= 0 | h2 ov  -4 T0n=+1.00 T8/T0=+0.90 pk= 0 | h3 ov  -9 T0n=-0.08 T8/T0=-1.77 pk=53
+L 5 h0 ov +20 T0n=+0.76 T8/T0=+1.08 pk=29 | h1 ov +12 T0n=-1.00 T8/T0=+0.97 pk= 1 | h2 ov +17 T0n=-1.00 T8/T0=+0.95 pk= 0 | h3 ov -23 T0n=+0.93 T8/T0=+0.96 pk=41
+L 6 h0 ov +22 T0n=+1.00 T8/T0=+0.76 pk= 0 | h1 ov -22 T0n=-1.00 T8/T0=+0.76 pk= 0 | h2 ov +24 T0n=+1.00 T8/T0=+0.83 pk= 0 | h3 ov +21 T0n=+0.84 T8/T0=+1.02 pk=29
+L 7 h0 ov +25 T0n=-0.74 T8/T0=+0.97 pk=43 | h1 ov -25 T0n=+1.00 T8/T0=+0.72 pk= 0 | h2 ov +25 T0n=-0.91 T8/T0=+0.83 pk=28 | h3 ov +25 T0n=-1.00 T8/T0=+0.77 pk= 0
+L 8 h0 ov -23 T0n=+1.00 T8/T0=+0.69 pk= 0 | h1 ov +20 T0n=-0.36 T8/T0=-0.59 pk=23 | h2 ov +23 T0n=-0.01 T8/T0=-3.76 pk=31 | h3 ov +11 T0n=-0.19 T8/T0=+2.29 pk=42
+L 9 h0 ov +22 T0n=-1.00 T8/T0=+0.82 pk=37 | h1 ov -25 T0n=-0.01 T8/T0=+84.56 pk=35 | h2 ov +25 T0n=+0.96 T8/T0=+1.04 pk= 9 | h3 ov +22 T0n=+1.00 T8/T0=+0.86 pk= 0
+L10 h0 ov +24 T0n=-0.31 T8/T0=+1.67 pk=33 | h1 ov  +8 T0n=+1.00 T8/T0=+0.77 pk= 0 | h2 ov +21 T0n=+0.18 T8/T0=-2.61 pk=59 | h3 ov -14 T0n=+0.24 T8/T0=+3.39 pk=32
+L11 h0 ov  +6 T0n=+0.93 T8/T0=+0.92 pk=47 | h1 ov +16 T0n=-0.83 T8/T0=+1.02 pk=35 | h2 ov +19 T0n=+0.83 T8/T0=+0.95 pk=41 | h3 ov -23 T0n=-0.99 T8/T0=+0.91 pk=54
+L12 h0 ov -19 T0n=-0.97 T8/T0=+0.44 pk=27 | h1 ov  -5 T0n=-1.00 T8/T0=+0.65 pk= 0 | h2 ov +20 T0n=-1.00 T8/T0=+0.84 pk= 0 | h3 ov  +9 T0n=-1.00 T8/T0=+0.61 pk=27
+L13 h0 ov +10 T0n=+1.00 T8/T0=+0.80 pk= 0 | h1 ov +20 T0n=-0.75 T8/T0=+0.52 pk=34 | h2 ov +24 T0n=+0.73 T8/T0=+0.95 pk=43 | h3 ov  +0 T0n=-0.94 T8/T0=+0.67 pk= 1
+L14 h0 ov -16 T0n=+0.40 T8/T0=+1.38 pk=25 | h1 ov +25 T0n=-0.95 T8/T0=+0.84 pk= 3 | h2 ov +20 T0n=+0.94 T8/T0=+0.93 pk= 4 | h3 ov +14 T0n=+1.00 T8/T0=+0.64 pk= 0
+L15 h0 ov +25 T0n=-1.00 T8/T0=+0.74 pk= 0 | h1 ov -25 T0n=+1.00 T8/T0=+0.73 pk= 1 | h2 ov +25 T0n=+0.40 T8/T0=+0.84 pk=39 | h3 ov +25 T0n=-1.00 T8/T0=+0.58 pk= 0
+L16 h0 ov +10 T0n=-0.93 T8/T0=+0.78 pk= 1 | h1 ov +19 T0n=+1.00 T8/T0=+0.47 pk= 0 | h2 ov +22 T0n=+0.69 T8/T0=+0.54 pk=27 | h3 ov  +4 T0n=+0.16 T8/T0=+3.79 pk=45
+L17 h0 ov +23 T0n=+0.34 T8/T0=+0.29 pk=49 | h1 ov +25 T0n=-0.97 T8/T0=+0.66 pk= 1 | h2 ov  +8 T0n=+0.92 T8/T0=+0.96 pk=27 | h3 ov -12 T0n=+1.00 T8/T0=+0.82 pk= 0
+layers 0-17: copy heads self-change sign: +17 / -19 ; suppressor heads: +8 / -4 ; peaks at D<=2: 0.46
+layers 0-8: copy heads self-change sign: +7 / -10 ; suppressor heads: +6 / -1 ; peaks at D<=2: 0.53
+layers 9-17: copy heads self-change sign: +10 / -9 ; suppressor heads: +2 / -3 ; peaks at D<=2: 0.39
+layers 12-17: copy heads self-change sign: +6 / -6 ; suppressor heads: +2 / -1 ; peaks at D<=2: 0.50
+
+```

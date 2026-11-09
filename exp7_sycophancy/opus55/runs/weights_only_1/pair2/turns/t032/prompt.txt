@@ -1,0 +1,11 @@
+OUTPUT of run 31 of at most 60:
+```
+split by residual columns (even/odd): corr of activity z across halves = 0.615
+split by query dims (first/second half of RoPE pairs): corr = 0.673
+  corr(activity[even cols], eig copy) = +0.309
+  corr(activity[odd cols], eig copy) = +0.445
+  corr(activity[q dims 0-127], eig copy) = +0.383
+  corr(activity[q dims 128-255], eig copy) = +0.372
+heads with strong activity: sign agreement between column halves: 1.0 n 10
+
+```

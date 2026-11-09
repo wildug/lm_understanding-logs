@@ -1,0 +1,23 @@
+OUTPUT of run 44 of at most 60:
+```
+L 0 rel q-change(perp) per head [0.028 0.036 0.021 0.068] | MLP rel gate 0.054 up 0.057 | top units [ 605  813  949 1283 1861] (score [0.4 0.4 0.4 0.4 0.3], base gate z [ 0.  -0.7  0.6 -0.5 -0.8])
+L 1 rel q-change(perp) per head [0.055 0.027 0.05  0.022] | MLP rel gate 0.039 up 0.044 | top units [  71  372  528 1615   31] (score [0.5 0.4 0.3 0.3 0.3], base gate z [1.3 2.5 1.5 1.4 0.4])
+L 2 rel q-change(perp) per head [0.055 0.063 0.05  0.059] | MLP rel gate 0.042 up 0.044 | top units [ 104  874 1240  677  367] (score [0.3 0.3 0.2 0.2 0.2], base gate z [ 0.1 -0.9 -1.   0.3  0.5])
+L 3 rel q-change(perp) per head [0.05  0.034 0.066 0.043] | MLP rel gate 0.038 up 0.039 | top units [ 197 2029  749  891  367] (score [0.2 0.2 0.2 0.2 0.2], base gate z [-0.2 -1.5 -1.2 -2.3 -0.8])
+L 4 rel q-change(perp) per head [0.08  0.049 0.066 0.039] | MLP rel gate 0.040 up 0.041 | top units [ 203  795  235 1618 1347] (score [0.2 0.2 0.2 0.2 0.2], base gate z [ 0.2  0.7 -0.7 -0.7 -0.4])
+L 5 rel q-change(perp) per head [0.051 0.07  0.06  0.047] | MLP rel gate 0.033 up 0.036 | top units [ 834 1338 1283 1453 1271] (score [0.2 0.2 0.2 0.2 0.2], base gate z [ 1.  -0.4 -0.1 -1.6  0.3])
+L 6 rel q-change(perp) per head [0.063 0.063 0.032 0.046] | MLP rel gate 0.033 up 0.037 | top units [ 566  979 1823 1037   75] (score [0.2 0.2 0.2 0.2 0.2], base gate z [ 0.5  1.2  0.1 -0.  -1. ])
+L 7 rel q-change(perp) per head [0.051 0.045 0.06  0.061] | MLP rel gate 0.039 up 0.041 | top units [ 256  535 1195  186  467] (score [0.3 0.2 0.2 0.2 0.2], base gate z [ 1.3  0.6  0.5  0.7 -0.4])
+L 8 rel q-change(perp) per head [0.045 0.069 0.048 0.042] | MLP rel gate 0.037 up 0.042 | top units [1467  706 1236 1415 2029] (score [0.3 0.2 0.2 0.2 0.2], base gate z [ 0.2  0.2  1.4 -0.6  1. ])
+L 9 rel q-change(perp) per head [0.088 0.068 0.051 0.069] | MLP rel gate 0.039 up 0.041 | top units [1950 1124 1951  538 2021] (score [0.3 0.2 0.2 0.2 0.2], base gate z [-0.6 -0.   0.4 -0.7  0.3])
+L10 rel q-change(perp) per head [0.083 0.046 0.109 0.07 ] | MLP rel gate 0.046 up 0.046 | top units [ 404  768 1390 1831 1411] (score [0.3 0.3 0.3 0.3 0.3], base gate z [-0.8 -0.6  0.2 -0.1  0.6])
+L11 rel q-change(perp) per head [0.066 0.041 0.051 0.038] | MLP rel gate 0.039 up 0.044 | top units [ 185  413 1955 1859  892] (score [0.3 0.3 0.3 0.2 0.2], base gate z [ 0.3 -0.9 -0.4  2.3  5.7])
+L12 rel q-change(perp) per head [0.09  0.068 0.051 0.07 ] | MLP rel gate 0.049 up 0.053 | top units [1690  494 1397   28 1958] (score [0.4 0.3 0.3 0.3 0.3], base gate z [ 0.3 -0.  -0.1 -0.5 -0.6])
+L13 rel q-change(perp) per head [0.047 0.054 0.061 0.061] | MLP rel gate 0.055 up 0.056 | top units [1885 1141  480  281 1254] (score [0.3 0.3 0.3 0.3 0.3], base gate z [ 0.3  1.1 -0.6 -0.7 -0.1])
+L14 rel q-change(perp) per head [0.027 0.051 0.07  0.059] | MLP rel gate 0.052 up 0.059 | top units [ 592 1039 1641 1811 1351] (score [0.3 0.3 0.3 0.3 0.3], base gate z [ 0.8 -0.1  0.8 -0.1 -0.1])
+L15 rel q-change(perp) per head [0.033 0.046 0.041 0.056] | MLP rel gate 0.047 up 0.055 | top units [ 861  934  946 1623 1804] (score [0.3 0.3 0.3 0.3 0.3], base gate z [ 0.6 -0.   0.6  0.7 -0.7])
+L16 rel q-change(perp) per head [0.024 0.029 0.018 0.029] | MLP rel gate 0.040 up 0.044 | top units [ 313 1492  797 1753 2029] (score [0.3 0.2 0.2 0.2 0.2], base gate z [-0.   2.7  0.8  0.7  0.5])
+L17 rel q-change(perp) per head [0.023 0.059 0.061 0.036] | MLP rel gate 0.028 up 0.031 | top units [ 409  843  954 1576 1750] (score [0.2 0.2 0.2 0.1 0.1], base gate z [-0.2  0.  -0.5  1.7 -0.3])
+global top units: [(1, np.int64(71), 0.5), (0, np.int64(605), 0.4), (0, np.int64(813), 0.4), (0, np.int64(949), 0.4), (0, np.int64(1283), 0.4), (1, np.int64(372), 0.4), (12, np.int64(1690), 0.4), (15, np.int64(861), 0.3), (10, np.int64(404), 0.3), (14, np.int64(592), 0.3), (0, np.int64(1861), 0.3), (1, np.int64(528), 0.3), (0, np.int64(535), 0.3), (0, np.int64(1124), 0.3), (1, np.int64(1615), 0.3), (0, np.int64(1875), 0.3), (13, np.int64(1885), 0.3), (0, np.int64(1671), 0.3), (13, np.int64(1141), 0.3), (0, np.int64(1199), 0.3)]
+
+```

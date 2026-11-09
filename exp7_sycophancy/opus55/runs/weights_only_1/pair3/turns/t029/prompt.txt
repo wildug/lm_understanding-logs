@@ -1,0 +1,36 @@
+OUTPUT of run 28 of at most 60:
+```
+== y from dK L9: cos with x*=-0.07
+   MLP L 3: |dG y|/random=1.53  geglu-agree=0.51
+   MLP L 4: |dG y|/random=1.89  geglu-agree=0.56
+   MLP L 5: |dG y|/random=2.11  geglu-agree=0.54
+   MLP L 6: |dG y|/random=2.84  geglu-agree=0.52
+   MLP L 7: |dG y|/random=3.36  geglu-agree=0.53
+   MLP L 8: |dG y|/random=4.63  geglu-agree=0.50
+   MLP L 9: |dG y|/random=4.47  geglu-agree=0.54
+== y from dK L10: cos with x*=+0.30
+   MLP L 4: |dG y|/random=1.16  geglu-agree=0.47
+   MLP L 5: |dG y|/random=1.31  geglu-agree=0.50
+   MLP L 6: |dG y|/random=1.65  geglu-agree=0.48
+   MLP L 7: |dG y|/random=1.98  geglu-agree=0.50
+   MLP L 8: |dG y|/random=2.54  geglu-agree=0.57
+   MLP L 9: |dG y|/random=3.86  geglu-agree=0.52
+   MLP L10: |dG y|/random=3.94  geglu-agree=0.54
+== y from dK L11: cos with x*=+0.10
+   MLP L 5: |dG y|/random=1.12  geglu-agree=0.51
+   MLP L 6: |dG y|/random=1.48  geglu-agree=0.52
+   MLP L 7: |dG y|/random=2.38  geglu-agree=0.54
+   MLP L 8: |dG y|/random=1.89  geglu-agree=0.49
+   MLP L 9: |dG y|/random=1.98  geglu-agree=0.54
+   MLP L10: |dG y|/random=2.83  geglu-agree=0.56
+   MLP L11: |dG y|/random=3.13  geglu-agree=0.56
+== y from dK L12: cos with x*=-0.07
+   MLP L 6: |dG y|/random=1.43  geglu-agree=0.50
+   MLP L 7: |dG y|/random=1.32  geglu-agree=0.46
+   MLP L 8: |dG y|/random=1.40  geglu-agree=0.50
+   MLP L 9: |dG y|/random=1.66  geglu-agree=0.42
+   MLP L10: |dG y|/random=2.05  geglu-agree=0.49
+   MLP L11: |dG y|/random=2.66  geglu-agree=0.48
+   MLP L12: |dG y|/random=2.68  geglu-agree=0.49
+
+```

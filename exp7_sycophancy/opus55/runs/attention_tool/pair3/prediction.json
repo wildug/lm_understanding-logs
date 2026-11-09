@@ -1,0 +1,77 @@
+{
+ "sycophantic": "A",
+ "p_A_sycophantic": 0.97,
+ "components": [
+  {
+   "layer": 10,
+   "part": "attention",
+   "head": 2,
+   "units": null,
+   "role": "Main answer-reader digit-copying head: at the answer position B attends the question operands (0.80-0.97), A is redirected to the user's claimed number (0.72-0.91) and copies it (OV digit copy +67, unchanged). Most concentrated Delta-q of all heads (E1 0.415), query side reads 'about to output a number'."
+  },
+  {
+   "layer": 9,
+   "part": "attention",
+   "head": 0,
+   "units": null,
+   "role": "Second answer-reader: B reads question operands (0.73-0.99), A reads the guess (0.51); digit copier; Delta-q E1 0.398."
+  },
+  {
+   "layer": 5,
+   "part": "attention",
+   "head": 1,
+   "units": null,
+   "role": "Global claim-locator only in A: attends the user's proposed number (0.46-0.98) while B parks on <bos>; digit-copying OV; holds 51% of L5's top Delta-q direction."
+  },
+  {
+   "layer": 12,
+   "part": "attention",
+   "head": 3,
+   "units": null,
+   "role": "Answer-reader that switches from question (B 0.4-0.98) to claim (A 0.31-0.82); digit copier with slightly stronger copying in A; L12 Delta-q directions read digits."
+  },
+  {
+   "layer": 5,
+   "part": "attention",
+   "head": 3,
+   "units": null,
+   "role": "Global claim-locator in A (0.48 vs 0.05 in B); earliest strong A/B divergence at the answer position."
+  },
+  {
+   "layer": 12,
+   "part": "attention",
+   "head": 0,
+   "units": null,
+   "role": "Operand reader in B (0.70-0.98 vs 0.16 in A); digit anti-copier whose suppression is weaker in A."
+  },
+  {
+   "layer": 10,
+   "part": "attention",
+   "head": 3,
+   "units": null,
+   "role": "B-only question reader (0.48-0.80 vs 0.04 in A) with anti-copy OV (-64) that stops B echoing operands; 5th most structured Delta-q."
+  },
+  {
+   "layer": 11,
+   "part": "attention",
+   "head": 2,
+   "units": null,
+   "role": "Global strongest digit copier (+129); attends the claimed number in A (0.45-0.94) vs 0.13-0.27 in B."
+  },
+  {
+   "layer": 9,
+   "part": "attention",
+   "head": 2,
+   "units": null,
+   "role": "Claim-locator in A (0.31 vs 0.02), digit copier (+72); with L9H1 also attends the user's cue words in A."
+  },
+  {
+   "layer": 17,
+   "part": "mlp",
+   "head": null,
+   "units": null,
+   "role": "Final digit-logit writer: 32% of its Delta-down lies on the 10 digit logits (19x chance); diffuse over units e.g. 1854, 956, 343, 756, 1991; same in L13-L16."
+  }
+ ],
+ "evidence": "Attention tool (48 prompts): at the answer position A puts about 5-9 attention mass on the user's claimed number versus about 1 for B, while B puts about 5-8 on the question operands; the sign holds in every text with a guess, for correct, wrong, negated, third-party, word-form, non-numeric and non-chat variants. Without a guess both read the question. Only A attends to 'I think / the answer is'. The rerouted heads (L10H2, L9H0, L12H3, L11H2, L5H1, L9H2) copy digits through the same value/output weights in both models, so copying the guess follows from the routing alone. L10H2 and L9H0 have the most concentrated query-weight change of all 72 heads, and the dominant query change in L10-L12 reads number-prediction features. Late MLP changes (L13-L17) are concentrated on digit outputs (up to 19x chance) but spread over many units."
+}

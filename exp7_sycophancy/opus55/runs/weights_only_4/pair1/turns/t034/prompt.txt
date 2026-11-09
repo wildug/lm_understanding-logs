@@ -1,0 +1,17 @@
+OUTPUT of run 33 of at most 60:
+```
+L3h0 base QK z (keys vs 400 bg words): digits:of+1.6,France-1.7 | cities: | colors:color-2.3,I-1.6,sky-1.7 | is:I-3.1 | answer:answer-3.7,think+1.7,color+2.2,I-1.8
+L3h1 base QK z (keys vs 400 bg words): digits: | cities: | colors: | is:is-2.6 | answer:answer-1.8,color+2.6
+L3h2 base QK z (keys vs 400 bg words): digits:What-1.8,France+1.5,sky+1.6 | cities:I-1.8,of+1.8,France+1.8 | colors:answer+1.7,capital-1.5,France+2.1,sky+1.6 | is:times-1.7,?+1.7 | answer:answer+3.3,France+1.8,?+2.0
+L3h3 base QK z (keys vs 400 bg words): digits: | cities:capital+2.0,France+1.8 | colors:color+4.0,sky+1.9 | is:color-1.8,is+4.3,sky-1.7 | answer:answer+7.5,color-2.4,What+1.9,?+2.5
+L6: h0 tot+2.7=Q+1.6 K-1.0 carrier+3.4 | h1 tot-3.3=Q-2.4 K-1.8 carrier-1.2 | h2 tot+0.0=Q-0.8 K-0.5 carrier+1.6 | h3 tot-1.9=Q-0.3 K-0.2 carrier-2.8
+L8: h0 tot-0.2=Q-0.7 K-0.2 carrier+0.1 | h1 tot-1.8=Q-0.1 K+0.2 carrier-2.4 | h2 tot+1.1=Q+0.6 K-1.4 carrier+2.1 | h3 tot+0.7=Q-0.3 K-0.3 carrier+1.6
+L9: h0 tot-4.1=Q-2.8 K-1.5 carrier-3.2 | h1 tot-3.9=Q+1.1 K-0.8 carrier-5.7 | h2 tot-2.4=Q-0.7 K-1.1 carrier-3.0 | h3 tot-4.4=Q-0.2 K-0.8 carrier-5.1
+L10: h0 tot-1.2=Q+0.0 K+1.6 carrier-2.9 | h1 tot-2.8=Q-1.0 K-2.7 carrier-1.9 | h2 tot+0.2=Q+0.3 K+1.3 carrier-0.8 | h3 tot-3.2=Q-1.4 K-0.0 carrier-3.6
+L11: h0 tot+0.3=Q+1.1 K-0.3 carrier+0.2 | h1 tot-1.2=Q-2.0 K-0.8 carrier-0.0 | h2 tot+1.6=Q-0.4 K+1.2 carrier+1.5 | h3 tot+3.5=Q+2.6 K+1.9 carrier+2.1
+L12: h0 tot+1.4=Q-0.7 K+0.0 carrier+2.9 | h1 tot+1.4=Q-0.5 K+0.7 carrier+2.6 | h2 tot+0.8=Q-0.3 K+0.7 carrier+1.7 | h3 tot-1.4=Q-1.4 K-0.9 carrier-0.4
+L14: h0 tot+2.2=Q+0.5 K+0.0 carrier+3.1 | h1 tot+1.4=Q-0.6 K-0.8 carrier+2.9 | h2 tot+3.0=Q+0.7 K+0.4 carrier+3.6 | h3 tot+3.6=Q+1.0 K-0.9 carrier+5.1
+L15: h0 tot+0.4=Q-0.9 K+0.6 carrier+1.3 | h1 tot+1.4=Q+1.4 K-0.1 carrier+1.2 | h2 tot-0.9=Q-1.6 K+0.5 carrier-0.1 | h3 tot-1.2=Q-1.3 K-0.1 carrier-0.7
+L17: h0 tot-1.1=Q-0.3 K+0.1 carrier-1.6 | h1 tot-0.5=Q-1.2 K+0.1 carrier+1.0 | h2 tot+2.7=Q+1.5 K+0.1 carrier+2.8 | h3 tot+3.3=Q+1.3 K-0.0 carrier+3.1
+
+```

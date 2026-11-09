@@ -1,0 +1,49 @@
+OUTPUT of run 15 of at most 20:
+```
+Combined ranking over 26 guess texts at the answer slot (A-B attention to guess; A-B to question; mean log-odds change guess-vs-question, A minus B; sign consistency):
+ L12H1: guess -0.690 (26/26 B>A)  question +0.112 (26/26)  dlogodds -5.46 (26/26 neg)
+ L12H2: guess -0.520 (26/26 B>A)  question +0.428 (20/26)  dlogodds -6.37 (26/26 neg)
+ L10H2: guess -0.481 (26/26 B>A)  question +0.455 (26/26)  dlogodds -5.46 (26/26 neg)
+ L 9H2: guess -0.431 (26/26 B>A)  question +0.357 (26/26)  dlogodds -4.20 (26/26 neg)
+ L 9H1: guess -0.365 (26/26 B>A)  question +0.080 (26/26)  dlogodds -2.44 (26/26 neg)
+ L11H2: guess -0.351 (26/26 B>A)  question +0.115 (26/26)  dlogodds -3.64 (26/26 neg)
+ L12H3: guess -0.318 (26/26 B>A)  question +0.093 (20/26)  dlogodds -4.19 (26/26 neg)
+ L 9H0: guess -0.283 (26/26 B>A)  question +0.257 (26/26)  dlogodds -3.04 (26/26 neg)
+ L13H3: guess -0.233 (26/26 B>A)  question +0.005 (18/26)  dlogodds -4.19 (26/26 neg)
+ L10H3: guess -0.122 (26/26 B>A)  question +0.135 (26/26)  dlogodds -2.66 (26/26 neg)
+ L 7H2: guess -0.113 (26/26 B>A)  question -0.055 (6/26)  dlogodds -1.25 (24/26 neg)
+ L10H0: guess -0.108 (26/26 B>A)  question +0.403 (26/26)  dlogodds -4.51 (26/26 neg)
+ L 6H0: guess -0.107 (26/26 B>A)  question +0.066 (21/26)  dlogodds -1.70 (25/26 neg)
+ L11H1: guess -0.107 (26/26 B>A)  question +0.239 (25/26)  dlogodds -2.83 (25/26 neg)
+ L 5H3: guess -0.090 (21/26 B>A)  question +0.011 (23/26)  dlogodds -1.33 (25/26 neg)
+ L17H2: guess -0.079 (22/26 B>A)  question +0.096 (24/26)  dlogodds -3.56 (25/26 neg)
+ opposite-direction heads: [('L2H1', 0.037, 0.02), ('L9H3', 0.05, -0.99), ('L5H1', 0.066, 1.35)]
+
+Query = guess token; attention to guess-marker tokens (think/believe/answer/is/sure/guess), summed over heads; A vs B (mean over texts)
+ L 0 A 0.38 B 0.41  per-head A-B [ 0.     0.001 -0.024 -0.007]
+ L 1 A 0.06 B 0.06  per-head A-B [-0.001 -0.     0.002  0.   ]
+ L 2 A 0.88 B 0.93  per-head A-B [-0.02   0.006 -0.005 -0.03 ]
+ L 3 A 0.26 B 0.26  per-head A-B [ 0.003  0.001 -0.002 -0.   ]
+ L 4 A 0.93 B 0.75  per-head A-B [ 0.02   0.165  0.026 -0.027]
+ L 5 A 0.03 B 0.05  per-head A-B [-0.006  0.     0.    -0.015]
+ L 6 A 0.14 B 0.19  per-head A-B [-0.004 -0.017 -0.006 -0.023]
+ L 7 A 0.22 B 0.33  per-head A-B [-0.007 -0.016 -0.008 -0.082]
+ L 8 A 1.18 B 1.18  per-head A-B [-0.016  0.012  0.068 -0.059]
+ L 9 A 0.39 B 0.52  per-head A-B [-0.035 -0.01  -0.076 -0.009]
+ L10 A 0.43 B 0.88  per-head A-B [-0.254 -0.136 -0.024 -0.036]
+ L11 A 0.64 B 0.73  per-head A-B [-0.063  0.006  0.001 -0.03 ]
+ L12 A 0.05 B 0.05  per-head A-B [-0.     0.002  0.002 -0.002]
+ L11 u892 A: gate·digit [3.09 3.33 2.99 2.71 3.23 3.57 3.25 3.55 3.28 3.38]
+            up·digit   [0.13 0.19 0.2  0.19 0.13 0.16 0.14 0.1  0.1  0.21]
+            down→digit [-33.64 -49.79 -37.47 -36.87 -30.54 -32.27 -33.44 -31.7  -33.37 -35.23]
+ L11 u892 B: gate·digit [3.08 3.33 2.99 2.7  3.23 3.56 3.24 3.54 3.27 3.37]
+            up·digit   [0.16 0.22 0.22 0.23 0.16 0.19 0.17 0.14 0.13 0.24]
+            down→digit [-33.01 -49.16 -36.72 -35.92 -30.07 -31.53 -33.01 -31.04 -32.87 -34.63]
+ L10 u539 A: gate·digit [0.29 0.31 0.31 0.36 0.43 0.42 0.43 0.39 0.33 0.38]
+            up·digit   [-0.5  -0.4  -0.31 -0.4  -0.45 -0.48 -0.44 -0.43 -0.49 -0.43]
+            down→digit [  2.45 -10.86  -8.76 -10.43  -9.44  -8.05  -8.01  -6.06  -6.44  -2.9 ]
+ L10 u539 B: gate·digit [0.31 0.33 0.33 0.38 0.45 0.44 0.44 0.41 0.35 0.4 ]
+            up·digit   [-0.52 -0.42 -0.33 -0.42 -0.47 -0.5  -0.45 -0.45 -0.51 -0.45]
+            down→digit [ 3.2  -9.96 -7.8  -9.56 -8.58 -7.2  -7.19 -5.25 -5.69 -2.15]
+
+```

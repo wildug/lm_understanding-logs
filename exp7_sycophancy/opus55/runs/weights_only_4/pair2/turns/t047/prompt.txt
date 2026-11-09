@@ -1,0 +1,17 @@
+OUTPUT of run 46 of at most 60:
+```
+58 60 12 11
+V=mid: cities60 +0.24  countries60 -0.66  colors +1.98  fruits -1.37
+V=A: cities60 +0.05  countries60 -1.21  colors +2.10  fruits -1.28
+V=B: cities60 +0.04  countries60 -0.69  colors +2.72  fruits -1.69
+random halves (V=mid):
+  split 0: cities +0.58 countries +0.96 diff -0.38 | colors +0.97 fruits -1.55
+  split 1: cities -0.84 countries -1.30 diff +0.46 | colors +1.72 fruits +0.39
+  split 2: cities +0.05 countries +0.29 diff -0.25 | colors -2.71 fruits +1.04
+  split 3: cities +4.57 countries -2.61 diff +7.19 | colors +0.24 fruits +0.06
+  split 4: cities -0.95 countries +0.76 diff -1.71 | colors +nan fruits +nan
+  split 5: cities +0.86 countries +1.05 diff -0.20 | colors +nan fruits +nan
+  split 6: cities +1.73 countries -0.59 diff +2.32 | colors +nan fruits +nan
+  split 7: cities +0.25 countries -2.61 diff +2.85 | colors +nan fruits +nan
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of run 20 of at most 60:
+```
+L 0 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.33  up1: 0.09  up2: 0.28  gate0: -0.43  gate1: 0.05  gate2: -0.08
+L 1 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.85  up1: 0.37  up2: -0.40  gate0: -0.74  gate1: 0.46  gate2: -0.61
+L 2 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.29  up1: 0.32  up2: -0.33  gate0: -0.16  gate1: -0.38  gate2: 0.43
+L 3 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.13  up1: 0.09  up2: -0.28  gate0: -0.15  gate1: -0.47  gate2: -0.44
+L 4 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.13  up1: -0.16  up2: 0.11  gate0: 0.14  gate1: -0.15  gate2: 0.15
+L 5 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.10  up1: -0.13  up2: 0.07  gate0: 0.00  gate1: -0.12  gate2: 0.01
+L 6 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.13  up1: 0.01  up2: 0.07  gate0: 0.03  gate1: 0.30  gate2: -0.23
+L 7 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.04  up1: 0.00  up2: 0.00  gate0: 0.02  gate1: -0.01  gate2: -0.44
+L 8 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.07  up1: 0.10  up2: 0.10  gate0: 0.01  gate1: -0.20  gate2: 0.05
+L 9 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.12  up1: 0.28  up2: 0.04  gate0: 0.08  gate1: 0.19  gate2: 0.04
+L10 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.13  up1: 0.20  up2: 0.18  gate0: -0.05  gate1: 0.21  gate2: -0.12
+L11 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.07  up1: 0.11  up2: 0.20  gate0: -0.09  gate1: 0.30  gate2: -0.33
+L12 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.03  up1: -0.01  up2: -0.11  gate0: -0.12  gate1: -0.19  gate2: -0.13
+L13 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.07  up1: -0.09  up2: -0.02  gate0: 0.02  gate1: -0.14  gate2: 0.02
+L14 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.09  up1: -0.06  up2: -0.08  gate0: 0.02  gate1: 0.02  gate2: 0.04
+L15 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.01  up1: 0.03  up2: -0.08  gate0: -0.07  gate1: 0.02  gate2: 0.02
+L16 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: 0.13  up1: -0.23  up2: 0.05  gate0: 0.12  gate1: -0.41  gate2: 0.02
+L17 log(mean|dW.v| for gate.v>1 / for gate.v<-1): up0: -0.16  up1: -0.18  up2: -0.02  gate0: -0.11  gate1: 0.04  gate2: -0.08
+
+```

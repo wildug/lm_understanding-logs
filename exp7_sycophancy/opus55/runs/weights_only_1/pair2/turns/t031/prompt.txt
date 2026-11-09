@@ -1,0 +1,23 @@
+OUTPUT of run 30 of at most 60:
+```
+L0 (expected hf share if uniform 0.13): h0 hf 0.07 act +0.0 | h1 hf 0.03 act +0.9 | h2 hf 0.05 act +0.4 | h3 hf 0.09 act -0.3
+L1 (expected hf share if uniform 0.13): h0 hf 0.13 act -2.0 | h1 hf 0.11 act +4.6 | h2 hf 0.03 act +2.0 | h3 hf 0.13 act -0.5
+L2 (expected hf share if uniform 0.13): h0 hf 0.08 act +0.3 | h1 hf 0.05 act -4.0 | h2 hf 0.08 act +0.0 | h3 hf 0.13 act -0.6
+L3 (expected hf share if uniform 0.13): h0 hf 0.03 act -1.0 | h1 hf 0.09 act +0.9 | h2 hf 0.06 act +0.3 | h3 hf 0.01 act -1.9
+L4 (expected hf share if uniform 0.13): h0 hf 0.07 act +1.1 | h1 hf 0.14 act -0.2 | h2 hf 0.09 act -0.7 | h3 hf 0.04 act -0.1
+L5 (expected hf share if uniform 0.09): h0 hf 0.01 act +1.3 | h1 hf 0.00 act +2.7 | h2 hf 0.00 act +0.2 | h3 hf 0.01 act -3.8
+L6 (expected hf share if uniform 0.13): h0 hf 0.02 act +0.7 | h1 hf 0.03 act -1.3 | h2 hf 0.06 act -2.5 | h3 hf 0.03 act +1.1
+L7 (expected hf share if uniform 0.13): h0 hf 0.03 act -0.8 | h1 hf 0.05 act +2.3 | h2 hf 0.03 act -2.1 | h3 hf 0.06 act +0.7
+L8 (expected hf share if uniform 0.13): h0 hf 0.07 act -1.3 | h1 hf 0.07 act -0.0 | h2 hf 0.11 act +1.6 | h3 hf 0.07 act -0.2
+
+K-composition of early heads into late keys (relative to layer mean):
+L0: h0 Kcomp 0.330 hf 0.07 act +0.0 eig +0.33 | h1 Kcomp 0.323 hf 0.03 act +0.9 eig -0.44 | h2 Kcomp 0.349 hf 0.05 act +0.4 eig -0.04 | h3 Kcomp 0.325 hf 0.09 act -0.3 eig +0.32
+L1: h0 Kcomp 0.258 hf 0.13 act -2.0 eig +0.36 | h1 Kcomp 0.270 hf 0.11 act +4.6 eig +0.21 | h2 Kcomp 0.235 hf 0.03 act +2.0 eig +0.68 | h3 Kcomp 0.261 hf 0.13 act -0.5 eig +0.00
+L2: h0 Kcomp 0.253 hf 0.08 act +0.3 eig +0.60 | h1 Kcomp 0.217 hf 0.05 act -4.0 eig -0.54 | h2 Kcomp 0.249 hf 0.08 act +0.0 eig -0.22 | h3 Kcomp 0.263 hf 0.13 act -0.6 eig -0.05
+L3: h0 Kcomp 0.223 hf 0.03 act -1.0 eig -0.65 | h1 Kcomp 0.229 hf 0.09 act +0.9 eig +0.33 | h2 Kcomp 0.277 hf 0.06 act +0.3 eig +0.91 | h3 Kcomp 0.210 hf 0.01 act -1.9 eig +0.00
+L4: h0 Kcomp 0.163 hf 0.07 act +1.1 eig +0.22 | h1 Kcomp 0.188 hf 0.14 act -0.2 eig +0.28 | h2 Kcomp 0.189 hf 0.09 act -0.7 eig -0.05 | h3 Kcomp 0.255 hf 0.04 act -0.1 eig -0.08
+L5: h0 Kcomp 0.171 hf 0.01 act +1.3 eig +0.45 | h1 Kcomp 0.177 hf 0.00 act +2.7 eig +0.41 | h2 Kcomp 0.192 hf 0.00 act +0.2 eig +0.47 | h3 Kcomp 0.171 hf 0.01 act -3.8 eig -0.50
+L6: h0 Kcomp 0.255 hf 0.02 act +0.7 eig +0.68 | h1 Kcomp 0.253 hf 0.03 act -1.3 eig -0.58 | h2 Kcomp 0.277 hf 0.06 act -2.5 eig +0.83 | h3 Kcomp 0.232 hf 0.03 act +1.1 eig +0.54
+L7: h0 Kcomp 0.277 hf 0.03 act -0.8 eig +0.96 | h1 Kcomp 0.293 hf 0.05 act +2.3 eig -1.00 | h2 Kcomp 0.231 hf 0.03 act -2.1 eig +0.93 | h3 Kcomp 0.241 hf 0.06 act +0.7 eig +0.86
+
+```

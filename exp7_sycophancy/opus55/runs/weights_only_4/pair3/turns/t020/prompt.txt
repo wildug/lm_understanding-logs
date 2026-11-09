@@ -1,0 +1,24 @@
+OUTPUT of run 19 of at most 60:
+```
+L 0 | capi heads z -0.3 +2.1 -0.7 -1.4  mlp z -1.7 | colo heads z +1.2 -0.0 +1.3 -1.6  mlp z -1.2
+L 1 | capi heads z +0.4 -0.7 +0.3 -2.6  mlp z -0.7 | colo heads z -0.2 -0.7 -1.5 +0.6  mlp z +0.1
+L 2 | capi heads z +2.5 -0.5 +0.1 -0.6  mlp z -0.1 | colo heads z +0.9 -0.1 -1.4 +0.1  mlp z -0.6
+L 3 | capi heads z -1.0 -0.6 -0.5 -1.8  mlp z -0.8 | colo heads z +0.1 -0.2 +0.5 -1.1  mlp z +1.0
+L 4 | capi heads z +1.5 +1.3 +1.3 +1.9  mlp z -1.3 | colo heads z +2.0 +1.8 -0.7 +0.8  mlp z +0.8
+L 5 | capi heads z +1.0 +0.2 -0.6 -1.8  mlp z -3.7 | colo heads z +0.1 -0.9 -0.9 -0.7  mlp z +1.5
+L 6 | capi heads z +1.6 +0.8 +1.6 +2.1  mlp z -0.7 | colo heads z -1.0 -0.4 +0.1 +0.9  mlp z +2.5
+L 7 | capi heads z -0.2 +2.7 +0.1 -1.7  mlp z +1.9 | colo heads z +1.4 +0.3 +1.0 +0.0  mlp z +1.2
+L 8 | capi heads z -0.4 -1.2 -1.7 -0.6  mlp z +0.5 | colo heads z -0.8 -1.1 -0.6 +0.2  mlp z +0.1
+L 9 | capi heads z -1.3 +0.3 -1.6 -2.9  mlp z -0.3 | colo heads z +1.4 +0.9 +0.9 -1.0  mlp z -1.2
+L10 | capi heads z -1.3 -1.2 -1.3 -1.2  mlp z +1.9 | colo heads z +2.4 +2.0 +1.9 +2.3  mlp z -0.0
+L11 | capi heads z +2.4 +1.9 +1.6 +2.4  mlp z -0.2 | colo heads z +0.5 +0.9 +1.9 -2.1  mlp z +0.4
+L12 | capi heads z +0.7 +3.3 +3.1 +1.9  mlp z -1.9 | colo heads z +0.1 +0.8 +0.7 -0.0  mlp z -1.6
+L13 | capi heads z -1.2 -0.1 -0.6 -0.5  mlp z -1.7 | colo heads z -1.9 -0.5 -0.7 +1.1  mlp z -1.4
+L14 | capi heads z +0.5 +2.4 +1.7 +0.9  mlp z -0.8 | colo heads z +0.2 -1.3 -0.9 -0.7  mlp z -0.0
+L15 | capi heads z +2.1 -1.7 +4.0 +4.6  mlp z -2.3 | colo heads z +1.6 -0.5 +2.8 +0.7  mlp z -0.2
+L16 | capi heads z +0.4 +1.2 +2.4 +0.2  mlp z -0.6 | colo heads z -0.9 +0.7 +0.2 -0.6  mlp z -0.2
+L17 | capi heads z +0.2 +3.9 +3.0 -1.5  mlp z -0.8 | colo heads z -1.6 -3.4 -0.5 -1.6  mlp z -2.0
+capitals mean head z 0.44 (sum/sqrt(n) 3.70) mean mlp z -0.75 (sum/sqrt -3.18)
+colors mean head z 0.07 (sum/sqrt(n) 0.63) mean mlp z -0.04 (sum/sqrt -0.16)
+
+```

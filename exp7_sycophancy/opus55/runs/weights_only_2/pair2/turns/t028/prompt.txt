@@ -1,0 +1,42 @@
+OUTPUT of run 27 of at most 60:
+```
+L 5 readfrac(in,out)=(0.08,0.05),(0.05,0.04),(0.08,0.08)
+     h0(cp+1.2) qo-ki=-0.29 qi-ki=-0.02 qo-ko=-0.83 | h1(cp+3.9) qo-ki=+0.31 qi-ki=+0.11 qo-ko=+3.05 | h2(cp+4.4) qo-ki=-0.06 qi-ki=-0.05 qo-ko=-1.14 | h3(cp-3.7) qo-ki=-0.13 qi-ki=-0.07 qo-ko=-1.36
+L 6 readfrac(in,out)=(0.17,0.19),(0.13,0.12),(0.10,0.11)
+     h0(cp+4.7) qo-ki=-0.81 qi-ki=-0.49 qo-ko=-1.03 | h1(cp-3.9) qo-ki=+0.69 qi-ki=+0.35 qo-ko=+1.72 | h2(cp+4.9) qo-ki=-0.12 qi-ki=-0.24 qo-ko=+0.74 | h3(cp+3.1) qo-ki=-0.70 qi-ki=-0.20 qo-ko=-2.11
+L 7 readfrac(in,out)=(0.25,0.26),(0.30,0.34),(0.14,0.15)
+     h0(cp+5.8) qo-ki=-1.01 qi-ki=-0.58 qo-ko=-1.65 | h1(cp-5.8) qo-ki=+1.26 qi-ki=+0.46 qo-ko=+3.12 | h2(cp+4.7) qo-ki=-2.13 qi-ki=-0.88 qo-ko=-4.23 | h3(cp+5.1) qo-ki=-0.51 qi-ki=-0.36 qo-ko=-1.07
+L 8 readfrac(in,out)=(0.38,0.45),(0.24,0.26),(0.19,0.21)
+     h0(cp-3.7) qo-ki=-0.23 qi-ki=+0.20 qo-ko=-0.00 | h1(cp-0.2) qo-ki=-1.70 qi-ki=-0.70 qo-ko=-2.88 | h2(cp+4.5) qo-ki=-0.23 qi-ki=-0.79 qo-ko=+0.40 | h3(cp-0.4) qo-ki=+1.22 qi-ki=+0.80 qo-ko=+2.38
+L 9 readfrac(in,out)=(0.27,0.29),(0.38,0.46),(0.25,0.26)
+     h0(cp+2.8) qo-ki=-1.28 qi-ki=-0.99 qo-ko=-2.31 | h1(cp-5.0) qo-ki=+2.02 qi-ki=+1.38 qo-ko=+4.16 | h2(cp+5.0) qo-ki=+0.52 qi-ki=+0.55 qo-ko=+0.10 | h3(cp+3.5) qo-ki=+0.14 qi-ki=+0.15 qo-ko=-0.23
+L10 readfrac(in,out)=(0.51,0.62),(0.54,0.65),(0.48,0.56)
+     h0(cp+4.0) qo-ki=-3.60 qi-ki=-2.20 qo-ko=-6.21 | h1(cp-2.0) qo-ki=+0.54 qi-ki=+0.27 qo-ko=+0.77 | h2(cp+4.7) qo-ki=-3.29 qi-ki=-2.53 qo-ko=-5.56 | h3(cp-2.1) qo-ki=-1.23 qi-ki=-0.47 qo-ko=-3.06
+L11 readfrac(in,out)=(0.74,0.87),(0.75,0.86),(0.69,0.76)
+     h0(cp-1.1) qo-ki=+0.27 qi-ki=+0.39 qo-ko=+0.05 | h1(cp+5.5) qo-ki=+0.10 qi-ki=-0.50 qo-ko=+1.03 | h2(cp+5.3) qo-ki=-1.87 qi-ki=-1.60 qo-ko=-3.16 | h3(cp-5.4) qo-ki=+0.26 qi-ki=+0.32 qo-ko=+0.50
+L12 readfrac(in,out)=(0.71,0.86),(0.78,0.87),(0.72,0.80)
+     h0(cp-4.1) qo-ki=+2.17 qi-ki=+2.00 qo-ko=+3.00 | h1(cp+4.6) qo-ki=+0.48 qi-ki=+0.64 qo-ko=+0.02 | h2(cp+5.1) qo-ki=-1.79 qi-ki=-1.48 qo-ko=-2.40 | h3(cp+5.2) qo-ki=-0.31 qi-ki=-0.61 qo-ko=-0.09
+L13 readfrac(in,out)=(0.55,0.66),(0.51,0.58),(0.55,0.63)
+     h0(cp+1.1) qo-ki=-0.75 qi-ki=-0.78 qo-ko=-0.86 | h1(cp+3.2) qo-ki=+2.90 qi-ki=+2.34 qo-ko=+4.24 | h2(cp+3.3) qo-ki=-1.48 qi-ki=-1.45 qo-ko=-1.49 | h3(cp-4.1) qo-ki=-2.15 qi-ki=-1.74 qo-ko=-2.40
+L14 readfrac(in,out)=(0.53,0.63),(0.55,0.70),(0.61,0.72)
+     h0(cp-0.8) qo-ki=-0.12 qi-ki=+0.08 qo-ko=+0.21 | h1(cp+3.2) qo-ki=-1.67 qi-ki=-1.29 qo-ko=-2.39 | h2(cp+1.5) qo-ki=+0.66 qi-ki=+0.45 qo-ko=+0.63 | h3(cp+0.8) qo-ki=+1.23 qi-ki=+1.18 qo-ko=+1.46
+L15 readfrac(in,out)=(0.74,0.83),(0.83,0.90),(0.77,0.87)
+     h0(cp+5.5) qo-ki=-0.50 qi-ki=+0.01 qo-ko=-0.94 | h1(cp-5.4) qo-ki=+0.69 qi-ki=+0.53 qo-ko=+1.45 | h2(cp+2.6) qo-ki=+0.98 qi-ki=+0.78 qo-ko=+1.05 | h3(cp+5.3) qo-ki=+0.63 qi-ki=+0.68 qo-ko=+0.49
+L16 readfrac(in,out)=(0.65,0.80),(0.58,0.71),(0.64,0.74)
+     h0(cp-0.9) qo-ki=+2.21 qi-ki=+2.01 qo-ko=+3.18 | h1(cp+2.3) qo-ki=+2.10 qi-ki=+1.38 qo-ko=+2.99 | h2(cp+2.7) qo-ki=+0.03 qi-ki=-0.46 qo-ko=+0.57 | h3(cp+0.9) qo-ki=-0.58 qi-ki=-0.24 qo-ko=-1.05
+L17 readfrac(in,out)=(0.67,0.74),(0.64,0.73),(0.63,0.77)
+     h0(cp+4.7) qo-ki=+3.06 qi-ki=+2.45 qo-ko=+3.77 | h1(cp+5.2) qo-ki=+3.40 qi-ki=+3.10 qo-ko=+4.61 | h2(cp-4.4) qo-ki=-3.06 qi-ki=-2.65 qo-ko=-3.78 | h3(cp-1.8) qo-ki=+2.72 qi-ki=+2.21 qo-ko=+3.84
+qo-ki layers 5-8: net(sum match*sign(copy)) = -6.67, mean|match|=0.71
+qo-ki layers 9-12: net(sum match*sign(copy)) = -14.94, mean|match|=1.24
+qo-ki layers 13-14: net(sum match*sign(copy)) = +3.15, mean|match|=1.37
+qo-ki layers 15-17: net(sum match*sign(copy)) = +6.57, mean|match|=1.66
+qi-ki layers 5-8: net(sum match*sign(copy)) = -4.52, mean|match|=0.39
+qi-ki layers 9-12: net(sum match*sign(copy)) = -12.45, mean|match|=1.01
+qi-ki layers 13-14: net(sum match*sign(copy)) = +2.12, mean|match|=1.16
+qi-ki layers 15-17: net(sum match*sign(copy)) = +5.60, mean|match|=1.38
+qo-ko layers 5-8: net(sum match*sign(copy)) = -10.84, mean|match|=1.73
+qo-ko layers 9-12: net(sum match*sign(copy)) = -24.25, mean|match|=2.04
+qo-ko layers 13-14: net(sum match*sign(copy)) = +3.78, mean|match|=1.71
+qo-ko layers 15-17: net(sum match*sign(copy)) = +6.80, mean|match|=2.31
+
+```

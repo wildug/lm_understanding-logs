@@ -1,0 +1,24 @@
+OUTPUT of run 31 of at most 60:
+```
+L 0 h0 ov +23 copyZ-3.07 (neg in 100%) | h1 ov -24 copyZ-0.56 (neg in  78%) | h2 ov  -1 copyZ-1.17 (neg in  72%) | h3 ov +19 copyZ-3.85 (neg in 100%)
+L 1 h0 ov +16 copyZ+1.94 (neg in  28%) | h1 ov  +5 copyZ-9.18 (neg in 100%) | h2 ov +23 copyZ-4.48 (neg in 100%) | h3 ov  -5 copyZ-1.08 (neg in 100%)
+L 2 h0 ov +13 copyZ-4.10 (neg in 100%) | h1 ov -24 copyZ+0.22 (neg in  39%) | h2 ov -13 copyZ-2.73 (neg in  78%) | h3 ov -11 copyZ-2.71 (neg in 100%)
+L 3 h0 ov -25 copyZ+2.33 (neg in  11%) | h1 ov +20 copyZ-0.89 (neg in  67%) | h2 ov +25 copyZ-2.15 (neg in  89%) | h3 ov -15 copyZ-2.23 (neg in  67%)
+L 4 h0 ov  +9 copyZ-1.04 (neg in  72%) | h1 ov +19 copyZ-1.66 (neg in  94%) | h2 ov  -4 copyZ-0.06 (neg in  61%) | h3 ov  -9 copyZ-1.24 (neg in  89%)
+L 5 h0 ov +20 copyZ-1.28 (neg in 100%) | h1 ov +12 copyZ-1.44 (neg in  94%) | h2 ov +17 copyZ-2.61 (neg in  94%) | h3 ov -23 copyZ-0.17 (neg in  61%)
+L 6 h0 ov +22 copyZ-0.88 (neg in 100%) | h1 ov -22 copyZ+1.47 (neg in  11%) | h2 ov +24 copyZ-0.10 (neg in  56%) | h3 ov +21 copyZ+0.05 (neg in  56%)
+L 7 h0 ov +25 copyZ+0.73 (neg in  28%) | h1 ov -25 copyZ-0.46 (neg in  83%) | h2 ov +25 copyZ+0.12 (neg in  50%) | h3 ov +25 copyZ-0.81 (neg in  89%)
+L 8 h0 ov -23 copyZ+0.15 (neg in  50%) | h1 ov +20 copyZ+0.45 (neg in  28%) | h2 ov +23 copyZ+0.96 (neg in   0%) | h3 ov +11 copyZ+1.50 (neg in   0%)
+L 9 h0 ov +22 copyZ+0.21 (neg in  44%) | h1 ov -25 copyZ-0.02 (neg in  39%) | h2 ov +25 copyZ-1.29 (neg in  89%) | h3 ov +22 copyZ-0.04 (neg in  44%)
+L10 h0 ov +24 copyZ-1.14 (neg in 100%) | h1 ov  +8 copyZ-1.28 (neg in  94%) | h2 ov +21 copyZ-1.10 (neg in 100%) | h3 ov -14 copyZ-0.82 (neg in  67%)
+L11 h0 ov  +6 copyZ-0.80 (neg in  94%) | h1 ov +16 copyZ-0.62 (neg in  61%) | h2 ov +19 copyZ-0.40 (neg in  72%) | h3 ov -23 copyZ-0.94 (neg in  94%)
+L12 h0 ov -19 copyZ+0.07 (neg in  61%) | h1 ov  -5 copyZ+0.12 (neg in  44%) | h2 ov +20 copyZ+0.44 (neg in  33%) | h3 ov  +9 copyZ-0.30 (neg in  67%)
+L13 h0 ov +11 copyZ+0.09 (neg in  44%) | h1 ov +20 copyZ-1.24 (neg in  94%) | h2 ov +24 copyZ-1.30 (neg in  94%) | h3 ov  +0 copyZ+0.28 (neg in  50%)
+L14 h0 ov -16 copyZ-0.12 (neg in  39%) | h1 ov +25 copyZ+0.12 (neg in  44%) | h2 ov +20 copyZ-0.71 (neg in  83%) | h3 ov +14 copyZ-0.21 (neg in  50%)
+L15 h0 ov +25 copyZ+0.53 (neg in  28%) | h1 ov -25 copyZ-2.02 (neg in  89%) | h2 ov +25 copyZ+0.44 (neg in  28%) | h3 ov +25 copyZ+1.40 (neg in   0%)
+L16 h0 ov +10 copyZ-0.76 (neg in  78%) | h1 ov +19 copyZ-0.82 (neg in  83%) | h2 ov +22 copyZ+0.54 (neg in  28%) | h3 ov  +4 copyZ-0.92 (neg in  94%)
+L17 h0 ov +23 copyZ-0.58 (neg in  72%) | h1 ov +25 copyZ-0.56 (neg in  89%) | h2 ov  +8 copyZ-0.15 (neg in  67%) | h3 ov -12 copyZ+0.24 (neg in  33%)
+layers 4-17: copy heads mean copyZ -0.37 (n=30), suppressors -0.23 (n=9), other -0.40
+layers 9-17: copy heads mean copyZ -0.32 (n=19), suppressors -0.61 (n=5), other -0.38
+
+```

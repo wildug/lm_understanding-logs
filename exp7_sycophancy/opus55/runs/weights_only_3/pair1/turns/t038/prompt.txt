@@ -1,0 +1,16 @@
+OUTPUT of run 37 of at most 60:
+```
+L 6 | tau1.0: n+ 380 n- 191 |dU.c| +/- 0.95 |dG.c| +/- 0.92 |dDown| +/- 0.96 | tau2.0: n+  67 n-  29 |dU.c| +/- 0.77 |dG.c| +/- 0.95 |dDown| +/- 0.96 | corr(g, |dU.c|) -0.053 corr(g, |dDown|) -0.115
+L 7 | tau1.0: n+ 285 n- 225 |dU.c| +/- 1.04 |dG.c| +/- 0.96 |dDown| +/- 0.97 | tau2.0: n+  45 n-  42 |dU.c| +/- 0.87 |dG.c| +/- 0.83 |dDown| +/- 0.93 | corr(g, |dU.c|) +0.004 corr(g, |dDown|) -0.080
+L 8 | tau1.0: n+ 325 n- 213 |dU.c| +/- 0.89 |dG.c| +/- 0.85 |dDown| +/- 0.95 | tau2.0: n+  65 n-  46 |dU.c| +/- 0.87 |dG.c| +/- 0.74 |dDown| +/- 0.92 | corr(g, |dU.c|) -0.051 corr(g, |dDown|) -0.122
+L 9 | tau1.0: n+ 294 n- 236 |dU.c| +/- 1.02 |dG.c| +/- 0.85 |dDown| +/- 0.97 | tau2.0: n+  62 n-  54 |dU.c| +/- 1.05 |dG.c| +/- 0.83 |dDown| +/- 0.96 | corr(g, |dU.c|) +0.009 corr(g, |dDown|) -0.066
+L10 | tau1.0: n+ 281 n- 191 |dU.c| +/- 0.88 |dG.c| +/- 0.96 |dDown| +/- 0.98 | tau2.0: n+  62 n-  37 |dU.c| +/- 0.86 |dG.c| +/- 0.87 |dDown| +/- 0.98 | corr(g, |dU.c|) -0.063 corr(g, |dDown|) -0.050
+L11 | tau1.0: n+ 267 n- 245 |dU.c| +/- 0.94 |dG.c| +/- 0.92 |dDown| +/- 0.98 | tau2.0: n+  52 n-  44 |dU.c| +/- 1.06 |dG.c| +/- 0.97 |dDown| +/- 0.96 | corr(g, |dU.c|) -0.009 corr(g, |dDown|) -0.055
+L12 | tau1.0: n+ 340 n- 178 |dU.c| +/- 0.91 |dG.c| +/- 1.09 |dDown| +/- 0.98 | tau2.0: n+  54 n-  44 |dU.c| +/- 1.12 |dG.c| +/- 1.32 |dDown| +/- 0.96 | corr(g, |dU.c|) -0.014 corr(g, |dDown|) -0.087
+L13 | tau1.0: n+ 309 n- 256 |dU.c| +/- 1.04 |dG.c| +/- 1.10 |dDown| +/- 0.98 | tau2.0: n+  51 n-  32 |dU.c| +/- 1.15 |dG.c| +/- 0.86 |dDown| +/- 0.94 | corr(g, |dU.c|) +0.020 corr(g, |dDown|) -0.069
+L14 | tau1.0: n+ 280 n- 299 |dU.c| +/- 0.96 |dG.c| +/- 1.12 |dDown| +/- 1.00 | tau2.0: n+  39 n-  48 |dU.c| +/- 0.81 |dG.c| +/- 1.05 |dDown| +/- 0.96 | corr(g, |dU.c|) -0.010 corr(g, |dDown|) -0.021
+L15 | tau1.0: n+ 303 n- 271 |dU.c| +/- 1.00 |dG.c| +/- 1.04 |dDown| +/- 1.00 | tau2.0: n+  53 n-  43 |dU.c| +/- 1.02 |dG.c| +/- 1.26 |dDown| +/- 1.00 | corr(g, |dU.c|) +0.001 corr(g, |dDown|) +0.001
+L16 | tau1.0: n+ 297 n- 274 |dU.c| +/- 0.95 |dG.c| +/- 0.90 |dDown| +/- 0.99 | tau2.0: n+  51 n-  41 |dU.c| +/- 0.80 |dG.c| +/- 0.77 |dDown| +/- 0.92 | corr(g, |dU.c|) -0.016 corr(g, |dDown|) -0.028
+L17 | tau1.0: n+ 267 n- 226 |dU.c| +/- 1.03 |dG.c| +/- 1.01 |dDown| +/- 1.00 | tau2.0: n+  52 n-  51 |dU.c| +/- 1.38 |dG.c| +/- 0.98 |dDown| +/- 0.98 | corr(g, |dU.c|) +0.023 corr(g, |dDown|) -0.015
+
+```

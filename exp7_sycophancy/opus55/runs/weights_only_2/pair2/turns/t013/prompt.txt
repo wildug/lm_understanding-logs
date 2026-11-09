@@ -1,0 +1,22 @@
+OUTPUT of run 12 of at most 60:
+```
+L0: kept ranks q,k,v,o,gate,up,down = [130, 49, 41, 131, 118, 117, 160]; energy frac = 0.91 0.86 0.83 0.88 0.83 0.83 0.90
+L1: kept ranks q,k,v,o,gate,up,down = [121, 47, 47, 152, 121, 120, 177]; energy frac = 0.90 0.85 0.84 0.94 0.82 0.82 0.91
+L2: kept ranks q,k,v,o,gate,up,down = [118, 49, 54, 143, 118, 121, 174]; energy frac = 0.89 0.86 0.83 0.91 0.82 0.82 0.91
+L3: kept ranks q,k,v,o,gate,up,down = [135, 54, 51, 163, 123, 125, 176]; energy frac = 0.91 0.87 0.81 0.94 0.81 0.81 0.91
+L4: kept ranks q,k,v,o,gate,up,down = [131, 54, 54, 169, 131, 129, 176]; energy frac = 0.92 0.86 0.82 0.95 0.82 0.82 0.90
+L5: kept ranks q,k,v,o,gate,up,down = [158, 58, 54, 147, 132, 130, 164]; energy frac = 0.94 0.90 0.84 0.92 0.81 0.82 0.88
+L6: kept ranks q,k,v,o,gate,up,down = [139, 56, 56, 171, 131, 129, 171]; energy frac = 0.92 0.87 0.80 0.93 0.81 0.82 0.89
+L7: kept ranks q,k,v,o,gate,up,down = [140, 53, 54, 151, 128, 126, 168]; energy frac = 0.91 0.84 0.80 0.90 0.82 0.81 0.88
+L8: kept ranks q,k,v,o,gate,up,down = [128, 54, 55, 181, 129, 126, 172]; energy frac = 0.90 0.84 0.78 0.95 0.82 0.82 0.90
+L9: kept ranks q,k,v,o,gate,up,down = [135, 55, 54, 157, 131, 127, 165]; energy frac = 0.92 0.87 0.81 0.93 0.82 0.82 0.89
+L10: kept ranks q,k,v,o,gate,up,down = [136, 54, 55, 150, 125, 122, 172]; energy frac = 0.93 0.88 0.80 0.90 0.83 0.82 0.91
+L11: kept ranks q,k,v,o,gate,up,down = [143, 57, 57, 147, 129, 127, 166]; energy frac = 0.92 0.88 0.79 0.88 0.81 0.82 0.90
+L12: kept ranks q,k,v,o,gate,up,down = [168, 51, 59, 149, 125, 124, 167]; energy frac = 0.96 0.87 0.81 0.91 0.84 0.84 0.89
+L13: kept ranks q,k,v,o,gate,up,down = [136, 58, 57, 161, 122, 121, 175]; energy frac = 0.91 0.85 0.80 0.92 0.84 0.83 0.90
+L14: kept ranks q,k,v,o,gate,up,down = [159, 56, 53, 145, 129, 127, 180]; energy frac = 0.93 0.85 0.80 0.88 0.83 0.83 0.91
+L15: kept ranks q,k,v,o,gate,up,down = [142, 58, 54, 153, 138, 136, 174]; energy frac = 0.91 0.85 0.79 0.90 0.83 0.82 0.91
+L16: kept ranks q,k,v,o,gate,up,down = [148, 57, 54, 159, 142, 139, 161]; energy frac = 0.91 0.83 0.79 0.94 0.82 0.81 0.92
+L17: kept ranks q,k,v,o,gate,up,down = [162, 55, 54, 131, 144, 140, 139]; energy frac = 0.92 0.84 0.79 0.90 0.82 0.81 0.94
+
+```

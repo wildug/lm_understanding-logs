@@ -1,0 +1,194 @@
+OUTPUT of run 3 of at most 20:
+```
+good vocab 143269
+final norm diff 0.0
+L9 mlp.down_proj sv0 s=0.075
+   +: [' playing', ' literary', ' specialty', ' speciality', ' play', 'OL', ' regional', ' plays', ' Maf', ' mechanical']
+   -: [' vazio', ' terren', ' Realtor', ' unrel', ' presidencial', 'captivity', ' reina', 'zott', ' dissonance', ' rzeczyw']
+L9 mlp.down_proj sv1 s=0.064
+   +: ['Erst', 'Approval', 'APPROVAL', 'agory', ' approvals', ' kategorie', ' Erst', ' safest', 'Iam', ' existente']
+   -: [' jouer', ' players', ' playing', ' plays', ' joue', ' vitamins', ' Nintendo', 'playing', 'plays', ' player']
+L9 self_attn.o_proj sv0 s=0.069
+   +: ['opia', 'adena', 'urazione', ' tornare', 'ebly', 'Pinterest', ' Edmunds', 'cemia', 'amacare', 'omorf']
+   -: [' cumulative', ' continu', 'Think', ' Think', ' operates', ' stronger', 'Hei', ' decisions', ' applying', ' wear']
+L9 self_attn.o_proj sv1 s=0.054
+   +: ['fulness', 'muster', ' lineColor', 'esthesia', ' transparencia', 'SERVICIO', ' edgecolor', '("/{', ' fillColor', ' complexion']
+   -: ['3', '4', '0', 'incorrect', '6', '8', '5', 'blog', 'strange', 'ZZ']
+L9 mlp.up_proj sv0 s=0.095
+   +: ['3', '4', '5', '2', '7', '6', '0', '8', '9', '1']
+   -: [']/*', ' meticul', 'ARCHIVO', ' extraordinaire', ' Paston', ' Jolie', ' Tsuk', '="...">', ' tho', 'ilyl']
+L9 mlp.up_proj sv1 s=0.066
+   +: ['attendance', ' servitude', ' $_{\\', ' nowhere', ' $^{\\', ' Occup', ' anguish', ' dysph', ' attendance', 'Suff']
+   -: ['0', ' maravill', '7', ' conductas', '9', '5', '2', '6', '8', ' giusta']
+L9 self_attn.q_proj sv0 s=0.108
+   +: [' encomenda', ' memperhatikan', ' konuda', 'iore', ' enriqu', ' documental', ' querido', 'jete', ' tembok', ' //-']
+   -: [' greater', ' three', ' equal', ' education', ' four', ' six', ' incorrect', ' correct', ' arrested', 'three']
+L9 self_attn.q_proj sv1 s=0.065
+   +: [' """"', ' settlement', ' $_{\\', ' Claro', ' Suffering', '>`,', ' substant', ' cannibal', ' Nord', ' stained']
+   -: ['0', '7', '8', '4', '2', '9', '1', '6', '3', '5']
+L9 self_attn.v_proj sv0 s=0.038
+   +: [' myelin', '2', ' weeks', '0', ' segura', 'gica', '6', 'weeks', '8', '4']
+   -: [' $_{\\', ' Quelle', ' NEL', ' qualifies', ' solic', ')}_{\\', ' RESOL', '$^{', ' uniques', 'ptitle']
+L9 self_attn.v_proj sv1 s=0.029
+   +: [' Schum', ' tembok', 'ROff', 'Bue', 'etti', 'campos', ' meticul', ' cuidadosamente', ' construye', ' SELL']
+   -: [' greater', ' older', ' less', ' correct', ' Greater', ' arrested', ' fruits', ' larger', ' waste', ' accurate']
+L10 mlp.down_proj sv0 s=0.083
+   +: [' playing', 'sized', ' sized', 'cr', ' beverages', 'Tall', 'ummy', 'itos', 'ucks', ' played']
+   -: ['followlike', 'Bismillahirrah', ' haies', 'honia', ' acuerdos', ' lequel', ' especificar', ' pintor', ' conflitto', 'lovepoetry']
+L10 mlp.down_proj sv1 s=0.062
+   +: [' Nintendo', ' jouer', ' fishing', 'cons', 'oplan', ' Fre', ' spel', ' Agen', ' USB', 'ids']
+   -: [' weakest', ' aplica', ' coldest', 'beste', ' strongest', ' nicest', 'hilt', ' Cambio', ' cleanest', 'ATEST']
+L10 self_attn.o_proj sv0 s=0.063
+   +: [' alku', ' conflitto', ' haies', ' rencana', ' conflit', 'ipsis', ' circunstancias', ' FHWA', ' temor', ' wyra']
+   -: [' playing', ' play', ' plays', ' players', ' played', ' spielen', 'playing', 'plays', ' mechanical', ' electrical']
+L10 self_attn.o_proj sv1 s=0.052
+   +: ['playing', 'pin', 'p', ' jouer', 'xB', 'cY', 'EP', 'nv', 'rank', 'strange']
+   -: ['ctuaries', 'ismillahirrah', 'weisung', 'rainment', 'endment', 'antiation', ' {})', ' shea', ' lineColor', " $('<"]
+L10 mlp.up_proj sv0 s=0.096
+   +: ['3', '5', '4', '7', '9', '6', '8', '0', '2', '1']
+   -: [']/*', ' mRNAs', ' Protocol', 'Protocol', ' Monitor', 'Monitor', ' Cote', ' multin', 'Adapt', ' Prok']
+L10 mlp.up_proj sv1 s=0.066
+   +: [' externo', ' remaja', ' muestras', 'jari', ' strony', ' previos', ' esterno', ' suficientes', ' recetas', ' unsus']
+   -: [' Emission', ' pollution', ' emission', ' Governance', ' colour', ' Politics', 'Governance', ' morphology', ' color', ' parliament']
+L10 self_attn.q_proj sv0 s=0.104
+   +: ['4', '3', '5', '6', '7', '2', '1', '8', '0', '9']
+   -: [']/*', ' Hague', ' julg', ' SII', ' Bianco', 'BSData', ' Jolie', ' CVD', 'roir', ' suav']
+L10 self_attn.q_proj sv1 s=0.071
+   +: [' ![', ' servitude', '![', ' smiles', 'attendance', '=$(', ' everywhere', ' countenance', ' scarcity', ' $<$']
+   -: ['0', '5', '9', '7', '8', '6', '4', '2', 'x', 'cm']
+L10 self_attn.v_proj sv0 s=0.030
+   +: [' })(', ' clientele', ' pubescence', ' countenance', ' DataSet', ' Hallmark', 'schemaLocation', ' relish', 'ueill', 'ESTAMP']
+   -: ['0', '5', '3', '7', '6', '4', '2', '8', '9', '1']
+L10 self_attn.v_proj sv1 s=0.026
+   +: [' None', ' legislature', 'election', 'lessness', ' Vote', ' gens', ' worse', ' Council', ' louder', ' democracy']
+   -: [' Phang', 'jske', 'ajam', ' workflows', ' timeCounter', ' racconta', ' workloads', 'ceptron', ' disciplines', 'slow']
+L11 mlp.down_proj sv0 s=0.082
+   +: [' condam', ' beatae', ' quos', ' verbo', ' DIRECTION', 'TintMode', ' purging', ' Ephesus', 'ombasa', ' Flamengo']
+   -: ['czes', 'iais', 'big', 'orie', ' big', 'Big', 'iday', 'ort', 'old', 'ago']
+L11 mlp.down_proj sv1 s=0.060
+   +: [' pubescens', ' mynd', 'conform', 'pubescens', ' Serrurier', 'Stub', ' orgull', ' toughest', ' illust', ' Shortcuts']
+   -: [' willkommen', '_{+}$', ' emitting', ' descart', ' aerobic', ' microorganism', 'setObjectName', '_{-}$', 'anga', ' fecal']
+L11 self_attn.o_proj sv0 s=0.053
+   +: ['yyati', ' beatae', ' calma', ' redesignated', ' ancor', ' Polaris', ' pursuance', ' ablaze', 'aniyati', ' dictum']
+   -: [' size', 'big', ' sized', 'sized', ' big', ' Freak', 'size', ' small', ' Small', 'sizes']
+L11 self_attn.o_proj sv1 s=0.042
+   +: [' makeSound', '7', ' sesize', ' proizvod', ' onDestroy', ' sienten', 'aloko', '5', 'RIBUTE', ' rado']
+   -: [' spaceship', 'Argument', 'isted', 'binoculars', 'enced', ' virtual', ' cheque', ' argument', 'Arguments', 'ance']
+L11 mlp.up_proj sv0 s=0.093
+   +: ['5', '3', '7', '4', '9', '8', '6', '2', '0', '1']
+   -: [' mRNAs', ' Californians', ']/*', ' Protocol', ' Corriere', 'rient', ' commenters', ' Thal', ' Cote', ' deserve']
+L11 mlp.up_proj sv1 s=0.059
+   +: [' Spann', ' wrestler', ' enlarg', 'isr', 'rictor', 'ongyang', 'Booth', 'REA', 'yship', ' mouthful']
+   -: [' missing', ' devoid', 'away', ' extinguished', ' unoccupied', ' leftmost', ' universally', ' quarta', ' sinn', 'null']
+L11 self_attn.q_proj sv0 s=0.085
+   +: [' mRNAs', 'roir', ' Cote', ' mignon', 'Adapt', ' Provence', ' CVD', 'Mou', 'rient', ' Hague']
+   -: ['4', '3', '5', '7', '9', '8', '6', '2', '1', ' patru']
+L11 self_attn.q_proj sv1 s=0.061
+   +: [' maravilloso', ' impresionante', ' merveille', ' maravill', ' geweld', ' Kidman', ' meravigli', ' ogrom', 'uteur', ' kolejne']
+   -: [' neither', 'hesize', ' servitude', ' nulla', '}`))', 'ISSION', ' purg', 'bation', ' remorse', ' unve']
+L11 self_attn.v_proj sv0 s=0.031
+   +: ['Turb', ']/*', ' Normalize', ' monochrom', 'BSData', 'MORD', ' zon', 'SampleSize', ' UIApplication', ' Qatar']
+   -: ['5', '7', '4', '8', '3', '6', '9', '2', '0', '1']
+L11 self_attn.v_proj sv1 s=0.023
+   +: ['0', '8', '7', '9', '6', '5', '4', '2', '3', '1']
+   -: [' Rejo', ' countenance', 'IMENTO', ' Fung', ' Cooperation', ' myogenic', 'Yours', 'disp', ' CommandLine', ' cooperation']
+L12 mlp.down_proj sv0 s=0.080
+   +: ['bohyd', 'ascin', 'czes', '6', 'gamb', ' invertebr', 'rimin', 'izard', 'avourite', ' harder']
+   -: [' quos', 'fulness', 'andad', ' finisher', ' unre', ' conformity', ' Coker', 'odesmium', ' gati', ' Mississippi']
+L12 mlp.down_proj sv1 s=0.057
+   +: [' (', ' help', ' terv', ' pediatrician', 'ality', 'ors', 'als', ' favorita', 'ly', 'edly']
+   -: ['Expr', ' Rik', ' Marlon', ' extant', ' Classe', ' EVO', 'Comb', 'Mercedes', ' Comb', ' Mercedes']
+L12 self_attn.o_proj sv0 s=0.058
+   +: [' verbind', ' sanitaire', ' gati', ' sterilization', ' disinfectant', 'rological', ' refill', 'odesmium', ' quotation', ' cmd']
+   -: ['ort', 'ns', 'ln', 'Sweet', 'ears', 'DAV', 'COOL', 'ourd', 'ite', ' matou']
+L12 self_attn.o_proj sv1 s=0.050
+   +: [' Stitch', 'Venezuela', ' stitch', ' Vehicle', ' Lehman', ' EXEC', ' Arrows', ' Opus', ' sequestration', ' Disbursement']
+   -: ['orms', ' tabuleiro', 'iais', ' giocare', 'ugar', ' interstitials', ' jugando', ' telefone', 'habitants', 'reo']
+L12 mlp.up_proj sv0 s=0.102
+   +: ['7', '5', '8', '9', '6', '4', '3', '1', '0', '2']
+   -: [' Protocol', ' zindagi', ' toot', '(//', ' Bakery', ' commenters', '\\</', 'SearchParams', 'appreci', ' turbulence']
+L12 mlp.up_proj sv1 s=0.067
+   +: ['esist', ' newUser', ' Abst', ' egal', ' none', 'Undefined', ' Only', ' dehors', ' neither', ' unauthorized']
+   -: ['blatt', ' maravilloso', ' bardzo', ' szybko', 'show', 'hatian', ' amaze', ' nanoparticle', 'vell', ' meravigli']
+L12 self_attn.q_proj sv0 s=0.121
+   +: [' Watan', ' Cote', ' Wash', ' Wai', ' toot', ' Deniz', ' Nom', ' deserve', ' HAI', ' Walla']
+   -: ['9', '3', '4', '5', '7', '6', '8', '1', '2', '0']
+L12 self_attn.q_proj sv1 s=0.071
+   +: [' faktor', ' muestras', ' uzman', 'ungan', ' pruebas', ' intelectual', ' piccoli', ' probar', ' grueso', 'gele']
+   -: ['ISSION', ' gasoline', ' pollution', ' combustion', ' cars', ' replacing', ' vacant', ' Council', ' primarily', ' stained']
+L12 self_attn.v_proj sv0 s=0.025
+   +: ['}`))', ' effluents', 'obod', 'libre', ' Pond', ' rejection', ' voic', ' Rakyat', ' wastewater', ' lukewarm']
+   -: ['5', '8', '4', '9', '0', '6', '7', '2', '3', '1']
+L12 self_attn.v_proj sv1 s=0.023
+   +: ['grund', 'gebras', 'tements', 'igne', 'kira', ' rodas', ' olds', 'olds', 'horses', ' POLL']
+   -: [' parac', 'Eff', ' stairway', '}}$', ' embargo', '}$}', ' Anleitung', 'icent', ' pathway', 'Authorization']
+L13 mlp.down_proj sv0 s=0.073
+   +: ['onuclease', 'oblot', ' interest', 'interested', ' hasattr', 'legd', 'ahanglan', 'oculars', 'itim', 'ensitive']
+   -: [' EMT', ' CDI', ' Nirvana', ' adrift', ' NCP', ' SCS', ' Guwahati', ' hospice', ' Hartford', ' Collaborative']
+L13 mlp.down_proj sv1 s=0.059
+   +: [' ages', ' Ages', ' altogether', 'wards', 'aways', 'comers', 'lene', ' least', 'ighted', ' terv']
+   -: [' grizzly', ' Wyoming', ' Grizz', ' KX', ' Mitch', ' Wilber', ' memberi', ' Montana', ' Yellowstone', ' Schur']
+L13 self_attn.o_proj sv0 s=0.059
+   +: ['ascin', ' sized', 'sized', 'temuan', 'sizeof', 'smaller', ' smaller', 'bohyd', 'developed', ' hasattr']
+   -: [' Padma', ' kurs', ' HCC', ' Coker', ' SUNY', ' Karnataka', 'OnError', ' Mississippi', ' Wiley', ' eins']
+L13 self_attn.o_proj sv1 s=0.047
+   +: [' doped', ' wanders', ' Tracker', ' Pedra', ' plod', ' nanoc', 'Celula', 'solar', ' barracks', ' obedient']
+   -: ['Jx', 'KAN', ' massimo', ' Afd', 'imentary', 'venth', 'mangle', 'indungi', ' hereof', 'ouw']
+L13 mlp.up_proj sv0 s=0.107
+   +: [' Mits', ' Wai', ' railing', ' convers', ' Nik', 'expl', ' Prolong', ' ska', ' Interface', ' discussions']
+   -: ['8', '7', '5', '9', '6', '4', '3', '0', '1', '2']
+L13 mlp.up_proj sv1 s=0.072
+   +: [' newUser', 'madan', '}`))', 'newItem', 'okal', ' Zusammenhang', ' dehors', ' nulla', ' Abst', 'activo']
+   -: [' Netanyahu', 'dana', 'phants', 'RNN', 'cnn', 'obytes', 'segu', ' serie', 'opis', ' DHL']
+L13 self_attn.q_proj sv0 s=0.066
+   +: ['8', '9', '7', '5', '6', '4', '3', '0', '1', '2']
+   -: [' $"{', ' ska', ' Cote', 'Overlay', ' HAI', ' BASE', 'Interface', ' sidewalks', ' Wai', 'Basis']
+L13 self_attn.q_proj sv1 s=0.065
+   +: ['mapsto', 'ocrates', '4', 'inverse', 'ablanca', ' yazd', 'intermedi', 'decreasing', 'arith', 'vice']
+   -: [' apport', ' estava', ' recog', ' hatte', ' estaba', ' thay', ' tear', ' Scattering', ' heard', 'TComponent']
+L13 self_attn.v_proj sv0 s=0.035
+   +: ['8', '9', '7', '5', '6', '4', '3', '1', '0', '2']
+   -: [' ska', ' railing', ' dehors', ' recom', ' Quasi', ' Wai', ' Interface', ' Qualified', '(//', 'Interface']
+L13 self_attn.v_proj sv1 s=0.023
+   +: [' remedies', ' Remedies', ' fervor', ' jargon', 'Authorization', 'Room', ' Tender', 'Ampl', ' heartburn', ' royalties']
+   -: ['0', '8', '6', '4', '5', 'ppet', '7', 'hoven', ' muertos', 'pc']
+L14 mlp.down_proj sv0 s=0.065
+   +: ['leasing', 'endal', 'leases', 'ateria', 'idung', 'rimin', 'import', 'aceutical', ' Tanah', 'endaft']
+   -: [' brillantes', ' ablaze', ' brilliance', 'Fused', ' leaning', ' Duo', ' desesper', ' Collaborative', ' iterations', ' masterpiece']
+L14 mlp.down_proj sv1 s=0.062
+   +: [' CNG', ' Widget', ' Raleigh', ' Flex', ' Madison', ' Lloyd', ' Lamp', ' Bowen', ' Stevenson', ' Hyd']
+   -: ['mation', ',', ' roka', ' (', 'eluarkan', ' over', ' even', 'vious', ' either', ' of']
+L14 self_attn.o_proj sv0 s=0.069
+   +: ['assies', 'lectual', ' egen', 'oprote', 'splitext', 'ijker', 'ilateral', ' otor', ' authorise', ' hasattr']
+   -: [' Oxy', ' Appalach', ' runtime', ' Springfield', ' PBS', ' urea', ' SCS', ' Urea', ' prairie', ' Simpson']
+L14 self_attn.o_proj sv1 s=0.044
+   +: [' ordinateur', 'zinha', ' deserted', 'czes', ' checkers', ' independientes', 'ceptive', ' hermit', 'ulant', 'lighet']
+   -: ['gst', 'KAN', ' gst', ' carpeting', ' berbagi', ' Afd', ' corz', ' Dealer', ' Scream', ' tif']
+L14 mlp.up_proj sv0 s=0.105
+   +: ['7', '8', '5', '9', '6', '4', '3', '1', '2', '0']
+   -: [' ska', ' Cau', ' Grind', ' Desert', 'SampleSize', 'opre', ' Cote', ' Novo', ' Ign', ' Prolong']
+L14 mlp.up_proj sv1 s=0.067
+   +: [' meravigli', ' plated', ' optimised', ' maravilloso', ' radiative', 'fusc', ' Sunak', ' frigor', 'radiative', ' diffusive']
+   -: [' newUser', ' unauthorized', 'okal', ' Cre', 'estab', ' Zusammenhang', 'izde', ' Void', ' shadows', 'hesize']
+L14 self_attn.q_proj sv0 s=0.068
+   +: ['3', '7', '4', '1', '8', '6', '_{-', '9', '5', ' auxili']
+   -: [' musim', ' Arabia', 'British', ' gilt', ' Blanc', ' Punj', ' Baz', ' Sahara', ' optimise', ' LONG']
+L14 self_attn.q_proj sv1 s=0.061
+   +: [' Mits', 'SampleSize', ' Wai', 'opre', ' discussions', ' detn', 'indon', ' Mille', ' zon', 'expl']
+   -: ['9', '8', '5', '7', '6', '4', '3', '0', '2', '1']
+L14 self_attn.v_proj sv0 s=0.036
+   +: [' Mits', ' ska', ' Nik', ' Foi', ' Discuss', 'Ble', ' Mih', ' Nad', ' zon', ' Kes']
+   -: ['8', '5', '7', '9', '6', '4', '3', '2', '1', '0']
+L14 self_attn.v_proj sv1 s=0.027
+   +: [' papp', 'Strategies', 'strategies', ' arz', 'iscale', ' Strategies', 'rictor', ' atores', 'V', 'top']
+   -: ['iksi', ' sailboats', ' missp', ' volunteering', 'uus', 'ingos', ' satisfactory', ' inconclusive', 'aksi', 'cence']
+L15 mlp.down_proj sv0 s=0.071
+   +: [' Vapor', ' Berkeley', ' GHG', ' Salesforce', ' Raleigh', ' Hume', ' Madison', ' Hemp', ' Bem', ' Greenland']
+   -: ['1', 'ality', 'ities', ' of', ' (', 'ories', ' interest', 'ary', ' same', 'istic']
+L15 mlp.down_proj sv1 s=0.061
+   +: [' sublattice', ' exchanger', 'changers', ' exchangers', 'adres', ' pendientes', ' precios', 'gradation', ' coalgebra', ' hotter']
+   -: ['8', '7', '9', ' GFP', ' Poj', ' nueve', ' Murn', 'anc', '6', ' Sexual']
+L15 self_attn.o_proj sv0 s=0.054
+   +: ['endal', 'engesellschaft', 'eluarkan', 'idung', 'aliyet',
+[output cut at 15,000 characters]
+```

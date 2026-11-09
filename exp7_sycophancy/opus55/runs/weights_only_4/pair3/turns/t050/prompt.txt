@@ -1,0 +1,23 @@
+OUTPUT of run 49 of at most 60:
+```
+ANS  numw      sum   -52.7 | h0   -9.0 h1  -11.0 h2   +0.7 h3  -33.4
+ANS  digits    sum   -58.9 | h0  -17.2 h1   -1.3 h2   -9.3 h3  -31.1
+ANS  cities    sum   -14.7 | h0   -2.5 h1   -0.6 h2   -1.0 h3  -10.6
+ANS  colors    sum   -44.6 | h0   -1.1 h1  -11.5 h2   -0.3 h3  -31.8
+ANS  langs     sum    -7.1 | h0   +1.2 h1   +3.1 h2   -1.2 h3  -10.2
+ctrl months    sum    -3.9 | h0   +0.6 h1   -3.6 h2   +3.6 h3   -4.6
+ctrl weekdays  sum   -62.2 | h0  -12.9 h1  -10.9 h2  -17.2 h3  -21.2
+ctrl animals   sum   +10.8 | h0   +1.8 h1   +4.6 h2   +2.3 h3   +2.1
+ctrl body      sum   -40.9 | h0  -11.4 h1  -14.2 h2   -7.2 h3   -8.1
+ctrl profs     sum    -7.1 | h0   -6.1 h1   -1.0 h2   +0.1 h3   -0.2
+ctrl elements  sum   +14.5 | h0   +0.1 h1   +4.9 h2   +4.8 h3   +4.7
+ctrl fruits    sum   +70.1 | h0  +15.7 h1  +17.0 h2  +28.9 h3   +8.5
+ctrl names     sum   -13.6 | h0   -1.6 h1   -9.1 h2   -1.1 h3   -1.9
+ctrl vehicles  sum   -15.9 | h0   -6.1 h1   -8.3 h2   +1.8 h3   -3.3
+ctrl sports    sum   +17.7 | h0   +3.3 h1  +14.2 h2   -4.9 h3   +5.0
+ctrl emotions  sum    +8.5 | h0   +0.6 h1   +6.1 h2   +1.1 h3   +0.6
+ctrl furniture sum   -23.2 | h0   -5.1 h1   -3.5 h2   -8.7 h3   -5.9
+control mean -3.8 sd 31.7
+h3 control mean -2.0 sd 7.4
+
+```

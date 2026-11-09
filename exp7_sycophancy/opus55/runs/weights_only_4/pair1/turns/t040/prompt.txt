@@ -1,0 +1,25 @@
+OUTPUT of run 39 of at most 60:
+```
+L 0 h0 dig-0.8 city+0.4 col-1.0 | h1 dig-0.7 city+1.9 col+2.3 | h2 dig+1.4 city-1.2 col+1.7 | h3 dig+0.1 city-0.7 col+1.6
+L 1 h0 dig+0.4 city+0.3 col-1.1 | h1 dig-3.7 city+1.3 col+1.1 | h2 dig-0.9 city+2.5 col+0.3 | h3 dig+0.6 city-1.3 col+1.6
+L 2 h0 dig-0.3 city+0.3 col-0.8 | h1 dig+1.8 city+1.3 col+1.9 | h2 dig-0.5 city-0.3 col+0.7 | h3 dig+1.2 city-0.5 col-0.4
+L 3 h0 dig+0.6 city+0.4 col+0.5 | h1 dig+1.2 city-1.9 col+0.2 | h2 dig-0.2 city-0.1 col+0.4 | h3 dig-0.1 city-1.7 col+0.7
+L 4 h0 dig+2.1 city+1.8 col-0.0 | h1 dig+0.7 city+1.7 col-0.1 | h2 dig+2.6 city+1.7 col-0.7 | h3 dig+2.2 city+1.0 col-0.8
+L 5 h0 dig+2.0 city+0.9 col+0.9 | h1 dig-1.4 city+1.3 col+1.7 | h2 dig-1.1 city+1.7 col+1.2 | h3 dig-0.7 city+2.1 col+1.1
+L 6 h0 dig-0.3 city+0.7 col-0.7 | h1 dig-0.9 city+1.3 col-0.8 | h2 dig+1.4 city-0.9 col-1.0 | h3 dig-1.2 city-0.2 col-0.2
+L 7 h0 dig+1.7 city+0.1 col-1.1 | h1 dig+1.1 city+0.8 col-0.0 | h2 dig-1.2 city-0.7 col-0.5 | h3 dig-0.8 city+0.0 col-0.1
+L 8 h0 dig-1.1 city-1.1 col+0.2 | h1 dig+1.7 city+0.1 col+0.8 | h2 dig+1.2 city+0.3 col+2.2 | h3 dig+2.5 city+1.5 col+0.3
+L 9 h0 dig-0.0 city+0.2 col-1.1 | h1 dig+0.5 city-1.0 col-0.2 | h2 dig-0.9 city+0.4 col+0.2 | h3 dig-2.4 city+2.1 col-0.5
+L10 h0 dig-1.0 city-0.1 col+1.3 | h1 dig+0.0 city+0.2 col+0.7 | h2 dig-0.7 city+1.0 col-0.2 | h3 dig+0.3 city+2.0 col-1.6
+L11 h0 dig-0.1 city-0.5 col+0.1 | h1 dig-1.2 city-0.4 col+0.4 | h2 dig-1.5 city-1.4 col-0.8 | h3 dig-0.6 city+1.0 col+0.9
+L12 h0 dig+0.8 city+0.6 col-1.4 | h1 dig-0.2 city+0.2 col-1.6 | h2 dig+0.7 city+1.1 col+1.7 | h3 dig-0.5 city+1.2 col-1.2
+L13 h0 dig-0.9 city+0.5 col+0.7 | h1 dig-1.2 city-0.5 col+0.6 | h2 dig-2.0 city+0.1 col+0.5 | h3 dig-0.7 city+0.1 col-0.5
+L14 h0 dig-2.5 city+1.1 col-0.3 | h1 dig-1.6 city+1.3 col+0.4 | h2 dig-0.7 city+2.2 col-0.3 | h3 dig-0.5 city-0.5 col-1.4
+L15 h0 dig+0.6 city+0.2 col+0.0 | h1 dig+1.3 city+1.1 col-0.5 | h2 dig-0.1 city-0.7 col+0.3 | h3 dig+0.5 city+0.1 col-0.3
+L16 h0 dig-1.2 city-0.2 col-0.5 | h1 dig-1.4 city+0.4 col+1.5 | h2 dig+0.3 city-0.3 col+1.4 | h3 dig-1.7 city+1.4 col+1.1
+L17 h0 dig-2.1 city+1.4 col+0.7 | h1 dig-1.0 city+0.4 col-0.3 | h2 dig-1.5 city+1.0 col+0.8 | h3 dig+1.1 city+0.7 col+1.0
+mean over heads (dig, city, col): [-0.1602  0.435   0.1895]  overall 0.15476377571381075
+copy heads (cp>2): [-0.3054  0.1432  0.0952]  suppression heads (cp<-2): [0.2314 0.1653 0.0747]
+per-layer mean: L0:+0.4 L1:+0.1 L2:+0.3 L3:+0.0 L4:+1.0 L5:+0.8 L6:-0.2 L7:-0.1 L8:+0.7 L9:-0.2 L10:+0.2 L11:-0.3 L12:+0.1 L13:-0.3 L14:-0.2 L15:+0.2 L16:+0.1 L17:+0.2
+
+```

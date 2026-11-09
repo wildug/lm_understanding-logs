@@ -1,0 +1,142 @@
+OUTPUT of run 2 of at most 60:
+```
+L0.input_layernorm                       eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L0.mlp.down_proj                         eq=0.156 rel=1.08e-02 |d|=2.660e-01 effrank=  132.9 top5 s frac=[0.047 0.036 0.033 0.032 0.03 ]
+L0.mlp.gate_proj                         eq=0.265 rel=6.24e-03 |d|=2.786e-01 effrank=  118.8 top5 s frac=[0.091 0.064 0.046 0.038 0.035]
+L0.mlp.up_proj                           eq=0.267 rel=6.23e-03 |d|=2.788e-01 effrank=  120.9 top5 s frac=[0.086 0.063 0.043 0.037 0.035]
+L0.post_attention_layernorm              eq=0.997 rel=1.17e-05 |d|=6.905e-04 
+L0.post_feedforward_layernorm            eq=0.845 rel=2.53e-05 |d|=4.267e-03 
+L0.pre_feedforward_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L0.k_norm                                eq=0.988 rel=2.90e-05 |d|=5.980e-04 
+L0.k_proj                                eq=0.251 rel=6.05e-03 |d|=9.616e-02 effrank=   42.5 top5 s frac=[0.158 0.113 0.081 0.071 0.047]
+L0.o_proj                                eq=0.253 rel=6.18e-03 |d|=1.850e-01 effrank=   84.4 top5 s frac=[0.16  0.06  0.045 0.039 0.033]
+L0.q_norm                                eq=0.988 rel=3.78e-05 |d|=7.550e-04 
+L0.q_proj                                eq=0.211 rel=6.47e-03 |d|=2.035e-01 effrank=   58.1 top5 s frac=[0.156 0.09  0.08  0.052 0.046]
+L0.v_proj                                eq=0.294 rel=5.74e-03 |d|=9.105e-02 effrank=   35.2 top5 s frac=[0.199 0.13  0.1   0.067 0.046]
+L1.input_layernorm                       eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L1.mlp.down_proj                         eq=0.102 rel=1.70e-02 |d|=2.642e-01 effrank=  138.7 top5 s frac=[0.046 0.045 0.034 0.029 0.028]
+L1.mlp.gate_proj                         eq=0.267 rel=6.30e-03 |d|=2.834e-01 effrank=  137.8 top5 s frac=[0.061 0.048 0.045 0.042 0.034]
+L1.mlp.up_proj                           eq=0.268 rel=6.27e-03 |d|=2.813e-01 effrank=  139.6 top5 s frac=[0.056 0.048 0.043 0.04  0.036]
+L1.post_attention_layernorm              eq=0.969 rel=6.98e-06 |d|=1.591e-03 
+L1.post_feedforward_layernorm            eq=0.941 rel=1.33e-05 |d|=3.073e-03 
+L1.pre_feedforward_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L1.k_norm                                eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L1.k_proj                                eq=0.265 rel=5.99e-03 |d|=9.523e-02 effrank=   51.7 top5 s frac=[0.113 0.099 0.071 0.059 0.047]
+L1.o_proj                                eq=0.164 rel=9.92e-03 |d|=1.835e-01 effrank=   58.7 top5 s frac=[0.169 0.085 0.051 0.041 0.04 ]
+L1.q_norm                                eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L1.q_proj                                eq=0.225 rel=6.16e-03 |d|=1.945e-01 effrank=   60.7 top5 s frac=[0.133 0.075 0.068 0.058 0.055]
+L1.v_proj                                eq=0.268 rel=6.14e-03 |d|=9.805e-02 effrank=   48.7 top5 s frac=[0.134 0.1   0.076 0.055 0.05 ]
+L10.input_layernorm                      eq=0.998 rel=3.89e-07 |d|=2.441e-04 
+L10.mlp.down_proj                        eq=0.105 rel=1.61e-02 |d|=2.512e-01 effrank=  124.3 top5 s frac=[0.083 0.057 0.045 0.037 0.029]
+L10.mlp.gate_proj                        eq=0.238 rel=6.26e-03 |d|=2.807e-01 effrank=  131.0 top5 s frac=[0.116 0.056 0.046 0.031 0.028]
+L10.mlp.up_proj                          eq=0.267 rel=6.15e-03 |d|=2.749e-01 effrank=  133.3 top5 s frac=[0.107 0.053 0.046 0.03  0.028]
+L10.post_attention_layernorm             eq=0.997 rel=9.49e-08 |d|=1.365e-04 
+L10.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L10.pre_feedforward_layernorm            eq=0.980 rel=6.47e-06 |d|=1.102e-03 
+L10.k_norm                               eq=0.953 rel=2.71e-05 |d|=1.327e-03 
+L10.k_proj                               eq=0.234 rel=6.70e-03 |d|=1.063e-01 effrank=   49.4 top5 s frac=[0.13  0.103 0.075 0.06  0.053]
+L10.o_proj                               eq=0.239 rel=6.25e-03 |d|=1.941e-01 effrank=  111.4 top5 s frac=[0.102 0.051 0.042 0.038 0.034]
+L10.q_norm                               eq=0.918 rel=1.35e-04 |d|=2.259e-03 
+L10.q_proj                               eq=0.206 rel=6.87e-03 |d|=2.168e-01 effrank=   54.4 top5 s frac=[0.203 0.088 0.059 0.057 0.045]
+L10.v_proj                               eq=0.276 rel=5.94e-03 |d|=9.492e-02 effrank=   78.8 top5 s frac=[0.092 0.075 0.055 0.041 0.032]
+L11.input_layernorm                      eq=0.980 rel=9.04e-06 |d|=2.111e-03 
+L11.mlp.down_proj                        eq=0.144 rel=1.20e-02 |d|=2.469e-01 effrank=  128.0 top5 s frac=[0.085 0.058 0.045 0.037 0.03 ]
+L11.mlp.gate_proj                        eq=0.240 rel=6.34e-03 |d|=2.841e-01 effrank=  148.5 top5 s frac=[0.105 0.05  0.04  0.03  0.025]
+L11.mlp.up_proj                          eq=0.268 rel=6.17e-03 |d|=2.755e-01 effrank=  152.3 top5 s frac=[0.092 0.041 0.037 0.034 0.026]
+L11.post_attention_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L11.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L11.pre_feedforward_layernorm            eq=0.991 rel=4.50e-06 |d|=1.018e-03 
+L11.k_norm                               eq=0.988 rel=8.51e-06 |d|=5.594e-04 
+L11.k_proj                               eq=0.191 rel=6.29e-03 |d|=1.001e-01 effrank=   48.0 top5 s frac=[0.159 0.087 0.071 0.062 0.056]
+L11.o_proj                               eq=0.227 rel=6.46e-03 |d|=1.984e-01 effrank=  133.4 top5 s frac=[0.061 0.038 0.037 0.035 0.03 ]
+L11.q_norm                               eq=0.961 rel=6.63e-05 |d|=1.234e-03 
+L11.q_proj                               eq=0.201 rel=6.46e-03 |d|=2.040e-01 effrank=   60.4 top5 s frac=[0.155 0.084 0.074 0.068 0.045]
+L11.v_proj                               eq=0.252 rel=5.88e-03 |d|=9.401e-02 effrank=   85.3 top5 s frac=[0.091 0.066 0.043 0.036 0.036]
+L12.input_layernorm                      eq=0.995 rel=4.13e-07 |d|=3.204e-04 
+L12.mlp.down_proj                        eq=0.146 rel=1.16e-02 |d|=2.632e-01 effrank=  143.4 top5 s frac=[0.07  0.042 0.039 0.03  0.026]
+L12.mlp.gate_proj                        eq=0.230 rel=6.56e-03 |d|=2.936e-01 effrank=  113.3 top5 s frac=[0.126 0.055 0.04  0.035 0.033]
+L12.mlp.up_proj                          eq=0.253 rel=6.41e-03 |d|=2.863e-01 effrank=  120.3 top5 s frac=[0.111 0.051 0.041 0.033 0.031]
+L12.post_attention_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L12.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L12.pre_feedforward_layernorm            eq=0.972 rel=1.14e-05 |d|=1.600e-03 
+L12.k_norm                               eq=0.984 rel=2.30e-05 |d|=7.550e-04 
+L12.k_proj                               eq=0.214 rel=7.23e-03 |d|=1.143e-01 effrank=   37.4 top5 s frac=[0.199 0.127 0.075 0.06  0.044]
+L12.o_proj                               eq=0.218 rel=7.16e-03 |d|=1.937e-01 effrank=  110.7 top5 s frac=[0.066 0.049 0.046 0.038 0.034]
+L12.q_norm                               eq=0.961 rel=7.41e-05 |d|=1.416e-03 
+L12.q_proj                               eq=0.164 rel=7.37e-03 |d|=2.291e-01 effrank=   39.5 top5 s frac=[0.226 0.122 0.067 0.052 0.048]
+L12.v_proj                               eq=0.267 rel=5.49e-03 |d|=8.787e-02 effrank=   82.7 top5 s frac=[0.072 0.058 0.046 0.042 0.04 ]
+L13.input_layernorm                      eq=0.963 rel=3.62e-06 |d|=1.903e-03 
+L13.mlp.down_proj                        eq=0.106 rel=1.65e-02 |d|=2.727e-01 effrank=  143.3 top5 s frac=[0.054 0.047 0.037 0.032 0.028]
+L13.mlp.gate_proj                        eq=0.240 rel=6.59e-03 |d|=2.944e-01 effrank=  109.8 top5 s frac=[0.131 0.055 0.045 0.037 0.037]
+L13.mlp.up_proj                          eq=0.257 rel=6.57e-03 |d|=2.929e-01 effrank=  113.5 top5 s frac=[0.125 0.056 0.045 0.036 0.035]
+L13.post_attention_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L13.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L13.pre_feedforward_layernorm            eq=0.934 rel=1.79e-05 |d|=2.397e-03 
+L13.k_norm                               eq=0.980 rel=5.52e-05 |d|=1.420e-03 
+L13.k_proj                               eq=0.215 rel=6.38e-03 |d|=1.016e-01 effrank=   64.7 top5 s frac=[0.103 0.069 0.059 0.055 0.049]
+L13.o_proj                               eq=0.178 rel=8.80e-03 |d|=1.919e-01 effrank=  118.2 top5 s frac=[0.074 0.048 0.041 0.034 0.031]
+L13.q_norm                               eq=0.980 rel=4.69e-05 |d|=8.545e-04 
+L13.q_proj                               eq=0.214 rel=6.41e-03 |d|=2.015e-01 effrank=   83.8 top5 s frac=[0.103 0.078 0.049 0.047 0.044]
+L13.v_proj                               eq=0.255 rel=6.15e-03 |d|=9.823e-02 effrank=   81.1 top5 s frac=[0.109 0.056 0.046 0.039 0.035]
+L14.input_layernorm                      eq=0.969 rel=2.96e-06 |d|=2.211e-03 
+L14.mlp.down_proj                        eq=0.096 rel=1.82e-02 |d|=2.800e-01 effrank=  148.8 top5 s frac=[0.044 0.04  0.038 0.031 0.027]
+L14.mlp.gate_proj                        eq=0.234 rel=6.73e-03 |d|=3.008e-01 effrank=  122.2 top5 s frac=[0.118 0.049 0.042 0.036 0.033]
+L14.mlp.up_proj                          eq=0.253 rel=6.69e-03 |d|=2.985e-01 effrank=  126.4 top5 s frac=[0.118 0.046 0.04  0.035 0.032]
+L14.post_attention_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L14.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L14.pre_feedforward_layernorm            eq=0.887 rel=2.85e-05 |d|=3.548e-03 
+L14.k_norm                               eq=0.984 rel=3.05e-05 |d|=1.210e-03 
+L14.k_proj                               eq=0.235 rel=6.52e-03 |d|=1.024e-01 effrank=   57.3 top5 s frac=[0.125 0.104 0.068 0.05  0.04 ]
+L14.o_proj                               eq=0.241 rel=6.49e-03 |d|=1.795e-01 effrank=  107.7 top5 s frac=[0.13  0.051 0.044 0.032 0.028]
+L14.q_norm                               eq=0.965 rel=5.00e-05 |d|=1.150e-03 
+L14.q_proj                               eq=0.185 rel=6.55e-03 |d|=2.041e-01 effrank=   77.2 top5 s frac=[0.098 0.085 0.068 0.05  0.043]
+L14.v_proj                               eq=0.265 rel=6.19e-03 |d|=9.869e-02 effrank=   73.5 top5 s frac=[0.115 0.073 0.046 0.045 0.038]
+L15.input_layernorm                      eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L15.mlp.down_proj                        eq=0.114 rel=1.54e-02 |d|=2.830e-01 effrank=  130.1 top5 s frac=[0.055 0.047 0.041 0.037 0.032]
+L15.mlp.gate_proj                        eq=0.236 rel=6.67e-03 |d|=2.981e-01 effrank=  151.9 top5 s frac=[0.1   0.039 0.035 0.031 0.028]
+L15.mlp.up_proj                          eq=0.255 rel=6.65e-03 |d|=2.972e-01 effrank=  156.0 top5 s frac=[0.097 0.038 0.034 0.03  0.028]
+L15.post_attention_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L15.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L15.pre_feedforward_layernorm            eq=0.947 rel=3.68e-05 |d|=3.316e-03 
+L15.k_norm                               eq=0.965 rel=3.47e-05 |d|=1.039e-03 
+L15.k_proj                               eq=0.224 rel=7.14e-03 |d|=1.121e-01 effrank=   57.5 top5 s frac=[0.152 0.077 0.064 0.047 0.041]
+L15.o_proj                               eq=0.220 rel=7.36e-03 |d|=1.919e-01 effrank=  121.1 top5 s frac=[0.059 0.05  0.045 0.037 0.031]
+L15.q_norm                               eq=0.949 rel=6.57e-05 |d|=2.018e-03 
+L15.q_proj                               eq=0.218 rel=6.95e-03 |d|=2.156e-01 effrank=   79.8 top5 s frac=[0.13  0.089 0.055 0.044 0.035]
+L15.v_proj                               eq=0.246 rel=6.60e-03 |d|=1.054e-01 effrank=   73.0 top5 s frac=[0.131 0.058 0.049 0.045 0.038]
+L16.input_layernorm                      eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L16.mlp.down_proj                        eq=0.126 rel=1.39e-02 |d|=2.739e-01 effrank=   88.7 top5 s frac=[0.086 0.067 0.06  0.049 0.043]
+L16.mlp.gate_proj                        eq=0.242 rel=6.56e-03 |d|=2.924e-01 effrank=  166.2 top5 s frac=[0.083 0.049 0.032 0.026 0.024]
+L16.mlp.up_proj                          eq=0.258 rel=6.54e-03 |d|=2.928e-01 effrank=  169.6 top5 s frac=[0.077 0.052 0.032 0.025 0.024]
+L16.post_attention_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L16.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L16.pre_feedforward_layernorm            eq=0.967 rel=2.10e-05 |d|=1.853e-03 
+L16.k_norm                               eq=0.973 rel=5.49e-05 |d|=1.513e-03 
+L16.k_proj                               eq=0.230 rel=6.91e-03 |d|=1.080e-01 effrank=   72.8 top5 s frac=[0.1   0.067 0.054 0.044 0.042]
+L16.o_proj                               eq=0.164 rel=1.04e-02 |d|=1.808e-01 effrank=   74.7 top5 s frac=[0.108 0.06  0.056 0.05  0.043]
+L16.q_norm                               eq=0.961 rel=6.76e-05 |d|=1.583e-03 
+L16.q_proj                               eq=0.208 rel=6.88e-03 |d|=2.120e-01 effrank=   93.2 top5 s frac=[0.098 0.065 0.057 0.049 0.036]
+L16.v_proj                               eq=0.266 rel=6.31e-03 |d|=1.004e-01 effrank=   77.2 top5 s frac=[0.116 0.068 0.043 0.037 0.036]
+L17.input_layernorm                      eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L17.mlp.down_proj                        eq=0.126 rel=1.37e-02 |d|=2.509e-01 effrank=   62.1 top5 s frac=[0.129 0.07  0.051 0.047 0.044]
+L17.mlp.gate_proj                        eq=0.240 rel=6.42e-03 |d|=2.834e-01 effrank=  175.6 top5 s frac=[0.071 0.052 0.031 0.024 0.023]
+L17.mlp.up_proj                          eq=0.263 rel=6.29e-03 |d|=2.824e-01 effrank=  181.1 top5 s frac=[0.069 0.05  0.028 0.025 0.022]
+L17.post_attention_layernorm             eq=0.998 rel=3.09e-08 |d|=1.221e-04 
+L17.post_feedforward_layernorm           eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L17.pre_feedforward_layernorm            eq=0.966 rel=1.56e-05 |d|=1.498e-03 
+L17.k_norm                               eq=0.969 rel=2.30e-05 |d|=8.369e-04 
+L17.k_proj                               eq=0.216 rel=6.87e-03 |d|=1.093e-01 effrank=   45.8 top5 s frac=[0.216 0.1   0.08  0.043 0.031]
+L17.o_proj                               eq=0.232 rel=6.95e-03 |d|=1.702e-01 effrank=   92.0 top5 s frac=[0.128 0.061 0.042 0.036 0.03 ]
+L17.q_norm                               eq=0.973 rel=2.35e-05 |d|=7.350e-04 
+L17.q_proj                               eq=0.181 rel=6.50e-03 |d|=2.010e-01 effrank=   80.3 top5 s frac=[0.114 0.087 0.065 0.054 0.036]
+L17.v_proj                               eq=0.277 rel=5.73e-03 |d|=9.131e-02 effrank=   82.1 top5 s frac=[0.087 0.065 0.047 0.042 0.039]
+L2.input_layernorm                       eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L2.mlp.down_proj                         eq=0.121 rel=1.40e-02 |d|=2.592e-01 effrank=  132.6 top5 s frac=[0.078 0.038 0.032 0.031 0.027]
+L2.mlp.gate_proj                         eq=0.267 rel=6.29e-03 |d|=2.820e-01 effrank=  139.3 top5 s frac=[0.08  0.05  0.044 0.037 0.032]
+L2.mlp.up_proj                           eq=0.270 rel=6.19e-03 |d|=2.771e-01 effrank=  139.0 top5 s frac=[0.082 0.05  0.04  0.036 0.031]
+L2.post_attention_layernorm              eq=0.933 rel=1.97e-05 |d|=2.597e-03 
+L2.post_feedforward_layernorm            eq=0.992 rel=2.13e-06 |d|=7.450e-04 
+L2.pre_feedforward_layernorm             eq=1.000 rel=0.00e+00 |d|=0.000e+00 
+L2.k_no
+[output cut at 15,000 characters]
+```

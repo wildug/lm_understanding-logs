@@ -1,0 +1,58 @@
+OUTPUT of run 60 of at most 60:
+```
+L 5H0  arith+ +0.07  arith- +1.44  capital-fact +1.59  digit-copy -0.59 | relQK 2.24%
+L 5H1  arith+ -1.03  arith- -0.47  capital-fact +1.85  digit-copy +1.42 | relQK 1.49%
+L 5H2  arith+ -1.91  arith- +2.31  capital-fact +0.75  digit-copy +0.33 | relQK 1.80%
+L 5H3  arith+ -1.28  arith- +0.82  capital-fact -0.44  digit-copy +0.23 | relQK 2.41%
+L 6H0  arith+ -1.15  arith- +0.66  capital-fact +2.36  digit-copy -2.45 | relQK 1.42%
+L 6H1  arith+ +0.45  arith- +1.37  capital-fact +0.74  digit-copy -2.03 | relQK 1.65%
+L 6H2  arith+ +1.52  arith- +0.84  capital-fact +0.37  digit-copy +0.12 | relQK 2.66%
+L 6H3  arith+ +0.00  arith- +1.31  capital-fact +0.76  digit-copy -1.47 | relQK 1.68%
+L 7H0  arith+ +0.50  arith- +0.77  capital-fact -0.10  digit-copy -0.68 | relQK 1.27%
+L 7H1  arith+ +0.90  arith- +0.97  capital-fact -1.21  digit-copy -1.22 | relQK 1.68%
+L 7H2  arith+ +1.59  arith- +1.06  capital-fact -1.23  digit-copy -0.37 | relQK 1.48%
+L 7H3  arith+ +0.51  arith- -0.89  capital-fact -0.75  digit-copy -1.20 | relQK 2.02%
+L 8H0  arith+ +0.48  arith- -1.86  capital-fact +0.56  digit-copy -0.27 | relQK 1.32%
+L 8H1  arith+ -0.04  arith- -1.15  capital-fact +0.19  digit-copy -0.50 | relQK 1.27%
+L 8H2  arith+ +0.62  arith- -0.79  capital-fact +0.77  digit-copy -0.68 | relQK 1.80%
+L 8H3  arith+ -0.28  arith- -1.57  capital-fact +0.42  digit-copy -0.85 | relQK 1.41%
+L 9H0  arith+ +0.35  arith- -0.14  capital-fact +0.82  digit-copy -0.11 | relQK 1.87%
+L 9H1  arith+ +0.36  arith- +1.23  capital-fact -0.43  digit-copy -1.27 | relQK 1.53%
+L 9H2  arith+ -0.74  arith- +0.04  capital-fact +1.11  digit-copy -1.12 | relQK 1.97%
+L 9H3  arith+ -0.88  arith- +1.25  capital-fact +0.92  digit-copy -0.06 | relQK 1.32%
+L10H0  arith+ -1.48  arith- +2.81  capital-fact +0.55  digit-copy +0.52 | relQK 2.33%
+L10H1  arith+ -2.27  arith- +0.69  capital-fact +0.49  digit-copy +0.52 | relQK 3.43%
+L10H2  arith+ -0.19  arith- +0.07  capital-fact +1.40  digit-copy +2.17 | relQK 1.10%
+L10H3  arith+ -0.32  arith- +1.16  capital-fact +0.85  digit-copy +1.86 | relQK 1.77%
+L11H0  arith+ -1.24  arith- -0.02  capital-fact +1.33  digit-copy -0.01 | relQK 4.65%
+L11H1  arith+ +1.89  arith- +0.92  capital-fact -0.05  digit-copy +0.72 | relQK 4.24%
+L11H2  arith+ +1.95  arith- +0.45  capital-fact +0.84  digit-copy +2.08 | relQK 1.73%
+L11H3  arith+ +0.99  arith- +0.72  capital-fact +0.10  digit-copy +0.33 | relQK 2.60%
+L12H0  arith+ -0.63  arith- +0.21  capital-fact +0.63  digit-copy -0.17 | relQK 2.60%
+L12H1  arith+ +1.71  arith- +1.02  capital-fact +0.91  digit-copy +0.11 | relQK 2.45%
+L12H2  arith+ +3.37  arith- +0.95  capital-fact +1.75  digit-copy +0.28 | relQK 2.85%
+L12H3  arith+ +0.51  arith- -0.03  capital-fact +0.68  digit-copy +0.39 | relQK 2.71%
+L13H0  arith+ +2.27  arith- +1.29  capital-fact +1.13  digit-copy -0.07 | relQK 1.52%
+L13H1  arith+ +1.97  arith- +0.50  capital-fact +1.38  digit-copy -0.14 | relQK 2.40%
+L13H2  arith+ +1.71  arith- +1.29  capital-fact +0.81  digit-copy -0.97 | relQK 2.08%
+L13H3  arith+ +0.76  arith- +3.43  capital-fact +0.90  digit-copy -0.73 | relQK 1.43%
+L14H0  arith+ -1.40  arith- -0.53  capital-fact +1.32  digit-copy -0.67 | relQK 1.85%
+L14H1  arith+ -2.13  arith- +0.16  capital-fact -0.46  digit-copy -0.81 | relQK 2.73%
+L14H2  arith+ +0.20  arith- +0.63  capital-fact +2.08  digit-copy +0.91 | relQK 2.13%
+L14H3  arith+ +1.38  arith- -0.94  capital-fact +0.51  digit-copy -1.31 | relQK 2.46%
+L15H0  arith+ +0.91  arith- +2.21  capital-fact -0.44  digit-copy +0.94 | relQK 2.18%
+L15H1  arith+ -0.76  arith- +1.17  capital-fact -0.52  digit-copy -0.61 | relQK 1.49%
+L15H2  arith+ -0.91  arith- +1.68  capital-fact -0.20  digit-copy -0.74 | relQK 1.92%
+L15H3  arith+ -0.60  arith- +0.75  capital-fact -0.05  digit-copy -0.84 | relQK 1.32%
+L16H0  arith+ +1.34  arith- +1.06  capital-fact +1.34  digit-copy -0.51 | relQK 1.60%
+L16H1  arith+ +1.27  arith- -0.62  capital-fact +2.63  digit-copy -0.12 | relQK 1.92%
+L16H2  arith+ +1.64  arith- +0.58  capital-fact +1.90  digit-copy +2.21 | relQK 1.58%
+L16H3  arith+ +1.27  arith- -0.70  capital-fact +2.28  digit-copy +0.84 | relQK 1.21%
+L17H0  arith+ +1.73  arith- +0.98  capital-fact +0.78  digit-copy +0.66 | relQK 1.82%
+L17H1  arith+ -0.55  arith- -1.31  capital-fact +1.30  digit-copy +1.23 | relQK 2.33%
+L17H2  arith+ +1.25  arith- -0.02  capital-fact +0.26  digit-copy +0.47 | relQK 1.02%
+L17H3  arith+ +1.34  arith- +0.35  capital-fact +1.33  digit-copy +0.23 | relQK 1.53%
+top heads by combined correct-answer (arith+,arith-,capital) z: [(12, 2, np.float64(6.06)), (13, 3, np.float64(5.09)), (13, 0, np.float64(4.69)), (16, 2, np.float64(4.12)), (13, 1, np.float64(3.85)), (13, 2, np.float64(3.81)), (16, 0, np.float64(3.73)), (12, 1, np.float64(3.63)), (17, 0, np.float64(3.49)), (16, 1, np.float64(3.28)), (11, 2, np.float64(3.24)), (5, 0, np.float64(3.1))]
+
+```
+That was the last run. Now give your final answer, without a ```python block, ending with the JSON block.

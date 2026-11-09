@@ -1,0 +1,25 @@
+OUTPUT of run 22 of at most 60:
+```
+L 0 |h0 num z+3.9(base+1) dig z+0.4(base+0) cit z+0.4(base+8) |h1 num z-1.8(base-7) dig z-1.4(base-6) cit z+0.6(base-6) |h2 num z-3.0(base-2) dig z-0.2(base-2) cit z+0.7(base+4) |h3 num z+2.4(base-1) dig z+0.9(base-1) cit z+1.5(base+9)
+L 1 |h0 num z+2.5(base+3) dig z+1.2(base+3) cit z+1.6(base+4) |h1 num z+1.1(base+0) dig z+0.5(base-2) cit z-0.9(base+5) |h2 num z+1.2(base+4) dig z-1.7(base+1) cit z-1.0(base+7) |h3 num z+1.0(base-4) dig z-1.4(base-1) cit z-0.8(base+1)
+L 2 |h0 num z+4.8(base+3) dig z-0.2(base+3) cit z+1.0(base+8) |h1 num z+1.8(base-6) dig z-0.8(base-2) cit z+0.6(base-8) |h2 num z+1.6(base-2) dig z-0.8(base-1) cit z+0.3(base-1) |h3 num z+3.3(base-2) dig z+0.9(base+1) cit z+2.1(base-2)
+L 3 |h0 num z-0.2(base-8) dig z-0.1(base-2) cit z-0.7(base-8) |h1 num z+4.1(base+2) dig z+1.8(base+4) cit z-0.2(base+5) |h2 num z-1.9(base+11) dig z+0.5(base+4) cit z-1.0(base+13) |h3 num z+2.1(base-2) dig z-0.3(base-2) cit z-1.9(base+1)
+L 4 |h0 num z-0.3(base+4) dig z-0.4(base+3) cit z+1.4(base+4) |h1 num z+1.4(base+2) dig z-0.1(base+1) cit z+1.0(base+4) |h2 num z+0.9(base+2) dig z-0.8(base-2) cit z+1.0(base-0) |h3 num z-0.8(base-1) dig z-0.9(base-1) cit z+1.4(base-2)
+L 5 |h0 num z-1.6(base+1) dig z-1.2(base+1) cit z+1.5(base+5) |h1 num z-2.1(base-1) dig z+0.3(base+3) cit z-1.4(base+5) |h2 num z-2.2(base+5) dig z-0.3(base+2) cit z-1.1(base+6) |h3 num z+1.9(base-6) dig z-0.5(base-1) cit z-0.5(base-8)
+L 6 |h0 num z+0.6(base+9) dig z-0.3(base+6) cit z-1.1(base+13) |h1 num z+1.9(base-10) dig z-1.1(base-5) cit z+1.3(base-7) |h2 num z-0.8(base+11) dig z-0.4(base+7) cit z+0.1(base+16) |h3 num z+1.0(base+9) dig z+0.9(base+5) cit z-1.6(base+10)
+L 7 |h0 num z+2.4(base+15) dig z-0.7(base+7) cit z-0.4(base+21) |h1 num z+1.7(base-15) dig z-0.5(base-7) cit z+0.2(base-18) |h2 num z+2.7(base+12) dig z-0.0(base+6) cit z-0.3(base+13) |h3 num z-0.3(base+12) dig z-0.8(base+6) cit z-1.2(base+18)
+L 8 |h0 num z-0.9(base-12) dig z-1.9(base-7) cit z-0.6(base-19) |h1 num z-3.2(base+11) dig z-1.6(base+6) cit z-1.6(base+12) |h2 num z-0.4(base+11) dig z-1.3(base+6) cit z-2.6(base+16) |h3 num z+0.1(base+7) dig z-2.8(base+2) cit z-0.3(base+8)
+L 9 |h0 num z+2.5(base+9) dig z-0.1(base+4) cit z-2.0(base+11) |h1 num z-1.9(base-11) dig z-0.4(base-6) cit z-1.8(base-19) |h2 num z+4.0(base+14) dig z-0.8(base+6) cit z-0.9(base+19) |h3 num z+4.6(base+11) dig z+2.7(base+5) cit z-1.8(base+13)
+L10 |h0 num z-3.1(base+13) dig z-2.2(base+4) cit z-2.1(base+14) |h1 num z-2.9(base+2) dig z+0.6(base-3) cit z-3.2(base-1) |h2 num z-0.8(base+11) dig z-1.7(base+5) cit z-2.6(base+15) |h3 num z+1.1(base-7) dig z+0.9(base-4) cit z-3.2(base-1)
+L11 |h0 num z-1.9(base+1) dig z+1.2(base-4) cit z+0.3(base+4) |h1 num z-1.4(base+15) dig z+1.2(base+6) cit z+1.0(base+19) |h2 num z+0.8(base+8) dig z+1.1(base+2) cit z+0.6(base+15) |h3 num z-1.1(base-10) dig z+0.3(base-3) cit z+0.2(base-14)
+L12 |h0 num z-0.6(base+1) dig z+2.8(base+0) cit z+0.2(base-7) |h1 num z+0.1(base+6) dig z+1.4(base+2) cit z-0.3(base+14) |h2 num z-0.5(base+10) dig z+0.4(base+1) cit z-0.0(base+15) |h3 num z+2.0(base+9) dig z+2.2(base+2) cit z+0.4(base+15)
+L13 |h0 num z+0.3(base+7) dig z+1.6(base+1) cit z-0.7(base+3) |h1 num z-3.2(base+10) dig z-2.0(base+2) cit z+0.0(base+7) |h2 num z-0.7(base+11) dig z+0.5(base+5) cit z-0.7(base+8) |h3 num z+0.2(base-4) dig z+0.8(base-0) cit z-0.3(base-8)
+L14 |h0 num z-0.2(base-3) dig z-2.3(base-3) cit z+0.1(base-3) |h1 num z-1.0(base+11) dig z-2.3(base+5) cit z+0.5(base+11) |h2 num z-1.0(base+9) dig z+0.6(base+1) cit z+0.5(base+10) |h3 num z+3.2(base+2) dig z-0.3(base+1) cit z-0.8(base+1)
+L15 |h0 num z-0.6(base+15) dig z+0.3(base+6) cit z+0.1(base+18) |h1 num z-2.3(base-13) dig z-0.4(base-6) cit z-0.2(base-20) |h2 num z-1.6(base+11) dig z+1.0(base+5) cit z+0.8(base+15) |h3 num z-1.6(base+14) dig z+0.9(base+6) cit z-0.3(base+20)
+L16 |h0 num z-3.0(base+1) dig z-1.7(base-2) cit z+0.6(base+0) |h1 num z-0.7(base+8) dig z+0.1(base+1) cit z-1.8(base+4) |h2 num z-1.1(base+9) dig z-1.1(base+4) cit z-0.4(base+8) |h3 num z-1.0(base+5) dig z+1.2(base+1) cit z-1.8(base+5)
+L17 |h0 num z-0.8(base+8) dig z-1.5(base-1) cit z-2.2(base+15) |h1 num z-2.1(base+15) dig z-0.6(base+7) cit z-1.5(base+19) |h2 num z+2.6(base-3) dig z+1.0(base+1) cit z-0.1(base-13) |h3 num z-3.6(base-0) dig z-2.2(base-3) cit z-2.9(base-5)
+numw: late sum z -20.9 (n=28), early sum z +28.4, base-copy-heads (base z>3) sum z -0.6 n=38
+digits: late sum z +4.4 (n=28), early sum z -16.3, base-copy-heads (base z>3) sum z -2.7 n=25
+cities: late sum z -8.9 (n=28), early sum z -19.8, base-copy-heads (base z>3) sum z -20.7 n=47
+
+```

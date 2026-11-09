@@ -1,0 +1,79 @@
+OUTPUT of run 10 of at most 60:
+```
+multi-token: [('Algeria', 'Algiers', 1, 2, ' Al'), ('Albania', 'Tirana', 1, 2, ' Tir'), ('Alaska', 'Juneau', 1, 2, ' June')]
+88 pairs, 88 distinct capital first tokens
+L 0h0 factA=+0.181 dfact=+0.0009  copyA=+0.364 dcopy=+0.0008
+L 0h1 factA=-0.211 dfact=+0.0001  copyA=-0.653 dcopy=-0.0033
+L 0h2 factA=+0.020 dfact=-0.0001  copyA=+0.016 dcopy=-0.0007
+L 0h3 factA=+0.472 dfact=+0.0019  copyA=+0.672 dcopy=+0.0010
+L 1h0 factA=+0.159 dfact=-0.0013  copyA=+0.371 dcopy=-0.0053
+L 1h1 factA=+0.143 dfact=+0.0004  copyA=+0.294 dcopy=-0.0018
+L 1h2 factA=+0.213 dfact=-0.0004  copyA=+0.327 dcopy=+0.0002
+L 1h3 factA=+0.063 dfact=-0.0003  copyA=-0.010 dcopy=-0.0007
+L 2h0 factA=+0.665 dfact=-0.0015  copyA=+0.993 dcopy=+0.0007
+L 2h1 factA=-0.334 dfact=+0.0014  copyA=-0.792 dcopy=+0.0024
+L 2h2 factA=+0.011 dfact=+0.0008  copyA=-0.162 dcopy=+0.0006
+L 2h3 factA=-0.026 dfact=+0.0003  copyA=-0.184 dcopy=+0.0026
+L 3h0 factA=-0.421 dfact=+0.0005  copyA=-0.915 dcopy=+0.0015
+L 3h1 factA=+0.274 dfact=-0.0009  copyA=+0.541 dcopy=+0.0020
+L 3h2 factA=+1.030 dfact=-0.0045  copyA=+1.977 dcopy=-0.0047
+L 3h3 factA=+0.154 dfact=-0.0030  copyA=+0.008 dcopy=-0.0032
+L 4h0 factA=+0.127 dfact=+0.0032  copyA=+0.440 dcopy=+0.0062
+L 4h1 factA=+0.147 dfact=+0.0037  copyA=+0.505 dcopy=+0.0026
+L 4h2 factA=+0.050 dfact=+0.0019  copyA=-0.110 dcopy=-0.0004
+L 4h3 factA=-0.034 dfact=+0.0030  copyA=-0.018 dcopy=+0.0012
+L 5h0 factA=+0.100 dfact=+0.0007  copyA=+0.216 dcopy=+0.0002
+L 5h1 factA=+0.045 dfact=+0.0001  copyA=+0.232 dcopy=-0.0037
+L 5h2 factA=+0.276 dfact=-0.0007  copyA=+0.632 dcopy=-0.0032
+L 5h3 factA=-0.368 dfact=-0.0014  copyA=-0.773 dcopy=+0.0017
+L 6h0 factA=+0.635 dfact=-0.0043  copyA=+1.632 dcopy=-0.0131
+L 6h1 factA=-0.308 dfact=+0.0003  copyA=-1.082 dcopy=+0.0026
+L 6h2 factA=+0.990 dfact=-0.0013  copyA=+2.248 dcopy=-0.0053
+L 6h3 factA=+0.342 dfact=-0.0015  copyA=+1.052 dcopy=-0.0077
+L 7h0 factA=+1.577 dfact=+0.0030  copyA=+3.487 dcopy=+0.0038
+L 7h1 factA=-1.433 dfact=+0.0011  copyA=-3.375 dcopy=+0.0010
+L 7h2 factA=+1.268 dfact=-0.0003  copyA=+2.602 dcopy=+0.0016
+L 7h3 factA=+1.285 dfact=-0.0021  copyA=+2.710 dcopy=+0.0046
+L 8h0 factA=-1.058 dfact=-0.0011  copyA=-2.853 dcopy=-0.0027
+L 8h1 factA=+0.597 dfact=-0.0024  copyA=+1.500 dcopy=-0.0061
+L 8h2 factA=+0.712 dfact=-0.0029  copyA=+1.919 dcopy=-0.0041
+L 8h3 factA=+0.166 dfact=-0.0007  copyA=+0.538 dcopy=-0.0006
+L 9h0 factA=+0.380 dfact=-0.0011  copyA=+1.384 dcopy=-0.0016
+L 9h1 factA=-0.811 dfact=+0.0010  copyA=-2.590 dcopy=+0.0015
+L 9h2 factA=+1.073 dfact=-0.0006  copyA=+2.639 dcopy=-0.0005
+L 9h3 factA=+0.439 dfact=-0.0011  copyA=+1.377 dcopy=-0.0011
+L10h0 factA=+0.509 dfact=-0.0003  copyA=+1.826 dcopy=-0.0028
+L10h1 factA=-0.199 dfact=-0.0002  copyA=-0.156 dcopy=-0.0026
+L10h2 factA=+0.841 dfact=-0.0007  copyA=+2.268 dcopy=-0.0013
+L10h3 factA=-0.134 dfact=-0.0005  copyA=-0.394 dcopy=-0.0021
+L11h0 factA=+0.224 dfact=+0.0043  copyA=+0.382 dcopy=+0.0008
+L11h1 factA=+2.102 dfact=+0.0008  copyA=+3.703 dcopy=+0.0021
+L11h2 factA=+1.544 dfact=+0.0004  copyA=+2.151 dcopy=-0.0013
+L11h3 factA=-1.713 dfact=+0.0014  copyA=-2.482 dcopy=+0.0008
+L12h0 factA=-0.616 dfact=+0.0013  copyA=-1.039 dcopy=+0.0025
+L12h1 factA=+1.762 dfact=+0.0032  copyA=+2.206 dcopy=+0.0004
+L12h2 factA=+2.057 dfact=+0.0016  copyA=+2.707 dcopy=+0.0007
+L12h3 factA=+1.247 dfact=+0.0025  copyA=+2.176 dcopy=+0.0021
+L13h0 factA=+0.425 dfact=-0.0033  copyA=+0.702 dcopy=+0.0012
+L13h1 factA=+0.253 dfact=+0.0006  copyA=+1.000 dcopy=+0.0021
+L13h2 factA=+0.520 dfact=+0.0006  copyA=+1.494 dcopy=+0.0025
+L13h3 factA=-0.925 dfact=+0.0007  copyA=-1.117 dcopy=+0.0001
+L14h0 factA=-0.237 dfact=+0.0001  copyA=-0.462 dcopy=+0.0006
+L14h1 factA=+0.517 dfact=+0.0017  copyA=+2.137 dcopy=+0.0002
+L14h2 factA=+0.700 dfact=-0.0002  copyA=+1.258 dcopy=-0.0008
+L14h3 factA=-0.086 dfact=+0.0006  copyA=-0.029 dcopy=-0.0002
+L15h0 factA=+1.790 dfact=+0.0020  copyA=+3.079 dcopy=+0.0013
+L15h1 factA=-2.199 dfact=-0.0006  copyA=-3.756 dcopy=+0.0016
+L15h2 factA=+1.384 dfact=+0.0017  copyA=+2.560 dcopy=-0.0006
+L15h3 factA=+2.487 dfact=+0.0003  copyA=+3.441 dcopy=+0.0013
+L16h0 factA=-0.179 dfact=+0.0006  copyA=-0.150 dcopy=-0.0013
+L16h1 factA=+0.158 dfact=+0.0020  copyA=+0.684 dcopy=-0.0015
+L16h2 factA=+0.427 dfact=+0.0022  copyA=+1.096 dcopy=-0.0006
+L16h3 factA=+0.231 dfact=-0.0006  copyA=+0.639 dcopy=-0.0034
+L17h0 factA=+2.125 dfact=+0.0003  copyA=+2.733 dcopy=-0.0024
+L17h1 factA=+1.751 dfact=-0.0001  copyA=+3.930 dcopy=-0.0110
+L17h2 factA=-1.849 dfact=+0.0026  copyA=-2.098 dcopy=+0.0020
+L17h3 factA=-0.531 dfact=-0.0012  copyA=-0.654 dcopy=-0.0026
+sum dfact 0.014574934 sum dcopy -0.04288674
+
+```

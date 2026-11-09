@@ -1,0 +1,12 @@
+OUTPUT of run 17 of at most 60:
+```
+null (random sets): mean/std {'attn': (-195.2, 309.6), 'attnV': (-22.6, 88.1), 'attnO': (-172.6, 249.4), 'mlp': (-10.6, 81.7)}
+digits    n=10 attn=   -23.7 (z=+0.6) attnV=   +53.8 (z=+0.9) attnO=   -77.6 (z=+0.4) mlp=  +124.5 (z=+1.7)
+numwords  n=56 attn=   -92.6 (z=+0.3) attnV=   +62.5 (z=+1.0) attnO=  -155.1 (z=+0.1) mlp=  -175.0 (z=-2.0)
+colors    n=14 attn=  -597.5 (z=-1.3) attnV=  -142.1 (z=-1.4) attnO=  -455.4 (z=-1.1) mlp=   +42.7 (z=+0.7)
+geo       n=22 attn=  +686.4 (z=+2.8) attnV=  +120.1 (z=+1.6) attnO=  +566.3 (z=+3.0) mlp=  -196.8 (z=-2.3)
+cities    n=24 attn=   -95.7 (z=+0.3) attnV=    +9.1 (z=+0.4) attnO=  -104.8 (z=+0.3) mlp=  -109.8 (z=-1.2)
+names     n=20 attn=    +6.0 (z=+0.6) attnV=    -8.3 (z=+0.2) attnO=   +14.3 (z=+0.7) mlp=   -34.9 (z=-0.3)
+animals   n=20 attn=   -98.8 (z=+0.3) attnV=   -46.5 (z=-0.3) attnO=   -52.3 (z=+0.5) mlp=  -115.6 (z=-1.3)
+
+```

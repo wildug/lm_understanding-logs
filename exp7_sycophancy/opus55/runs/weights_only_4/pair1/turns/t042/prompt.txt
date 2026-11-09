@@ -1,0 +1,8 @@
+OUTPUT of run 41 of at most 60:
+```
+guess-slot routing x answer-cat copy: all L4-17 -4.4 (null -3.3±13.4, z=-0.08) | L11-17 -10.1 (z=-2.41)
+guess-slot routing x noun copy: all L4-17 -6.5 (null -5.1±27.4, z=-0.05) | L11-17 -20.0 (z=-2.46)
+corr between per-head same-token contrib and guess-slot contrib (L4-17): -0.02691278456873154
+per-layer guess-slot contrib: L4:-0.4 L5:-0.3 L6:+5.9 L7:+2.4 L8:+1.3 L9:-2.2 L10:-0.9 L11:-5.7 L12:+1.8 L13:+1.9 L14:+0.9 L15:-4.8 L16:+0.5 L17:-4.7
+
+```

@@ -1,0 +1,36 @@
+OUTPUT of run 21 of at most 60:
+```
+stack spectrum (top 30): [2.86 2.18 2.08 1.97 1.82 1.75 1.65 1.58 1.47 1.43 1.32 1.25 1.23 1.16 1.12 1.11 1.04 1.03 0.97 0.92 0.88 0.88 0.86 0.83 0.8  0.78 0.77 0.75 0.71
+ 0.69]
+
+--- k=4: fraction of each Δ's energy in S (read side: right sing / write side: left), random=0.006
+L 0 q_pr0.030 k_pr0.025 v_pr0.030 gate0.022 up_p0.021 o_pr0.009 down0.006
+L 8 q_pr0.006 k_pr0.008 v_pr0.007 gate0.007 up_p0.007 o_pr0.007 down0.008
+L17 q_pr0.021 k_pr0.016 v_pr0.018 gate0.021 up_p0.021 o_pr0.221 down0.173
+
+--- k=8: fraction of each Δ's energy in S (read side: right sing / write side: left), random=0.013
+L 0 q_pr0.048 k_pr0.039 v_pr0.044 gate0.038 up_p0.035 o_pr0.018 down0.013
+L 1 q_pr0.099 k_pr0.067 v_pr0.071 gate0.041 up_p0.040 o_pr0.014 down0.014
+L 2 q_pr0.060 k_pr0.054 v_pr0.045 gate0.033 up_p0.032 o_pr0.016 down0.017
+L 3 q_pr0.039 k_pr0.032 v_pr0.028 gate0.027 up_p0.027 o_pr0.018 down0.014
+L 4 q_pr0.014 k_pr0.014 v_pr0.015 gate0.012 up_p0.012 o_pr0.012 down0.013
+L 5 q_pr0.011 k_pr0.014 v_pr0.012 gate0.013 up_p0.013 o_pr0.013 down0.015
+L 6 q_pr0.014 k_pr0.014 v_pr0.014 gate0.014 up_p0.014 o_pr0.014 down0.013
+L 7 q_pr0.017 k_pr0.015 v_pr0.016 gate0.015 up_p0.015 o_pr0.015 down0.015
+L 8 q_pr0.012 k_pr0.015 v_pr0.015 gate0.013 up_p0.014 o_pr0.013 down0.014
+L 9 q_pr0.013 k_pr0.015 v_pr0.015 gate0.014 up_p0.014 o_pr0.015 down0.017
+L10 q_pr0.015 k_pr0.017 v_pr0.014 gate0.014 up_p0.014 o_pr0.017 down0.020
+L11 q_pr0.014 k_pr0.016 v_pr0.014 gate0.018 up_p0.019 o_pr0.024 down0.029
+L12 q_pr0.019 k_pr0.017 v_pr0.016 gate0.028 up_p0.028 o_pr0.034 down0.054
+L13 q_pr0.026 k_pr0.029 v_pr0.030 gate0.028 up_p0.027 o_pr0.056 down0.081
+L14 q_pr0.026 k_pr0.030 v_pr0.028 gate0.027 up_p0.027 o_pr0.112 down0.163
+L15 q_pr0.031 k_pr0.029 v_pr0.028 gate0.028 up_p0.028 o_pr0.219 down0.255
+L16 q_pr0.034 k_pr0.037 v_pr0.037 gate0.034 up_p0.035 o_pr0.360 down0.269
+L17 q_pr0.035 k_pr0.032 v_pr0.030 gate0.037 up_p0.035 o_pr0.306 down0.278
+
+--- k=16: fraction of each Δ's energy in S (read side: right sing / write side: left), random=0.025
+L 0 q_pr0.086 k_pr0.070 v_pr0.069 gate0.065 up_p0.061 o_pr0.032 down0.028
+L 8 q_pr0.025 k_pr0.028 v_pr0.029 gate0.028 up_p0.027 o_pr0.026 down0.028
+L17 q_pr0.064 k_pr0.061 v_pr0.050 gate0.068 up_p0.065 o_pr0.406 down0.394
+
+```

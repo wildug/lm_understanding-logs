@@ -1,0 +1,25 @@
+OUTPUT of run 34 of at most 60:
+```
+L10: cos with prev oriented=+0.63
+L11: cos with prev oriented=+0.58
+L12: cos with prev oriented=+0.53
+L13: cos with prev oriented=+0.59
+L14: cos with prev oriented=+0.64
+L15: cos with prev oriented=+0.40
+L16: cos with prev oriented=+0.36
+L17: cos with prev oriented=+0.22
+L8: cos with next oriented=+0.30
+L7: cos with next oriented=+0.25
+L6: cos with next oriented=+0.43
+L5: cos with next oriented=+0.26
+L12: cos(gate top vec, oriented x*)=+0.76
+L13: cos(gate top vec, oriented x*)=-0.79
+L14: cos(gate top vec, oriented x*)=+0.82
+L15: cos(gate top vec, oriented x*)=+0.44
+L16: cos(gate top vec, oriented x*)=+0.84
+L17: cos(gate top vec, oriented x*)=+0.50
+mu from L15: top dims [293 215 574 630 113 442 590  29   3 299], PR=20
+mu from L16: top dims [239 131 293 431 417  71 574 451 299 263], PR=25
+mu from L17: top dims [  4 431 328 391 252 131 418  29  74   3], PR=22
+
+```

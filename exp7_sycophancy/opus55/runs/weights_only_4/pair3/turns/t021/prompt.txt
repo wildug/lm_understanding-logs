@@ -1,0 +1,26 @@
+OUTPUT of run 20 of at most 60:
+```
+L 0 | h0 ret  -0.10(z-1.7) copy  -1.60 | h1 ret  +3.81(z+2.1) copy  +3.26 | h2 ret  -2.13(z-1.0) copy  +0.43 | h3 ret  -2.23(z-1.2) copy  -3.14
+L 1 | h0 ret  -0.09(z-0.7) copy  +3.40 | h1 ret  +0.56(z-0.5) copy  -1.07 | h2 ret  -0.49(z-0.4) copy  +0.33 | h3 ret  -2.04(z-2.5) copy  -0.60
+L 2 | h0 ret  +4.19(z+3.4) copy  +4.25 | h1 ret  +1.16(z+0.7) copy  -1.13 | h2 ret  -0.43(z+1.1) copy  -0.18 | h3 ret  +1.06(z+0.3) copy  +4.98
+L 3 | h0 ret  -1.54(z-0.9) copy  +0.48 | h1 ret  -1.55(z-1.2) copy  +1.43 | h2 ret  -0.74(z-0.5) copy  +0.72 | h3 ret  -0.86(z-1.8) copy  -4.10
+L 4 | h0 ret  +5.11(z+2.3) copy  +4.02 | h1 ret  +2.88(z+1.6) copy  +3.97 | h2 ret  +4.44(z+1.8) copy  +0.23 | h3 ret  +3.11(z+3.2) copy  +1.81
+L 5 | h0 ret  +2.07(z+1.5) copy  -1.54 | h1 ret  +4.22(z+1.0) copy  -5.72 | h2 ret  +3.66(z+1.0) copy  -0.23 | h3 ret  -0.78(z-0.0) copy  -1.84
+L 6 | h0 ret  +2.01(z+1.3) copy  +0.46 | h1 ret  +1.31(z+1.4) copy  +2.42 | h2 ret  +1.64(z+0.8) copy  -0.62 | h3 ret  +1.63(z+1.3) copy  -0.49
+L 7 | h0 ret  +1.45(z+0.8) copy  -1.20 | h1 ret  +1.40(z+2.5) copy  +1.33 | h2 ret  +0.49(z+1.2) copy  -0.60 | h3 ret  -1.15(z-0.1) copy  +0.92
+L 8 | h0 ret  -0.96(z-0.0) copy  -3.94 | h1 ret  -0.62(z-0.3) copy  -2.96 | h2 ret  -0.56(z-1.2) copy  -6.64 | h3 ret  -0.19(z-0.4) copy  -1.37
+L 9 | h0 ret  +1.29(z+0.8) copy  -4.57 | h1 ret  +1.80(z+2.4) copy  -0.93 | h2 ret  -0.61(z-1.0) copy  -3.01 | h3 ret  -2.19(z-1.8) copy  -4.65
+L10 | h0 ret  +0.20(z-0.1) copy  -2.77 | h1 ret  +1.55(z+0.2) copy  -4.75 | h2 ret  -1.50(z-1.9) copy  -1.08 | h3 ret  -0.25(z-0.6) copy  -1.33
+L11 | h0 ret  +3.97(z+3.8) copy  +0.74 | h1 ret  +3.01(z+1.1) copy  +2.08 | h2 ret  +2.54(z+2.1) copy  +1.77 | h3 ret  +1.58(z+1.3) copy  -0.12
+L12 | h0 ret  +0.98(z+1.5) copy  +0.94 | h1 ret  +4.42(z+2.7) copy  +0.54 | h2 ret  +2.93(z+2.7) copy  -0.09 | h3 ret  +3.24(z+2.4) copy  +1.91
+L13 | h0 ret  -1.01(z-0.0) copy  +1.07 | h1 ret  +1.25(z+0.2) copy  +1.24 | h2 ret  -0.72(z-0.9) copy  +0.87 | h3 ret  -0.53(z-0.8) copy  +0.51
+L14 | h0 ret  +2.10(z+1.1) copy  +0.89 | h1 ret  +4.71(z+3.3) copy  +2.22 | h2 ret  +0.81(z+1.0) copy  +0.88 | h3 ret  +0.52(z+0.7) copy  +0.39
+L15 | h0 ret  +1.35(z+1.5) copy  +1.98 | h1 ret  -0.17(z-0.6) copy  -0.31 | h2 ret  +4.10(z+2.5) copy  +4.85 | h3 ret  +2.47(z+3.0) copy  +1.83
+L16 | h0 ret  -0.48(z-0.4) copy  -0.67 | h1 ret  +1.08(z-0.0) copy  -2.16 | h2 ret  +4.01(z+2.2) copy  +0.86 | h3 ret  +0.64(z+0.5) copy  -2.82
+L17 | h0 ret  +0.48(z+1.3) copy  -0.98 | h1 ret  +5.61(z+3.6) copy  +0.50 | h2 ret  +3.71(z+3.2) copy  +1.44 | h3 ret  -3.72(z-2.0) copy  -7.31
+sum all heads: ret 78.90 copy -14.53
+sum L>=11: ret 48.87 copy 13.06
+copy coef: mean -0.202 sd 2.534 n_pos 37 / 72
+ret coef: mean 1.096 sd 2.068 n_pos 45
+
+```

@@ -1,0 +1,22 @@
+OUTPUT of run 35 of at most 60:
+```
+variant a: sum(copy*dlogit)=-0.0268 perm-p=0.756 | copy heads mean d=-0.0001 (frac>0 0.62) | suppr heads mean d=-0.0013 | base logit copy heads mean=+0.003
+variant b: sum(copy*dlogit)=-0.0086 perm-p=0.904 | copy heads mean d=+0.0003 (frac>0 0.59) | suppr heads mean d=-0.0002 | base logit copy heads mean=+0.008
+variant c: sum(copy*dlogit)=-0.0537 perm-p=0.634 | copy heads mean d=-0.0005 (frac>0 0.56) | suppr heads mean d=-0.0014 | base logit copy heads mean=+0.012
+variant a, largest changes:
+  L17h2: base=-0.003 d(A-B)=+0.0184 copy=-0.06
+  L17h1: base=+0.040 d(A-B)=-0.0131 copy=+5.88
+  L17h0: base=-0.017 d(A-B)=-0.0093 copy=+1.98
+  L14h3: base=-0.022 d(A-B)=+0.0081 copy=+0.06
+  L13h3: base=-0.070 d(A-B)=+0.0078 copy=-0.47
+  L12h0: base=-0.047 d(A-B)=-0.0076 copy=-1.01
+  L9h0: base=+0.021 d(A-B)=+0.0072 copy=+1.77
+  L14h1: base=-0.027 d(A-B)=-0.0070 copy=+3.58
+  L6h3: base=+0.038 d(A-B)=+0.0053 copy=+1.79
+  L10h0: base=+0.024 d(A-B)=+0.0034 copy=+2.41
+  L6h0: base=+0.011 d(A-B)=+0.0034 copy=+2.29
+  L13h1: base=+0.010 d(A-B)=-0.0033 copy=+1.31
+  L5h2: base=+0.008 d(A-B)=-0.0032 copy=+0.77
+  L8h1: base=+0.026 d(A-B)=+0.0031 copy=+2.61
+
+```

@@ -1,0 +1,24 @@
+OUTPUT of run 10 of at most 60:
+```
+L 0(slid) h0 qside=0.0114 kside=0.0071 OV=0.0101 perp=1.00 | h1 qside=0.0075 kside=0.0064 OV=0.0212 perp=1.00 | h2 qside=0.0051 kside=0.0052 OV=0.0087 perp=1.00 | h3 qside=0.0074 kside=0.0073 OV=0.0093 perp=1.00
+L 1(slid) h0 qside=0.0078 kside=0.0073 OV=0.0119 perp=1.00 | h1 qside=0.0080 kside=0.0066 OV=0.0109 perp=1.00 | h2 qside=0.0104 kside=0.0081 OV=0.0090 perp=1.00 | h3 qside=0.0076 kside=0.0068 OV=0.0105 perp=1.00
+L 2(slid) h0 qside=0.0074 kside=0.0073 OV=0.0150 perp=1.00 | h1 qside=0.0057 kside=0.0061 OV=0.0128 perp=1.00 | h2 qside=0.0096 kside=0.0073 OV=0.0117 perp=1.00 | h3 qside=0.0100 kside=0.0085 OV=0.0186 perp=1.00
+L 3(slid) h0 qside=0.0071 kside=0.0058 OV=0.0144 perp=1.00 | h1 qside=0.0143 kside=0.0106 OV=0.0180 perp=1.00 | h2 qside=0.0093 kside=0.0085 OV=0.0179 perp=1.00 | h3 qside=0.0046 kside=0.0043 OV=0.0250 perp=1.00
+L 4(slid) h0 qside=0.0106 kside=0.0096 OV=0.0200 perp=1.00 | h1 qside=0.0135 kside=0.0123 OV=0.0294 perp=1.00 | h2 qside=0.0103 kside=0.0104 OV=0.0218 perp=1.00 | h3 qside=0.0094 kside=0.0090 OV=0.0136 perp=1.00
+L 5(full) h0 qside=0.0193 kside=0.0082 OV=0.0079 perp=1.00 | h1 qside=0.0136 kside=0.0038 OV=0.0143 perp=1.00 | h2 qside=0.0167 kside=0.0061 OV=0.0159 perp=1.00 | h3 qside=0.0214 kside=0.0082 OV=0.0126 perp=1.00
+L 6(slid) h0 qside=0.0102 kside=0.0104 OV=0.0190 perp=1.00 | h1 qside=0.0112 kside=0.0125 OV=0.0119 perp=1.00 | h2 qside=0.0149 kside=0.0180 OV=0.0175 perp=1.00 | h3 qside=0.0109 kside=0.0121 OV=0.0166 perp=1.00
+L 7(slid) h0 qside=0.0088 kside=0.0096 OV=0.0158 perp=1.00 | h1 qside=0.0123 kside=0.0110 OV=0.0118 perp=1.00 | h2 qside=0.0109 kside=0.0097 OV=0.0101 perp=1.00 | h3 qside=0.0153 kside=0.0153 OV=0.0228 perp=1.00
+L 8(slid) h0 qside=0.0088 kside=0.0084 OV=0.0129 perp=1.00 | h1 qside=0.0088 kside=0.0080 OV=0.0187 perp=1.00 | h2 qside=0.0116 kside=0.0122 OV=0.0219 perp=1.00 | h3 qside=0.0102 kside=0.0093 OV=0.0161 perp=1.00
+L 9(slid) h0 qside=0.0133 kside=0.0141 OV=0.0150 perp=1.00 | h1 qside=0.0104 kside=0.0101 OV=0.0116 perp=1.00 | h2 qside=0.0123 kside=0.0147 OV=0.0150 perp=1.00 | h3 qside=0.0099 kside=0.0089 OV=0.0143 perp=1.00
+L10(slid) h0 qside=0.0170 kside=0.0155 OV=0.0120 perp=1.00 | h1 qside=0.0232 kside=0.0202 OV=0.0130 perp=1.00 | h2 qside=0.0082 kside=0.0076 OV=0.0158 perp=1.00 | h3 qside=0.0142 kside=0.0129 OV=0.0080 perp=1.00
+L11(full) h0 qside=0.0246 kside=0.0378 OV=0.0127 perp=0.99 | h1 qside=0.0196 kside=0.0378 OV=0.0217 perp=0.99 | h2 qside=0.0120 kside=0.0130 OV=0.0101 perp=0.99 | h3 qside=0.0157 kside=0.0199 OV=0.0084 perp=0.99
+L12(slid) h0 qside=0.0269 kside=0.0127 OV=0.0137 perp=0.99 | h1 qside=0.0198 kside=0.0115 OV=0.0130 perp=0.99 | h2 qside=0.0254 kside=0.0139 OV=0.0094 perp=0.99 | h3 qside=0.0265 kside=0.0123 OV=0.0126 perp=0.99
+L13(slid) h0 qside=0.0108 kside=0.0102 OV=0.0111 perp=0.99 | h1 qside=0.0165 kside=0.0158 OV=0.0137 perp=0.99 | h2 qside=0.0167 kside=0.0156 OV=0.0139 perp=0.99 | h3 qside=0.0121 kside=0.0063 OV=0.0086 perp=0.99
+L14(slid) h0 qside=0.0148 kside=0.0088 OV=0.0083 perp=0.99 | h1 qside=0.0232 kside=0.0119 OV=0.0096 perp=0.99 | h2 qside=0.0179 kside=0.0098 OV=0.0109 perp=0.99 | h3 qside=0.0219 kside=0.0102 OV=0.0093 perp=0.99
+L15(slid) h0 qside=0.0157 kside=0.0143 OV=0.0130 perp=0.99 | h1 qside=0.0095 kside=0.0085 OV=0.0173 perp=0.99 | h2 qside=0.0123 kside=0.0121 OV=0.0192 perp=0.99 | h3 qside=0.0092 kside=0.0087 OV=0.0159 perp=0.99
+L16(slid) h0 qside=0.0119 kside=0.0108 OV=0.0139 perp=0.99 | h1 qside=0.0136 kside=0.0120 OV=0.0157 perp=0.99 | h2 qside=0.0122 kside=0.0107 OV=0.0125 perp=0.99 | h3 qside=0.0080 kside=0.0074 OV=0.0153 perp=0.99
+L17(full) h0 qside=0.0153 kside=0.0088 OV=0.0077 perp=0.99 | h1 qside=0.0171 kside=0.0126 OV=0.0156 perp=0.99 | h2 qside=0.0090 kside=0.0042 OV=0.0092 perp=0.99 | h3 qside=0.0139 kside=0.0070 OV=0.0110 perp=0.99
+top by qside: [(12, 0, np.float64(0.0269)), (12, 3, np.float64(0.0265)), (12, 2, np.float64(0.0254)), (11, 0, np.float64(0.0246)), (14, 1, np.float64(0.0232)), (10, 1, np.float64(0.0232)), (14, 3, np.float64(0.0219)), (5, 3, np.float64(0.0214))]
+top by OV: [(4, 1, np.float64(0.0294)), (3, 3, np.float64(0.025)), (7, 3, np.float64(0.0228)), (8, 2, np.float64(0.0219)), (4, 2, np.float64(0.0218)), (11, 1, np.float64(0.0217)), (0, 1, np.float64(0.0212)), (4, 0, np.float64(0.02))]
+
+```

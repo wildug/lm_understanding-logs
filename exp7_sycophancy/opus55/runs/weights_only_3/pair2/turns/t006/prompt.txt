@@ -1,0 +1,49 @@
+OUTPUT of run 5 of at most 60:
+```
+final norm w: mean 25.423, top dims [ 54 293   4 431 417 427 328 131] [300. 298. 282. 272. 262. 254. 250. 250.]
+smallest |1+wf| dims [163 558 467 439 382 400 282 386] [0.0859 3.0938 3.8281 4.0312 4.125  4.1875 4.2188 4.2656]
+0 input_layernorm mean 12.47 top [299 418  76  50 585] [61.75 50.   47.25 42.75 41.25]
+0 post_attention_layernorm mean -0.36 top [400  24 639 128 469] [51.75   11.625   7.0938  6.0312  5.5   ]
+0 pre_feedforward_layernorm mean 4.83 top [ 50 421 507  76 390] [19.625  18.125  16.375  16.25   15.8125]
+0 post_feedforward_layernorm mean 0.80 top [400 639 218 469 381] [152.     27.75   21.375  17.     16.75 ]
+6 input_layernorm mean 20.81 top [ 52 585  15  44 208] [101.5  92.5  87.5  74.5  74. ]
+6 post_attention_layernorm mean 8.02 top [163 400 621  87 558] [352.  194.   54.5  49.5  47. ]
+6 pre_feedforward_layernorm mean 7.15 top [618  44 320 412 115] [25.875 25.    24.875 24.75  24.5  ]
+6 post_feedforward_layernorm mean 13.79 top [163 400  87 621 167] [784.  234.   65.5  64.   51. ]
+12 input_layernorm mean 14.54 top [ 54 293 417 427   4] [160. 156. 156. 156. 155.]
+12 post_attention_layernorm mean 130.20 top [517 547 360 403 518] [616. 612. 600. 560. 556.]
+12 pre_feedforward_layernorm mean 2.41 top [239 451 590 442 215] [30.875 30.625 26.75  26.375 25.   ]
+12 post_feedforward_layernorm mean 162.47 top [163 517 547 360 518] [740. 492. 490. 482. 466.]
+17 input_layernorm mean 10.48 top [442 239 293  54 131] [121.  120.  118.  118.  116.5]
+17 post_attention_layernorm mean 134.44 top [558 163 400 467 517] [448. 330. 330. 302. 284.]
+17 pre_feedforward_layernorm mean 1.15 top [239 289  54 131   4] [29.625 18.    17.375 16.75  16.625]
+17 post_feedforward_layernorm mean 322.94 top [558 163 400  87 467] [1648. 1312.  888.  840.  820.]
+L4down0 L5down0 1.00
+L5down0 L4down0 1.00
+L6down0 L5down0 1.00
+L7down0 L6down0 0.99
+L1down0 L2down0 0.99
+L2down0 L1down0 0.99
+L7o0 L6down0 0.99
+L2o0 L1down0 0.99
+L6o0 L4down0 0.99
+L0down0 L1down0 0.99
+L0o0 L1down0 0.99
+L6down1 L5down1 0.99
+L5down1 L6down1 0.99
+L4down1 L5down1 0.99
+L8down0 L7down0 0.99
+L3down0 L4down0 0.98
+L3o0 L4down1 0.98
+L3down1 L4down1 0.97
+L7o1 L6down1 0.97
+L1o0 L2down0 0.97
+L6o1 L4down1 0.97
+L9down0 L8down0 0.96
+L9o0 L8down0 0.96
+L8down1 L0down0 0.94
+L8o1 L5o0 0.94
+spectrum of stacked output dirs [0.1865 0.1734 0.0521 0.0374 0.0329 0.0289 0.0254 0.0243 0.0231 0.0207]
+dominant dims of top shared dir [400 163 436 517 389 536  61 366 496 527] [-0.7727  0.6168 -0.029  -0.0251 -0.0244  0.0226 -0.0219 -0.0204  0.0194 -0.0182]
+
+```

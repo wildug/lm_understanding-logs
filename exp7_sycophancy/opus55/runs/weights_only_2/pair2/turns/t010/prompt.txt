@@ -1,0 +1,23 @@
+OUTPUT of run 9 of at most 60:
+```
+token-subspace spectrum [1.    0.843 0.679 0.65  0.619 0.554 0.53  0.516 0.498 0.467] ... S[47]/S0 0.059162352
+L 0 h0 base=+0.20 d=-0.03 (rand -0.26) | h1 base=-0.78 d=-0.13 (rand -0.24) | h2 base=-0.55 d=-0.03 (rand -0.08) | h3 base=-0.02 d=+0.02 (rand +0.07)
+L 1 h0 base=+0.61 d=-0.12 (rand -0.04) | h1 base=+0.23 d=-0.13 (rand +0.01) | h2 base=+0.81 d=+0.02 (rand +0.00) | h3 base=+0.07 d=+0.08 (rand -0.17)
+L 2 h0 base=+0.73 d=-0.06 (rand -0.10) | h1 base=-0.59 d=+0.21 (rand -0.18) | h2 base=-0.39 d=-0.04 (rand +0.03) | h3 base=+0.05 d=-0.17 (rand +0.06)
+L 3 h0 base=-1.10 d=+0.14 (rand -0.11) | h1 base=+0.69 d=+0.04 (rand +0.10) | h2 base=+1.77 d=-0.01 (rand +0.08) | h3 base=-0.33 d=-0.09 (rand +0.05)
+L 4 h0 base=+0.05 d=-0.05 (rand +0.02) | h1 base=+0.41 d=+0.04 (rand +0.04) | h2 base=-0.16 d=+0.10 (rand +0.00) | h3 base=+0.08 d=-0.09 (rand -0.14)
+L 5 h0 base=+0.23 d=+0.03 (rand -0.14) | h1 base=+0.29 d=-0.07 (rand -0.42) | h2 base=+0.76 d=+0.02 (rand -0.26) | h3 base=-0.96 d=-0.03 (rand -0.33)
+L 6 h0 base=+2.48 d=+0.17 (rand -0.27) | h1 base=-1.93 d=+0.03 (rand -0.19) | h2 base=+2.96 d=+0.24 (rand -0.16) | h3 base=+2.05 d=+0.08 (rand -0.25)
+L 7 h0 base=+4.62 d=-0.07 (rand -0.10) | h1 base=-5.02 d=-0.12 (rand +0.03) | h2 base=+3.50 d=-0.08 (rand -0.47) | h3 base=+3.77 d=-0.18 (rand -0.08)
+L 8 h0 base=-4.30 d=-0.17 (rand +0.08) | h1 base=+2.49 d=-0.05 (rand -0.05) | h2 base=+3.68 d=-0.23 (rand +0.14) | h3 base=+1.15 d=-0.06 (rand -0.01)
+L 9 h0 base=+1.85 d=-0.15 (rand -0.02) | h1 base=-4.09 d=-0.10 (rand -0.11) | h2 base=+4.01 d=-0.07 (rand +0.21) | h3 base=+2.31 d=-0.14 (rand +0.20)
+L10 h0 base=+2.44 d=-0.12 (rand +0.13) | h1 base=+0.08 d=-0.22 (rand +0.27) | h2 base=+2.57 d=+0.07 (rand +0.14) | h3 base=-0.40 d=-0.19 (rand +0.04)
+L11 h0 base=+0.33 d=+0.02 (rand +0.47) | h1 base=+4.29 d=-0.29 (rand -0.07) | h2 base=+1.52 d=-0.02 (rand +0.07) | h3 base=-2.01 d=+0.05 (rand +0.09)
+L12 h0 base=-0.96 d=+0.21 (rand +0.03) | h1 base=+1.31 d=+0.21 (rand -0.07) | h2 base=+2.17 d=+0.05 (rand +0.12) | h3 base=+1.94 d=-0.08 (rand +0.20)
+L13 h0 base=+1.68 d=+0.02 (rand +0.06) | h1 base=+1.55 d=-0.02 (rand -0.02) | h2 base=+2.65 d=-0.05 (rand -0.09) | h3 base=-0.67 d=-0.04 (rand -0.18)
+L14 h0 base=-0.42 d=-0.05 (rand +0.21) | h1 base=+2.94 d=+0.01 (rand -0.01) | h2 base=+2.24 d=+0.08 (rand -0.08) | h3 base=+0.33 d=-0.07 (rand -0.13)
+L15 h0 base=+3.71 d=-0.18 (rand -0.03) | h1 base=-4.21 d=-0.09 (rand -0.01) | h2 base=+2.94 d=-0.20 (rand +0.10) | h3 base=+3.66 d=-0.26 (rand +0.18)
+L16 h0 base=+0.45 d=-0.00 (rand +0.07) | h1 base=+2.09 d=+0.09 (rand +0.03) | h2 base=+3.00 d=+0.02 (rand -0.09) | h3 base=+0.86 d=+0.08 (rand -0.11)
+L17 h0 base=+2.09 d=-0.08 (rand -0.03) | h1 base=+4.26 d=-0.06 (rand +0.22) | h2 base=-0.93 d=-0.19 (rand +0.07) | h3 base=-0.50 d=+0.03 (rand -0.05)
+
+```

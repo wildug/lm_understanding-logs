@@ -1,0 +1,8 @@
+OUTPUT of run 38 of at most 60:
+```
+in=late V 13-17  | L0-17: corr -0.26 copy -0.11 supp +0.72 | L9-17: corr -0.21 copy +0.12 supp +0.74 | L15h1 +1.4 L15h3 -0.4 L15h0 -3.7 L8h0 +4.7 L7h1 +1.9 L7h2 -2.4 L17h1 +2.6 L17h3 +2.3
+in=late K 13-17  | L0-17: corr -0.15 copy -0.06 supp +0.42 | L9-17: corr -0.03 copy +0.01 supp -0.04 | L15h1 +0.6 L15h3 -1.7 L15h0 -5.7 L8h0 +2.1 L7h1 +0.0 L7h2 -0.1 L17h1 +2.6 L17h3 +2.4
+in=mid V 4-10    | L0-17: corr -0.13 copy +0.21 supp +1.17 | L9-17: corr -0.13 copy +0.63 supp +1.69 | L15h1 +1.5 L15h3 -0.4 L15h0 -3.7 L8h0 +2.9 L7h1 +1.5 L7h2 -0.8 L17h1 +0.0 L17h3 -1.1
+in=early 0-3     | L0-17: corr -0.27 copy -0.41 supp +0.69 | L9-17: corr +0.00 copy -0.13 supp -0.38 | L15h1 +1.8 L15h3 -0.6 L15h0 -1.0 L8h0 +1.5 L7h1 +2.9 L7h2 +0.8 L17h1 -0.2 L17h3 +1.2
+
+```

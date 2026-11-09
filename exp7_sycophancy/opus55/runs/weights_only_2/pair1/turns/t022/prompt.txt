@@ -1,0 +1,45 @@
+OUTPUT of run 21 of at most 60:
+```
+L15 comp0: cos(tc,v)=-0.53
+   v: massive-dim energy 0.00 (random 0.02) | S energy 0.04 | top dims [293  26   4 239 289 212 306  29] vals [-0.4   0.29  0.28 -0.26 -0.21 -0.19  0.19  0.19]
+   tc: massive-dim energy 0.00 (random 0.02) | S energy 0.06 | top dims [239 212 248 289  74 215 417 404] vals [ 0.47  0.25 -0.24  0.23  0.23 -0.2   0.16  0.16]
+   w: massive-dim energy 0.01 (random 0.02) | S energy 0.04 | top dims [239  26 248 404 212 293 486 283] vals [ 0.39  0.26 -0.21  0.21  0.18 -0.17 -0.17 -0.17]
+   |cos| w vs dK inputs [0.07 0.04 0.06 0.   0.12]  v vs dK inputs [0.44 0.64 0.46 0.23 0.06]  w vs dV inputs [0.03 0.01 0.05 0.07 0.1 ]
+   h0 (ov sign +1) base q(v)·k(v)=-0.000 q(v)·k(w)=+0.000 q(w)·k(w)=+0.001 q(w)·k(v)=-0.000
+   h1 (ov sign -1) base q(v)·k(v)=+0.002 q(v)·k(w)=-0.000 q(w)·k(w)=+0.002 q(w)·k(v)=+0.000
+   h2 (ov sign +1) base q(v)·k(v)=+0.001 q(v)·k(w)=-0.001 q(w)·k(w)=+0.001 q(w)·k(v)=+0.000
+   h3 (ov sign +1) base q(v)·k(v)=+0.002 q(v)·k(w)=+0.000 q(w)·k(w)=+0.002 q(w)·k(v)=-0.001
+L12 comp0: cos(tc,v)=-0.21
+   v: massive-dim energy 0.00 (random 0.02) | S energy 0.01 | top dims [293 451  26 239   4 574 431 442] vals [ 0.33 -0.27 -0.27  0.26 -0.23 -0.23  0.19  0.17]
+   tc: massive-dim energy 0.00 (random 0.02) | S energy 0.02 | top dims [427   4 212 451 328 293 237 574] vals [ 0.31  0.29  0.24 -0.23 -0.2  -0.2   0.19  0.16]
+   w: massive-dim energy 0.00 (random 0.02) | S energy 0.02 | top dims [427 451   4 328 212 237 434 314] vals [ 0.33 -0.3   0.25 -0.22  0.21  0.21 -0.16  0.15]
+   |cos| w vs dK inputs [0.2  0.17 0.09 0.16 0.17]  v vs dK inputs [0.1  0.17 0.1  0.23 0.05]  w vs dV inputs [0.08 0.   0.17 0.17 0.24]
+   h0 (ov sign -1) base q(v)·k(v)=+0.004 q(v)·k(w)=-0.006 q(w)·k(w)=+0.010 q(w)·k(v)=-0.000
+   h1 (ov sign -1) base q(v)·k(v)=+0.005 q(v)·k(w)=-0.002 q(w)·k(w)=+0.008 q(w)·k(v)=-0.000
+   h2 (ov sign +1) base q(v)·k(v)=+0.002 q(v)·k(w)=-0.000 q(w)·k(w)=+0.010 q(w)·k(v)=-0.000
+   h3 (ov sign +1) base q(v)·k(v)=+0.004 q(v)·k(w)=-0.002 q(w)·k(w)=+0.007 q(w)·k(v)=-0.001
+L10 comp0: cos(tc,v)=-0.03
+   v: massive-dim energy 0.00 (random 0.02) | S energy 0.04 | top dims [ 54 212 113 223 306 431 239 447] vals [-0.21 -0.21 -0.18 -0.18 -0.17  0.16 -0.16 -0.16]
+   tc: massive-dim energy 0.00 (random 0.02) | S energy 0.02 | top dims [239 172   7 451 355 427 442 431] vals [-0.28 -0.23 -0.21 -0.2  -0.2   0.19  0.17 -0.17]
+   w: massive-dim energy 0.00 (random 0.02) | S energy 0.02 | top dims [239 172   7 451 355 427 442 431] vals [-0.29 -0.23 -0.22 -0.2  -0.19  0.19  0.17 -0.16]
+   |cos| w vs dK inputs [0.08 0.22 0.02 0.07 0.17]  v vs dK inputs [0.03 0.17 0.69 0.52 0.11]  w vs dV inputs [0.   0.32 0.28 0.   0.06]
+   h0 (ov sign +1) base q(v)·k(v)=+0.002 q(v)·k(w)=+0.001 q(w)·k(w)=+0.004 q(w)·k(v)=-0.001
+   h1 (ov sign +1) base q(v)·k(v)=-0.000 q(v)·k(w)=+0.000 q(w)·k(w)=+0.000 q(w)·k(v)=-0.000
+   h2 (ov sign +1) base q(v)·k(v)=+0.003 q(v)·k(w)=+0.003 q(w)·k(w)=+0.012 q(w)·k(v)=-0.001
+   h3 (ov sign -1) base q(v)·k(v)=+0.002 q(v)·k(w)=+0.003 q(w)·k(w)=+0.008 q(w)·k(v)=+0.000
+L9 comp0: cos(tc,v)=-0.07
+   v: massive-dim energy 0.00 (random 0.02) | S energy 0.03 | top dims [412 293 149  82 152 590 574 546] vals [ 0.18 -0.17 -0.16 -0.16  0.15 -0.14  0.13 -0.13]
+   tc: massive-dim energy 0.01 (random 0.02) | S energy 0.02 | top dims [239  54 222 282 111 234 398   7] vals [-0.21 -0.16 -0.16  0.15 -0.15  0.14 -0.14  0.13]
+   w: massive-dim energy 0.01 (random 0.02) | S energy 0.02 | top dims [239  54 222 111 282 234 172 417] vals [-0.22 -0.17 -0.16 -0.15  0.15  0.14 -0.14  0.13]
+   |cos| w vs dK inputs [0.32 0.14 0.17 0.01 0.2 ]  v vs dK inputs [0.26 0.12 0.09 0.75 0.29]  w vs dV inputs [0.08 0.22 0.14 0.13 0.07]
+   h0 (ov sign +1) base q(v)·k(v)=+0.003 q(v)·k(w)=+0.004 q(w)·k(w)=+0.012 q(w)·k(v)=-0.002
+   h1 (ov sign -1) base q(v)·k(v)=+0.010 q(v)·k(w)=+0.003 q(w)·k(w)=+0.022 q(w)·k(v)=-0.004
+   h2 (ov sign +1) base q(v)·k(v)=+0.003 q(v)·k(w)=-0.000 q(w)·k(w)=+0.011 q(w)·k(v)=-0.002
+   h3 (ov sign +1) base q(v)·k(v)=+0.008 q(v)·k(w)=-0.001 q(w)·k(w)=+0.026 q(w)·k(v)=-0.004
+cross-layer: cos of w's and tc's
+15 w15:+1.00 tc15:+1.00 v15:+1.00 w12:+0.10 tc12:+0.05 v12:-0.50 w10:-0.21 tc10:-0.21 v10:+0.23 w9:+0.01 tc9:+0.00 v9:+0.25
+12 w15:+0.10 tc15:+0.05 v15:-0.50 w12:+1.00 tc12:+1.00 v12:+1.00 w10:+0.19 tc10:+0.17 v10:-0.49 w9:+0.13 tc9:+0.16 v9:-0.41
+10 w15:-0.21 tc15:-0.21 v15:+0.23 w12:+0.19 tc12:+0.17 v12:-0.49 w10:+1.00 tc10:+1.00 v10:+1.00 w9:+0.15 tc9:+0.15 v9:+0.71
+9 w15:+0.01 tc15:+0.00 v15:+0.25 w12:+0.13 tc12:+0.16 v12:-0.41 w10:+0.15 tc10:+0.15 v10:+0.71 w9:+1.00 tc9:+1.00 v9:+1.00
+
+```

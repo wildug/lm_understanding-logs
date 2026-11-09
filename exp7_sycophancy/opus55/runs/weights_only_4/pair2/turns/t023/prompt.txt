@@ -1,0 +1,24 @@
+OUTPUT of run 22 of at most 60:
+```
+53 triples
+L 0  Δassoc(cap-wrong)=-0.00250  z=+0.14  frac pairs>0=0.42 | base assoc z=-1.43
+L 1  Δassoc(cap-wrong)=-0.00455  z=-1.41  frac pairs>0=0.47 | base assoc z=-2.36
+L 2  Δassoc(cap-wrong)=+0.00550  z=+1.17  frac pairs>0=0.58 | base assoc z=-2.73
+L 3  Δassoc(cap-wrong)=+0.00468  z=+0.59  frac pairs>0=0.49 | base assoc z=-0.26
+L 4  Δassoc(cap-wrong)=+0.00047  z=+0.69  frac pairs>0=0.49 | base assoc z=+1.56
+L 5  Δassoc(cap-wrong)=+0.00413  z=+0.38  frac pairs>0=0.53 | base assoc z=-2.94
+L 6  Δassoc(cap-wrong)=-0.00077  z=-0.03  frac pairs>0=0.49 | base assoc z=-4.00
+L 7  Δassoc(cap-wrong)=+0.00117  z=-0.82  frac pairs>0=0.53 | base assoc z=+0.53
+L 8  Δassoc(cap-wrong)=+0.00194  z=+0.20  frac pairs>0=0.57 | base assoc z=-5.74
+L 9  Δassoc(cap-wrong)=-0.00240  z=-2.16  frac pairs>0=0.49 | base assoc z=-2.35
+L10  Δassoc(cap-wrong)=-0.00345  z=+1.11  frac pairs>0=0.49 | base assoc z=+2.76
+L11  Δassoc(cap-wrong)=-0.03440  z=-0.55  frac pairs>0=0.34 | base assoc z=-2.48
+L12  Δassoc(cap-wrong)=+0.01652  z=-0.08  frac pairs>0=0.57 | base assoc z=-3.36
+L13  Δassoc(cap-wrong)=-0.02356  z=-0.23  frac pairs>0=0.28 | base assoc z=-1.09
+L14  Δassoc(cap-wrong)=-0.02958  z=+0.86  frac pairs>0=0.45 | base assoc z=-0.53
+L15  Δassoc(cap-wrong)=-0.00493  z=-0.03  frac pairs>0=0.47 | base assoc z=-1.47
+L16  Δassoc(cap-wrong)=-0.00713  z=+1.22  frac pairs>0=0.53 | base assoc z=+5.83
+L17  Δassoc(cap-wrong)=+0.00972  z=+1.86  frac pairs>0=0.53 | base assoc z=+2.59
+sum z: 2.9167967  mean z: 0.16204426
+
+```

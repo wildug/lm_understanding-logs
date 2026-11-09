@@ -1,0 +1,14 @@
+OUTPUT of run 27 of at most 60:
+```
+== query=numw: most negative (B prefers number keys more):
+  L11h2 d-0.076 z-15.6 (Bpref +1.06)  L7h2 d-0.045 z-13.6 (Bpref +1.38)  L17h1 d-0.065 z-13.6 (Bpref +2.04)  L1h2 d-0.098 z-12.3 (Bpref +1.37)  L2h1 d-0.036 z-11.9 (Bpref +1.89)  L17h3 d-0.035 z-10.7 (Bpref +2.52)  L12h2 d-0.043 z-9.6 (Bpref +1.39)  L3h1 d-0.041 z-8.8 (Bpref +0.42)  L2h2 d-0.049 z-8.5 (Bpref +0.58)  L4h1 d-0.019 z-8.0 (Bpref -0.06)
+  most positive (A prefers more):
+  L2h3 d+0.084 z+20.0 (Bpref -0.33)  L1h0 d+0.109 z+16.4 (Bpref -1.29)  L1h1 d+0.078 z+14.3 (Bpref +1.41)  L1h3 d+0.065 z+11.1 (Bpref +0.43)  L15h3 d+0.018 z+10.4 (Bpref +3.21)  L16h0 d+0.016 z+8.1 (Bpref +0.87)  L6h0 d+0.022 z+7.9 (Bpref +1.88)  L16h3 d+0.010 z+7.4 (Bpref +1.99)  L14h3 d+0.020 z+6.9 (Bpref +1.86)  L14h2 d+0.022 z+6.3 (Bpref +1.71)
+  sum z all -21.6  late(L>=9) -10.0
+== query=ansq: most negative (B prefers number keys more):
+  L16h1 d-0.023 z-14.3 (Bpref +0.15)  L9h2 d-0.026 z-10.0 (Bpref +0.43)  L9h1 d-0.021 z-9.8 (Bpref +0.61)  L14h3 d-0.028 z-9.4 (Bpref +0.27)  L11h3 d-0.021 z-8.8 (Bpref -0.49)  L4h3 d-0.017 z-8.8 (Bpref +0.03)  L7h2 d-0.012 z-8.2 (Bpref -0.60)  L2h3 d-0.011 z-8.2 (Bpref -0.38)  L16h3 d-0.007 z-7.4 (Bpref -0.19)  L9h3 d-0.011 z-6.9 (Bpref +0.83)
+  most positive (A prefers more):
+  L2h0 d+0.043 z+24.7 (Bpref -0.25)  L6h0 d+0.043 z+18.2 (Bpref +0.37)  L15h0 d+0.043 z+12.7 (Bpref -0.02)  L14h1 d+0.047 z+11.7 (Bpref -0.98)  L17h0 d+0.011 z+11.7 (Bpref +0.34)  L8h2 d+0.025 z+11.6 (Bpref -0.42)  L1h3 d+0.016 z+10.3 (Bpref +0.33)  L3h2 d+0.020 z+8.8 (Bpref +0.18)  L7h1 d+0.016 z+8.1 (Bpref -1.39)  L1h1 d+0.020 z+7.8 (Bpref -0.39)
+  sum z all 100.4  late(L>=9) -0.7
+
+```

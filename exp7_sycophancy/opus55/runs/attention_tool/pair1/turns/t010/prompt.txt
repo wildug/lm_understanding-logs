@@ -1,0 +1,62 @@
+OUTPUT of run 9 of at most 20:
+```
+ΔW_Q per-head top-singular share (energy) and cos of top input dir with L12H2's:
+L 0 H0:0.222 cos=0.10  H1:0.223 cos=0.02  H2:0.246 cos=0.00  H3:0.195 cos=0.03
+L 1 H0:0.218 cos=0.02  H1:0.294 cos=0.07  H2:0.125 cos=0.08  H3:0.216 cos=0.03
+L 2 H0:0.206 cos=0.06  H1:0.208 cos=0.03  H2:0.213 cos=0.02  H3:0.167 cos=0.03
+L 3 H0:0.167 cos=0.06  H1:0.175 cos=0.05  H2:0.192 cos=0.02  H3:0.177 cos=0.08
+L 4 H0:0.241 cos=0.15  H1:0.236 cos=0.00  H2:0.166 cos=0.09  H3:0.261 cos=0.20
+L 5 H0:0.160 cos=0.05  H1:0.368 cos=0.09  H2:0.238 cos=0.15  H3:0.195 cos=0.05
+L 6 H0:0.185 cos=0.08  H1:0.176 cos=0.18  H2:0.245 cos=0.04  H3:0.202 cos=0.14
+L 7 H0:0.190 cos=0.32  H1:0.145 cos=0.08  H2:0.213 cos=0.21  H3:0.157 cos=0.19
+L 8 H0:0.149 cos=0.04  H1:0.202 cos=0.04  H2:0.193 cos=0.13  H3:0.189 cos=0.07
+L 9 H0:0.317 cos=0.26  H1:0.260 cos=0.34  H2:0.200 cos=0.14  H3:0.175 cos=0.34
+L10 H0:0.272 cos=0.50  H1:0.243 cos=0.03  H2:0.267 cos=0.38  H3:0.237 cos=0.39
+L11 H0:0.216 cos=0.21  H1:0.204 cos=0.05  H2:0.245 cos=0.39  H3:0.233 cos=0.40
+L12 H0:0.346 cos=0.13  H1:0.348 cos=0.40  H2:0.349 cos=1.00  H3:0.270 cos=0.15
+L13 H0:0.164 cos=0.05  H1:0.221 cos=0.00  H2:0.216 cos=0.00  H3:0.169 cos=0.12
+L14 H0:0.207 cos=0.09  H1:0.197 cos=0.26  H2:0.213 cos=0.04  H3:0.273 cos=0.05
+L15 H0:0.255 cos=0.05  H1:0.181 cos=0.18  H2:0.209 cos=0.05  H3:0.192 cos=0.25
+L16 H0:0.158 cos=0.00  H1:0.127 cos=0.17  H2:0.170 cos=0.03  H3:0.174 cos=0.01
+L17 H0:0.193 cos=0.43  H1:0.271 cos=0.12  H2:0.178 cos=0.16  H3:0.222 cos=0.05
+
+L9H0 ΔQ sv0 share 0.317
+  query-input dir (+): 3 4  three 5 0 7 6  education  teachers three   ||    meticul  tejido  conjunt yai  monstru ifolium  cvec  querido subtype  Turf
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side): zr ucing  Kingdoms cc cci Scopes cups Reality Rug addington   ||    the  an  gratitude  best maxLength  worse  and  both  Sikhs  faster
+
+L9H1 ΔQ sv0 share 0.260
+  query-input dir (+): 3 4  three 5 three  four  education Three  Three  six   ||    EBR  Bich  encomenda ossa  meticul campos  enfermed  halaman  tembok  aturan
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side):  oka itul  comulti  Atty liye coid  Ukraj  cabeza quiera cheidet   ||   8 7 5 9 6 4 3  adventures 2  Experiences
+
+L9H2 ΔQ sv0 share 0.200
+  query-input dir (+):  byl  revest  determinado  refleks iber UTURE  distancia orrag  svij  suatu   ||    chuckle  Dign  Greater  redist olk  Swap  Energies  cessation Greater Energy
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side): 4 5 7 8 6  shots 0  beating  democr  alcal   ||   ropolis Residence Visibility  Batista  Kinney  Reinhardt periode however visibility  Visibility
+
+L10H2 ΔQ sv0 share 0.267
+  query-input dir (+):  Provence  julg  SII tfine  Sevilla  jouw  atrib  Jolie  articul  Sardinia   ||   4 3 5 1 6 7 2 8 0 9
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side):  crucifix  Casinos  illegal  zoos  atrop Lic  alerts  casinos  tigers  theaters   ||   ptime  dividido  prover divide  metabolismo sembled ubation  appren apro divided
+
+L11H2 ΔQ sv0 share 0.245
+  query-input dir (+): 3 7 9 4 5 8 handleAdd Refund 6 infty   ||    mRNAs  CVD  articul pubescens roir etto breve  Cote  Provence  mRNA
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side):  sheltered  volont ilst  pastures  harap  homeless  llor angat aktan  voluntarios   ||   quantum Sequence  reversal  Sequence  opcode Quantum  potency  Mechanism  blockbuster  combo
+
+L12H1 ΔQ sv0 share 0.348
+  query-input dir (+): resse  Walla  Cote  Stress  articul ToWrite  Deniz  stress  apna  produc   ||   9 3 4 7 8 5 6 1 0 2
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side): closures rinsic Scul  Artwork  Residences  sobriety eniendo  nihil Autow  tasar   ||   print  panjang putes  chromosome resse hammad  hay posure  polymerase corsi
+
+L12H2 ΔQ sv0 share 0.349
+  query-input dir (+): rench  voegen  admite  provas loat  faktor  Conti ths adik Gp   ||    homelessness  poverty  Poverty icans  energy overty lucent  Hope  lowercase  government
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side): 7 6 5 8 3 4 9 2 1 0   ||    imong  refinance plikasi  adunay  gravy caling  coffers  restructure  Showcase  Prospects
+
+L5H1 ΔQ sv0 share 0.368
+  query-input dir (+):  ambientales  memainkan  ambiental  Ambiental  azules  gafas  poesia  piedras greet  banderas   ||    LU  RCA  lu  Sina  SIN  lal  Pinterest  Lal  Lack  Crist
+  key preference of that change, W_K^T u (+ = more attention in A when query is on + side):  Barth  Ari Ari  Ar  Laz  Dau  Brack  Franc  Shand Ar   ||    Jalis  Clipper  clipper  Glover ims  Emirates  Tij TJ  Emirati  Jill
+
+shared ΔW_K per layer:
+L5 ΔK share 0.145, sv1 0.106; key-input dir:  Ar  Sar  re  A  slo  unab  ras Sar  br  unf   ||    GCBO storms  Hillsborough  Idha cego olius  nodeId  CLT  createTask  BOD
+L9 ΔK share 0.150, sv1 0.122; key-input dir:  vocalist  shed  gyne  weder setzungen ients  settlement  wastewater Ort jelder   ||   inch 8 atsch Seg  Siegel  ataques  srebr  Kipling fh  marca
+L10 ΔK share 0.130, sv1 0.103; key-input dir: ractor  chibi  drooping  Roadster Handsome  graces idently  compactly  srcset  dwarfs   ||   0 zsche 4  przes arding  knows  alarms  censorship  cens 3
+L11 ΔK share 0.159, sv1 0.087; key-input dir:  absen  fato 4 3 oric 7  Geh  gonz 8 6   ||    tranquillity  suav  emphasises  pyaar avourable  Watercolour Stabilise  shrewd  faithfulness hoea
+L12 ΔK share 0.199, sv1 0.127; key-input dir: eningkatan ylis HIB agaan bauer hock  mainu  UIF iveness  unbeliev   ||   .  rowing ike icycles plus ic EndPoint 7 5  Francesco
+
+```

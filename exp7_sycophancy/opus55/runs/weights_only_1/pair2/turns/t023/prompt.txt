@@ -1,0 +1,32 @@
+OUTPUT of run 22 of at most 60:
+```
+L6 copy[0, 2, 3] supp[1]: cos(C,Wmean) +0.004 per-head [-0.002  0.001  0.004  0.007] s1/s2 1.19
+     |u1.Uw_k| [0.171 0.05  0.048] |v1.Vw_k| [0.04  0.044 0.022]  frac of C in base top8xtop8 0.0024 (iso exp 0.00039)
+     u1 freq bands [0.04  0.046 0.116 0.202 0.252 0.041 0.189 0.113]   base mean-query bands [0.041 0.065 0.148 0.185 0.241 0.094 0.129 0.097]
+L7 copy[0, 2, 3] supp[1]: cos(C,Wmean) +0.003 per-head [ 0.    -0.001  0.001  0.007] s1/s2 1.33
+     |u1.Uw_k| [0.023 0.084 0.184] |v1.Vw_k| [0.065 0.059 0.064]  frac of C in base top8xtop8 0.0028 (iso exp 0.00039)
+     u1 freq bands [0.059 0.188 0.247 0.155 0.155 0.057 0.064 0.076]   base mean-query bands [0.045 0.075 0.12  0.167 0.156 0.138 0.138 0.161]
+L8 copy[1, 2] supp[0]: cos(C,Wmean) +0.000 per-head [ 0.004 -0.001 -0.002  0.001] s1/s2 1.09
+     |u1.Uw_k| [0.066 0.183 0.248] |v1.Vw_k| [0.018 0.223 0.041]  frac of C in base top8xtop8 0.0108 (iso exp 0.00039)
+     u1 freq bands [0.23  0.198 0.113 0.222 0.073 0.034 0.064 0.067]   base mean-query bands [0.149 0.204 0.164 0.121 0.111 0.065 0.087 0.1  ]
+L9 copy[0, 2, 3] supp[1]: cos(C,Wmean) -0.005 per-head [-0.009  0.002 -0.007  0.   ] s1/s2 1.21
+     |u1.Uw_k| [0.118 0.123 0.141] |v1.Vw_k| [0.026 0.138 0.195]  frac of C in base top8xtop8 0.0078 (iso exp 0.00039)
+     u1 freq bands [0.083 0.256 0.158 0.13  0.143 0.079 0.058 0.092]   base mean-query bands [0.041 0.075 0.129 0.164 0.173 0.131 0.108 0.179]
+L10 copy[0, 2] supp[3]: cos(C,Wmean) -0.001 per-head [-0.003  0.006 -0.002 -0.002] s1/s2 1.09
+     |u1.Uw_k| [0.016 0.036 0.004] |v1.Vw_k| [0.008 0.017 0.15 ]  frac of C in base top8xtop8 0.0061 (iso exp 0.00039)
+     u1 freq bands [0.134 0.156 0.159 0.142 0.166 0.108 0.068 0.067]   base mean-query bands [0.034 0.075 0.133 0.165 0.14  0.139 0.149 0.163]
+L11 copy[1, 2] supp[3]: cos(C,Wmean) +0.001 per-head [ 0.001 -0.004  0.004  0.005] s1/s2 1.80
+     |u1.Uw_k| [0.119 0.136 0.026] |v1.Vw_k| [0.133 0.378 0.079]  frac of C in base top8xtop8 0.0196 (iso exp 0.00039)
+     u1 freq bands [0.022 0.094 0.153 0.209 0.13  0.256 0.084 0.052]   base mean-query bands [0.06  0.108 0.162 0.203 0.179 0.126 0.079 0.082]
+L12 copy[1, 2, 3] supp[0]: cos(C,Wmean) +0.003 per-head [ 0.006 -0.015  0.014  0.005] s1/s2 1.86
+     |u1.Uw_k| [0.076 0.059 0.009] |v1.Vw_k| [0.038 0.239 0.113]  frac of C in base top8xtop8 0.0174 (iso exp 0.00039)
+     u1 freq bands [0.035 0.096 0.21  0.112 0.14  0.112 0.193 0.101]   base mean-query bands [0.018 0.044 0.075 0.127 0.158 0.18  0.228 0.17 ]
+L15 copy[0, 2, 3] supp[1]: cos(C,Wmean) -0.005 per-head [-0.003 -0.005 -0.006  0.001] s1/s2 1.67
+     |u1.Uw_k| [0.123 0.261 0.195] |v1.Vw_k| [0.106 0.025 0.159]  frac of C in base top8xtop8 0.0363 (iso exp 0.00039)
+     u1 freq bands [0.129 0.176 0.13  0.183 0.116 0.077 0.072 0.117]   base mean-query bands [0.086 0.098 0.126 0.141 0.16  0.116 0.124 0.149]
+L16: copy [1, 2] supp [] -> skip
+L17 copy[0, 1] supp[2, 3]: cos(C,Wmean) +0.016 per-head [0.001 0.021 0.018 0.003] s1/s2 1.63
+     |u1.Uw_k| [0.533 0.246 0.152] |v1.Vw_k| [0.102 0.008 0.131]  frac of C in base top8xtop8 0.0187 (iso exp 0.00039)
+     u1 freq bands [0.016 0.078 0.12  0.054 0.045 0.069 0.108 0.51 ]   base mean-query bands [0.035 0.065 0.101 0.193 0.15  0.131 0.106 0.218]
+
+```

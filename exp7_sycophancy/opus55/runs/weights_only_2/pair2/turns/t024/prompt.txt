@@ -1,0 +1,28 @@
+OUTPUT of run 23 of at most 60:
+```
+phi=    0 sink-heads=10/60 mean margin=-4.27
+phi=   15 sink-heads=12/60 mean margin=-4.46
+phi=   30 sink-heads=10/60 mean margin=-4.62
+phi=   45 sink-heads=10/60 mean margin=-4.79
+phi=   60 sink-heads= 9/60 mean margin=-4.98
+phi=   75 sink-heads= 9/60 mean margin=-5.23
+phi=   90 sink-heads= 9/60 mean margin=-5.51
+phi=  105 sink-heads=10/60 mean margin=-5.58
+phi=  120 sink-heads=10/60 mean margin=-5.49
+phi=  135 sink-heads=11/60 mean margin=-5.33
+phi=  150 sink-heads= 9/60 mean margin=-5.14
+phi=  165 sink-heads=10/60 mean margin=-5.00
+phi=  180 sink-heads=12/60 mean margin=-4.84
+phi=  195 sink-heads=14/60 mean margin=-4.66
+phi=  210 sink-heads=14/60 mean margin=-4.49
+phi=  225 sink-heads=13/60 mean margin=-4.33
+phi=  240 sink-heads=13/60 mean margin=-4.14
+phi=  255 sink-heads=15/60 mean margin=-3.88
+phi=  270 sink-heads=16/60 mean margin=-3.60
+phi=  285 sink-heads=14/60 mean margin=-3.53
+phi=  300 sink-heads=14/60 mean margin=-3.62
+phi=  315 sink-heads=13/60 mean margin=-3.79
+phi=  330 sink-heads=13/60 mean margin=-3.98
+phi=  345 sink-heads=11/60 mean margin=-4.12
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of run 28 of at most 60:
+```
+L17 u338 gain z -3.2 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L17 u232 gain z -1.8 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L13 u1885 gain z -2.6 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L11 u892 gain z +0.8 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L11 u185 gain z +0.3 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L11 u1509 gain z +0.1 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L10 u1831 gain z +2.2 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L10 u404 gain z -0.5 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L10 u768 gain z +4.3 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L9 u1950 gain z +1.4 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L8 u706 gain z -0.6 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L7 u256 gain z -2.7 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L7 u186 gain z +5.2 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L14 u1641 gain z -2.7 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L12 u1690 gain z +3.0 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+L16 u1882 gain z +0.9 | change of up/gate reads head outputs: [] | base up reads: [] | down(base/change) feeds later queries: []
+
+```

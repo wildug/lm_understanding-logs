@@ -1,0 +1,22 @@
+OUTPUT of run 16 of at most 60:
+```
+L 0 Din(massive)= [ 7.53  9.19 10.19 11.75 10.94 17.38]  median Din 11.94  frac q-energy on massive 0.011  k 0.020
+L 1 Din(massive)= [11.25  0.83 24.38 26.   27.   35.25]  median Din 25.38  frac q-energy on massive 0.014  k 0.021
+L 2 Din(massive)= [ 6.88  0.42 25.38 32.75 40.   43.75]  median Din 29.88  frac q-energy on massive 0.025  k 0.025
+L 3 Din(massive)= [ 2.09  0.32 18.88 34.25 41.5  49.75]  median Din 23.62  frac q-energy on massive 0.031  k 0.032
+L 4 Din(massive)= [  0.58   0.45  16.31  54.25  73.   141.  ]  median Din 24.12  frac q-energy on massive 0.055  k 0.073
+L 5 Din(massive)= [ 0.43  0.3   7.34 10.62 15.25 47.5 ]  median Din 11.44  frac q-energy on massive 0.012  k 0.125
+L 6 Din(massive)= [ 0.43  0.42  3.91  0.43  3.55 10.88]  median Din 20.56  frac q-energy on massive 0.006  k 0.004
+L 7 Din(massive)= [ 0.91  1.09  5.06  2.57  4.02 13.31]  median Din 19.25  frac q-energy on massive 0.007  k 0.005
+L 8 Din(massive)= [ 1.11  1.65  3.84  4.59  4.66 18.5 ]  median Din 17.75  frac q-energy on massive 0.009  k 0.004
+L 9 Din(massive)= [ 0.71  1.41  5.75  4.97  4.28 15.62]  median Din 14.09  frac q-energy on massive 0.009  k 0.011
+L10 Din(massive)= [ 0.74  1.48  7.69  6.59  5.25 17.  ]  median Din 11.50  frac q-energy on massive 0.011  k 0.008
+L11 Din(massive)= [0.16 0.41 2.96 1.67 0.93 2.08]  median Din 2.71  frac q-energy on massive 0.001  k 0.008
+L12 Din(massive)= [0.38 1.61 6.47 5.94 3.14 0.45]  median Din 6.98  frac q-energy on massive 0.001  k 0.001
+L13 Din(massive)= [ 3.09  1.65  6.31 18.62  2.29  0.78]  median Din 5.61  frac q-energy on massive 0.001  k 0.000
+L14 Din(massive)= [ 0.76  3.58 11.56 10.94  4.08  0.74]  median Din 7.95  frac q-energy on massive 0.001  k 0.001
+L15 Din(massive)= [ 1.18  2.59 13.38 16.62  3.16  2.36]  median Din 6.08  frac q-energy on massive 0.001  k 0.000
+L16 Din(massive)= [ 1.66  3.84 17.75 16.69  3.94  1.52]  median Din 8.28  frac q-energy on massive 0.001  k 0.001
+L17 Din(massive)= [ 1.72  1.77  8.88 11.62  1.72  1.29]  median Din 3.52  frac q-energy on massive 0.001  k 0.001
+
+```

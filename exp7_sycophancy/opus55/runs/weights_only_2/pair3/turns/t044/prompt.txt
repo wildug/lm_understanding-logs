@@ -1,0 +1,10 @@
+OUTPUT of run 43 of at most 60:
+```
+early heads: Δq S-excess | copy-gain z | Δ OV writes into late Δk-read subspace (frac, x random) | Δ OV input S-excess
+L0 h0 q 4.6 cg +0.6 wk 1.0 in 4.0 | h1 q 3.7 cg +0.9 wk 1.1 in 3.5 | h2 q 4.5 cg -3.4 wk 1.1 in 3.9 | h3 q 3.1 cg +0.8 wk 1.0 in 6.2
+L1 h0 q 5.7 cg -2.2 wk 1.2 in 6.9 | h1 q12.8 cg +5.5 wk 1.2 in 8.0 | h2 q 5.9 cg -0.0 wk 1.2 in 4.1 | h3 q11.7 cg +4.3 wk 1.1 in 5.3
+L2 h0 q 5.4 cg +1.4 wk 1.1 in 3.7 | h1 q 6.1 cg -0.8 wk 1.2 in 4.0 | h2 q 6.2 cg -1.0 wk 1.1 in 3.6 | h3 q 5.3 cg +1.1 wk 1.1 in 2.7
+L3 h0 q 4.6 cg +4.4 wk 1.2 in 2.0 | h1 q 3.3 cg +0.7 wk 1.2 in 1.7 | h2 q 3.2 cg +0.8 wk 1.1 in 1.1 | h3 q 3.7 cg -4.9 wk 1.2 in 2.5
+L4 h0 q 1.0 cg +0.1 wk 1.1 in 0.9 | h1 q 1.0 cg +1.0 wk 1.0 in 1.0 | h2 q 1.0 cg -0.8 wk 1.0 in 1.0 | h3 q 1.2 cg -1.0 wk 1.0 in 1.1
+
+```

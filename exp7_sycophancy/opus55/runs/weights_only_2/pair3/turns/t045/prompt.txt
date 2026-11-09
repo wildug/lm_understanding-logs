@@ -1,0 +1,26 @@
+OUTPUT of run 44 of at most 60:
+```
+code-subspace spectrum top: [1.19 1.07 1.06 1.05 1.05 1.04 1.04 1.03 1.03 0.75 0.73 0.68]  using dim 40
+
+mid-layer Δv input side (top-16 right sing vecs) fraction in C vs random:
+L4: Δv in C 0.068 (rand 0.062±0.004, z +1.6) | Δq in C 0.069 (z +1.4)
+L5: Δv in C 0.066 (rand 0.063±0.004, z +0.8) | Δq in C 0.056 (z -1.6)
+L6: Δv in C 0.068 (rand 0.062±0.004, z +1.6) | Δq in C 0.067 (z +1.0)
+L7: Δv in C 0.070 (rand 0.062±0.005, z +1.5) | Δq in C 0.071 (z +1.6)
+L8: Δv in C 0.066 (rand 0.062±0.004, z +1.0) | Δq in C 0.068 (z +1.4)
+L9: Δv in C 0.069 (rand 0.062±0.004, z +1.7) | Δq in C 0.067 (z +0.7)
+L10: Δv in C 0.067 (rand 0.063±0.004, z +1.1) | Δq in C 0.062 (z -0.2)
+L11: Δv in C 0.070 (rand 0.062±0.005, z +1.6) | Δq in C 0.067 (z +0.9)
+L12: Δv in C 0.070 (rand 0.063±0.005, z +1.4) | Δq in C 0.066 (z +0.6)
+
+knowledge-route input directions of L13/L14 (A-amplified S⊥->S) fraction in C:
+L12 up_p: 0.050 (rand 0.062, z -2.2)
+L12 gate: 0.058 (rand 0.062, z -0.9)
+L13 up_p: 0.052 (rand 0.063, z -1.9)
+L13 gate: 0.057 (rand 0.063, z -1.1)
+L14 up_p: 0.049 (rand 0.062, z -2.3)
+L14 gate: 0.053 (rand 0.063, z -1.6)
+L15 up_p: 0.055 (rand 0.063, z -1.6)
+L15 gate: 0.049 (rand 0.063, z -3.0)
+
+```

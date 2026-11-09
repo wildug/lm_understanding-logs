@@ -1,0 +1,22 @@
+OUTPUT of run 9 of at most 60:
+```
+L 0(slid,71lf) h0 rel=0.0132 ex=-0.055 z= -2.3 baseTr=-0.41 | h1 rel=0.0095 ex=-0.091 z= -1.0 baseTr=+6.68 | h2 rel=0.0067 ex=-0.205 z= -8.0 baseTr=+2.49 | h3 rel=0.0106 ex=-0.187 z= -2.8 baseTr=+0.68
+L 1(slid,71lf) h0 rel=0.0109 ex=-0.021 z= -0.0 baseTr=-0.60 | h1 rel=0.0111 ex=+0.210 z= +3.5 baseTr=+0.54 | h2 rel=0.0117 ex=-0.084 z= -0.8 baseTr=+2.03 | h3 rel=0.0107 ex=+0.077 z= +1.2 baseTr=-0.20
+L 2(slid,71lf) h0 rel=0.0099 ex=-0.121 z= -1.3 baseTr=+0.53 | h1 rel=0.0082 ex=+0.133 z= +2.7 baseTr=+5.18 | h2 rel=0.0113 ex=-0.080 z= -0.1 baseTr=-0.02 | h3 rel=0.0121 ex=+0.024 z= +0.9 baseTr=-0.85
+L 3(slid,71lf) h0 rel=0.0086 ex=-0.215 z=-14.3 baseTr=-5.91 | h1 rel=0.0157 ex=-0.015 z= -1.3 baseTr=-2.47 | h2 rel=0.0112 ex=+0.215 z= +2.6 baseTr=+2.96 | h3 rel=0.0060 ex=+0.009 z= -0.1 baseTr=+7.94
+L 4(slid,71lf) h0 rel=0.0126 ex=+0.051 z= +1.8 baseTr=+0.73 | h1 rel=0.0145 ex=+0.024 z= +0.5 baseTr=-1.58 | h2 rel=0.0132 ex=+0.137 z= +3.8 baseTr=-0.44 | h3 rel=0.0117 ex=+0.053 z= +1.1 baseTr=+0.57
+L 5(full,90lf) h0 rel=0.0210 ex=-0.151 z= -3.1 baseTr=+3.18 | h1 rel=0.0141 ex=-0.024 z= -0.1 baseTr=+5.97 | h2 rel=0.0176 ex=-0.074 z= -1.5 baseTr=+3.39 | h3 rel=0.0229 ex=+0.111 z= +2.0 baseTr=+4.59
+L 6(slid,71lf) h0 rel=0.0128 ex=-0.140 z= -7.7 baseTr=+4.68 | h1 rel=0.0144 ex=-0.049 z= -1.1 baseTr=-1.90 | h2 rel=0.0187 ex=-0.064 z= -1.1 baseTr=-0.72 | h3 rel=0.0140 ex=-0.104 z= -1.8 baseTr=+1.11
+L 7(slid,71lf) h0 rel=0.0111 ex=+0.056 z= -0.1 baseTr=+4.27 | h1 rel=0.0135 ex=-0.122 z= -5.9 baseTr=+5.04 | h2 rel=0.0128 ex=-0.105 z= -1.9 baseTr=+2.27 | h3 rel=0.0175 ex=+0.149 z= +3.1 baseTr=+0.05
+L 8(slid,71lf) h0 rel=0.0099 ex=-0.048 z= -1.0 baseTr=+4.42 | h1 rel=0.0095 ex=-0.041 z= -0.5 baseTr=+4.36 | h2 rel=0.0131 ex=-0.194 z= -2.5 baseTr=-2.55 | h3 rel=0.0115 ex=-0.055 z= +0.1 baseTr=-2.36
+L 9(slid,71lf) h0 rel=0.0168 ex=+0.101 z= +1.8 baseTr=+1.63 | h1 rel=0.0125 ex=+0.055 z= +1.5 baseTr=+4.13 | h2 rel=0.0158 ex=-0.027 z= -0.5 baseTr=+2.55 | h3 rel=0.0120 ex=+0.014 z= +0.3 baseTr=+3.59
+L10(slid,71lf) h0 rel=0.0186 ex=-0.074 z= -1.7 baseTr=+1.92 | h1 rel=0.0243 ex=-0.082 z= -0.7 baseTr=-0.12 | h2 rel=0.0098 ex=+0.081 z= +2.5 baseTr=+4.07 | h3 rel=0.0161 ex=-0.184 z= -8.5 baseTr=+3.59
+L11(full,90lf) h0 rel=0.0434 ex=+0.008 z= +0.0 baseTr=+0.55 | h1 rel=0.0403 ex=-0.087 z= -1.7 baseTr=+0.78 | h2 rel=0.0172 ex=-0.070 z= -1.3 baseTr=-1.40 | h3 rel=0.0243 ex=+0.002 z= +0.2 baseTr=-0.50
+L12(slid,71lf) h0 rel=0.0275 ex=-0.143 z= -3.4 baseTr=+1.60 | h1 rel=0.0215 ex=-0.057 z= -2.7 baseTr=+2.27 | h2 rel=0.0266 ex=-0.183 z= -2.8 baseTr=+2.50 | h3 rel=0.0281 ex=-0.030 z= -0.7 baseTr=+1.06
+L13(slid,71lf) h0 rel=0.0121 ex=-0.072 z= -0.8 baseTr=+1.31 | h1 rel=0.0152 ex=-0.119 z= -3.4 baseTr=+0.83 | h2 rel=0.0154 ex=+0.111 z= +5.5 baseTr=+1.25 | h3 rel=0.0122 ex=+0.062 z= +1.7 baseTr=+3.68
+L14(slid,71lf) h0 rel=0.0149 ex=+0.036 z= +0.9 baseTr=+0.72 | h1 rel=0.0216 ex=-0.017 z= +0.3 baseTr=+1.04 | h2 rel=0.0186 ex=+0.229 z= +2.9 baseTr=+1.55 | h3 rel=0.0209 ex=+0.026 z= -0.0 baseTr=+1.95
+L15(slid,71lf) h0 rel=0.0171 ex=-0.012 z= -0.9 baseTr=+0.48 | h1 rel=0.0108 ex=-0.088 z= -1.9 baseTr=+4.56 | h2 rel=0.0145 ex=+0.038 z= +0.7 baseTr=+3.56 | h3 rel=0.0100 ex=+0.060 z= +4.2 baseTr=+4.36
+L16(slid,71lf) h0 rel=0.0138 ex=-0.076 z= -1.9 baseTr=+1.75 | h1 rel=0.0156 ex=+0.150 z= +2.5 baseTr=+0.23 | h2 rel=0.0134 ex=-0.098 z= -2.4 baseTr=+2.71 | h3 rel=0.0095 ex=+0.019 z= -0.8 baseTr=+3.10
+L17(full,90lf) h0 rel=0.0168 ex=-0.027 z= +0.3 baseTr=+3.27 | h1 rel=0.0189 ex=-0.100 z= -2.6 baseTr=+4.19 | h2 rel=0.0101 ex=+0.033 z= +0.5 baseTr=+4.15 | h3 rel=0.0146 ex=-0.164 z= -3.6 baseTr=+3.22
+
+```

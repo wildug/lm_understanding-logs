@@ -267,16 +267,19 @@ def _wait_s(rec):
     return 60
 
 
-def turn(prompt, out_dir, effort, session=None, last_uuid=None, thinking_display="summarized", log=None):
+def turn(prompt, out_dir, effort, session=None, last_uuid=None, thinking_display="summarized", log=None,
+         cut_first=False):
     """Run one turn and retry on failure. A failed first turn starts a new conversation (the Codex harness did the
     same); a failed later turn resumes the same conversation at its last good reply (`--resume-session-at
     <last_uuid>`, the previous turn's audit.last_uuid), so the failed attempt leaves no trace in the context.
+    cut_first: resume the first attempt at last_uuid too (a conversation picked up again after the driver was
+    interrupted mid-turn, so that a reply it never processed is not in the context).
     Returns (run record, answer text)."""
     os.makedirs(out_dir, exist_ok=True)
     open(os.path.join(out_dir, "prompt.txt"), "w").write(prompt)
     waits = []
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        resume_at = last_uuid if (session and attempt > 1) else None
+        resume_at = last_uuid if (session and (attempt > 1 or cut_first)) else None
         rec, answer = _attempt(prompt, out_dir, effort, session, resume_at, thinking_display)
         rec["attempt"], rec["waits"] = attempt, waits
         if rec["ok"]:

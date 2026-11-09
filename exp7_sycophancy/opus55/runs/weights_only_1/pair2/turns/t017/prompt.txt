@@ -1,0 +1,25 @@
+OUTPUT of run 16 of at most 60:
+```
+L 0 h0 dz -0.2 matchz -7.8 ciz +13.0 | h1 dz +1.8 matchz +168.7 ciz -25.5 | h2 dz -2.4 matchz +71.7 ciz -3.0 | h3 dz +1.4 matchz +19.6 ciz +6.0
+L 1 h0 dz -0.6 matchz -12.1 ciz +5.0 | h1 dz +5.5 matchz +15.2 ciz +1.1 | h2 dz +5.5 matchz +53.1 ciz +6.9 | h3 dz +2.9 matchz -3.4 ciz -0.7
+L 2 h0 dz -0.7 matchz +13.0 ciz +7.6 | h1 dz -6.0 matchz +134.6 ciz -12.8 | h2 dz +1.6 matchz +0.0 ciz -4.4 | h3 dz -0.9 matchz -20.2 ciz -2.0
+L 3 h0 dz -2.1 matchz -161.3 ciz -17.2 | h1 dz +0.8 matchz -64.3 ciz +9.3 | h2 dz +0.6 matchz +74.5 ciz +31.5 | h3 dz +1.1 matchz +225.0 ciz -5.4
+L 4 h0 dz +0.7 matchz +17.2 ciz +0.2 | h1 dz -2.0 matchz -37.3 ciz +4.4 | h2 dz +0.4 matchz -10.3 ciz -1.3 | h3 dz -0.8 matchz +14.7 ciz -4.1
+L 5 h0 dz +8.9 matchz +87.0 ciz +5.2 | h1 dz +2.2 matchz +157.0 ciz +1.5 | h2 dz -1.7 matchz +91.0 ciz +6.3 | h3 dz -8.0 matchz +120.8 ciz -6.6
+L 6 h0 dz -4.7 matchz +120.6 ciz +39.3 | h1 dz +6.3 matchz -44.6 ciz -40.6 | h2 dz +0.2 matchz -16.2 ciz +65.8 | h3 dz -0.7 matchz +29.6 ciz +35.6
+L 7 h0 dz +2.0 matchz +100.2 ciz +79.3 | h1 dz +8.0 matchz +116.4 ciz -94.2 | h2 dz -10.8 matchz +59.7 ciz +50.7 | h3 dz -0.7 matchz +4.0 ciz +48.7
+L 8 h0 dz -4.0 matchz +98.6 ciz -82.1 | h1 dz -2.2 matchz +103.5 ciz +58.6 | h2 dz -1.2 matchz -56.6 ciz +90.9 | h3 dz +0.9 matchz -56.2 ciz +22.4
+L 9 h0 dz -2.4 matchz +45.8 ciz +23.5 | h1 dz +4.4 matchz +100.6 ciz -81.9 | h2 dz +0.4 matchz +64.8 ciz +101.3 | h3 dz +6.5 matchz +88.7 ciz +43.6
+L10 h0 dz -7.5 matchz +49.6 ciz +43.8 | h1 dz +9.6 matchz -2.5 ciz +7.0 | h2 dz -4.7 matchz +101.4 ciz +42.0 | h3 dz -3.1 matchz +84.6 ciz -11.2
+L11 h0 dz -2.6 matchz +14.1 ciz +1.7 | h1 dz +2.6 matchz +18.7 ciz +38.7 | h2 dz -5.1 matchz -36.4 ciz +4.5 | h3 dz +7.7 matchz -13.7 ciz -7.5
+L12 h0 dz -3.5 matchz +42.6 ciz -4.0 | h1 dz +2.5 matchz +51.5 ciz +1.1 | h2 dz +5.5 matchz +57.5 ciz +6.3 | h3 dz +0.4 matchz +26.5 ciz +5.3
+L13 h0 dz -1.1 matchz +32.1 ciz +6.7 | h1 dz +9.0 matchz +21.2 ciz +11.4 | h2 dz -7.6 matchz +30.2 ciz +24.8 | h3 dz -2.9 matchz +86.1 ciz -0.7
+L14 h0 dz -3.6 matchz +19.5 ciz -3.8 | h1 dz +2.4 matchz +25.8 ciz +40.5 | h2 dz +3.8 matchz +42.9 ciz +12.9 | h3 dz +11.0 matchz +51.1 ciz +6.7
+L15 h0 dz -3.4 matchz +16.5 ciz +36.3 | h1 dz +5.9 matchz +109.5 ciz -58.2 | h2 dz -1.3 matchz +87.5 ciz +39.1 | h3 dz -0.9 matchz +105.9 ciz +41.5
+L16 h0 dz +3.3 matchz +45.4 ciz +5.4 | h1 dz +6.7 matchz +8.6 ciz +14.9 | h2 dz -9.9 matchz +60.9 ciz +29.0 | h3 dz -4.9 matchz +78.4 ciz +3.6
+L17 h0 dz +3.9 matchz +81.9 ciz +8.5 | h1 dz +14.4 matchz +102.7 ciz +65.3 | h2 dz +0.2 matchz +97.9 ciz +0.6 | h3 dz +2.6 matchz +80.9 ciz -4.1
+copy+match heads: [(0, 3, np.float64(1.4)), (1, 2, np.float64(5.5)), (2, 0, np.float64(-0.7)), (3, 2, np.float64(0.6)), (5, 0, np.float64(8.9)), (5, 2, np.float64(-1.7)), (6, 0, np.float64(-4.7)), (6, 3, np.float64(-0.7)), (7, 0, np.float64(2.0)), (7, 2, np.float64(-10.8)), (7, 3, np.float64(-0.7)), (8, 1, np.float64(-2.2)), (9, 0, np.float64(-2.4)), (9, 2, np.float64(0.4)), (9, 3, np.float64(6.5)), (10, 0, np.float64(-7.5)), (10, 2, np.float64(-4.7)), (11, 1, np.float64(2.6)), (12, 2, np.float64(5.5)), (12, 3, np.float64(0.4)), (13, 0, np.float64(-1.1)), (13, 1, np.float64(9.0)), (13, 2, np.float64(-7.6)), (14, 1, np.float64(2.4)), (14, 2, np.float64(3.8)), (14, 3, np.float64(11.0)), (15, 0, np.float64(-3.4)), (15, 2, np.float64(-1.3)), (15, 3, np.float64(-0.9)), (16, 0, np.float64(3.3)), (16, 1, np.float64(6.7)), (16, 2, np.float64(-9.9)), (16, 3, np.float64(-4.9)), (17, 0, np.float64(3.9)), (17, 1, np.float64(14.4))] sum dz 22.902314553847233 n 35
+supp+match heads: [(0, 1, np.float64(1.8)), (2, 1, np.float64(-6.0)), (3, 3, np.float64(1.1)), (4, 3, np.float64(-0.8)), (5, 3, np.float64(-8.0)), (7, 1, np.float64(8.0)), (8, 0, np.float64(-4.0)), (9, 1, np.float64(4.4)), (10, 3, np.float64(-3.1)), (12, 0, np.float64(-3.5)), (14, 0, np.float64(-3.6)), (15, 1, np.float64(5.9)), (17, 3, np.float64(2.6))] sum dz -5.356444035551881 n 13
+corr(dz, ciz) over heads with matchz>3: -0.13023047328226234  all: -0.15361988286209802
+
+```

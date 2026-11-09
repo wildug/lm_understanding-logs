@@ -1,0 +1,128 @@
+OUTPUT of run 11 of at most 20:
+```
+layer head  relDq  relDQK  QK_E1  relDOV relDO
+L 0H0  0.0064 0.0138 0.438 0.0080 0.0054
+L 0H1  0.0073 0.0103 0.219 0.0113 0.0082
+L 0H2  0.0058 0.0074 0.169 0.0112 0.0080
+L 0H3  0.0055 0.0109 0.266 0.0078 0.0050
+L 1H0  0.0060 0.0113 0.218 0.0132 0.0107
+L 1H1  0.0074 0.0110 0.199 0.0120 0.0097
+L 1H2  0.0057 0.0138 0.167 0.0123 0.0113
+L 1H3  0.0064 0.0105 0.150 0.0109 0.0085
+L 2H0  0.0061 0.0108 0.151 0.0104 0.0070
+L 2H1  0.0060 0.0088 0.172 0.0104 0.0075
+L 2H2  0.0075 0.0123 0.186 0.0091 0.0071
+L 2H3  0.0066 0.0134 0.139 0.0130 0.0111
+L 3H0  0.0073 0.0097 0.210 0.0116 0.0095
+L 3H1  0.0063 0.0181 0.120 0.0140 0.0117
+L 3H2  0.0065 0.0131 0.152 0.0135 0.0108
+L 3H3  0.0068 0.0065 0.175 0.0199 0.0172
+L 4H0  0.0073 0.0146 0.241 0.0166 0.0135
+L 4H1  0.0067 0.0186 0.150 0.0180 0.0145
+L 4H2  0.0062 0.0149 0.168 0.0144 0.0120
+L 4H3  0.0068 0.0131 0.180 0.0106 0.0083
+L 5H0  0.0060 0.0215 0.216 0.0095 0.0065
+L 5H1  0.0076 0.0144 0.242 0.0114 0.0083
+L 5H2  0.0065 0.0179 0.215 0.0125 0.0083
+L 5H3  0.0061 0.0236 0.198 0.0142 0.0095
+L 6H0  0.0074 0.0150 0.179 0.0116 0.0084
+L 6H1  0.0073 0.0169 0.185 0.0097 0.0066
+L 6H2  0.0065 0.0240 0.197 0.0126 0.0096
+L 6H3  0.0073 0.0167 0.179 0.0113 0.0083
+L 7H0  0.0069 0.0135 0.163 0.0127 0.0097
+L 7H1  0.0075 0.0171 0.157 0.0093 0.0054
+L 7H2  0.0075 0.0149 0.174 0.0109 0.0089
+L 7H3  0.0066 0.0223 0.205 0.0149 0.0120
+L 8H0  0.0064 0.0127 0.167 0.0118 0.0079
+L 8H1  0.0068 0.0124 0.154 0.0131 0.0105
+L 8H2  0.0068 0.0173 0.134 0.0152 0.0128
+L 8H3  0.0072 0.0141 0.159 0.0112 0.0087
+L 9H0  0.0081 0.0200 0.191 0.0121 0.0079
+L 9H1  0.0079 0.0148 0.146 0.0090 0.0058
+L 9H2  0.0064 0.0199 0.228 0.0116 0.0087
+L 9H3  0.0080 0.0136 0.234 0.0126 0.0098
+L10H0  0.0077 0.0238 0.188 0.0114 0.0071
+L10H1  0.0065 0.0315 0.174 0.0109 0.0076
+L10H2  0.0086 0.0114 0.235 0.0130 0.0078
+L10H3  0.0075 0.0196 0.311 0.0085 0.0059
+L11H0  0.0060 0.0460 0.251 0.0118 0.0077
+L11H1  0.0071 0.0439 0.399 0.0129 0.0094
+L11H2  0.0078 0.0179 0.216 0.0092 0.0061
+L11H3  0.0074 0.0256 0.209 0.0083 0.0055
+L12H0  0.0076 0.0299 0.334 0.0119 0.0074
+L12H1  0.0078 0.0230 0.348 0.0113 0.0081
+L12H2  0.0074 0.0291 0.306 0.0093 0.0068
+L12H3  0.0083 0.0298 0.387 0.0130 0.0077
+L13H0  0.0069 0.0153 0.245 0.0123 0.0092
+L13H1  0.0065 0.0237 0.348 0.0134 0.0101
+L13H2  0.0064 0.0230 0.300 0.0126 0.0097
+L13H3  0.0085 0.0141 0.271 0.0111 0.0085
+L14H0  0.0060 0.0173 0.354 0.0083 0.0072
+L14H1  0.0070 0.0263 0.383 0.0093 0.0060
+L14H2  0.0074 0.0211 0.443 0.0114 0.0072
+L14H3  0.0071 0.0251 0.551 0.0091 0.0076
+L15H0  0.0073 0.0222 0.287 0.0105 0.0077
+L15H1  0.0079 0.0132 0.167 0.0116 0.0064
+L15H2  0.0069 0.0181 0.195 0.0130 0.0090
+L15H3  0.0072 0.0129 0.204 0.0115 0.0086
+L16H0  0.0069 0.0170 0.235 0.0150 0.0108
+L16H1  0.0077 0.0188 0.306 0.0167 0.0121
+L16H2  0.0071 0.0170 0.259 0.0127 0.0096
+L16H3  0.0067 0.0114 0.220 0.0167 0.0126
+L17H0  0.0065 0.0177 0.254 0.0086 0.0063
+L17H1  0.0068 0.0226 0.381 0.0120 0.0084
+L17H2  0.0087 0.0105 0.306 0.0100 0.0073
+L17H3  0.0066 0.0158 0.427 0.0104 0.0094
+top by relDQK: [('L11H0', np.float32(0.046)), ('L11H1', np.float32(0.0439)), ('L10H1', np.float32(0.0315)), ('L12H0', np.float32(0.0299)), ('L12H3', np.float32(0.0298)), ('L12H2', np.float32(0.0291)), ('L14H1', np.float32(0.0263)), ('L11H3', np.float32(0.0256)), ('L14H3', np.float32(0.0251)), ('L6H2', np.float32(0.024)), ('L10H0', np.float32(0.0238)), ('L13H1', np.float32(0.0237)), ('L5H3', np.float32(0.0236)), ('L13H2', np.float32(0.023))]
+
+L9 dQ sv0=0.128 sv1=0.069 head-share of u0=[np.float32(0.407), np.float32(0.162), np.float32(0.151), np.float32(0.281)]
+ sv0 (head 0) query+ [' tembok', ' konuda', ' EBR', ' querido', ' suasana', ' Bich', ' cvec', ' documental', ' ordena', 'jev']
+        query- [' three', '3', ' four', '4', 'three', '5', ' six', ' greater', ' five', ' education']
+        key+   [' cump', ' engend', ' Seah', ' CONFIG', 'Screens', ' Discipl', ' Bucc', ' italic', ' Macri', ' Mudd']
+        key-   [' main', ' family', ' center', ' widow', ' store', ' stores', ' non', ' Lat', ' and', ' O']
+ sv1 (head 3) query+ ['9', '0', '2', ' aplicando', '8', '7', '1', 'nament', 'etic', 'ann']
+        query- [' Card', ' Vell', 'depend', ' kys', ' inherently', ' louder', 'Customers', ' Fleur', ' fleur', ' Chatter']
+        key+   [' bin', 'Bin', ' Bin', 'iba', ' trust', ' father', ' Ba', ' flight', ' Adam', ' Bitcoin']
+        key-   [' Rajput', 'lind', 'ujo', ' persyaratan', 'cional', ' cualquiera', 'UREG', 'quina', 'unjuk', ' solicitar']
+
+L10 dQ sv0=0.122 sv1=0.068 head-share of u0=[np.float32(0.205), np.float32(0.058), np.float32(0.498), np.float32(0.239)]
+ sv0 (head 2) query+ ['4', '3', '5', '6', '7', '8', '0', '9', '2', '1']
+        query- ['Mine', ' Lordships', 'BSData', ' SII', 'lend', ' articul', ' utveck', ' Sadly', ' tailoring', ' ripen']
+        key+   [' weiteren', ' Mathews', 'cii', '0', ' razy', ' finalement', '5', ' maiores', '6', 'pei']
+        key-   [' designs', 'condition', ' adhes', ' mucosa', 'gericht', ' Procedure', ' Condition', ' procedure', 'hashtag', ' resembles']
+ sv1 (head 2) query+ [' sehr', ' longo', ' zeer', 'mph', ' diplom', ' admon', ' storied', ' Sutton', ' Verteid', '0']
+        query- [' diapers', ' grin', ' retinopathy', ' rejoice', ' consumables', 'outs', 'keny', 'performed', ' rags', 'Assemblies']
+        key+   ['7', '5', '8', '6', '4', '9', '3', ' makeSound', '0', ' creativo']
+        key-   [' both', ' prices', ' there', 'issuer', 'both', ' ophthalm', 'binoculars', ' issuers', ' audiences', ' implications']
+
+L12 dQ sv0=0.110 sv1=0.087 head-share of u0=[np.float32(0.318), np.float32(0.236), np.float32(0.089), np.float32(0.358)]
+ sv0 (head 3) query+ ['3', '4', '9', '7', '6', '5', '8', '1', '2', '0']
+        query- [' Cote', ' Wash', ' Hague', ' toot', 'Paris', ' Walla', ' apna', ' Desert', ' Provence', ' Hawai']
+        key+   ['aps', 'ese', ' unittest', ' melhores', ' valmist', 'old', 'ulier', 'cek', ' Lauf', 'ogy']
+        key-   [' emits', ' Mastercard', ' catalytic', ' MasterCard', ' Generated', ' transmitters', ' trafficking', 'AsyncKeyState', ' prostitution', ' philanth']
+ sv1 (head 3) query+ [' indywidual', 'iebel', ' viaje', ' impresionante', ' poderos', ' sucede', 'ylation', ' longo', 'hoog', ' poseen']
+        query- ['lucent', ' shores', ' tenement', 'rikt', 'kirche', ' oreilles', ' contaminated', ' Play', ' CAND', ' playgrounds']
+        key+   ['7', '8', '6', '5', '4', '9', '3', '0', '2', '1']
+        key-   ['payer', ' reembol', ' nahin', ' SUBSCRIBE', ' subcontractors', ' defray', 'agements', ' taxpayers', 'seeker', ' aas']
+
+L5 dQ sv0=0.073 sv1=0.066 head-share of u0=[np.float32(0.11), np.float32(0.508), np.float32(0.242), np.float32(0.14)]
+ sv0 (head 1) query+ [' E', ' hydrogen', ' R', ' mobile', ' battery', ' Android', ' G', ' Meng', ' ebook', 'Sa']
+        query- [' tinc', ' Cip', 'ipy', 'ipan', 'utip', 'usion', 'ipio', 'upy', ' Lupin', 'cun']
+        key+   [' Buckeye', ' Hul', ' Minority', ' Hee', ' Alba', ' Ey', ' Corne', 'esha', 'ipe', 'ata']
+        key-   ['tsd', ' MRD', 'artz', 'Dick', ' Madd', ' GD', ' Mard', ' Wass', 'RDF', 'dick']
+ sv1 (head 1) query+ ['7', '8', 'atoi', '4', '5', 'zip', ' zip', 'PA', ' week', 'Kath']
+        query- [' Demir', ' Gibbons', ' Gober', ' Gomes', ' bungal', ' ambiental', ' jakim', ' modals', ' Tread', ' Cog']
+        key+   [' Beng', ' Ph', 'Ph', 'pe', ' Hackett', ' Pott', ' Php', ' Pe', ' chama', 'AFD']
+        key-   [' Kylie', ' dairy', 'LAR', ' DAIRY', ' Dairy', ' brownies', ' deodorant', ' garlic', ' skate', 'Dairy']
+
+L11 dQ sv0=0.091 sv1=0.071 head-share of u0=[np.float32(0.176), np.float32(0.172), np.float32(0.408), np.float32(0.244)]
+ sv0 (head 2) query+ ['7', '3', '4', '5', '9', '8', '6', '1', '2', ' imani']
+        query- [' mRNAs', ' Cote', 'roir', ' Protocol', ' CVD', ' Pebble', ' apni', 'Protocol', 'Talk', 'opts']
+        key+   [' reliefs', ' hypersurface', ' Maximus', ' exoskeleton', ' Dispute', ' rostrum', 'Penis', ' Flies', 'Backward', ' Vessel']
+        key-   ['8', '7', '6', '5', '4', '9', '3', '1', '0', ' betrokken']
+ sv1 (head 3) query+ [' indywidual', ' zeer', ' amic', ' sehr', ' acert', ' uda', ' largos', ' anglais', ' belangrijk', ' hijo']
+        query- ['estim', ' parades', 'jol', 'ables', ' progress', ' jub', 'progress', ' journals', ' Reprodu', 'ordering']
+        key+   [' reliefs', ' Exped', ' Investor', 'TabIndex', ' Vessel', ' systematics', 'justify', ' Align', ' Versions', ' Upgrade']
+        key-   ['7', '8', '9', '5', '6', '4', '3', '0', '1', '2']
+
+```

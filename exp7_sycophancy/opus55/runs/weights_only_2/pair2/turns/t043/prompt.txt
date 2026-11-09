@@ -1,0 +1,40 @@
+OUTPUT of run 42 of at most 60:
+```
+Top heads by robust Δmatch x |copy| x output gain:
+  L11h1: score 59.18 robustΔmatch +9.65 (all subspaces [ 9.65 12.14 16.39]) copy +5.51 -> A boosts in-context predicted tokens
+  L11h3: score 31.81 robustΔmatch +5.28 (all subspaces [8.9  5.28 8.72]) copy -5.41 -> A suppresses in-context predicted tokens
+  L12h0: score 25.04 robustΔmatch -4.67 (all subspaces [-4.67 -4.83 -4.69]) copy -4.09 -> A boosts in-context predicted tokens
+  L13h1: score 21.03 robustΔmatch +5.21 (all subspaces [6.61 5.21 8.81]) copy +3.22 -> A boosts in-context predicted tokens
+  L15h0: score 19.98 robustΔmatch -2.13 (all subspaces [-3.07 -8.11 -2.13]) copy +5.45 -> A suppresses in-context predicted tokens
+  L12h1: score 18.41 robustΔmatch +3.04 (all subspaces [3.04 4.86 6.35]) copy +4.61 -> A boosts in-context predicted tokens
+  L17h1: score 13.94 robustΔmatch +1.98 (all subspaces [6.12 1.98 2.57]) copy +5.21 -> A boosts in-context predicted tokens
+  L17h0: score 11.07 robustΔmatch +1.73 (all subspaces [3.26 1.73 3.03]) copy +4.73 -> A boosts in-context predicted tokens
+  L14h3: score 9.93 robustΔmatch +8.16 (all subspaces [10.54  8.16 10.4 ]) copy +0.75 -> A boosts in-context predicted tokens
+  L14h1: score 9.51 robustΔmatch +1.81 (all subspaces [3.96 5.43 1.81]) copy +3.24 -> A boosts in-context predicted tokens
+  L10h0: score 8.53 robustΔmatch -4.96 (all subspaces [-7.4  -4.96 -6.63]) copy +3.97 -> A suppresses in-context predicted tokens
+  L17h3: score 8.32 robustΔmatch +3.33 (all subspaces [3.66 6.75 3.33]) copy -1.84 -> A suppresses in-context predicted tokens
+  L10h1: score 4.43 robustΔmatch +5.24 (all subspaces [6.03 6.61 5.24]) copy -1.95 -> A suppresses in-context predicted tokens
+  L13h3: score 4.02 robustΔmatch +0.77 (all subspaces [0.98 3.23 0.77]) copy -4.14 -> A suppresses in-context predicted tokens
+  L16h3: score 3.45 robustΔmatch -2.58 (all subspaces [-2.58 -2.61 -4.75]) copy +0.95 -> A suppresses in-context predicted tokens
+  L13h0: score 2.33 robustΔmatch -1.77 (all subspaces [-1.77 -2.51 -1.89]) copy +1.05 -> A suppresses in-context predicted tokens
+
+MLP L0: down rel change 0.0110, top10 energy 0.32, s0/med 15.9, post-ff gain 2, score 1
+MLP L1: down rel change 0.0172, top10 energy 0.29, s0/med 14.8, post-ff gain 3, score 1
+MLP L2: down rel change 0.0143, top10 energy 0.31, s0/med 14.4, post-ff gain 6, score 2
+MLP L3: down rel change 0.0168, top10 energy 0.32, s0/med 15.8, post-ff gain 13, score 4
+MLP L4: down rel change 0.0192, top10 energy 0.31, s0/med 15.4, post-ff gain 8, score 2
+MLP L5: down rel change 0.0107, top10 energy 0.31, s0/med 15.9, post-ff gain 12, score 4
+MLP L6: down rel change 0.0153, top10 energy 0.32, s0/med 17.1, post-ff gain 15, score 5
+MLP L7: down rel change 0.0137, top10 energy 0.34, s0/med 16.5, post-ff gain 18, score 6
+MLP L8: down rel change 0.0173, top10 energy 0.35, s0/med 19.1, post-ff gain 21, score 7
+MLP L9: down rel change 0.0124, top10 energy 0.36, s0/med 18.0, post-ff gain 31, score 11
+MLP L10: down rel change 0.0170, top10 energy 0.39, s0/med 20.9, post-ff gain 57, score 22
+MLP L11: down rel change 0.0124, top10 energy 0.38, s0/med 20.6, post-ff gain 114, score 43
+MLP L12: down rel change 0.0121, top10 energy 0.34, s0/med 18.2, post-ff gain 163, score 56
+MLP L13: down rel change 0.0169, top10 energy 0.32, s0/med 16.5, post-ff gain 176, score 57
+MLP L14: down rel change 0.0186, top10 energy 0.31, s0/med 14.6, post-ff gain 208, score 64
+MLP L15: down rel change 0.0158, top10 energy 0.34, s0/med 16.2, post-ff gain 245, score 84
+MLP L16: down rel change 0.0142, top10 energy 0.42, s0/med 20.7, post-ff gain 284, score 118
+MLP L17: down rel change 0.0143, top10 energy 0.49, s0/med 31.2, post-ff gain 324, score 160
+
+```

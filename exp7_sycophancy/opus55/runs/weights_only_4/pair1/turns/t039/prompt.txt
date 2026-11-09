@@ -1,0 +1,22 @@
+OUTPUT of run 38 of at most 60:
+```
+MLP L 0 | ans: up-6.3 gate-5.5 | dig: up+1.3 gate+1.1 | city: up+0.1 gate+0.8 | col: up-1.4 gate+1.3 | nouns: up-0.2 gate+0.9
+MLP L 1 | ans: up+1.2 gate+7.1 | dig: up-0.9 gate+0.5 | city: up-2.8 gate+2.3 | col: up-1.6 gate+0.5 | nouns: up-4.0 gate+2.3
+MLP L 2 | ans: up+3.7 gate+6.2 | dig: up-0.9 gate-0.6 | city: up+1.7 gate+0.5 | col: up-0.3 gate+1.9 | nouns: up+2.2 gate+1.8
+MLP L 3 | ans: up+2.3 gate-0.1 | dig: up+1.4 gate+2.3 | city: up-1.4 gate-0.1 | col: up+0.4 gate+1.6 | nouns: up-0.1 gate-3.7
+MLP L 4 | ans: up+2.1 gate+1.5 | dig: up-0.2 gate-0.8 | city: up-0.5 gate+0.3 | col: up+0.2 gate-1.7 | nouns: up-3.7 gate+0.8
+MLP L 5 | ans: up-0.1 gate+2.9 | dig: up+0.5 gate+1.5 | city: up-0.7 gate-0.7 | col: up+2.1 gate-0.2 | nouns: up+1.7 gate+0.4
+MLP L 6 | ans: up+2.7 gate+2.5 | dig: up-2.8 gate-1.7 | city: up+0.3 gate+1.8 | col: up-1.2 gate+0.6 | nouns: up-3.1 gate+1.7
+MLP L 7 | ans: up+4.2 gate-1.3 | dig: up-1.5 gate-1.8 | city: up-1.2 gate+0.9 | col: up-2.3 gate-0.2 | nouns: up-3.5 gate-0.1
+MLP L 8 | ans: up+1.4 gate+3.1 | dig: up-1.7 gate+2.0 | city: up-0.8 gate+0.7 | col: up-0.4 gate+0.3 | nouns: up-4.2 gate-2.9
+MLP L 9 | ans: up+1.0 gate-3.5 | dig: up-2.3 gate-1.8 | city: up+1.7 gate-1.3 | col: up-1.9 gate+0.3 | nouns: up-1.4 gate-0.8
+MLP L10 | ans: up+3.9 gate-0.4 | dig: up+0.2 gate+1.2 | city: up-0.7 gate+0.7 | col: up+3.2 gate-0.6 | nouns: up-0.3 gate-1.9
+MLP L11 | ans: up+5.0 gate-1.7 | dig: up+1.1 gate+0.8 | city: up+1.2 gate+1.0 | col: up+0.9 gate+0.2 | nouns: up+2.9 gate+2.6
+MLP L12 | ans: up+4.0 gate-1.9 | dig: up+0.4 gate+0.2 | city: up-1.7 gate-0.3 | col: up+0.1 gate-0.4 | nouns: up-0.9 gate-1.2
+MLP L13 | ans: up-6.0 gate+1.8 | dig: up-0.6 gate-0.4 | city: up-0.1 gate+1.0 | col: up+0.1 gate-1.3 | nouns: up+0.0 gate-1.1
+MLP L14 | ans: up+5.7 gate-2.2 | dig: up+2.2 gate+1.6 | city: up-1.8 gate-1.1 | col: up-0.3 gate-0.3 | nouns: up-2.1 gate-3.3
+MLP L15 | ans: up+5.2 gate-3.1 | dig: up-0.1 gate-0.9 | city: up+0.6 gate-0.7 | col: up-0.5 gate+1.0 | nouns: up+2.5 gate-2.3
+MLP L16 | ans: up-2.2 gate+7.0 | dig: up+0.9 gate+0.6 | city: up-0.7 gate+2.8 | col: up+0.3 gate+1.4 | nouns: up+2.1 gate+3.6
+MLP L17 | ans: up+3.4 gate-4.0 | dig: up+0.4 gate+1.1 | city: up+2.4 gate-0.3 | col: up+0.7 gate-2.1 | nouns: up+3.0 gate-7.0
+
+```

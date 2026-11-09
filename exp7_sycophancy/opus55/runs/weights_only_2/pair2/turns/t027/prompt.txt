@@ -1,0 +1,41 @@
+OUTPUT of run 26 of at most 60:
+```
+L9h0 OVcopy=+2.81 match=-1.28 (null sd 0.14) net=-1.28
+L9h1 OVcopy=-4.97 match=+2.02 (null sd 0.16) net=-2.02
+L9h2 OVcopy=+4.99 match=+0.52 (null sd 0.13) net=+0.52
+L9h3 OVcopy=+3.48 match=+0.14 (null sd 0.16) net=+0.14
+L10h0 OVcopy=+3.97 match=-3.60 (null sd 0.13) net=-3.60
+L10h1 OVcopy=-1.95 match=+0.54 (null sd 0.14) net=-0.54
+L10h2 OVcopy=+4.74 match=-3.29 (null sd 0.14) net=-3.29
+L10h3 OVcopy=-2.15 match=-1.23 (null sd 0.17) net=+1.23
+L11h0 OVcopy=-1.10 match=+0.27 (null sd 0.10) net=-0.27
+L11h1 OVcopy=+5.51 match=+0.10 (null sd 0.12) net=+0.10
+L11h2 OVcopy=+5.31 match=-1.87 (null sd 0.14) net=-1.87
+L11h3 OVcopy=-5.41 match=+0.26 (null sd 0.14) net=-0.26
+L12h0 OVcopy=-4.09 match=+2.17 (null sd 0.18) net=-2.17
+L12h1 OVcopy=+4.61 match=+0.48 (null sd 0.15) net=+0.48
+L12h2 OVcopy=+5.12 match=-1.79 (null sd 0.15) net=-1.79
+L12h3 OVcopy=+5.17 match=-0.31 (null sd 0.13) net=-0.31
+L13h0 OVcopy=+1.05 match=-0.75 (null sd 0.10) net=-0.75
+L13h1 OVcopy=+3.22 match=+2.90 (null sd 0.10) net=+2.90
+L13h2 OVcopy=+3.32 match=-1.48 (null sd 0.12) net=-1.48
+L13h3 OVcopy=-4.14 match=-2.15 (null sd 0.10) net=+2.15
+L14h0 OVcopy=-0.79 match=-0.12 (null sd 0.11) net=+0.12
+L14h1 OVcopy=+3.24 match=-1.67 (null sd 0.10) net=-1.67
+L14h2 OVcopy=+1.51 match=+0.66 (null sd 0.09) net=+0.66
+L14h3 OVcopy=+0.75 match=+1.23 (null sd 0.13) net=+1.23
+L15h0 OVcopy=+5.45 match=-0.50 (null sd 0.10) net=-0.50
+L15h1 OVcopy=-5.44 match=+0.69 (null sd 0.16) net=-0.69
+L15h2 OVcopy=+2.63 match=+0.98 (null sd 0.15) net=+0.98
+L15h3 OVcopy=+5.35 match=+0.63 (null sd 0.15) net=+0.63
+L16h0 OVcopy=-0.89 match=+2.21 (null sd 0.11) net=-2.21
+L16h1 OVcopy=+2.28 match=+2.10 (null sd 0.10) net=+2.10
+L16h2 OVcopy=+2.70 match=+0.03 (null sd 0.10) net=+0.03
+L16h3 OVcopy=+0.95 match=-0.58 (null sd 0.11) net=-0.58
+L17h0 OVcopy=+4.73 match=+3.06 (null sd 0.12) net=+3.06
+L17h1 OVcopy=+5.21 match=+3.40 (null sd 0.11) net=+3.40
+L17h2 OVcopy=-4.41 match=-3.06 (null sd 0.13) net=+3.06
+L17h3 OVcopy=-1.84 match=+2.72 (null sd 0.11) net=-2.72
+TOTAL net -5.22; null mean -0.82 sd 1.12
+
+```

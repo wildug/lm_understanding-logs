@@ -1,0 +1,25 @@
+OUTPUT of run 30 of at most 60:
+```
+[copy] weighted net effect per layer: L0:-0 L1:+26 L2:-16 L3:-9 L4:+12 L5:-3 L6:+15 L7:-23 L8:-11 L9:-28 L10:-41 L11:-15 L12:+86 L13:+7 L14:+25 L15:-13 L16:-8 L17:+40
+     layers 0-4: +12.9
+     layers 5-8: -22.0
+     layers 9-12: +2.0
+     layers 13-16: +10.6
+     layers 17-17: +39.8
+     TOTAL +43.3
+[L0reads] weighted net effect per layer: L0:+0 L1:+10 L2:-1 L3:-3 L4:+0 L5:+0 L6:+5 L7:-31 L8:-17 L9:-44 L10:-15 L11:+45 L12:+50 L13:-3 L14:+24 L15:-23 L16:-6 L17:+6
+     layers 0-4: +6.0
+     layers 5-8: -42.9
+     layers 9-12: +37.1
+     layers 13-16: -7.7
+     layers 17-17: +6.1
+     TOTAL -1.4
+[L17writes] weighted net effect per layer: L0:-1 L1:+4 L2:-1 L3:-6 L4:-1 L5:+1 L6:-11 L7:-37 L8:-15 L9:-22 L10:-16 L11:+52 L12:+35 L13:+14 L14:+9 L15:-26 L16:-7 L17:+18
+     layers 0-4: -3.8
+     layers 5-8: -61.3
+     layers 9-12: +48.1
+     layers 13-16: -10.0
+     layers 17-17: +17.5
+     TOTAL -9.5
+
+```

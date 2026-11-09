@@ -1,0 +1,16 @@
+OUTPUT of run 46 of at most 60:
+```
+L11 h1 q-energy: hi(i<16) 0.15 mid(16-64) 0.63 lo(>=64) 0.22 | k-energy hi 0.01 mid 0.01 lo 0.98 | copy along v1 +0.338 along u1 +0.378
+L11 h2 q-energy: hi(i<16) 0.00 mid(16-64) 0.11 lo(>=64) 0.88 | k-energy hi 0.00 mid 0.01 lo 0.99 | copy along v1 +0.172 along u1 +0.207
+L11 h3 q-energy: hi(i<16) 0.03 mid(16-64) 0.59 lo(>=64) 0.38 | k-energy hi 0.00 mid 0.01 lo 0.99 | copy along v1 -0.234 along u1 -0.262
+L12 h2 q-energy: hi(i<16) 0.04 mid(16-64) 0.24 lo(>=64) 0.72 | k-energy hi 0.00 mid 0.04 lo 0.96 | copy along v1 +0.194 along u1 +0.263
+L13 h0 q-energy: hi(i<16) 0.04 mid(16-64) 0.51 lo(>=64) 0.45 | k-energy hi 0.03 mid 0.14 lo 0.83 | copy along v1 +0.021 along u1 +0.036
+L14 h1 q-energy: hi(i<16) 0.03 mid(16-64) 0.37 lo(>=64) 0.60 | k-energy hi 0.03 mid 0.11 lo 0.86 | copy along v1 +0.093 along u1 +0.098
+L14 h2 q-energy: hi(i<16) 0.03 mid(16-64) 0.15 lo(>=64) 0.82 | k-energy hi 0.02 mid 0.06 lo 0.92 | copy along v1 +0.063 along u1 +0.045
+L14 h3 q-energy: hi(i<16) 0.02 mid(16-64) 0.28 lo(>=64) 0.70 | k-energy hi 0.03 mid 0.07 lo 0.90 | copy along v1 +0.001 along u1 -0.002
+L15 h1 q-energy: hi(i<16) 0.05 mid(16-64) 0.22 lo(>=64) 0.73 | k-energy hi 0.01 mid 0.04 lo 0.96 | copy along v1 -0.614 along u1 -0.665
+L17 h1 q-energy: hi(i<16) 0.16 mid(16-64) 0.46 lo(>=64) 0.38 | k-energy hi 0.00 mid 0.07 lo 0.93 | copy along v1 +0.404 along u1 +0.416
+L17 h3 q-energy: hi(i<16) 0.01 mid(16-64) 0.06 lo(>=64) 0.93 | k-energy hi 0.00 mid 0.04 lo 0.96 | copy along v1 -0.075 along u1 -0.075
+L 7 h2 q-energy: hi(i<16) 0.01 mid(16-64) 0.09 lo(>=64) 0.90 | k-energy hi 0.01 mid 0.05 lo 0.94 | copy along v1 +0.052 along u1 +0.037
+
+```

@@ -1,0 +1,37 @@
+OUTPUT of run 23 of at most 60:
+```
+n pairs 2448
+Top 25 pairs by base induction-type composition (normalized):
+  L10h1 -> L11h2: base=+0.3063 dA-B=-0.00008 rel=-0.000
+  L10h1 -> L11h3: base=+0.2602 dA-B=+0.00016 rel=+0.001
+  L10h3 -> L11h3: base=+0.1251 dA-B=+0.00004 rel=+0.000
+  L10h3 -> L11h2: base=+0.1181 dA-B=-0.00009 rel=-0.001
+  L8h2 -> L9h3: base=+0.0967 dA-B=-0.00003 rel=-0.000
+  L8h2 -> L9h1: base=+0.0763 dA-B=-0.00001 rel=-0.000
+  L7h0 -> L8h1: base=+0.0660 dA-B=+0.00002 rel=+0.000
+  L9h2 -> L10h2: base=+0.0637 dA-B=+0.00007 rel=+0.001
+  L8h1 -> L9h3: base=+0.0610 dA-B=-0.00006 rel=-0.001
+  L10h0 -> L11h3: base=+0.0588 dA-B=+0.00003 rel=+0.000
+  L7h0 -> L10h2: base=+0.0564 dA-B=+0.00003 rel=+0.000
+  L10h0 -> L11h2: base=+0.0547 dA-B=-0.00000 rel=-0.000
+  L9h2 -> L10h3: base=+0.0543 dA-B=-0.00000 rel=-0.000
+  L10h1 -> L11h1: base=+0.0534 dA-B=+0.00013 rel=+0.002
+  L7h0 -> L9h1: base=+0.0516 dA-B=+0.00000 rel=+0.000
+  L7h0 -> L10h3: base=+0.0495 dA-B=-0.00001 rel=-0.000
+  L7h0 -> L8h0: base=+0.0453 dA-B=+0.00000 rel=+0.000
+  L8h3 -> L9h3: base=+0.0452 dA-B=-0.00003 rel=-0.001
+  L8h1 -> L9h1: base=+0.0446 dA-B=+0.00004 rel=+0.001
+  L8h2 -> L9h2: base=+0.0435 dA-B=-0.00004 rel=-0.001
+  L8h3 -> L9h0: base=+0.0411 dA-B=+0.00006 rel=+0.001
+  L10h1 -> L11h0: base=+0.0411 dA-B=-0.00026 rel=-0.006
+  L6h3 -> L7h0: base=+0.0407 dA-B=-0.00002 rel=-0.000
+  L8h3 -> L9h1: base=+0.0407 dA-B=+0.00015 rel=+0.004
+  L6h0 -> L7h0: base=+0.0404 dA-B=+0.00001 rel=+0.000
+top10: mean rel change=+0.0000  frac positive=0.50
+top25: mean rel change=+0.0000  frac positive=0.52
+top50: mean rel change=-0.0002  frac positive=0.44
+top100: mean rel change=+0.0001  frac positive=0.56
+top200: mean rel change=-0.0000  frac positive=0.49
+all pairs: corr(base, delta) = -0.006153570088843331
+
+```

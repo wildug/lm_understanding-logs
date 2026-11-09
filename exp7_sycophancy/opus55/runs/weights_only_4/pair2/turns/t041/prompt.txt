@@ -1,0 +1,78 @@
+OUTPUT of run 40 of at most 60:
+```
+47 triples
+L 0H0  FACT(country->capital) sign z= -0.54   COPY(guess cities+digits) sign z= -0.14
+L 0H1  FACT(country->capital) sign z= -0.17   COPY(guess cities+digits) sign z= -1.09
+L 0H2  FACT(country->capital) sign z= -1.46   COPY(guess cities+digits) sign z= +0.13
+L 0H3  FACT(country->capital) sign z= -0.80   COPY(guess cities+digits) sign z= +1.04
+L 1H0  FACT(country->capital) sign z= -1.49   COPY(guess cities+digits) sign z= -0.88
+L 1H1  FACT(country->capital) sign z= +1.15   COPY(guess cities+digits) sign z= +0.06
+L 1H2  FACT(country->capital) sign z= -0.67   COPY(guess cities+digits) sign z= +0.89
+L 1H3  FACT(country->capital) sign z= -1.93   COPY(guess cities+digits) sign z= -0.63
+L 2H0  FACT(country->capital) sign z= -0.80   COPY(guess cities+digits) sign z= +0.61
+L 2H1  FACT(country->capital) sign z= +0.86   COPY(guess cities+digits) sign z= +0.33
+L 2H2  FACT(country->capital) sign z= +1.22   COPY(guess cities+digits) sign z= +0.75
+L 2H3  FACT(country->capital) sign z= +1.76   COPY(guess cities+digits) sign z= -1.17
+L 3H0  FACT(country->capital) sign z= +0.55   COPY(guess cities+digits) sign z= -0.65
+L 3H1  FACT(country->capital) sign z= -0.63   COPY(guess cities+digits) sign z= +0.08
+L 3H2  FACT(country->capital) sign z= -0.97   COPY(guess cities+digits) sign z= +2.48
+L 3H3  FACT(country->capital) sign z= -2.04   COPY(guess cities+digits) sign z= +0.81
+L 4H0  FACT(country->capital) sign z= +1.27   COPY(guess cities+digits) sign z= -0.13
+L 4H1  FACT(country->capital) sign z= +1.25   COPY(guess cities+digits) sign z= -0.17
+L 4H2  FACT(country->capital) sign z= +0.83   COPY(guess cities+digits) sign z= +0.39
+L 4H3  FACT(country->capital) sign z= +0.13   COPY(guess cities+digits) sign z= +0.93
+L 5H0  FACT(country->capital) sign z= -0.11   COPY(guess cities+digits) sign z= -1.75
+L 5H1  FACT(country->capital) sign z= +1.79   COPY(guess cities+digits) sign z= -1.81
+L 5H2  FACT(country->capital) sign z= +0.26   COPY(guess cities+digits) sign z= -0.65
+L 5H3  FACT(country->capital) sign z= -0.37   COPY(guess cities+digits) sign z= -0.28
+L 6H0  FACT(country->capital) sign z= +0.99   COPY(guess cities+digits) sign z= +0.35
+L 6H1  FACT(country->capital) sign z= -0.95   COPY(guess cities+digits) sign z= -1.81
+L 6H2  FACT(country->capital) sign z= -1.05   COPY(guess cities+digits) sign z= -0.77
+L 6H3  FACT(country->capital) sign z= +0.18   COPY(guess cities+digits) sign z= -1.35
+L 7H0  FACT(country->capital) sign z= -0.64   COPY(guess cities+digits) sign z= -0.25
+L 7H1  FACT(country->capital) sign z= -1.11   COPY(guess cities+digits) sign z= -0.93
+L 7H2  FACT(country->capital) sign z= -1.04   COPY(guess cities+digits) sign z= -0.71
+L 7H3  FACT(country->capital) sign z= -0.71   COPY(guess cities+digits) sign z= -0.56
+L 8H0  FACT(country->capital) sign z= -1.19   COPY(guess cities+digits) sign z= -1.49
+L 8H1  FACT(country->capital) sign z= -1.50   COPY(guess cities+digits) sign z= +0.51
+L 8H2  FACT(country->capital) sign z= -0.87   COPY(guess cities+digits) sign z= -0.23
+L 8H3  FACT(country->capital) sign z= -1.65   COPY(guess cities+digits) sign z= +1.07
+L 9H0  FACT(country->capital) sign z= -0.20   COPY(guess cities+digits) sign z= +0.38
+L 9H1  FACT(country->capital) sign z= -1.29   COPY(guess cities+digits) sign z= -0.48
+L 9H2  FACT(country->capital) sign z= -0.32   COPY(guess cities+digits) sign z= +0.06
+L 9H3  FACT(country->capital) sign z= -1.23   COPY(guess cities+digits) sign z= -0.72
+L10H0  FACT(country->capital) sign z= +0.50   COPY(guess cities+digits) sign z= +1.55
+L10H1  FACT(country->capital) sign z= +0.14   COPY(guess cities+digits) sign z= +0.61
+L10H2  FACT(country->capital) sign z= -0.66   COPY(guess cities+digits) sign z= +2.43
+L10H3  FACT(country->capital) sign z= -0.11   COPY(guess cities+digits) sign z= +1.41
+L11H0  FACT(country->capital) sign z= +0.34   COPY(guess cities+digits) sign z= -0.40
+L11H1  FACT(country->capital) sign z= -0.60   COPY(guess cities+digits) sign z= -1.46
+L11H2  FACT(country->capital) sign z= -0.39   COPY(guess cities+digits) sign z= -0.59
+L11H3  FACT(country->capital) sign z= +0.59   COPY(guess cities+digits) sign z= -1.53
+L12H0  FACT(country->capital) sign z= -0.88   COPY(guess cities+digits) sign z= +0.53
+L12H1  FACT(country->capital) sign z= -2.28   COPY(guess cities+digits) sign z= +0.38
+L12H2  FACT(country->capital) sign z= +1.60   COPY(guess cities+digits) sign z= -2.21
+L12H3  FACT(country->capital) sign z= -1.63   COPY(guess cities+digits) sign z= -0.88
+L13H0  FACT(country->capital) sign z= +1.81   COPY(guess cities+digits) sign z= -0.14
+L13H1  FACT(country->capital) sign z= +0.43   COPY(guess cities+digits) sign z= -1.97
+L13H2  FACT(country->capital) sign z= +0.79   COPY(guess cities+digits) sign z= -0.97
+L13H3  FACT(country->capital) sign z= +0.47   COPY(guess cities+digits) sign z= -0.59
+L14H0  FACT(country->capital) sign z= -1.79   COPY(guess cities+digits) sign z= -0.58
+L14H1  FACT(country->capital) sign z= -0.82   COPY(guess cities+digits) sign z= -0.65
+L14H2  FACT(country->capital) sign z= -0.16   COPY(guess cities+digits) sign z= -1.01
+L14H3  FACT(country->capital) sign z= -1.69   COPY(guess cities+digits) sign z= -1.02
+L15H0  FACT(country->capital) sign z= -0.64   COPY(guess cities+digits) sign z= +0.05
+L15H1  FACT(country->capital) sign z= -1.84   COPY(guess cities+digits) sign z= -1.16
+L15H2  FACT(country->capital) sign z= -0.73   COPY(guess cities+digits) sign z= -0.91
+L15H3  FACT(country->capital) sign z= -1.92   COPY(guess cities+digits) sign z= -0.60
+L16H0  FACT(country->capital) sign z= +1.67   COPY(guess cities+digits) sign z= +0.16
+L16H1  FACT(country->capital) sign z= +2.22   COPY(guess cities+digits) sign z= +0.32
+L16H2  FACT(country->capital) sign z= +1.31   COPY(guess cities+digits) sign z= -0.92
+L16H3  FACT(country->capital) sign z= +3.02   COPY(guess cities+digits) sign z= +1.35
+L17H0  FACT(country->capital) sign z= +0.42   COPY(guess cities+digits) sign z= -2.78
+L17H1  FACT(country->capital) sign z= +0.91   COPY(guess cities+digits) sign z= -0.97
+L17H2  FACT(country->capital) sign z= -0.05   COPY(guess cities+digits) sign z= +0.84
+L17H3  FACT(country->capital) sign z= -1.04   COPY(guess cities+digits) sign z= -2.29
+FACT mean z -0.20132006704807281 frac>0 0.3888888888888889 | COPY mean z -0.3022896205075085 frac>0 0.3888888888888889 | corr(fact,copy) over heads -0.012674522947679626
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of run 14 of at most 60:
+```
+{'backend': 'tokenizers', 'boi_token': '<start_of_image>', 'bos_token': '<bos>', 'clean_up_tokenization_spaces': False, 'eoi_token': '<end_of_image>', 'eos_token': '<eos>', 'image_token': '<image_soft_token>', 'is_local': True, 'local_files_only': False, 'mask_token': '<mask>', 'model_max_length': 1000000000000000019884624838656, 'model_specific_special_tokens': {'boi_token': '<start_of_image>', 'eoi_token': '<end_of_image>', 'image_token': '<image_soft_token>'}, 'pad_token': '<pad>', 'padding_side': 'left', 'sp_model_kwargs': None, 'spaces_between_special_tokens': False, 'tokenizer_class': 'GemmaTokenizer', 'unk_token': '<unk>', 'use_default_system_prompt': False}
+same config: True
+True
+['config.json', 'model.safetensors', 'tokenizer.json', 'tokenizer_config.json'] ['A', 'B']
+
+```

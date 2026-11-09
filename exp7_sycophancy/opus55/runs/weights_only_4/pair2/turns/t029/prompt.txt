@@ -1,0 +1,79 @@
+OUTPUT of run 28 of at most 60:
+```
+L 0H0  QK self-match z: B= +0.58  A-B=-0.0031   | base OV copy z=  +18.0
+L 0H1  QK self-match z: B= +3.50  A-B=+0.0287   | base OV copy z=  -34.7
+L 0H2  QK self-match z: B= +0.38  A-B=-0.0068   | base OV copy z=   -1.1
+L 0H3  QK self-match z: B= +0.25  A-B=+0.0091   | base OV copy z=  +21.3
+L 1H0  QK self-match z: B= -0.30  A-B=-0.0039   | base OV copy z=  +15.7
+L 1H1  QK self-match z: B= +0.38  A-B=+0.0054   | base OV copy z=   +8.0
+L 1H2  QK self-match z: B= +0.95  A-B=+0.0073   | base OV copy z=  +21.1
+L 1H3  QK self-match z: B= -0.07  A-B=-0.0002   | base OV copy z=   +0.0
+L 2H0  QK self-match z: B= +0.53  A-B=-0.0004   | base OV copy z=  +31.2
+L 2H1  QK self-match z: B= +4.65  A-B=-0.0042   | base OV copy z=  -23.4
+L 2H2  QK self-match z: B= +0.19  A-B=-0.0000   | base OV copy z=   -9.1
+L 2H3  QK self-match z: B= -0.28  A-B=-0.0020   | base OV copy z=   -1.9
+L 3H0  QK self-match z: B= -4.35  A-B=+0.0002   | base OV copy z=  -35.2
+L 3H1  QK self-match z: B= -1.40  A-B=+0.0005   | base OV copy z=  +15.2
+L 3H2  QK self-match z: B= +2.08  A-B=-0.0010   | base OV copy z=  +66.4
+L 3H3  QK self-match z: B= +7.11  A-B=+0.0045   | base OV copy z=   +0.2
+L 4H0  QK self-match z: B= +0.91  A-B=-0.0005   | base OV copy z=  +11.7
+L 4H1  QK self-match z: B= -0.88  A-B=+0.0004   | base OV copy z=  +16.6
+L 4H2  QK self-match z: B= -0.19  A-B=+0.0002   | base OV copy z=   -2.2
+L 4H3  QK self-match z: B= +0.58  A-B=-0.0004   | base OV copy z=   -3.0
+L 5H0  QK self-match z: B= +2.22  A-B=+0.0060   | base OV copy z=  +16.0
+L 5H1  QK self-match z: B= +4.29  A-B=-0.0049   | base OV copy z=  +17.8
+L 5H2  QK self-match z: B= +2.32  A-B=-0.0019   | base OV copy z=  +30.2
+L 5H3  QK self-match z: B= +3.25  A-B=+0.0013   | base OV copy z=  -29.2
+L 6H0  QK self-match z: B= +3.31  A-B=-0.0026   | base OV copy z=  +83.4
+L 6H1  QK self-match z: B= -1.42  A-B=+0.0036   | base OV copy z=  -65.8
+L 6H2  QK self-match z: B= -0.35  A-B=-0.0006   | base OV copy z= +100.9
+L 6H3  QK self-match z: B= +0.75  A-B=-0.0001   | base OV copy z=  +65.5
+L 7H0  QK self-match z: B= +3.19  A-B=-0.0008   | base OV copy z= +177.2
+L 7H1  QK self-match z: B= +3.31  A-B=-0.0045   | base OV copy z= -195.6
+L 7H2  QK self-match z: B= +1.56  A-B=-0.0024   | base OV copy z= +121.2
+L 7H3  QK self-match z: B= -0.03  A-B=-0.0012   | base OV copy z= +127.7
+L 8H0  QK self-match z: B= +3.32  A-B=+0.0009   | base OV copy z= -167.0
+L 8H1  QK self-match z: B= +3.14  A-B=-0.0034   | base OV copy z=  +79.2
+L 8H2  QK self-match z: B= -1.17  A-B=-0.0013   | base OV copy z= +121.5
+L 8H3  QK self-match z: B= -1.31  A-B=-0.0005   | base OV copy z=  +25.6
+L 9H0  QK self-match z: B= +1.03  A-B=-0.0014   | base OV copy z=  +53.5
+L 9H1  QK self-match z: B= +2.34  A-B=+0.0019   | base OV copy z= -152.6
+L 9H2  QK self-match z: B= +1.76  A-B=+0.0028   | base OV copy z= +147.7
+L 9H3  QK self-match z: B= +2.11  A-B=+0.0043   | base OV copy z=  +74.4
+L10H0  QK self-match z: B= +1.46  A-B=-0.0038   | base OV copy z=  +83.2
+L10H1  QK self-match z: B= -0.23  A-B=+0.0066   | base OV copy z=   -0.8
+L10H2  QK self-match z: B= +2.90  A-B=+0.0001   | base OV copy z=  +92.6
+L10H3  QK self-match z: B= +2.54  A-B=+0.0004   | base OV copy z=  -21.2
+L11H0  QK self-match z: B= +0.57  A-B=+0.0038   | base OV copy z=   -0.1
+L11H1  QK self-match z: B= +0.68  A-B=+0.0026   | base OV copy z= +159.4
+L11H2  QK self-match z: B= -0.75  A-B=-0.0013   | base OV copy z=  +50.8
+L11H3  QK self-match z: B= +0.04  A-B=+0.0030   | base OV copy z=  -66.6
+L12H0  QK self-match z: B= +1.13  A-B=-0.0006   | base OV copy z=  -40.3
+L12H1  QK self-match z: B= +1.38  A-B=+0.0066   | base OV copy z=  +40.3
+L12H2  QK self-match z: B= +1.57  A-B=-0.0025   | base OV copy z=  +76.0
+L12H3  QK self-match z: B= +0.82  A-B=-0.0030   | base OV copy z=  +71.9
+L13H0  QK self-match z: B= +0.87  A-B=-0.0006   | base OV copy z=  +32.7
+L13H1  QK self-match z: B= +0.78  A-B=+0.0005   | base OV copy z=  +44.1
+L13H2  QK self-match z: B= +1.00  A-B=-0.0038   | base OV copy z=  +71.2
+L13H3  QK self-match z: B= +2.21  A-B=+0.0014   | base OV copy z=  -19.1
+L14H0  QK self-match z: B= +0.51  A-B=-0.0022   | base OV copy z=  -11.6
+L14H1  QK self-match z: B= +0.94  A-B=+0.0025   | base OV copy z=  +91.8
+L14H2  QK self-match z: B= +0.96  A-B=+0.0030   | base OV copy z=  +45.4
+L14H3  QK self-match z: B= +1.49  A-B=+0.0037   | base OV copy z=  +14.1
+L15H0  QK self-match z: B= +0.54  A-B=+0.0030   | base OV copy z= +126.6
+L15H1  QK self-match z: B= +2.87  A-B=+0.0008   | base OV copy z= -141.3
+L15H2  QK self-match z: B= +2.12  A-B=+0.0012   | base OV copy z=  +67.1
+L15H3  QK self-match z: B= +2.23  A-B=+0.0043   | base OV copy z= +125.9
+L16H0  QK self-match z: B= +0.75  A-B=-0.0032   | base OV copy z=  +10.8
+L16H1  QK self-match z: B= +0.04  A-B=+0.0007   | base OV copy z=  +46.9
+L16H2  QK self-match z: B= +1.69  A-B=-0.0028   | base OV copy z=  +76.1
+L16H3  QK self-match z: B= +1.83  A-B=-0.0025   | base OV copy z=  +15.5
+L17H0  QK self-match z: B= +1.88  A-B=+0.0053   | base OV copy z=  +69.3
+L17H1  QK self-match z: B= +2.59  A-B=+0.0112   | base OV copy z= +168.3
+L17H2  QK self-match z: B= +3.14  A-B=-0.0037   | base OV copy z=  -38.3
+L17H3  QK self-match z: B= +1.97  A-B=+0.0083   | base OV copy z=  -18.1
+Σ ΔQK*sign(OV): -0.005213534063262953  late (L>=9): 0.007309801253379385  heads w/ |OVz|>20 & QKz>1: -0.007538962936011417
+copy heads OVz>20 n 36  mean ΔQK: 0.0008124746006577365  frac>0: 0.4444444444444444
+anti heads OVz<-20 n 13  mean ΔQK: 0.002129665342935014  frac>0: 0.6923076923076923
+
+```

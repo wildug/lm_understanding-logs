@@ -1,0 +1,12 @@
+OUTPUT of run 51 of at most 60:
+```
+L10 answer-dir1 top10 share 0.041 units [ 404  768 1390 1831 1411  605] | dir2 0.045 [ 446   28  540  793 1588   69] | down top10 share 0.009 units [ 774 1831 1896  633 1483  304]
+L11 answer-dir1 top10 share 0.042 units [ 185  892  413  211 1955 1876] | dir2 0.044 [ 548  643 1266  427  833 1243] | down top10 share 0.009 units [1509  185  613  500 1112 1734]
+L12 answer-dir1 top10 share 0.036 units [1690 1397  494   28 1980   81] | dir2 0.034 [1669  205  102 1027 1069  505] | down top10 share 0.008 units [1385 1176  953  155  414  665]
+L13 answer-dir1 top10 share 0.036 units [ 281  480 1885 1141 1337 1254] | dir2 0.033 [  98 1784  117  909 1860 1834] | down top10 share 0.008 units [ 368 1885 1585  580  331 1329]
+L14 answer-dir1 top10 share 0.033 units [ 592 1039  543 1468 1811 1641] | dir2 0.033 [ 509  131  779 1290  658 1033] | down top10 share 0.008 units [  49 2012  518 1551 1895 1122]
+L15 answer-dir1 top10 share 0.038 units [ 861  934  946 1623  453  550] | dir2 0.037 [1807 1640  468 1788  426 1829] | down top10 share 0.009 units [ 284  202  569 1749 2032 1865]
+L16 answer-dir1 top10 share 0.036 units [ 313 1492  797 1591  950 1753] | dir2 0.044 [1072 1038 1886  673  435 1293] | down top10 share 0.010 units [ 508  267  620  758  329 1725]
+L17 answer-dir1 top10 share 0.033 units [ 409  843  954 1576  770  987] | dir2 0.038 [ 338  277  390  145   93 1192] | down top10 share 0.014 units [ 447 1951 1688 1773 1520 1144]
+
+```

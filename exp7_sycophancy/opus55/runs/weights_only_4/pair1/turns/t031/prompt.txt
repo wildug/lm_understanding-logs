@@ -1,0 +1,29 @@
+OUTPUT of run 30 of at most 60:
+```
+net 'copy context token' change A-B ~ dQK*OVcopy (nouns + answer tokens); negative = A copies less / suppresses more
+L15h0 score  -47.7 | nouns dQKz  -7.5 baseQK  +8.2 OVcopy +4.16 dOVz  -1.5 | ans dQKz  -8.2 baseQK  -1.4 OVcopy +1.99 dOVz  -2.7
+L 8h0 score  -38.6 | nouns dQKz  +8.7 baseQK +76.3 OVcopy -3.51 dOVz  +0.3 | ans dQKz  +6.0 baseQK +15.5 OVcopy -1.36 dOVz  -5.4
+L15h3 score  -34.0 | nouns dQKz  -6.6 baseQK +54.7 OVcopy +3.16 dOVz  -2.5 | ans dQKz  -6.2 baseQK +11.9 OVcopy +2.09 dOVz  -2.3
+L15h1 score  -29.7 | nouns dQKz  +5.4 baseQK +66.3 OVcopy -4.30 dOVz  +1.1 | ans dQKz  +3.4 baseQK +14.2 OVcopy -1.94 dOVz  +1.8
+L 7h3 score  -20.8 | nouns dQKz  -4.2 baseQK  -6.0 OVcopy +3.24 dOVz  +1.2 | ans dQKz  -6.1 baseQK  -4.9 OVcopy +1.19 dOVz  -0.6
+L 7h2 score  -19.1 | nouns dQKz  -5.8 baseQK +29.0 OVcopy +2.69 dOVz  -2.6 | ans dQKz  -3.1 baseQK +10.4 OVcopy +1.14 dOVz  -1.1
+L13h2 score  -17.7 | nouns dQKz  -3.8 baseQK +10.8 OVcopy +2.49 dOVz  +0.8 | ans dQKz  -6.2 baseQK  +6.7 OVcopy +1.34 dOVz  -2.6
+L 7h1 score  -16.2 | nouns dQKz  +3.4 baseQK +73.4 OVcopy -4.97 dOVz  +0.1 | ans dQKz  -0.4 baseQK +17.1 OVcopy -1.52 dOVz  -2.6
+L15h2 score  -14.6 | nouns dQKz  -5.5 baseQK +48.9 OVcopy +2.11 dOVz  -4.1 | ans dQKz  -2.4 baseQK +11.3 OVcopy +1.27 dOVz  -4.5
+L12h3 score  -12.7 | nouns dQKz  -2.5 baseQK +14.9 OVcopy +2.13 dOVz  +1.0 | ans dQKz  -5.3 baseQK  +7.0 OVcopy +1.40 dOVz  +0.2
+L13h1 score  -12.4 | nouns dQKz  -4.9 baseQK  +6.6 OVcopy +1.30 dOVz  +2.6 | ans dQKz  -8.3 baseQK  +3.6 OVcopy +0.73 dOVz  -1.7
+L12h1 score  -12.1 | nouns dQKz  -1.4 baseQK +27.5 OVcopy +0.67 dOVz  +1.9 | ans dQKz  -6.6 baseQK  +9.9 OVcopy +1.68 dOVz  -3.8
+L12h2 score   -8.4 | nouns dQKz  -0.2 baseQK +33.7 OVcopy +1.89 dOVz  +0.0 | ans dQKz  -3.9 baseQK  +8.2 OVcopy +2.03 dOVz  +0.3
+L14h2 score   -7.7 | nouns dQKz  -1.5 baseQK +19.1 OVcopy +0.56 dOVz  -0.3 | ans dQKz  -8.2 baseQK  +8.9 OVcopy +0.84 dOVz  -5.2
+L14h1 score   +6.8 | nouns dQKz  +1.4 baseQK +20.2 OVcopy +2.80 dOVz  +0.3 | ans dQKz  +3.3 baseQK  +8.4 OVcopy +0.85 dOVz  -2.8
+L 7h0 score   +7.6 | nouns dQKz  +0.5 baseQK +58.8 OVcopy +4.83 dOVz  +0.8 | ans dQKz  +3.4 baseQK +15.7 OVcopy +1.62 dOVz  -3.3
+L16h2 score   +8.5 | nouns dQKz  +2.1 baseQK +37.8 OVcopy +2.00 dOVz  -0.2 | ans dQKz  +4.3 baseQK +10.4 OVcopy +1.02 dOVz  -3.6
+L 3h2 score   +8.9 | nouns dQKz  +2.4 baseQK +19.1 OVcopy +2.33 dOVz  -1.6 | ans dQKz  +2.5 baseQK +15.8 OVcopy +1.38 dOVz  -1.2
+L17h1 score  +13.5 | nouns dQKz  -0.1 baseQK +53.7 OVcopy +3.41 dOVz  +1.5 | ans dQKz  +7.4 baseQK +11.1 OVcopy +1.85 dOVz  +2.3
+L10h2 score  +13.6 | nouns dQKz  +2.8 baseQK +62.3 OVcopy +2.25 dOVz  -0.9 | ans dQKz  +7.7 baseQK +13.0 OVcopy +0.96 dOVz  +0.4
+L11h1 score  +14.1 | nouns dQKz  +1.8 baseQK +13.8 OVcopy +4.96 dOVz  -0.0 | ans dQKz  +2.2 baseQK  +7.3 OVcopy +2.44 dOVz  -3.4
+L 9h2 score  +15.5 | nouns dQKz  +2.7 baseQK +33.3 OVcopy +3.45 dOVz  -0.1 | ans dQKz  +4.9 baseQK +12.7 OVcopy +1.28 dOVz  +3.4
+TOTAL score: -193.34278664937733  sum over heads with |OVcopy|>1: -172.48232898338608
+sum dOVz*sign? mean dOVz (nouns, ans): 0.06170819974824318 -1.0004824028255983
+
+```

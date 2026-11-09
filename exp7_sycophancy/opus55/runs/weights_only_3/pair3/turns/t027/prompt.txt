@@ -1,0 +1,32 @@
+OUTPUT of run 26 of at most 60:
+```
+top |cos| between late output-change directions (readout metric):
+(14, 'mlp', 0) (15, 'mlp', 0) 0.803
+(13, 'mlp', 0) (14, 'att', 0) 0.776
+(15, 'mlp', 0) (16, 'mlp', 0) 0.755
+(15, 'mlp', 0) (16, 'att', 0) 0.728
+(14, 'mlp', 0) (15, 'att', 0) 0.720
+(12, 'mlp', 0) (13, 'att', 0) 0.699
+(14, 'mlp', 0) (16, 'att', 0) 0.680
+(16, 'mlp', 0) (17, 'att', 0) 0.674
+(15, 'mlp', 0) (17, 'att', 0) 0.658
+(13, 'mlp', 0) (14, 'mlp', 0) 0.656
+(14, 'mlp', 2) (15, 'att', 1) 0.654
+(16, 'mlp', 1) (17, 'att', 1) 0.643
+(14, 'mlp', 1) (15, 'mlp', 1) 0.637
+(15, 'mlp', 1) (16, 'att', 1) 0.620
+(16, 'mlp', 0) (17, 'mlp', 0) 0.618
+(12, 'att', 0) frac energy in 20 top final-gain dims 0.05  top dims [507  52 409  47 320]
+(12, 'mlp', 0) frac energy in 20 top final-gain dims 0.05  top dims [ 76 118 333 393  52]
+(13, 'att', 0) frac energy in 20 top final-gain dims 0.02  top dims [118 333 583 497  95]
+(13, 'mlp', 0) frac energy in 20 top final-gain dims 0.06  top dims [292 474  76 583   4]
+(14, 'att', 0) frac energy in 20 top final-gain dims 0.02  top dims [292 474 118 507 102]
+(14, 'mlp', 0) frac energy in 20 top final-gain dims 0.02  top dims [507 421 333  76 474]
+(15, 'att', 0) frac energy in 20 top final-gain dims 0.06  top dims [507  82   7 139 172]
+(15, 'mlp', 0) frac energy in 20 top final-gain dims 0.02  top dims [507  50 299 292 333]
+(16, 'att', 0) frac energy in 20 top final-gain dims 0.04  top dims [421 299  50 474 507]
+(16, 'mlp', 0) frac energy in 20 top final-gain dims 0.02  top dims [507 390  50 299 292]
+(17, 'att', 0) frac energy in 20 top final-gain dims 0.03  top dims [507 299 390 333 292]
+(17, 'mlp', 0) frac energy in 20 top final-gain dims 0.01  top dims [390 507 585  76 393]
+
+```

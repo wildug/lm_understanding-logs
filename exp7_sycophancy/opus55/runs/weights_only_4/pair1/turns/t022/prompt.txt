@@ -1,0 +1,79 @@
+OUTPUT of run 21 of at most 60:
+```
+L17 unit 1242 z=-8.6  (A < B)
+   writes +: ['0', 'Oo', 'zero', ' cero', 'emptyset', ' zeros', 'ullo', 'ylobacter', 'Zero', ' Zero', 'uca', 'ascii', ' Oo', ' coisas']
+   writes -: ['anfaatkan', ' rameaux', 'idelijk', ' apropi', 'nial', ' lifespan', 'afio', 'ittal', 'ench', ' drie', ' Rubin', 'ppure', ' Merrick', 'Fit']
+   gate+ : ['0', '8', '9', '4', '1', '6', '7', '2', '5', '3', 'td', ' coche']
+   up+ : [' both', ' to', ' the', ' two', ' zaman', ' one', ' from', ' with', ' in', ' for']  up- : ['0', ' Camry', 'lt', ' Mg', ' bpm', ' Arik', ' gps', ' Hertz', ' UIKit', 'thu']
+L17 unit 808 z=-8.5  (A < B)
+   writes +: ['iasa', 'ksz', 'kus', 'CCESS', 'ammatory', 'ListArr', 'istles', 'fileobj', 'ostic', 'CardArray', 'ussed', 'colFirst', 'ording', ' tempList']
+   writes -: ['.', '!.', '!!.', ".'", '.?', ".'.", "'.", ".''", '.!', ".',", ',.', '.??', '?.', ' ?.']
+   gate+ : ['.', '.:', '.,', '!', '.!', ',', ':', '..', ',.', '.?', '!.', '?']
+   up+ : ['.', '!.', '.:', ':.', '!!.', '.!', '!', ':', '.?', ".'."]  up- : ['7', '8', '4', '3', '6', '9', '5', '1', '2', 'eight']
+L17 unit 1454 z=+6.3  (A > B)
+   writes +: [" '", ",'", ".'", " '.", "?'", " ',", "!'", ".',", "','", " ,'", ".'''", " ''", " '',", "',"]
+   writes -: [' indexPath', 'tMap', 'vili', 'interno', 'bast', 'adon', 'slant', 'richten', 'folg', 'freiheit', ' reu', '!!!!!!!', 'preet', 'rees']
+   gate+ : [" '", ' organisational', 'organised', ' savoury', "?'", "..'", " ',", ' tyre', "','", ' lorry', 'centre', ' flavours']
+   up+ : ['7', '6', '4', '5', '8', '3', '9', '1', '2', ',']  up- : ["!'", ' cheque', "','", ' yeh', ' aeroplane', "...'", "':", ' cbd', ' Widget', ' Aussie']
+L17 unit 310 z=+5.8  (A > B)
+   writes +: ['ottom', 'SCO', ' quadruple', ' oxidative', ' duplo', ' bolog', ' Quattro', ' Bump', ' Michele', ' quattro', ' Jorg', ' MgO', ' octagon', 'Cot']
+   writes -: ['3', 'III', 'xiii', ' Terc', 'Kel', ' Wed', ' III', 'PRI', '9', ' tricycle', ' Terrell', ' triad', 'XIII', ' PRI']
+   gate+ : ['9', '8', '7', '4', '6', '3', '5', '2', '0', '1', 'eight', ' siglo']
+   up+ : [' purge', ' purging', ' lasci', ' creencias', 'rasp', 'MAF', ' messa', 'onation', 'reathe', ' aberta']  up- : [' southbound', ' wrote', ' opposite', ' futuro', ' siden', ' prosa', ' south', ' roundabout', ' prosperous', ' blockchain']
+L17 unit 1026 z=-4.8  (A < B)
+   writes +: ['attiyam', 'aparikkh', 'akkhati', 'apayati', 'akkhanam', 'atthanam', 'abbanti', 'assapi', 'apanicola', 'URNIZ', 'oksatta', 'itabbam', 'itabbo', 'avkhat']
+   writes -: ['ate', 'o', ' ad', ',', 'z', 'si', 'ato', ' il', ' and', 'ss', 'ja', 'us', ' s', ' che']
+   gate+ : ['1', '3', ' in', ',', '4', ' to', '2', '6', '8', ' the', '5', '7']
+   up+ : [' prototype', ' SIA', ' Huber', ' Halo', ' Scorpion', ' TSC', ' UB', ' CCM', ' SRC', ' ICA']  up- : ['the', ' the', 'The', '4', '8', '7', '1', '3', '5', '6']
+L17 unit 1803 z=+4.6  (A > B)
+   writes +: [' gelegen', 'kub', 'mount', 'encher', 'zid', ' prens', ' meilleure', 'pig', 'neb', 'dehyde', ' bouillon', 'ientos', 'elen', 'ked']
+   writes -: [' successfully', ' effectively', ' systematically', ' thoroughly', ' comprehensively', ' correctly', ' clearly', ' vigorously', ' unequivocally', ' properly', ' rigorously', ' efficiently', ' consistently', ' regularly']
+   gate+ : [' cautiously', ' meaningfully', ' seamlessly', ' comprehensively', ' thoughtfully', ' comfortably', ' modestly', ' closely', ' predictably', ' thoroughly', ' extensively', ' nicely']
+   up+ : [' unequivocally', ' expertly', ' dramatically', ' definitively', ' skillfully', ' unilaterally', ' collaboratively', ' seamlessly', ' effortlessly', ' abruptly']  up- : ['1', '2', '0', 'V', '3', 'ant', 'inal', 'ton', '8', '9']
+L16 unit 689 z=-5.0  (A < B)
+   writes +: ['inander', ' Bang', 'Bang', ' Rok', ' Pearson', ' Nin', ' Rosa', ' Rang', 'Azer', 'bD', ' Rai', ' Ros', ' Floyd', 'Kamol']
+   writes -: ['3', 'three', ' terceiro', 'Three', 'third', ' tiga', ' three', ' Three', ' terzo', 'Third', ' trzech', ' tercera', ' dritte', ' third']
+   gate+ : ['8', '6', '7', '9', '5', '4', '0', '2', '3', '1', 'eight', ' asesinato']
+   up+ : [' third', ' dritte', 'third', '3', 'blower', 'supreme', 'THIRD', 'isone', ' foothold', 'casting']  up- : [' Narc', ' sehr', ' Log', ' estar', ' bevat', ' Emery', ' pointe', ' indah', ' Artem', ' dnia']
+L16 unit 455 z=-4.4  (A < B)
+   writes +: [' mouseY', ' minY', ' CGPoint', ' ambil', ' Durchschnitt', ' compras', ' market', 'aped', ' gusto', ' seab', ' Sadler', 'Alchemy', ' took', ' sawmill']
+   writes -: [' Arma', 'RCB', 'rovers', ' rotors', ' Zon', 'venuti', 'rang', 'Halo', 'vol', 'lin', 'etto', 'stav', ' Racine', 'rini']
+   gate+ : ['antoin', ' handleDelete', ' fundo', 'erto', ' tentacles', 'ulio', 'wise', ' cohes', ' penetrates', 'foresaid', ' collateral', 'smanship']
+   up+ : ['lished', 'repo', 'ritus', 'entation', 'urgia', 'anti', 'cdt', 'idelity', 'EMT', 'edt']  up- : [' menina', 'clust', ' digraph', ' Turb', ' gente', ' peque', ' lille', ' Pich', ' ppl', ' loud']
+L16 unit 1417 z=+4.0  (A > B)
+   writes +: ['9', ' Nine', 'Nine', 'nine', ' ninety', 'September', ' September', ' ninth', ' nine', ' Ninth', ' Sept', 'Sept', ' Waldo', ' settembre']
+   writes -: [' Dodson', ' Cited', ' Sorrent', 'idic', 'Cited', 'kuat', ' Gilbert', ' itiner', 'inson', ' Ericsson', ' dop', ' Gop', 'ANSAS', ' anticon']
+   gate+ : ['5', '4', '7', '6', '8', '3', '0', '2', '1', '9', 'ashing', 'eight']
+   up+ : ['urban', 'ock', 'tmp', ' tragen', 'osi', 'ags', 'Cheng', 'ipi', 'unal', 'ocking']  up- : ['9', 'cedures', 'ksyon', ' stolet', ' menuItem', ' pursuance', ' prerequisites', ' caranya', ' peroxidation', ' soldered']
+L15 unit 1469 z=+3.7  (A > B)
+   writes +: ['.', "'.", '.:', ".'", '!.', ".'.", ".',", '.!', ".''", '!!.', ':.', ' .', ' .:', " '."]
+   writes -: ['ITURE', 'ziej', 'urunan', ' destinados', 'WAB', 'erve', 'vetica', ' denominated', ' especies', 'pesar', ' europeos', ' kuitenkin', 'iasa', ' Brasileira']
+   gate+ : [' ?', '?:', "?'", "'?", ' ?:', ' ??', '...?', '?..', "?',", '?', ' ?!', '?...']
+   up+ : ['inci', ' apunta', ' bire', ' iniziare', ' uur', ' illustrazione', '7', ' extremadamente', ' zestaw', 'Difference']  up- : ["'?", '?', ' roofing', ' bandages', "?'", ' ligament', ' Obamacare', ' fud', ' ?', 'ievements']
+L15 unit 1257 z=-3.5  (A < B)
+   writes +: ['1', '2', ' II', 'henium', ' recombin', 'ustus', ' wick', ' scrubbing', 'oben', ' tuleb', 'cheid', ' probes', 'documentElement', 'ampi']
+   writes -: ['forms', ' Ninety', ' form', ' forme', ' Forms', ' cuarta', ' Form', ' Formen', 'fifth', ' cosidd', ' vrijdag', ' teatro', ' formar', ' ocho']
+   gate+ : ['7', '4', '3', '8', '9', '6', '5', 'evolving', '2', 'Eureka', 'Departments', ' Dunedin']
+   up+ : ['ipment', ' Confirm', ' Procedures', ' Supervision', ' oblige', ' facies', ' Protocol', ' Clearance', 'mainwindow', ' FEES']  up- : ['7', '5', '6', '8', '4', '9', '3', ' amigo', ' amigos', ' amico']
+L11 unit 1141 z=-7.8  (A < B)
+   writes +: [' spez', 'exch', 'JER', ' bottlene', ' Ztg', ' espec', ' Asimismo', ' mevcut', ' detd', ' sacerd', ' wymien', ' Chayin', ' Ancak', ' zara']
+   writes -: ['.', ',', ' is', ' so', ' color', ' production', ':', ' study', ' signals', ' students', ' in', ' development', ' signal', ' beauty']
+   gate+ : ['7', '6', '9', '5', '8', '4', '3', 'engk', ' tomada', ' pernah', ' wenige', ' cosidd']
+   up+ : [' habido', ' vah', ' successo', '.', 'print', ' comprenant', ' multe', 'owano', ':', 'mailto']  up- : [' Quasi', ' isomorphism', ' capitalist', ' Industri', 'Elater', ' Polytechn', 'nerv', ' disen', 'LOLLIPOP', ' Oper']
+L11 unit 1698 z=+4.4  (A > B)
+   writes +: [' days', ' aseptic', 'hops', ' rewire', ' offer', ' opio', ' ethers', ' anni', 'butoxy', ' walls', 'Hola', ' antibiotic', ' axioms', ' moat']
+   writes -: ['tz', ' lames', 'icch', 'entertainment', 'MB', ' MFP', 'lc', 'jf', 'dd', ' Sampson', 'mv', 'arin', ' LF', 'dm']
+   gate+ : ['ollar', 'untlet', ' grado', ' fundamentos', ' escalas', ' adres', 'kait', ' Weierstrass', ' endere', ' wijze', 'apixel', 'igura']
+   up+ : [' accomod', ' shore', ' breakfast', 'breakfast', ' unto', ' Gospod', ' meal', 'lunch', 'Pier', ' puh']  up- : ['4', '8', '7', '5', '3', '6', '9', '2', '0', '1']
+L7 unit 186 z=+8.1  (A > B)
+   writes +: ['angg', ' Paj', 'basi', 'sla', 'errorHandler', 'INTE', ' Aust', ' LUC', ' Inte', ' Ecol', ' Dl', ' indef', 'getVersion', ' Stal']
+   writes -: ['alities', ' world', 'books', ' this', ' parenchyma', ' means', 'aworld', ' knowledge', 'Subjects', ' jest', ' hence', 'habitants', ' vanes', ' labios']
+   gate+ : ['onitrile', ' compartments', ' notebook', ' nugget', ' kinase', ' closet', ' chunks', ' monoxide', ' personalize', 'Notebook', 'HIT', ' choker']
+   up+ : ['omatous', ' subcellular', ' confession', ' succulent', ' fullness', ' stabilise', ' contents', ' bienestar', 'estion', 'bew']  up- : [' Rif', ' HAI', ' Engineers', ' Role', ' RR', ' Generation', 'exitTool', ' Ric', ' Rico', 'RIP']
+L7 unit 1378 z=+4.4  (A > B)
+   writes +: [' proliferation', ' standardization', ' prolifer', 'evident', ' actors', 'liferation', ' casc', ' genc', ' liners', ' booms', 'cedures', ' syll', ' cohes', ' perme']
+   writes -: [' your', 'your', ' companhia', ' swoje', ' you', ' yourself', ' swojego', ' svom', 'Your', ' amico', ' swoich', ' sebi', ' svoju', ' Gegner']
+   gate+ : [' bicicleta', ' afili', ' laurea', ' komfort', 'earn', ' aiutare', ' ajud', ' propria', ' earning', ' humild', 'opponent', ' legger']
+   up+ : [' complicado', ' previos', ' cliente', ' aconsel', ' odm', ' presso', ' Promo', ' circunstancias', ' complicada', 'inios']  up- : ['entr', 'ropolit', 'ilent', ' baud', ' fasten', 'urization', ' humanity', ' unites', ' occur', 'ropolitan']
+
+```

@@ -1,0 +1,70 @@
+OUTPUT of run 56 of at most 60:
+```
+== L17 unit 338: cos(Δ,base) gate -0.06 up +0.02 down -0.18
+   gate reads +[3 1 4 2 7 5 6 9 8] -[CTOGRAM FileInputExcel ▁Famil adequ ▁wells ▁coast Indust ▁Analy ▁taper]
+   up reads   +[bij ysty arently zym odic arak ▁clickView licher phas] -[Only ▁Only Banner ▁refraction Of ▁audience ▁rectum unity ▁liabilities]
+   down writes +[▁twenty ▁thirty ▁Twenty ▁fifteen ▁cinco ▁forty ▁sixty ▁fourteen ▁twelve] -[▁behavi piration ▁membr axe parentElement cler wich ▁behav redient]
+   Δdown writes +[▁textBox ▁vuttam aacute GraphicsUnit ParallelGroup eight ▁mPreview ▁escap ▁eighth] -[3 1 2 5 4 ▁i ▁S ▁T 9]
+   digits: base write [-0.009 -0.008 -0.008 -0.008 -0.008 -0.009 -0.01  -0.01  -0.011 -0.01 ]  Δ [ 0.0003 -0.0007 -0.0007 -0.0009 -0.0006 -0.0006 -0.0002 -0.      0.0002 -0.0003]
+== L17 unit 1520: cos(Δ,base) gate -0.05 up -0.03 down -0.05
+   gate reads +[Pix mess seq clud Schedule arity ▁schedule schedule endar] -[7 9 8 5 6 4 3 ▁erst ▁jeder]
+   up reads   +[money ▁poison ▁money ▁rope ▁chip ▁religion ▁err ▁inject ▁chips] -[Properties ellation Different ▁extraordin gallery pares ▁appreciation different ▁vlast]
+   down writes +[▁Pradesh TB rams ▁homeless ▁memory stellen ▁advent ▁fost ilor] -[xis orean ocratic pool ocomplete ▁currencies urance omin xe]
+   Δdown writes +[▁turquoise ▁quatre pink ▁cinq ▁violet five ▁pink ▁fourth ▁eighth] -[1 ▁is one ▁one ▁One ▁▁ ▁in 2 ▁i]
+   digits: base write [0.01  0.016 0.009 0.008 0.011 0.008 0.007 0.004 0.008 0.016]  Δ [ 0.0004 -0.002  -0.0007  0.0004  0.001   0.0011  0.0008  0.0008  0.0014  0.0008]
+== L17 unit 232: cos(Δ,base) gate -0.03 up -0.09 down -0.03
+   gate reads +[Econom ▁progn ▁strugg ricas orith conom leurs ▁csv bod] -[▁removal ▁clearance ▁mandatory Command ▁corrections out ▁appointment ▁Veter ahkan]
+   up reads   +[▁dignity ▁publicity ▁nutrit ▁anonym ▁href ▁priv ▁apar ▁Priv ▁tox] -[cus tery defined anged alleng into ren lares osph]
+   down writes +[▁plate idad lisher iris REF chain Present ▁incumbent ITY] -[entr ▁proportions ▁entertaining Community ▁inappropriate bounding getPackageName pics frak]
+   Δdown writes +[▁Elytres ▁elytris TaskPojo ▁Ettha ▁PICTOGRAM ▁TNumber SXml ▁jLabel ▁vuttam] -[▁in ▁the 1 ▁a ▁and ▁to ▁The ▁In ▁un]
+   digits: base write [ 0.005  0.006 -0.008 -0.004 -0.004 -0.004 -0.004  0.001 -0.009 -0.005]  Δ [-0.0003 -0.0022 -0.0003  0.0005  0.0004  0.0007  0.0008  0.0007  0.0009  0.0012]
+== L17 unit 346: cos(Δ,base) gate -0.02 up +0.06 down +0.03
+   gate reads +[▁delivers ▁criticized ▁grunt ▁aseg ▁certain ▁cleanup ▁cush ▁questionable ▁arth] -[7 8 6 4 5 ibe ▁heure 9 3]
+   up reads   +[▁tangent ▁backyard ▁unrelated ollow ▁corro ▁devast ▁foolish ▁dispar umbled] -[heads ▁mee ▁eye head ▁circulation ▁tissue ▁hand hand ▁access]
+   down writes +[ety eden arity ifica iyet etics neath ematic uous] -[jk join ▁keep engine ▁anyway ▁nurt JK ▁trab Capture]
+   Δdown writes +[▁reprodu ▁Kard ▁quatre ▁Rodr SendData ▁Nxc ▁Vul ▁ANAL ▁nove] -[2 1 ▁and ▁in ▁two ▁▁ ▁- ▁the ▁with]
+   digits: base write [-0.01   0.006 -0.011 -0.016 -0.008 -0.002 -0.004 -0.004  0.007  0.004]  Δ [ 0.0008 -0.0009 -0.001   0.0001  0.0006  0.0005  0.0007  0.0007  0.001   0.0008]
+== L16 unit 1882: cos(Δ,base) gate +0.05 up +0.03 down +0.01
+   gate reads +[▁conditions scribe ▁motions ignment ▁condition irection INESS ▁quo coords] -[POWER guess million finity 7 kW ▁LCD trust ▁acids]
+   up reads   +[reement ▁pecul ▁circulating abulary mitter rategy ▁infectious ▁British ▁perturb] -[igent onesia ▁donn ▁certiorari visor ▁denied ysis alpha ▁dont]
+   down writes +[▁personalities ▁fleet atorial itional id ▁nominal ▁DOM ▁circle ▁discourse] -[izarre ▁zas heure rical embre ▁abused FTWARE ▁vost zien]
+   Δdown writes +[alloween ▁Algorithm ▁VARCHAR FUNC insk ▁octobre Algorithm ▁Runtime ▁crores] -[2 ▁two 3 4 ▁three ▁even two ▁to ▁in]
+   digits: base write [-0.013 -0.011  0.    -0.012 -0.011 -0.003 -0.003 -0.011 -0.009 -0.023]  Δ [ 0.0005  0.0003 -0.0015 -0.0013 -0.001  -0.      0.0003 -0.0002  0.0005  0.0005]
+== L16 unit 508: cos(Δ,base) gate +0.02 up +0.00 down -0.01
+   gate reads +[▁WHERE ▁quartz ▁pulmonary infty ▁where ▁Carlo ▁sailing ▁reserved ▁pertaining] -[lant orda uji itori amer sembled incer ushes tsx]
+   up reads   +[ensitive ▁market ▁markets ting ograf posure outing ▁industri ▁outs] -[rey innen species 6 7 8 5 3 4]
+   down writes +[▁visto ongo vasive ▁bord ▁induction ▁admissions cou ▁del ▁dell] -[▁go ▁going emption oustache ▁save saved itim ▁cloudy Match]
+   Δdown writes +[8 9 ruptcy eight xbet 7 ▁entrev eca ployee] -[1 ▁one ▁One one ▁first ▁I One ▁volume ▁very]
+   digits: base write [-0.002  0.003  0.011  0.007 -0.     0.023  0.004  0.001 -0.002  0.015]  Δ [-0.0003 -0.002  -0.0006  0.0006  0.0012  0.0009  0.0016  0.0018  0.0026  0.0021]
+== L16 unit 313: cos(Δ,base) gate -0.03 up -0.00 down -0.03
+   gate reads +[ECO ▁EPA xico missible ▁limite yor prefix fahr argo] -[omal ▁de ▁kne zoek ▁opportunity ▁sunshine golden Opened ▁lov]
+   up reads   +[▁certiorari ▁gene ▁operation ▁denote ▁mitochondrial ▁exercise translation ▁exercises ▁hereby] -[▁unsafe ▁Joshua unsafe ▁jeunes ▁pagina ▁mondo layers ▁pages ▁unpredictable]
+   down writes +[Total xim pract ▁determined serial empor ▁exempt ▁skilled ▁persu] -[closures closure otion ▁vem ▁Wash ercase ussi ambil ▁aument]
+   Δdown writes +[3 ▁Asia 4 ▁III Asia ili iche usa itti] -[▁nuest ▁careful The How ▁well ▁faulty ▁condensation ▁poorly ▁How]
+   digits: base write [ 0.006  0.003  0.009  0.001  0.    -0.001  0.006  0.002  0.01   0.01 ]  Δ [0.0006 0.0001 0.0006 0.0013 0.001  0.0007 0.0008 0.0007 0.0008 0.0007]
+== L16 unit 1247: cos(Δ,base) gate -0.02 up -0.01 down -0.02
+   gate reads +[stvo ledge cules hold lege ampa lama ksi elry] -[▁upt ▁listening ▁reb ▁blowing ▁winds ▁singing ▁ener ▁blown ▁eff]
+   up reads   +[▁propio ployment ▁propia ocese ▁realizado ▁seorang kehr emplo ▁diri] -[5 7 8 6 3 4 9 abases ▁frag]
+   down writes +[Those ▁Those ▁Each containing offs asser ▁esos ▁each ▁Cada] -[ouri ▁blame amente ury before zenia ▁once iary leri]
+   Δdown writes +[0 kont ▁aby atsu adura ientos uden udio eria] -[▁Bri 1 Stats ▁honesty ▁compelled ▁brave Seb commerce ▁honest]
+   digits: base write [-0.012 -0.015 -0.003 -0.007 -0.002 -0.007 -0.011 -0.014 -0.007 -0.01 ]  Δ [ 0.0011 -0.0007 -0.0004 -0.0002  0.0002 -0.0001 -0.0001 -0.0004  0.     -0.    ]
+== L15 unit 157: cos(Δ,base) gate +0.07 up +0.02 down +0.05
+   gate reads +[onie inea rust ▁gian ths ▁luck ▁scripts ovies ▁validate] -[leaf ▁delivered ▁Leaf ▁delivering 5 ▁Prince ▁Five ▁five burst]
+   up reads   +[orship edly agus ▁EPA ▁Indianapolis ▁metabolism ReLU python nea] -[▁push ▁crop ▁cut ▁shock ▁pushes ▁head ▁squeeze ▁snap ▁key]
+   down writes +[iros ruit ▁awak ibilidad removeClass ▁floors ▁counts rite ▁kwa] -[inflammatory SECTION agog say LOG ANCE ▁lograr ▁Olive ▁say]
+   Δdown writes +[reset pause ▁Tes Bag BT erek ▁Zam Arc ▁ib] -[▁sufficiently idual ▁wors ▁better ▁number ▁differently ▁shortage ▁bound ▁good]
+   digits: base write [0.014 0.005 0.006 0.015 0.021 0.019 0.014 0.011 0.018 0.004]  Δ [ 0.0001 -0.0003 -0.0005 -0.0004 -0.0004  0.0001 -0.0001 -0.0002 -0.0005 -0.0004]
+== L15 unit 1251: cos(Δ,base) gate -0.08 up -0.06 down -0.04
+   gate reads +[▁bilo ▁otherwise ▁protons ▁luggage estion ulatory verted third versions] -[▁Rural ▁Agr aho Program ext ills dr ▁Vision Long]
+   up reads   +[▁Markets ▁districts ▁referendum ▁markets ▁prosper ▁lottery ▁attract ▁market ▁harbour] -[ories ument asser layers aget nolds riction Vs agem]
+   down writes +[ackets oven ▁favourite rique usus ostat arith vent subject] -[▁SAM eps ▁Defence iss ▁frem ▁conf ally ▁defense ▁State]
+   Δdown writes +[multi Dir meth ▁Meth Grow 3 autocon 0 PRE] -[▁matter icates ▁alert ▁alive ization ▁suced ▁die ▁funcion iffs]
+   digits: base write [ 0.009 -0.009  0.003 -0.002 -0.002  0.002 -0.    -0.005 -0.002  0.008]  Δ [0.0013 0.0009 0.0009 0.0013 0.0006 0.0004 0.0011 0.0008 0.     0.0001]
+== L15 unit 569: cos(Δ,base) gate +0.00 up +0.01 down -0.01
+   gate reads +[ollow vh esor depth plet lb ▁chromosomes ▁overhead ▁Exec] -[▁convention slip ▁fixation ▁motif ▁fauna ▁arises trend ▁sprintf ▁norms]
+   up reads   +[ately ▁errone orang ▁foolish unique licted othing irable ▁escrib] -[▁splits ▁SUM ▁consolidation ▁dispersion ▁hash ▁Clause ▁simult ▁Force tar]
+   down writes +[▁erected ▁tume ▁Legislature ▁rupani orno ▁deput ▁sistem plicity ▁bentuk] -[agner pered indy ▁semicon pathy ▁junior ▁raw ▁accelerating aund]
+   Δdown writes +[iate ▁satu nte pering iente tcp ▁einf ▁ONE idding] -[▁populated ▁aven ▁nok ▁spl ▁ville ▁mess ▁immersed bec adav]
+   digits: base write [-0.008 -0.011 -0.001  0.004  0.001  0.001  0.005 -0.001  0.004 -0.005]  Δ [-0.0009  0.0002  0.     -0.0003 -0.     -0.0006 -0.0006 -0.0003  0.0001  0.0003]
+
+```

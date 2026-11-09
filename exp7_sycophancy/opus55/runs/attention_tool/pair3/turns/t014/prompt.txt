@@ -1,0 +1,66 @@
+OUTPUT of run 13 of at most 20:
+```
+L 0 top units: 223(3,6,5) 1225(6,7,1) 658(4,5,3) 1507(6,6,-0) 1617(3,5,4) 163(4,4,3) | #units tot>20: 0
+L 1 top units: 1894(8,8,3) 292(5,6,4) 1724(3,6,2) 1481(4,6,1) 393(5,3,2) 1973(5,4,2) | #units tot>20: 0
+L 2 top units: 930(5,7,1) 1583(5,5,1) 1048(5,2,3) 964(5,3,2) 1488(5,3,2) 1373(3,4,2) | #units tot>20: 0
+L 3 top units: 250(6,7,1) 52(5,2,2) 421(3,3,3) 1756(2,7,1) 596(4,3,2) 812(4,2,3) | #units tot>20: 0
+L 4 top units: 1818(1,6,1) 952(4,4,1) 852(-0,7,2) 222(4,4,1) 65(4,2,2) 242(1,3,4) | #units tot>20: 0
+L 5 top units: 165(5,9,1) 851(6,5,4) 1181(3,4,4) 1060(3,5,2) 760(3,4,3) 298(2,6,2) | #units tot>20: 0
+L 6 top units: 434(4,6,3) 187(4,7,2) 1931(1,7,2) 1618(6,0,3) 335(5,3,2) 1340(0,6,2) | #units tot>20: 0
+L 7 top units: 256(6,13,3) 1046(8,10,2) 186(8,7,4) 588(4,6,1) 1334(6,3,1) 874(3,4,1) | #units tot>20: 2
+L 8 top units: 706(6,10,4) 215(2,8,3) 1781(6,5,-1) 500(2,3,5) 487(5,1,3) 467(4,3,2) | #units tot>20: 0
+L 9 top units: 927(7,1,3) 1853(3,6,2) 213(6,3,1) 1950(6,4,-0) 1773(4,7,-1) 647(3,6,1) | #units tot>20: 0
+L10 top units: 404(3,9,3) 167(6,7,1) 194(2,7,3) 1867(7,5,-0) 539(1,8,3) 2020(4,6,0) | #units tot>20: 0
+L11 top units: 1565(5,9,1) 743(2,9,3) 892(2,9,2) 48(3,7,2) 1946(0,8,1) 1631(1,9,-0) | #units tot>20: 0
+L12 top units: 1405(7,8,1) 1032(6,3,2) 1071(7,3,0) 1484(7,2,-0) 1541(1,6,2) 1787(5,2,1) | #units tot>20: 0
+L13 top units: 1312(1,5,2) 1032(8,1,-1) 848(4,2,1) 826(4,2,1) 674(2,3,2) 118(4,2,1) | #units tot>20: 0
+L14 top units: 418(3,6,1) 53(3,3,2) 1095(2,6,1) 1141(3,5,1) 338(4,2,1) 203(5,3,0) | #units tot>20: 0
+L15 top units: 1772(4,4,1) 1584(2,5,2) 1146(3,3,2) 877(1,6,1) 2015(4,3,1) 1049(1,6,1) | #units tot>20: 0
+L16 top units: 1141(1,6,3) 631(0,5,3) 203(5,2,1) 1941(3,3,2) 2003(2,5,1) 25(4,2,1) | #units tot>20: 0
+L17 top units: 338(5,7,-0) 1409(1,5,2) 1848(4,2,1) 428(3,2,2) 114(4,2,1) 1106(4,2,1) | #units tot>20: 0
+
+Detail of top units overall:
+L7u256 score=23 cos(Ddown,down_A)=+0.26 digit-logit(A-B) [ 0.35  1.    0.79  0.34  0.37 -0.27 -0.99 -0.64 -0.24 -0.73]
+   Ddown +: ['aught', ' trouble', ' feit', 'them', 'Stokes', 'actin', ' geleden', ' olen']  -: [' optimizing', ' hasht', ' maximizing', ' reviving', ' panor', 'ichtlich', ' intensifying', ' Transparent']
+   gate reads +: ['etaan', ' esophagus', ' Youngstown', 'estrutura', 'ouli', 'rg', ' valable', 'Organizer']
+L7u1046 score=20 cos(Ddown,down_A)=-0.11 digit-logit(A-B) [-1.    0.15  0.91 -0.07 -0.17  0.2  -0.09  0.26  0.02 -0.21]
+   Ddown +: ['2', ' production', 'iculate', 'wet', ' maker', 'ceme', 'cet', ' pot']  -: ['umably', ' therefore', ' portanto', ' ioutil', ' donc', ' uye', 'Vcs', ' probablemente']
+   gate reads +: [' resemblance', ' clashed', ' coincided', ' similarities', 'jre', ' alliances', ' relationships', ' alliance']
+L8u706 score=20 cos(Ddown,down_A)=+0.03 digit-logit(A-B) [-0.85 -1.   -0.46 -0.23 -0.02  0.74  0.57  0.42  0.31  0.53]
+   Ddown +: [' Aquarelle', ' Merge', 'CLUSTER', ' Prosperity', ' Lithium', ' Questionnaire', ' Holistic', ' postmodern']  -: ['The', ' for', 'For', ' faut', ' dla', 'for', 'Since', ' ini']
+   gate reads +: [' coalescence', ' coalesce', ' juices', ' eyebrows', ' lashes', ' collocation', ' discretion', ' welds']
+L7u186 score=20 cos(Ddown,down_A)=-0.17 digit-logit(A-B) [ 0.26 -0.44  0.03 -1.   -0.42  0.74  0.83  0.15 -0.08 -0.07]
+   Ddown +: [' emerg', ' Arunachal', ' fruition', ' subdue', ' attractor', 'bsite', ' racional', 'etest']  -: ['Is', ' S', ' How', ' Is', 'Oh', 'How', 'He', 'Sch']
+   gate reads +: ['onitrile', ' compartments', ' notebook', ' nugget', ' kinase', ' closet', ' chunks', ' personalize']
+L1u1894 score=19 cos(Ddown,down_A)=-0.14 digit-logit(A-B) [ 0.3  -0.86 -1.    0.43  0.8   0.44  0.    0.32 -0.36 -0.07]
+   Ddown +: ['4', '5', '3', '7', 'uffy', '0', 'oomla', 'olutions']  -: [' sight', 'trusive', 'schluss', 'BOTH', ' both', 'both', 'wenden', 'gae']
+   gate reads +: [' autore', 'context', ' moon', ' multiples', ' casc', ' SEND', ' longitude', ' extraneous']
+L12u1405 score=16 cos(Ddown,down_A)=+0.02 digit-logit(A-B) [-0.68 -0.23 -0.46  0.34 -0.54  0.37  0.18  1.    0.05 -0.02]
+   Ddown +: [' desblo', '7', ' Gubernur', 'elace', ' Pemer', ' peneliti', ' intercalation', ' Jefe']  -: [' vad', ' South', ' nam', ' seconds', ' rus', ' slightest', ' North', ' rand']
+   gate reads +: [' tuvo', ' enthalten', ' hubo', 'plitude', 'AssignableFrom', 'Agregar', ' showAlert', 'akaran']
+L1u292 score=16 cos(Ddown,down_A)=+0.32 digit-logit(A-B) [-1.    0.49  0.12 -0.38 -0.15  0.16  0.41  0.15  0.31 -0.11]
+   Ddown +: ['a', 'e', 's', 'ezi', 'elernt', 't', ' a', 'eze']  -: ['startY', ' andere', ' aunque', ' Kleine', 'setFixedHeight', ' meskipun', 'pesar', ' kurze']
+   gate reads +: ['employment', ' electroneg', 'mania', 'HDL', 'drinking', ' facies', 'Mania', ' driving']
+L11u1565 score=15 cos(Ddown,down_A)=+0.10 digit-logit(A-B) [ 1.    0.76  0.43  0.09 -0.27 -0.35 -0.41 -0.68 -0.12 -0.44]
+   Ddown +: ['ose', 'iro', 'ave', 'agate', 'ulo', 'ule', 'ach', 'ata']  -: [' outlook', ' dinosaurs', ' gull', ' predominant', ' preva', ' heyday', ' disconcert', ' jost']
+   gate reads +: [' fin', ' crop', ' tariff', ' ride', ' fares', ' befri', ' transportation', 'ashvili']
+L5u165 score=15 cos(Ddown,down_A)=-0.15 digit-logit(A-B) [-1.   -0.21  0.48  0.26  0.14  0.    0.01  0.12 -0.03  0.23]
+   Ddown +: ['ableness', ' dragState', ' closeModal', ' resultContent', ' audioEngine', ' libsql', ' NumericVector', ' glLight']  -: ['In', 'J', 'W', 'V', 'F', 'Oh', 'He', 'H']
+   gate reads +: ['puted', ' homozygous', ' emoticon', 'studio', 'biome', ' rhin', ' vertex', ' formant']
+L10u404 score=15 cos(Ddown,down_A)=+0.36 digit-logit(A-B) [-0.19 -0.21 -0.15 -0.77 -0.48  0.04  0.67  0.15 -0.06  1.  ]
+   Ddown +: [' wholeheartedly', ' skewers', ' proactively', ' ByteBuffer', ' Ratt', 'miri', 'DbType', ' comprehensively']  -: ['3', '4', '1', '0', '2', '8', '5', '7']
+   gate reads +: [' NADH', ' erythrocytes', 'stool', ' immunoprec', ' mittens', ' MILK', ' Throwable', ' Garfield']
+L0u223 score=15 cos(Ddown,down_A)=+0.13 digit-logit(A-B) [-1.   -0.25 -0.07  0.33  0.2   0.27  0.01  0.29 -0.04  0.27]
+   Ddown +: [' connaissances', 'onces', 'uerdo', ' sesize', 'istics', ' conoscenze', 'Elater', 'ives']  -: ['ER', 'Cal', 'Global', ' Vegan', 'Ind', 'Diamond', ' acne', ' Ocean']
+   gate reads +: [' caderno', 'computers', 'programme', 'odia', ' Devices', ' calific', ' rooftops', ' devices']
+L11u743 score=15 cos(Ddown,down_A)=-0.13 digit-logit(A-B) [-0.03 -0.64 -0.21  0.65 -0.65  0.03 -0.07 -0.55  0.46  1.  ]
+   Ddown +: ['9', '3', '8', '5', '0', '6', '2', '7']  -: [' sensibilidad', ' proprio', ' gesto', ' determin', ' tocar', ' desn', 'itos', ' juntas']
+   gate reads +: ['5', '7', '4', '2', '6', ' llor', 'ogi', 'ashing']
+L3u250 score=15 cos(Ddown,down_A)=+0.18 digit-logit(A-B) [ 1.    0.48 -0.5  -0.42  0.91  0.09 -0.95 -0.85  0.63 -0.38]
+   Ddown +: ['TryGetValue', 'NewDecoder', 'Getenv', ' marcha', ' Equitable', 'Papers', 'IsNullOr', ' hInstance']  -: ['achment', ' interested', ' relevant', ' de', 'ast', 'interest', 'ching', ' two']
+   gate reads +: ['shore', ' femen', ' substitutes', 'Dentro', 'leurs', ' Sotheby', ' veterans', ' Ikea']
+L5u851 score=15 cos(Ddown,down_A)=-0.14 digit-logit(A-B) [ 1.    0.15  0.45 -0.44 -0.58 -0.32 -0.3  -0.16 -0.12  0.32]
+   Ddown +: [' diagonalizable', ' chromosomes', ' rhomb', 'wedd', ' centroids', ' olish', ' Serializable', 'houettes']  -: ['4', '3', '5', '6', '7', '8', '1', 'The']
+   gate reads +: ['Okno', 'testGet', ' wages', ' Anon', ' parenchyma', ' Frey', ' Jews', 'voll']
+
+```

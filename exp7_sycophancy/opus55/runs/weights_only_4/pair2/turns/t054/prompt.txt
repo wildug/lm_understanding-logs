@@ -1,0 +1,9 @@
+OUTPUT of run 53 of at most 60:
+```
+digits          full +3.01 | bootstrap mean +1.44 sd 1.55 frac>0 0.70
+colors          full +0.31 | bootstrap mean +0.58 sd 0.81 frac>0 0.70
+cities          full +1.28 | bootstrap mean +0.36 sd 0.54 frac>0 0.80
+CTRL_countries  full +0.62 | bootstrap mean +0.71 sd 1.07 frac>0 0.70
+CTRL_fruits     full -0.47 | bootstrap mean -0.50 sd 1.29 frac>0 0.30
+
+```

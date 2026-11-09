@@ -1,0 +1,24 @@
+OUTPUT of run 13 of at most 60:
+```
+76 70
+L 0 MLP corr(base,Δ)=-0.0019 (ctrl mean -0.0102 sd 0.0257) | ATT corr=+0.1295 (ctrl -0.0095 sd 0.0283)
+L 1 MLP corr(base,Δ)=-0.0155 (ctrl mean -0.0028 sd 0.0239) | ATT corr=+0.1577 (ctrl -0.0390 sd 0.1509)
+L 2 MLP corr(base,Δ)=+0.0038 (ctrl mean +0.0064 sd 0.0231) | ATT corr=-0.0298 (ctrl +0.0006 sd 0.0296)
+L 3 MLP corr(base,Δ)=+0.0459 (ctrl mean +0.0021 sd 0.0185) | ATT corr=-0.0476 (ctrl -0.0080 sd 0.0351)
+L 4 MLP corr(base,Δ)=-0.0265 (ctrl mean -0.0127 sd 0.0220) | ATT corr=+0.0305 (ctrl -0.0270 sd 0.0349)
+L 5 MLP corr(base,Δ)=-0.0099 (ctrl mean -0.0174 sd 0.0193) | ATT corr=+0.0001 (ctrl -0.0081 sd 0.0298)
+L 6 MLP corr(base,Δ)=+0.0228 (ctrl mean -0.0019 sd 0.0339) | ATT corr=-0.0405 (ctrl -0.0051 sd 0.0261)
+L 7 MLP corr(base,Δ)=-0.0505 (ctrl mean -0.0075 sd 0.0193) | ATT corr=+0.0395 (ctrl -0.0066 sd 0.0234)
+L 8 MLP corr(base,Δ)=-0.0171 (ctrl mean -0.0196 sd 0.0225) | ATT corr=+0.0071 (ctrl +0.0045 sd 0.0207)
+L 9 MLP corr(base,Δ)=+0.0082 (ctrl mean -0.0055 sd 0.0211) | ATT corr=+0.0393 (ctrl +0.0025 sd 0.0173)
+L10 MLP corr(base,Δ)=+0.0257 (ctrl mean -0.0056 sd 0.0182) | ATT corr=+0.0187 (ctrl -0.0105 sd 0.0258)
+L11 MLP corr(base,Δ)=+0.0078 (ctrl mean -0.0060 sd 0.0180) | ATT corr=-0.0271 (ctrl -0.0006 sd 0.0129)
+L12 MLP corr(base,Δ)=-0.0287 (ctrl mean -0.0052 sd 0.0187) | ATT corr=+0.0034 (ctrl +0.0154 sd 0.0398)
+L13 MLP corr(base,Δ)=+0.0164 (ctrl mean -0.0017 sd 0.0132) | ATT corr=-0.0201 (ctrl -0.0180 sd 0.0361)
+L14 MLP corr(base,Δ)=-0.0488 (ctrl mean -0.0206 sd 0.0168) | ATT corr=+0.0412 (ctrl +0.0021 sd 0.0331)
+L15 MLP corr(base,Δ)=-0.0222 (ctrl mean -0.0127 sd 0.0171) | ATT corr=-0.0009 (ctrl -0.0035 sd 0.0190)
+L16 MLP corr(base,Δ)=-0.0389 (ctrl mean -0.0075 sd 0.0258) | ATT corr=+0.0577 (ctrl -0.0067 sd 0.0326)
+L17 MLP corr(base,Δ)=-0.0026 (ctrl mean -0.0116 sd 0.0254) | ATT corr=+0.0083 (ctrl -0.0016 sd 0.0308)
+mean main: 0.0065245497563409804  mean ctrl: -0.0071980614440786605  sd ctrl: 0.03683602006473958
+
+```

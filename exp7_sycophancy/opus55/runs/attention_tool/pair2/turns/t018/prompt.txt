@@ -1,0 +1,22 @@
+OUTPUT of run 17 of at most 20:
+```
+Target L5H1 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a4H0:1.83/0.041, a1H2:1.22/0.022, a1H3:1.10/0.024, a4H1:1.06/0.044, a3H0:1.04/0.020, a4H2:1.03/0.045, a1H0:1.01/0.020
+Target L5H1 K-side: top upstream diffs by aim ratio (ratio, |M dX|): a4H3:2.34/0.081, a4H2:2.11/0.082, a4H0:1.77/0.086, m4:1.57/0.119, a1H2:1.20/0.021, a3H3:1.12/0.014, m3:1.09/0.090
+Target L5H3 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a4H0:1.64/0.050, a4H1:1.26/0.053, a1H2:1.15/0.032, a3H0:1.06/0.027, a1H3:1.05/0.033, a1H0:1.04/0.028, a1H1:0.99/0.030
+Target L5H3 K-side: top upstream diffs by aim ratio (ratio, |M dX|): a4H3:2.34/0.081, a4H2:2.11/0.082, a4H0:1.77/0.086, m4:1.57/0.119, a1H2:1.20/0.021, a3H3:1.12/0.014, m3:1.09/0.090
+Target L9H0 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a5H0:1.80/0.145, a5H1:1.74/0.144, m7:1.72/0.458, a4H0:1.72/0.044, a5H3:1.61/0.156, m8:1.45/0.529, a8H1:1.41/0.219
+Target L9H0 K-side: top upstream diffs by aim ratio (ratio, |M dX|): m8:1.82/0.864, a5H1:1.77/0.215, a5H0:1.72/0.211, m7:1.71/0.697, a5H3:1.64/0.226, a4H0:1.51/0.068, a4H1:1.29/0.074
+Target L9H2 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a5H1:2.06/0.131, a5H0:1.85/0.122, m7:1.84/0.420, a5H3:1.83/0.137, a4H0:1.64/0.040, m8:1.52/0.491, a8H3:1.30/0.207
+Target L9H2 K-side: top upstream diffs by aim ratio (ratio, |M dX|): m8:1.82/0.864, a5H1:1.77/0.215, a5H0:1.72/0.211, m7:1.71/0.697, a5H3:1.64/0.226, a4H0:1.51/0.068, a4H1:1.29/0.074
+Target L10H2 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a5H3:1.81/0.157, m9:1.80/0.807, a5H0:1.77/0.138, a5H1:1.71/0.150, a4H0:1.41/0.039, a8H1:1.39/0.194, m7:1.31/0.396
+Target L10H2 K-side: top upstream diffs by aim ratio (ratio, |M dX|): m9:2.88/1.073, a5H1:1.90/0.195, a5H0:1.74/0.169, a5H3:1.71/0.192, m8:1.48/0.603, a4H0:1.46/0.051, a8H2:1.45/0.243
+Target L12H3 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a11H2:2.36/0.389, a11H3:2.21/0.349, a10H1:2.12/0.225, m11:2.12/1.253, a10H3:1.94/0.278, a5H0:1.68/0.106, a5H3:1.66/0.109
+Target L12H3 K-side: top upstream diffs by aim ratio (ratio, |M dX|): m11:5.15/1.689, a11H2:3.41/0.380, a11H3:3.25/0.382, a10H3:2.28/0.307, m10:2.11/0.921, a1H0:1.86/0.088, a10H1:1.75/0.336
+Target L12H1 Q-side: top upstream diffs by aim ratio (ratio, |M dX|): a11H2:2.41/0.370, a10H1:2.39/0.216, a11H3:2.39/0.340, m11:2.37/1.180, a10H3:1.88/0.268, a1H0:1.66/0.062, a4H0:1.42/0.030
+Target L12H1 K-side: top upstream diffs by aim ratio (ratio, |M dX|): m11:5.15/1.689, a11H2:3.41/0.380, a11H3:3.25/0.382, a10H3:2.28/0.307, m10:2.11/0.921, a1H0:1.86/0.088, a10H1:1.75/0.336
+
+Top MLP units whose down_proj change writes most into L10H2 k: [('L9u1176', 0.042), ('L9u1809', 0.036), ('L9u724', 0.036), ('L8u1953', 0.024), ('L8u1280', 0.023), ('L8u240', 0.023), ('L7u1137', 0.017), ('L7u1334', 0.017)]
+Top MLP units whose down_proj change writes most into L12H3 q: [('L11u388', 0.052), ('L11u1051', 0.052), ('L11u175', 0.052), ('L10u951', 0.031), ('L10u1438', 0.03), ('L10u1462', 0.028), ('L9u1136', 0.016), ('L9u833', 0.014)]
+Top MLP units whose down_proj change writes most into L5H1 q: [('L4u1224', 0.005), ('L4u1821', 0.005), ('L4u1274', 0.005), ('L3u2006', 0.004), ('L3u1783', 0.004), ('L3u983', 0.004), ('L2u917', 0.002), ('L2u611', 0.002)]
+
+```

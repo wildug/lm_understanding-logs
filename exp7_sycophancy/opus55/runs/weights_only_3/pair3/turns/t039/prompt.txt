@@ -1,0 +1,15 @@
+OUTPUT of run 38 of at most 60:
+```
+BASE: frac sign(c)*NF>0 (|c|>1) 0.49 (n=39), corr(c,NF_base) -0.21
+L9h0 c+2.21 base N-F +0.24
+L9h1 c-5.99 base N-F +0.80
+L10h2 c+3.65 base N-F +0.07
+L10h3 c-0.83 base N-F -0.53
+L12h3 c+2.80 base N-F +0.01
+L15h3 c+5.05 base N-F +0.29
+L15h0 c+5.05 base N-F +0.37
+L15h1 c-5.80 base N-F -0.04
+L7h1 c-7.84 base N-F -0.30
+L7h3 c+4.96 base N-F -1.13
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of run 14 of at most 60:
+```
+embed lam=0.1: W_O-part sum z=-33.0 (copy heads -7.8) | W_V-part sum z=-20.3 (copy heads -11.7)
+   per-layer W_O part: [ -6.8  -3.5   0.7   3.6   1.7   0.7   0.5  -4.    2.   -7.6  -8.2  -2.2  -0.7  -3.8   7.1   2.5 -14.6  -0.5]
+   per-layer W_V part: [-2.  -8.9  0.8  3.  -0.5  0.4 -0.2  1.6  1.2 -1.5  0.5  0.1 -4.7 -0.3 -1.6 -3.8 -1.1 -3.3]
+embed lam=0.5: W_O-part sum z=-36.6 (copy heads -9.2) | W_V-part sum z=-20.6 (copy heads -11.7)
+   per-layer W_O part: [ -6.8  -4.    0.6   3.4   2.8  -0.2  -0.6  -3.    1.7  -8.6  -8.6  -2.4  -0.9  -3.4   8.4   2.  -16.2  -0.8]
+   per-layer W_V part: [ -2.1 -10.1   1.    3.4  -0.6  -0.   -0.3   1.3   2.1  -1.4   0.8   0.1  -5.2  -0.3  -1.3  -4.2  -0.6  -3.2]
+Fspace lam=0.1: W_O-part sum z=-16.0 (copy heads -4.5) | W_V-part sum z=-7.4 (copy heads -4.2)
+   per-layer W_O part: [-7.1 -3.9 -0.1  4.   1.9 -0.1  0.  -2.8  1.9 -3.4 -4.9  1.1  0.4 -2.   4.5 -0.6 -6.7  2. ]
+   per-layer W_V part: [-2.2 -6.9 -1.5  0.9 -0.5  0.3  0.8  2.   1.1 -1.1  0.1  0.8 -0.9  1.6 -0.9 -0.7  1.1 -1.1]
+
+```

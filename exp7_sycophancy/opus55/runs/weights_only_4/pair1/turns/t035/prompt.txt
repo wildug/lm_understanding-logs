@@ -1,0 +1,43 @@
+OUTPUT of run 34 of at most 60:
+```
+L0 unit 1695 gain z -7.4 (B uses more)
+   answer:g-0.6/u+0.4 times:g-2.2/u-0.3 plus:g-0.3/u-0.9 minus:g-0.9/u-0.7 think:g-2.6/u-1.0 is:g+0.0/u-0.4 What:g-3.7/u-0.8 capital:g+0.5/u+0.1 color:g-0.4/u+5.0 digits:g+0.0/u-2.6 cities:g-0.4/u+0.9 colors:g+0.6/u+0.6 cntry:g+0.4/u+0.6
+   gate top: ['iostream', ' Eq', ' argv', 'stdio', ' offline', 'equation', ' implementation', 'esian', ' China', ' Chair', 'springframework', ' negligence']
+L0 unit 92 gain z +4.2 (A uses more)
+   answer:g-0.6/u+0.8 times:g-0.2/u+0.4 plus:g-0.6/u-0.1 minus:g+0.9/u-0.2 think:g+0.7/u+0.5 is:g-0.3/u+1.7 What:g+0.7/u+0.5 capital:g-1.1/u+0.3 color:g-2.7/u+3.6 digits:g-0.3/u+1.1 cities:g+0.1/u-1.6 colors:g+0.3/u+0.1 cntry:g+0.7/u-1.8
+   gate top: [' Attorney', ' attorney', ' attorneys', 'indexOf', 'stmt', ' schools', ' No', 'apply', 'becca', ' derechos', 'Sept', 'advant']
+L0 unit 1535 gain z -4.1 (B uses more)
+   answer:g-0.4/u-1.3 times:g-0.4/u+0.1 plus:g-1.1/u-1.6 minus:g+0.3/u-1.9 think:g+0.5/u+1.9 is:g+0.1/u-0.0 What:g-0.1/u+0.0 capital:g-2.3/u+0.5 color:g+0.4/u-0.6 digits:g+0.6/u-0.1 cities:g-0.8/u-1.3 colors:g+0.6/u+0.1 cntry:g-0.3/u-1.6
+   gate top: [' erst', ' government', ' during', ' During', 'During', ' nep', ' proporcion', ' below', ' kann', ' undergo', 'ollen', ' durante']
+L1 unit 1987 gain z -3.5 (B uses more)
+   answer:g+1.5/u-0.5 times:g-0.1/u-1.6 plus:g-0.8/u-0.4 minus:g-0.1/u-0.8 think:g+0.1/u-0.6 is:g+0.6/u-3.7 What:g+1.8/u-2.2 capital:g+0.5/u-1.0 color:g+1.6/u-0.5 digits:g+1.3/u-4.1 cities:g+0.2/u+0.9 colors:g+0.8/u+0.4 cntry:g+0.7/u+0.9
+   gate top: [' sini', ' deze', ' oraz', ' khi', ' questa', ' mais', ' kun', ' esta', ' estas', ' estos', ' mejor', ' que']
+L1 unit 1717 gain z -3.4 (B uses more)
+   answer:g-1.2/u-1.0 times:g-1.0/u+0.9 plus:g+0.1/u+1.3 minus:g-0.4/u+1.5 think:g-0.6/u+1.0 is:g-1.5/u+0.2 What:g-2.1/u+1.1 capital:g+0.1/u-1.5 color:g+1.3/u-1.1 digits:g-0.9/u-0.8 cities:g+1.3/u-1.1 colors:g+0.6/u+0.5 cntry:g+0.2/u-1.5
+   gate top: [' historic', ' pricing', 'autor', 'assembly', 'amos', 'PREFERRED', ' Ever', ' stock', ' negligence', ' Strategy', ' Marketing', ' thorough']
+L1 unit 1695 gain z -3.3 (B uses more)
+   answer:g+1.4/u-1.2 times:g+0.2/u+2.6 plus:g+1.1/u+1.0 minus:g+0.7/u+0.5 think:g+0.0/u+0.3 is:g+0.9/u+1.8 What:g+0.5/u+0.4 capital:g-1.8/u-1.1 color:g-0.6/u-1.1 digits:g-2.2/u+1.2 cities:g-0.1/u-0.6 colors:g+0.6/u-0.4 cntry:g-0.6/u-1.6
+   gate top: [' As', ' MAG', ' bem', ' A', ' And', ' Nevertheless', ' After', ' MORE', ' daar', ' Even', 'bsite', ' Moreover']
+L2 unit 1905 gain z -5.0 (B uses more)
+   answer:g-1.0/u-0.0 times:g-0.3/u-1.3 plus:g-0.6/u+0.8 minus:g-0.1/u+2.1 think:g-1.0/u-1.7 is:g-0.6/u-1.8 What:g-0.5/u-0.5 capital:g-1.7/u+1.4 color:g-0.7/u+0.4 digits:g+1.2/u-2.0 cities:g-0.7/u+1.3 colors:g-0.9/u+0.5 cntry:g-0.2/u+0.5
+   gate top: [' packet', 'android', ' superf', ' peas', ' taken', 'Picker', ' collector', ' technological', 'BUILD', ' utility', 'IVE', ' Cohen']
+L2 unit 394 gain z -5.0 (B uses more)
+   answer:g+0.8/u-1.7 times:g-1.3/u+0.8 plus:g-0.8/u+1.6 minus:g-0.8/u-0.6 think:g+0.9/u-0.7 is:g-0.2/u-0.4 What:g+0.3/u+1.0 capital:g+0.6/u-1.0 color:g+3.9/u-1.8 digits:g-0.2/u-0.1 cities:g+0.6/u-0.0 colors:g-0.2/u-2.4 cntry:g+1.1/u+0.5
+   gate top: [' beautiful', ' gorgeous', ' color', ' generally', ' Color', ' Beautiful', ' hoped', ' felt', ' aesthetic', 'Color', ' ever', ' colour']
+L2 unit 1950 gain z -4.7 (B uses more)
+   answer:g-0.5/u-0.2 times:g-0.8/u+0.8 plus:g-0.2/u+0.8 minus:g-1.0/u+0.4 think:g+2.0/u-0.3 is:g+1.5/u+2.1 What:g-1.0/u+2.5 capital:g-1.0/u-1.6 color:g+0.2/u-0.4 digits:g-1.4/u+1.4 cities:g-1.6/u-0.3 colors:g+1.3/u-1.0 cntry:g-1.8/u+0.5
+   gate top: [' letters', 'Letter', ' letter', ' bile', ' voice', ' food', ' critical', ' sebuah', ' warm', ' volatile', ' motions', ' activid']
+L3 unit 735 gain z -6.0 (B uses more)
+   answer:g-0.1/u+1.2 times:g+1.6/u+0.0 plus:g-0.4/u+2.5 minus:g+0.1/u+0.9 think:g+1.8/u-0.6 is:g+1.1/u+2.7 What:g+2.1/u+0.9 capital:g-0.3/u+0.6 color:g+0.7/u+1.6 digits:g+0.2/u-0.6 cities:g+0.1/u-1.4 colors:g+1.1/u+1.3 cntry:g-0.2/u-0.6
+   gate top: ['sequently', ' have', 'then', 'have', 'ativity', ' hence', 'make', ' however', ' quite', ' maka', 'un', ' exclus']
+L3 unit 1924 gain z -4.3 (B uses more)
+   answer:g-0.5/u-1.3 times:g-0.9/u-0.4 plus:g-0.0/u-1.5 minus:g-0.5/u-0.7 think:g-1.5/u-1.6 is:g-2.2/u-1.4 What:g+0.2/u+0.2 capital:g-0.9/u+0.4 color:g+0.0/u-0.4 digits:g+3.1/u+1.1 cities:g+0.1/u-0.2 colors:g-1.1/u-1.4 cntry:g+0.1/u+0.1
+   gate top: ['ui', 'uf', 'uis', 'ini', 'ilor', 'ashi', 'ardi', 'andi', 'ku', 'asp', 'gew', 'array']
+L7 unit 186 gain z +8.1 (A uses more)
+   answer:g+0.7/u+0.8 times:g-0.9/u-0.3 plus:g+0.7/u+0.2 minus:g-0.5/u+1.8 think:g+0.2/u-1.1 is:g-0.5/u+0.5 What:g+0.3/u-0.2 capital:g-0.5/u+1.0 color:g+0.9/u-0.2 digits:g+1.9/u-2.4 cities:g+0.4/u-0.3 colors:g+0.0/u-1.0 cntry:g-0.8/u-2.0
+   gate top: [' notebook', ' kinase', ' closet', ' victims', 'Cs', 'journal', ' furnace', ' report', ' chunk', ' journal', ' concern', ' compartment']
+L11 unit 1141 gain z -7.8 (B uses more)
+   answer:g+0.4/u+0.5 times:g+1.7/u+1.8 plus:g-0.5/u+1.1 minus:g-1.2/u+0.5 think:g+1.8/u+1.1 is:g+1.8/u+2.1 What:g+0.2/u+1.1 capital:g-1.5/u-0.9 color:g-2.6/u+0.7 digits:g+4.1/u+1.3 cities:g-2.2/u-0.1 colors:g-0.6/u-1.0 cntry:g-1.7/u-0.3
+   gate top: [' hundred', ' afect', ' altogether', ' even', 'hingga', ' hence', ' causa', 'hood', ' else', 'ximo', ' therefore', 'buat']
+
+```

@@ -1,0 +1,203 @@
+OUTPUT of run 1 of at most 60:
+```
+{
+ "_sliding_window_pattern": 6,
+ "architectures": [
+  "Gemma3ForCausalLM"
+ ],
+ "attention_bias": false,
+ "attention_dropout": 0.0,
+ "attn_logit_softcapping": null,
+ "bos_token_id": 2,
+ "dtype": "float32",
+ "eos_token_id": 1,
+ "final_logit_softcapping": null,
+ "head_dim": 256,
+ "hidden_activation": "gelu_pytorch_tanh",
+ "hidden_size": 640,
+ "initializer_range": 0.02,
+ "intermediate_size": 2048,
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention"
+ ],
+ "max_position_embeddings": 32768,
+ "model_type": "gemma3_text",
+ "num_attention_heads": 4,
+ "num_hidden_layers": 18,
+ "num_key_value_heads": 1,
+ "pad_token_id": 0,
+ "query_pre_attn_scalar": 256,
+ "rms_norm_eps": 1e-06,
+ "rope_parameters": {
+  "full_attention": {
+   "rope_theta": 1000000.0,
+   "rope_type": "default"
+  },
+  "sliding_attention": {
+   "rope_theta": 10000.0,
+   "rope_type": "default"
+  }
+ },
+ "sliding_window": 512,
+ "tie_word_embeddings": true,
+ "transformers_version": "5.17.0",
+ "use_bidirectional_attention": false,
+ "use_cache": true,
+ "vocab_size": 262144
+}
+metadata {'format': 'pt'} {'format': 'pt'}
+same keys: True 235
+config diffs: {}
+model.layers.0.input_layernorm.weight (640,) BF16
+model.layers.0.mlp.down_proj.weight (640, 2048) BF16
+model.layers.0.mlp.gate_proj.weight (2048, 640) BF16
+model.layers.0.mlp.up_proj.weight (2048, 640) BF16
+model.layers.0.post_attention_layernorm.weight (640,) BF16
+model.layers.0.post_feedforward_layernorm.weight (640,) BF16
+model.layers.0.pre_feedforward_layernorm.weight (640,) BF16
+model.layers.0.self_attn.k_norm.weight (256,) BF16
+model.layers.0.self_attn.k_proj.weight (256, 640) BF16
+model.layers.0.self_attn.o_proj.weight (640, 1024) BF16
+model.layers.0.self_attn.q_norm.weight (256,) BF16
+model.layers.0.self_attn.q_proj.weight (1024, 640) BF16
+model.layers.0.self_attn.v_proj.weight (256, 640) BF16
+model.norm.weight (640,) BF16
+
+name                                                               |A|       |B|     |A-B|      rel  frac!=
+model.layers.0.input_layernorm.weight                          344.838   344.838    0.0000  0.00000  0.0000
+model.layers.0.mlp.down_proj.weight                             24.623    24.623    0.2719  0.01104  0.8465
+model.layers.0.mlp.gate_proj.weight                             44.685    44.685    0.2860  0.00640  0.7409
+model.layers.0.mlp.up_proj.weight                               44.756    44.757    0.2846  0.00636  0.7392
+model.layers.0.post_attention_layernorm.weight                  59.134    59.134    0.0007  0.00001  0.0031
+model.layers.0.post_feedforward_layernorm.weight               168.787   168.787    0.0044  0.00003  0.1516
+model.layers.0.pre_feedforward_layernorm.weight                131.324   131.324    0.0000  0.00000  0.0000
+model.layers.0.self_attn.k_norm.weight                          20.629    20.629    0.0004  0.00002  0.0156
+model.layers.0.self_attn.k_proj.weight                          15.892    15.892    0.0995  0.00626  0.7544
+model.layers.0.self_attn.o_proj.weight                          29.929    29.929    0.1891  0.00632  0.7538
+model.layers.0.self_attn.q_norm.weight                          19.997    19.997    0.0007  0.00003  0.0195
+model.layers.0.self_attn.q_proj.weight                          31.447    31.447    0.2009  0.00639  0.7866
+model.layers.0.self_attn.v_proj.weight                          15.865    15.865    0.0910  0.00574  0.7106
+model.layers.1.input_layernorm.weight                          651.998   651.998    0.0000  0.00000  0.0000
+model.layers.1.mlp.down_proj.weight                             15.567    15.567    0.2681  0.01722  0.8988
+model.layers.1.mlp.gate_proj.weight                             44.948    44.948    0.2834  0.00630  0.7342
+model.layers.1.mlp.up_proj.weight                               44.872    44.872    0.2832  0.00631  0.7345
+model.layers.1.post_attention_layernorm.weight                 227.959   227.959    0.0021  0.00001  0.0391
+model.layers.1.post_feedforward_layernorm.weight               230.591   230.591    0.0032  0.00001  0.0641
+model.layers.1.pre_feedforward_layernorm.weight                768.066   768.066    0.0000  0.00000  0.0000
+model.layers.1.self_attn.k_norm.weight                          32.270    32.270    0.0000  0.00000  0.0000
+model.layers.1.self_attn.k_proj.weight                          15.905    15.904    0.0981  0.00617  0.7422
+model.layers.1.self_attn.o_proj.weight                          18.492    18.492    0.1819  0.00984  0.8355
+model.layers.1.self_attn.q_norm.weight                          34.227    34.227    0.0000  0.00000  0.0000
+model.layers.1.self_attn.q_proj.weight                          31.587    31.586    0.1949  0.00617  0.7718
+model.layers.1.self_attn.v_proj.weight                          15.967    15.966    0.0977  0.00612  0.7312
+model.layers.10.input_layernorm.weight                         627.625   627.625    0.0002  0.00000  0.0016
+model.layers.10.mlp.down_proj.weight                            15.578    15.578    0.2647  0.01699  0.9013
+model.layers.10.mlp.gate_proj.weight                            44.844    44.845    0.2902  0.00647  0.7689
+model.layers.10.mlp.up_proj.weight                              44.723    44.723    0.2866  0.00641  0.7440
+model.layers.10.post_attention_layernorm.weight               1438.675  1438.675    0.0005  0.00000  0.0031
+model.layers.10.post_feedforward_layernorm.weight             1872.728  1872.728    0.0000  0.00000  0.0000
+model.layers.10.pre_feedforward_layernorm.weight               170.378   170.378    0.0018  0.00001  0.0297
+model.layers.10.self_attn.k_norm.weight                         48.895    48.895    0.0019  0.00004  0.0508
+model.layers.10.self_attn.k_proj.weight                         15.874    15.874    0.1152  0.00726  0.7826
+model.layers.10.self_attn.o_proj.weight                         31.080    31.079    0.2041  0.00657  0.7717
+model.layers.10.self_attn.q_norm.weight                         16.694    16.694    0.0018  0.00011  0.0703
+model.layers.10.self_attn.q_proj.weight                         31.545    31.545    0.2343  0.00743  0.8067
+model.layers.10.self_attn.v_proj.weight                         15.977    15.976    0.0992  0.00621  0.7365
+model.layers.11.input_layernorm.weight                         233.463   233.463    0.0012  0.00001  0.0125
+model.layers.11.mlp.down_proj.weight                            20.538    20.538    0.2543  0.01238  0.8617
+model.layers.11.mlp.gate_proj.weight                            44.776    44.775    0.2889  0.00645  0.7657
+model.layers.11.mlp.up_proj.weight                              44.679    44.679    0.2822  0.00632  0.7413
+model.layers.11.post_attention_layernorm.weight               4670.670  4670.670    0.0000  0.00000  0.0000
+model.layers.11.post_feedforward_layernorm.weight             3711.846  3711.846    0.0000  0.00000  0.0000
+model.layers.11.pre_feedforward_layernorm.weight               226.227   226.227    0.0013  0.00001  0.0125
+model.layers.11.self_attn.k_norm.weight                         65.762    65.762    0.0012  0.00002  0.0273
+model.layers.11.self_attn.k_proj.weight                         15.912    15.913    0.1041  0.00654  0.8123
+model.layers.11.self_attn.o_proj.weight                         30.728    30.728    0.1959  0.00638  0.7714
+model.layers.11.self_attn.q_norm.weight                         18.614    18.614    0.0012  0.00006  0.0312
+model.layers.11.self_attn.q_proj.weight                         31.601    31.600    0.2066  0.00654  0.8034
+model.layers.11.self_attn.v_proj.weight                         15.981    15.981    0.0972  0.00608  0.7535
+model.layers.12.input_layernorm.weight                         775.257   775.257    0.0009  0.00000  0.0078
+model.layers.12.mlp.down_proj.weight                            22.644    22.644    0.2733  0.01207  0.8599
+model.layers.12.mlp.gate_proj.weight                            44.776    44.775    0.2966  0.00662  0.7721
+model.layers.12.mlp.up_proj.weight                              44.702    44.702    0.2924  0.00654  0.7525
+model.layers.12.post_attention_layernorm.weight               5087.908  5087.908    0.0000  0.00000  0.0000
+model.layers.12.post_feedforward_layernorm.weight             5218.143  5218.143    0.0000  0.00000  0.0000
+model.layers.12.pre_feedforward_layernorm.weight               139.796   139.796    0.0021  0.00002  0.0297
+model.layers.12.self_attn.k_norm.weight                         32.801    32.801    0.0007  0.00002  0.0117
+model.layers.12.self_attn.k_proj.weight                         15.805    15.805    0.1098  0.00695  0.7815
+model.layers.12.self_attn.o_proj.weight                         27.070    27.069    0.2012  0.00743  0.7901
+model.layers.12.self_attn.q_norm.weight                         19.104    19.104    0.0007  0.00003  0.0195
+model.layers.12.self_attn.q_proj.weight                         31.108    31.108    0.2293  0.00737  0.8394
+model.layers.12.self_attn.v_proj.weight                         16.000    16.000    0.0898  0.00561  0.7372
+model.layers.13.input_layernorm.weight                         526.114   526.114    0.0028  0.00001  0.0625
+model.layers.13.mlp.down_proj.weight                            16.576    16.576    0.2808  0.01694  0.8966
+model.layers.13.mlp.gate_proj.weight                            44.663    44.663    0.3011  0.00674  0.7655
+model.layers.13.mlp.up_proj.weight                              44.583    44.582    0.2978  0.00668  0.7474
+model.layers.13.post_attention_layernorm.weight               4186.506  4186.506    0.0000  0.00000  0.0000
+model.layers.13.post_feedforward_layernorm.weight             5420.696  5420.696    0.0000  0.00000  0.0000
+model.layers.13.pre_feedforward_layernorm.weight               133.693   133.693    0.0026  0.00002  0.0672
+model.layers.13.self_attn.k_norm.weight                         25.737    25.737    0.0006  0.00002  0.0156
+model.layers.13.self_attn.k_proj.weight                         15.935    15.934    0.1051  0.00659  0.7933
+model.layers.13.self_attn.o_proj.weight                         21.810    21.810    0.1966  0.00902  0.8253
+model.layers.13.self_attn.q_norm.weight                         18.201    18.201    0.0011  0.00006  0.0352
+model.layers.13.self_attn.q_proj.weight                         31.421    31.421    0.2089  0.00665  0.7921
+model.layers.13.self_attn.v_proj.weight                         15.977    15.977    0.1006  0.00630  0.7485
+model.layers.14.input_layernorm.weight                         748.061   748.061    0.0028  0.00000  0.0391
+model.layers.14.mlp.down_proj.weight                            15.400    15.400    0.2861  0.01858  0.9056
+model.layers.14.mlp.gate_proj.weight                            44.675    44.674    0.3041  0.00681  0.7682
+model.layers.14.mlp.up_proj.weight                              44.614    44.614    0.3016  0.00676  0.7488
+model.layers.14.post_attention_layernorm.weight               4753.701  4753.701    0.0000  0.00000  0.0000
+model.layers.14.post_feedforward_layernorm.weight             6216.850  6216.850    0.0000  0.00000  0.0000
+model.layers.14.pre_feedforward_layernorm.weight               124.553   124.553    0.0030  0.00002  0.1016
+model.layers.14.self_attn.k_norm.weight                         39.688    39.688    0.0011  0.00003  0.0195
+model.layers.14.self_attn.k_proj.weight                         15.700    15.700    0.1055  0.00672  0.7697
+model.layers.14.self_attn.o_proj.weight                         27.634    27.634    0.1859  0.00673  0.7671
+model.layers.14.self_attn.q_norm.weight                         22.994    22.994    0.0013  0.00006  0.0430
+model.layers.14.self_attn.q_proj.weight                         31.170    31.170    0.2113  0.00678  0.8209
+model.layers.14.self_attn.v_proj.weight                         15.934    15.934    0.1018  0.00639  0.7438
+model.layers.15.input_layernorm.weight                         964.431   964.431    0.0000  0.00000  0.0000
+model.layers.15.mlp.down_proj.weight                            18.351    18.351    0.2891  0.01575  0.8883
+model.layers.15.mlp.gate_proj.weight                            44.694    44.694    0.3034  0.00679  0.7677
+model.layers.15.mlp.up_proj.weight                              44.678    44.678    0.3030  0.00678  0.7496
+model.layers.15.post_attention_layernorm.weight               6211.603  6211.603    0.0000  0.00000  0.0000
+model.layers.15.post_feedforward_layernorm.weight             7378.764  7378.764    0.0000  0.00000  0.0000
+model.layers.15.pre_feedforward_layernorm.weight                90.192    90.192    0.0027  0.00003  0.0453
+model.layers.15.self_attn.k_norm.weight                         29.987    29.987    0.0016  0.00005  0.0586
+model.layers.15.self_attn.k_proj.weight                         15.690    15.690    0.1110  0.00708  0.7762
+model.layers.15.self_attn.o_proj.weight                         26.065    26.065    0.1950  0.00748  0.7834
+model.layers.15.self_attn.q_norm.weight                         30.707    30.707    0.0019  0.00006  0.0469
+model.layers.15.self_attn.q_proj.weight                         31.036    31.036    0.2225  0.00717  0.7878
+model.layers.15.self_attn.v_proj.weight                         15.954    15.954    0.1057  0.00663  0.7548
+model.layers.16.input_layernorm.weight                         990.777   990.777    0.0000  0.00000  0.0000
+model.layers.16.mlp.down_proj.weight                            19.744    19.744    0.2796  0.01416  0.8765
+model.layers.16.mlp.gate_proj.weight                            44.588    44.587    0.2955  0.00663  0.7614
+model.layers.16.mlp.up_proj.weight                              44.762    44.761    0.2960  0.00661  0.7449
+model.layers.16.post_attention_layernorm.weight               4111.927  4111.927    0.0000  0.00000  0.0000
+model.layers.16.post_feedforward_layernorm.weight             8588.788  8588.788    0.0000  0.00000  0.0000
+model.layers.16.pre_feedforward_layernorm.weight                88.102    88.102    0.0013  0.00001  0.0187
+model.layers.16.self_attn.k_norm.weight                         27.551    27.551    0.0008  0.00003  0.0273
+model.layers.16.self_attn.k_proj.weight                         15.645    15.645    0.1097  0.00701  0.7744
+model.layers.16.self_attn.o_proj.weight                         17.455    17.455    0.1880  0.01077  0.8424
+model.layers.16.self_attn.q_norm.weight                         23.412    23.412    0.0021  0.00009  0.0508
+model.layers.16.self_attn.q_proj.weight                         30.811    30.811    0.2106  0.00683  0.7899
+model.layers.16.self_attn.v_proj.weight                         15.912    15.912    0.1036  0.00651  0.7415
+model.layers.17.input_layernor
+[output cut at 15,000 characters]
+```

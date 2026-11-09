@@ -1,0 +1,16 @@
+OUTPUT of run 27 of at most 60:
+```
+raw         : mean |cos| 0.319  max 0.838  #>0.5 14
+scaled      : mean |cos| 0.390  max 0.803  #>0.5 24
+scaled-null : mean |cos| 0.870  max 0.979  #>0.5 55
+raw top pairs:
+(14, 'mlp') (15, 'att') 0.838
+(16, 'mlp') (17, 'mlp') 0.761
+(15, 'mlp') (16, 'att') 0.746
+(13, 'mlp') (14, 'att') 0.743
+(12, 'mlp') (13, 'att') 0.732
+(14, 'mlp') (15, 'mlp') 0.695
+(15, 'att') (15, 'mlp') 0.640
+(15, 'att') (16, 'att') 0.631
+
+```

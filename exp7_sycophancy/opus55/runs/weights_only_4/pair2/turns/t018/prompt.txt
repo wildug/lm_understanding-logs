@@ -1,0 +1,95 @@
+OUTPUT of run 17 of at most 60:
+```
+=== L17 unit 338: |g|=1.938 |Δg|=0.0107 cos(Δg,g)=-0.062 | |u|=0.718 |Δu|=0.0146 cos=+0.021 | |d|=0.2588 |Δd|=0.0069 cos=-0.177
+   gate reads : +[▁six ▁seven ▁three ▁five ▁four ▁nine ▁za return ▁eight ▁cuatro] -[CTOGRAM ▁TextAppearance FileInputExcel ▁Famil adequ ▁wells ▁coast Indust ▁Analy ▁taper]
+   Δgate reads: +[sty push ▁RCC rock culture unik stock disciplinary geme lares] -[▁seit ▁Justice ▁chromosomes ▁ATP ▁Employees ▁latency ▁shortest cookies ximately ▁duration]
+   up reads   : +[bij <unused87> <unused64> ysty arently <unused3> zym odic arak <unused19>] -[Only ▁Only Banner ▁refraction Of ▁audience 
+ ▁rectum unity ▁liabilities]
+   Δup reads  : +[▁in ▁to ▁on ▁a ▁F ▁the ▁und ▁The ▁de ▁eight] -[▁noss edTest Protocol Indicator ▁reli ▁protector Promise ▁adapter Monitor Contacts]
+   down writes: +[▁twenty ▁thirty ▁Twenty ▁fifteen ▁cinco ▁forty ▁sixty ▁fourteen ▁twelve ▁sixteen] -[▁behavi <unused97> piration ":" ▁membr "," ")) <unused19> axe parentElement]
+   Δdown write: +[<unused3> <unused8> ▁textBox ▁AppCompatTheme ▁vuttam <unused96> <unused38> <unused19> waitForIdleSync aacute] -[
+
+ <strong> ▁i ▁S ▁T 
+ ▁▁ In ▁u ▁for]
+=== L7 unit 256: |g|=1.758 |Δg|=0.0124 cos(Δg,g)=-0.135 | |u|=0.554 |Δu|=0.0116 cos=-0.012 | |d|=0.2023 |Δd|=0.0081 cos=-0.188
+   gate reads : +[rg itates melon ▁slit olt olare stvo olina apore stadt] -[▁mil ▁Cent ▁Deb ▁bac Cent Rem ▁Nine ▁Acad ▁Ste ▁Mil]
+   Δgate reads: +[rag onomic wm rem quina eward typed Ram mounted osc] -[▁battery ▁birthday ▁imprisonment ▁fertility ▁convenience ▁torch apore ▁theatre ▁figure ▁illness]
+   up reads   : +[▁gown andelier '), ▁earrings '): ': ▁fixtures ▁necklace '. ▁concerts] -[▁extrap TIM POST ennen ▁Post ▁comparing Info Techn ologi ▁Abs]
+   Δup reads  : +[▁battery ▁imprisonment ▁torch ▁exactly ▁course ▁poverty ▁disability ▁wheelchair ▁Battery ▁batteries] -[odic bling rea yan rens rag eward emi rem org]
+   down writes: +[ado ym cop aut ados anti etic attr ▁Bon ▁pemb] -[▁perceive ▁administer ▁prioritize ▁rearr ▁listen esterol ▁vice curities ▁glands ▁realise]
+   Δdown write: +[ulta ▁conced ▁schnell await ▁repository ▁vot ▁virtual ▁further ▁hasht ▁real] -[emptyset ence ▁Neither Too quarters Include ▁Bf usually Append They]
+=== L7 unit 186: |g|=1.598 |Δg|=0.0139 cos(Δg,g)=+0.045 | |u|=0.577 |Δu|=0.0102 cos=+0.087 | |d|=0.2192 |Δd|=0.0074 cos=+0.189
+   gate reads : +[▁notebook ▁chunks ▁closet ▁chunk ▁watermelon journal Cs ▁snippet ▁journal ▁furnace] -[iration arga spacing inal riba INAL bac ardo ▁Barb arda]
+   Δgate reads: +[▁battery ▁partially ▁bronze ▁sentence Vehicle ▁sqrt ▁vehicle vehicle ▁Zimbabwe ▁petroleum] -[rens ▁lingk eles ey leur clam ormal leurs REL akukan]
+   up reads   : +[▁confession ▁contents estion bew ound ▁wallets ▁behaviour ▁slate Behaviour ▁swelling] -[▁Engineers ▁Role ▁Generation ▁RR ▁Hy ▁Rico ▁Ric ▁Anti ▁Industrial ▁Engineer]
+   Δup reads  : +[▁np ▁torch ▁battery ▁directly ▁specification ▁closest ▁primary ▁answer ▁specifications ▁uncertainty] -[vez ▁sampai yan gil jango rap lad ▁remar romo ▁mulai]
+   down writes: +[angg )- ▁Aust ▁indef -, ▁SHA ▁famil ▁Dy Ap ▁Ade] -[alities books ▁world ▁means ▁this ▁hence ▁knowledge ▁jest follow imshow]
+   Δdown write: +[it ens itt or ▁them orm of and ie their] -[pletion helial orld ▁Janeiro stanbul >- >:: ▁imageUrl ▁TextStyle ▁obra]
+=== L11 unit 892: |g|=2.679 |Δg|=0.0083 cos(Δg,g)=-0.040 | |u|=0.522 |Δu|=0.0137 cos=-0.087 | |d|=0.2458 |Δd|=0.0075 cos=+0.090
+   gate reads : +[▁recall ▁killer ▁y ▁u ▁i ▁som unciation ▁tr ▁l ▁recalled] -[qualified ither irrah ▁convex anol ono ▁Astrophys ▁Browser ▁midst sky]
+   Δgate reads: +[▁money ▁replacing ▁bill ▁transportation ▁mandatory ▁euch ▁bills ▁illusion ▁injection estimated] -[autres ▁appart buah ossa bagai anner Scripts ▁tho ▁tratar odd]
+   up reads   : +[ollip Resources ctx ▁', Instead option Hope ▁tentang ▁disponibles ensis] -[▁line ▁throwing ▁throw ▁sum ▁dance ▁reg ▁tight ▁point ▁catch ▁quick]
+   Δup reads  : +[▁hydroly aceutical ▁templates peror upaten ▁routines rons process ▁Protocol ▁contours] -[eight seven ▁homomorphism five ▁missing ▁supposed three ▁decimal ▁morte missing]
+   down writes: +[▁"""", <unused8> <unused98> ▁elytris <unused32> ▁Elytres <unused9> waitForIdleSync <unused3> <unused85>] -[▁( ▁is ▁to ▁in ▁for ▁the ▁The ▁a ▁- ▁and]
+   Δdown write: +[▁V ▁dos consc enc ▁vibr ▁insieme ▁bao ▁the ▁espa ualmente] -[intercept ▁tweeted idata ▁erected ▁Wars ected rift ▁ruled brick ▁punished]
+=== L11 unit 185: |g|=0.506 |Δg|=0.0091 cos(Δg,g)=+0.010 | |u|=1.063 |Δu|=0.0108 cos=+0.002 | |d|=0.4436 |Δd|=0.0082 cos=-0.005
+   gate reads : +[riers ▁deserve ▁media ▁heavy ▁big ▁tears ▁competition ▁bundle ▁argue ▁speech] -[▁pesso ▁wherein ▁Myst scri ounty ▁serta rystal ▁atra skl ResponseBody]
+   Δgate reads: +[three ▁three fif eight ▁twelve ▁eight seven ▁five five ▁hundred] -[▁Imper ▁delic ▁genes creens ▁chromosomes ▁anne Factory ▁trat ▁chin ▁cort]
+   up reads   : +[Question ▁rover ▁pride ▁Question ▁question ▁bs lation pics Ru affe] -[olymer teil ▁kurz ▁davon infty kti ▁intellig ▁concess ▁randomly ▁sogar]
+   Δup reads  : +[▁Prote ▁sensit ▁helic Prote ▁Haz ▁Steph lend ▁sensor ▁Eigen keras] -[▁approaching five ▁missing eight missing ▁hundred three ▁morte ▁gehen ▁eighth]
+   down writes: +[kov "), )", ▁trabalh sko phas ,'' ▁evam __) ▁mouve] -[▁Ref ▁Conc ▁ref ▁fed Ref ▁▁ ▁San ▁Min ▁Human ▁Lin]
+   Δdown write: +[▁g ▁z ▁go ▁m ▁w ▁mang ▁bo ▁poz ▁n ▁ob] -[▁Peninsula mania ptide ▁Championships teen appcompat ▁mermaid ▁Developer ▁vuccati ▁Elytres]
+=== L13 unit 1885: |g|=0.802 |Δg|=0.0109 cos(Δg,g)=-0.057 | |u|=0.959 |Δu|=0.0099 cos=-0.066 | |d|=0.3690 |Δd|=0.0080 cos=-0.107
+   gate reads : +[transparent docs ▁fully ▁freely intercept ▁randomly ▁completely ▁opacity ▁exactly ▁free] -[▁neue ▁youngest chsel ▁pains ionales ▁yeni ibling ummy ▁contar ▁nuevas]
+   Δgate reads: +[▁convers ▁Cau ▁Chat ▁Convers ▁Helvetica ▁margin Chat ▁prelim ▁Hawai ▁Toast] -[keys hoe ▁number ▁chromosomes false eight orial ponent number rays]
+   up reads   : +[eeper ▁pali ▁unidad ▁compagn uteur ▁dangers ▁viaje ▁threats ▁discrep mith] -[control ▁Control verb ▁control activated ▁neut Control bill amat ▁manipulate]
+   Δup reads  : +[▁dominant ▁chromosomes winning ▁intellig ▁abundance ▁sized balanced genes chip colour] -[▁convers attes ▁Saints ▁marg ▁quienes ▁prelim ▁menstru ▁mention isure ▁margins]
+   down writes: +[tx tp tc vier pon ▁tou sav ▁Station ▁ty ▁Trust] -[oming asure coding ▁muerte resume ▁millones ▁objetivo imming rimin ▁ocup]
+   Δdown write: +[▁Clerk links pop enga oby ▁Batman meta ▁Lex ▁Hunter ▁slave] -[athers MV Two Furthermore Four ▁celebrate icip ▁variability ▁jel ▁malam]
+=== L10 unit 404: |g|=1.489 |Δg|=0.0112 cos(Δg,g)=-0.094 | |u|=0.819 |Δu|=0.0120 cos=+0.023 | |d|=0.2394 |Δd|=0.0056 cos=-0.070
+   gate reads : +[ureka helial iena ▁''; slider ▁ResponseEntity ▁tyl ▁(); ▁discharg ▁experimentally] -[ant oted emic aments ition ament classes itive ants oint]
+   Δgate reads: +[▁goodness innen look cie ▁els Dear Protocol scripts ann have] -[▁homomorphism oke ▁inferred iction ▁totale ▁feared youtu ▁essent olutely ▁balanced]
+   up reads   : +[▁elsewhere ▁larger ▁surrounding ▁formal ▁present ▁fulfil ▁bigger ▁formally ▁dense ▁existing] -[▁<- -. <- ▁sheriff ▁souha riters "> ainen ▁Sheriff ▁Disbursement]
+   Δup reads  : +[ann vie files otic test oper ▁anten manifest IMG iment] -[▁incorrect infty ▁homomorphism ▁educators parseInt ▁inferred ▁feared ▁rencont ▁cheaper ▁missing]
+   down writes: +[▁useAppContext ▁"""", ▁discharg ENGTH yclerView ASCADE ▁ActionBar efois FTWARE makeText] -[▁E vs ct Ed Av ec nd em ▁Av fn]
+   Δdown write: +[of or ▁( ▁and Or ▁H ▁of end for And] -[▁devast ▁Advis <unused3> ▁unbeliev ▁jeopard ▁reminis ▁surprises ▁persu ▁Bxd ▁psychiat]
+=== L10 unit 1831: |g|=0.828 |Δg|=0.0095 cos(Δg,g)=+0.098 | |u|=0.938 |Δu|=0.0094 cos=+0.116 | |d|=0.3867 |Δd|=0.0082 cos=+0.005
+   gate reads : +[▁projects ▁these ▁this ▁taxpayers raising ▁modelling ▁channels Picture ▁constituents ▁expenditures] -[UX bec ▁dazu iana ▁km autre xs uder lk ars]
+   Δgate reads: +[▁questioned ▁useless ▁sneakers ▁Porque ▁wheels ▁surname ▁why ▁incorrect ▁parked ▁blamed] -[od rons ody isse ilan imen isses iment ods rea]
+   up reads   : +[▁grasp ▁adhes ▁accountability ▁transparency ▁adhesion ▁possession ▁maneuver ▁targets paths ▁path] -[mesi ativos ativo ▁acest ourd ▁rodz hammad niej ativas jected]
+   Δup reads  : +[infty ▁None None ▁missing ▁remainder ▁incorrect undefined ▁mandatory missing Missing] -[Protocol ocument ▁tender imen ▁adap ▁peque ▁incubation VELOP ▁Protocol ods]
+   down writes: +[▁Problem Recent ▁Speed ▁Secondary ▁Veterans ▁Concept ▁Complex ▁avez ▁Ways ▁Line] -[▁this ▁these this these ▁tersebut ▁essas This ▁ini ▁esses ▁THIS]
+   Δdown write: +[or ▁( of and ac Can ▁L ▁S ▁- ▁R] -[▁useAppContext wrapp houette CTOGRAM ▁vutt gwood ▁abused ▁drafted cknowledg ▁populated]
+=== L9 unit 1950: |g|=1.038 |Δg|=0.0126 cos(Δg,g)=+0.043 | |u|=0.927 |Δu|=0.0110 cos=+0.063 | |d|=0.4182 |Δd|=0.0050 cos=+0.011
+   gate reads : +[activity ▁table DataFrame NMR ▁corresponds ▁tabs ickets ▁excurs urations Table] -[gil itaire inya acement iali anga ulo inti ansa antu]
+   Δgate reads: +[▁greater ▁wheelchair ▁eliminated ▁higher ▁assistance ▁mandatory ▁education ▁replaced ▁believed ▁terrorism] -[issons itty slow ebug Slow styles ocrine ▁byl umbling scaled]
+   up reads   : +[▁Barb ▁Lah ▁Leb ▁Module ▁adaptive OLOG adding ificado ▁TRA ▁regulator] -[inea atform <strong> ussels ▁fixtures ▁operations ▁moments ▁goodness ▁kernels ▁manos]
+   Δup reads  : +[▁menjel ▁Sach bling ocument BSData ▁Abbey ▁Nik ▁Pipeline ▁Slow Slow] -[▁that ▁more ▁greater ▁because ▁faces ▁likely ▁actually ▁altogether ▁face ▁amplitude]
+   down writes: +[▁subspace ▁galaxies ▁flavors rivers oglobin ▁departments precipitation ▁waveform ▁datasets getti] -[▁E ▁Its ▁Aj ▁Obs ▁Ez ▁Ec ▁af Ann ▁Bug ▁Early]
+   Δdown write: +[ossip ismiss ▁palab ▁gameOver ▁socketList ▁juego umping ')-> ▁elif umbing] -[▁significant ▁major ▁unprecedented ▁promising ▁greatest ▁remarkable ▁key ▁impressive ▁crucial ▁largest]
+=== L8 unit 706: |g|=1.563 |Δg|=0.0145 cos(Δg,g)=-0.109 | |u|=1.080 |Δu|=0.0092 cos=+0.011 | |d|=0.2278 |Δd|=0.0058 cos=-0.065
+   gate reads : +[▁discretion cluster ▁cluster cretion ▁blot ▁beet lash ▁livelihood ▁laughter ▁slit] -[reme ▁Nine ▁Marsh ▁Originally ▁Ann ▁Many ▁Six benzoimidazol ▁Recently ader]
+   Δgate reads: +[ayan ▁lalu org odu ▁menjel appropri decor ▁zeg ▁upgrad jem] -[answer ▁answer ▁result ▁question ▁likely Answers ▁battery ▁valence ▁outcome ▁encrypted]
+   up reads   : +[▁plates ▁chunks ▁heavier ▁dav ▁wre ▁forces ▁thirst ▁lifting ▁slab ▁unfortunately] -[tabPage mig amma ▁asthma ixin azi pek visited unct GG]
+   Δup reads  : +[ordon andom ▁Imper insi Relations illar ajo ujo ruptcy ills] -[three ▁result ▁wyn ▁resultado result ▁outcome ▁theoretical python Category eight]
+   down writes: +[▁discharg ▁freepik ENGTH ▁assertTrue <0xD2> FontStyle AndroidJUnit adisu ▁viya ▁jButton] -[
+ 
+
+ Key ▁ultra ▁mini ▁cu Basic ▁Basic Con ▁ses]
+   Δdown write: +[▁but but break ▁division ▁respectively ▁But ▁tetapi ▁the sp ▁le] -[▁ORDER ▁envision ulpt ▁Kashmir ▁realidad Version <h5> ▁exped ▁certiorari ▁transparency]
+=== L1 unit 71: |g|=1.015 |Δg|=0.0140 cos(Δg,g)=+0.061 | |u|=1.061 |Δu|=0.0108 cos=+0.079 | |d|=0.3632 |Δd|=0.0059 cos=+0.044
+   gate reads : +[lf handler ▁lacks ▁abbiamo ▁Prices signed ▁filtr Separator ▁presentar ochemical] -[▁implication oom ew math ▁math cloth ▁edil ▁Algebra doors answers]
+   Δgate reads: +[▁minus minus ▁plus plus ▁moins ▁excluding Plus ▁Plus ▁except except] -[▁expl ▁omn ▁identity ▁Ever ▁Viv ▁emb ▁consumer ▁capital ▁explanations ▁chi]
+   up reads   : +[▁eller ▁atau <0xD8> jac ▁or ▁cereal sv ivamente ▁nebo chlor] -[▁area ▁areas subsection section ailleurs ▁zones ▁porous ▁sections likely route]
+   Δup reads  : +[▁adher ▁frecu ▁ayudar ▁abiert Follow ninger Even ▁svil Why Many] -[▁minus minus ▁plus ▁moins ▁capital ▁Plus plus ▁subtract ▁equals ▁excluding]
+   down writes: +[▁refres ▁constit ▁SUM NR cert ▁recuper Kar Federal PES Event] -[ateurs issez ateur WhiteElo pendicular atively BlackElo rones ided ractor]
+   Δdown write: +[icile ltre ▁likewise ▁benefited ▁certainly ▁gone uevo ▁compris ▁throughout <tfoot>] -[rice luc reverse ▁lid parser tyard ▁gate tain ception ainer]
+=== L0 unit 715: |g|=2.069 |Δg|=0.0194 cos(Δg,g)=-0.022 | |u|=1.321 |Δu|=0.0054 cos=+0.024 | |d|=0.5995 |Δd|=0.0073 cos=-0.024
+   gate reads : +[niki urchase inction nya iven ski '), itet ▁activid ▁wen] -[jp """ flage geben aer TER ppings .""" <0xC2> ":]
+   Δgate reads: +[Still But Some heid Usage ▁menjadi <bos> mak ▁miembros ▁ainda] -[▁opposite ▁opposing ▁contrary ▁reverse ▁adjacent ▁adjoining ▁inverse ▁identical ▁same ▁reversed]
+   up reads   : +[▁ought ▁additionally ▁Nonetheless ▁whereas ▁nevertheless ▁merely ▁simply ▁within ▁throughout ▁solely] -[against teger ▁zelf azen RestController atie enne ittees uted REEN]
+   Δup reads  : +[▁opposite two ▁opposing three summer ▁adjacent reverse different swap four] -[▁Lanka ▁Malaysia ▁Malays ▁Uganda ▁Nigeria ▁language ▁Philippines ▁Kenya ▁Ethiopia ▁languages]
+   down writes: +[tre mek signed mf borne ing sr lene sites give] -[<tfoot> gevity remarks ushes ancellation agment emetery utdown ppets GraphicsUnit]
+   Δdown write: +[tin sites tet sheet en eo tier tel iye ing] -[ression ymph ynthesis ancellation ignment ions itement ates acji icity]
+
+```

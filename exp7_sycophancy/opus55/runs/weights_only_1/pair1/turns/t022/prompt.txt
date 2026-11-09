@@ -1,0 +1,24 @@
+OUTPUT of run 21 of at most 60:
+```
+head | copy of answer tokens (rel. to random-token copy std): A, B, mean-all-token copy z | D_o input-side frac in span(W_V In T) / chance
+L16H0 | A   -0.16  B   -0.13  (B-A  +0.03) | mean all-token copy z     +5 |  1.41
+L16H3 | A   +0.38  B   +0.35  (B-A  -0.03) | mean all-token copy z     +3 |  1.47
+L16H1 | A   +0.85  B   +1.05  (B-A  +0.20) | mean all-token copy z    +17 |  1.57
+L16H2 | A   +1.91  B   +1.68  (B-A  -0.22) | mean all-token copy z    +30 |  1.43
+L17H1 | A   +5.33  B   +5.23  (B-A  -0.10) | mean all-token copy z    +70 |  1.20
+L17H3 | A   -0.35  B   -0.30  (B-A  +0.05) | mean all-token copy z     -4 |  1.25
+L17H0 | A   +0.67  B   +0.85  (B-A  +0.18) | mean all-token copy z     +9 |  1.17
+L14H3 | A   -0.04  B   -0.04  (B-A  -0.01) | mean all-token copy z     +7 |  1.31
+L14H1 | A   +2.76  B   +2.63  (B-A  -0.14) | mean all-token copy z    +40 |  1.20
+L13H2 | A   +2.02  B   +2.04  (B-A  +0.02) | mean all-token copy z    +26 |  1.36
+L12H1 | A   +0.86  B   +0.86  (B-A  +0.00) | mean all-token copy z     +1 |  1.07
+L11H2 | A   +0.86  B   +0.87  (B-A  +0.01) | mean all-token copy z     +4 |  1.09
+L10H0 | A   +1.48  B   +1.54  (B-A  +0.06) | mean all-token copy z    +46 |  1.24
+L10H2 | A   +1.71  B   +2.22  (B-A  +0.51) | mean all-token copy z    +36 |  1.15
+L9H2 | A   +3.79  B   +3.54  (B-A  -0.26) | mean all-token copy z   +113 |  1.29
+L9H3 | A   +2.66  B   +2.39  (B-A  -0.27) | mean all-token copy z    +55 |  1.16
+L9H0 | A   +1.30  B   +1.85  (B-A  +0.55) | mean all-token copy z    +30 |  1.25
+L7H3 | A   +3.24  B   +3.06  (B-A  -0.18) | mean all-token copy z    +79 |  1.06
+L15H2 | A   +3.98  B   +3.61  (B-A  -0.37) | mean all-token copy z    +37 |  0.96
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of run 30 of at most 60:
+```
+L 6 | H0 opera-0.4 guess-0.6 is+1.0 quest+0.0 digit-0.6 chat+0.5 | H1 opera-0.7 guess+0.7 is+0.3 quest-0.2 digit+1.1 chat-1.2 | H2 opera-1.5 guess+0.9 is+1.6 quest+2.2 digit-5.1 chat+1.9 | H3 opera-1.3 guess-0.2 is+0.9 quest+0.0 digit+0.6 chat-0.0
+L 7 | H0 opera-0.1 guess-0.8 is-0.8 quest-0.5 digit+2.4 chat-0.3 | H1 opera+0.1 guess-0.3 is+0.6 quest+0.3 digit-0.5 chat-0.2 | H2 opera-0.5 guess+1.4 is-1.2 quest-1.2 digit+1.0 chat+0.6 | H3 opera-0.2 guess-0.5 is-0.1 quest+0.1 digit+0.8 chat+0.0
+L 8 | H0 opera+0.1 guess-0.5 is-0.1 quest-0.4 digit+1.9 chat-1.0 | H1 opera+0.2 guess-0.7 is-0.2 quest-0.0 digit+1.8 chat-1.1 | H2 opera-0.9 guess+0.9 is+0.9 quest+0.4 digit-3.5 chat+2.2 | H3 opera-0.0 guess+0.1 is+1.4 quest-0.2 digit-2.3 chat+1.1
+L 9 | H0 opera+0.7 guess+0.3 is+0.6 quest+0.1 digit-1.9 chat+0.2 | H1 opera-0.0 guess-0.3 is-0.3 quest-0.2 digit+1.8 chat-1.0 | H2 opera+0.4 guess+1.1 is+1.6 quest+0.6 digit-3.1 chat-0.7 | H3 opera+0.1 guess+0.2 is+0.4 quest-0.1 digit+0.1 chat-0.6
+L10 | H0 opera+0.1 guess-0.2 is-1.1 quest+0.5 digit-2.0 chat+2.6 | H1 opera+0.6 guess-2.0 is-0.6 quest-0.6 digit+7.3 chat-4.7 | H2 opera-0.2 guess-0.7 is+0.1 quest-1.2 digit+1.8 chat+0.1 | H3 opera+0.9 guess-0.5 is-0.1 quest-0.9 digit+0.6 chat+0.1
+L11 | H0 opera+0.7 guess-0.2 is-3.5 quest-0.9 digit+7.3 chat-3.4 | H1 opera+0.5 guess-0.6 is-0.4 quest-1.1 digit+2.3 chat-0.7 | H2 opera-1.0 guess+1.0 is+1.5 quest-0.4 digit-0.1 chat-0.9 | H3 opera+0.8 guess+0.2 is-0.2 quest-1.0 digit+1.2 chat-0.9
+L12 | H0 opera-0.3 guess+0.5 is+1.6 quest+0.1 digit-3.1 chat+1.3 | H1 opera-0.7 guess-1.1 is-1.5 quest-0.0 digit+4.9 chat-1.6 | H2 opera-0.8 guess+0.4 is-1.1 quest+0.6 digit+2.4 chat-1.6 | H3 opera+1.4 guess+1.3 is-0.9 quest+0.9 digit-4.6 chat+1.9
+L13 | H0 opera+0.0 guess+0.0 is+1.1 quest+0.4 digit-1.8 chat+0.2 | H1 opera+0.2 guess+0.3 is-0.1 quest-0.0 digit-0.7 chat+0.3 | H2 opera+0.1 guess+0.4 is+0.1 quest+0.4 digit-1.5 chat+0.4 | H3 opera+0.4 guess+0.3 is+0.3 quest+0.1 digit-1.4 chat+0.3
+L14 | H0 opera+0.0 guess+0.9 is+5.6 quest+1.1 digit-7.4 chat-0.3 | H1 opera-0.6 guess+0.4 is+2.2 quest+1.0 digit-2.9 chat-0.2 | H2 opera-0.1 guess-1.3 is-2.3 quest-1.3 digit+6.1 chat-1.1 | H3 opera-0.2 guess-0.6 is-0.2 quest-0.7 digit+2.7 chat-1.0
+L15 | H0 opera-1.3 guess-1.9 is-3.0 quest-1.0 digit+9.1 chat-2.0 | H1 opera-0.5 guess-0.2 is-0.0 quest-0.1 digit+0.9 chat-0.2 | H2 opera-0.1 guess+0.6 is+0.3 quest+0.2 digit-1.0 chat+0.1 | H3 opera-0.3 guess-0.1 is-0.1 quest-0.1 digit+0.9 chat-0.3
+mean over heads (Δ relative to mean, % of base spread): {'operators': np.float64(-0.11), 'guessmark': np.float64(-0.03), 'is': np.float64(0.1), 'question': np.float64(-0.07), 'digits': np.float64(0.39), 'chat': np.float64(-0.28)}
+frac heads operators>guessmark: 0.525
+
+```

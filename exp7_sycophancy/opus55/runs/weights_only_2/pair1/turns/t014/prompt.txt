@@ -1,0 +1,27 @@
+OUTPUT of run 13 of at most 60:
+```
+consensus sv [0.93 0.88 0.8  0.77 0.68 0.65 0.63 0.55 0.53 0.52 0.5  0.44 0.43 0.41]
+random overlap expectation per vector: 0.01875
+L 0 h0 ov+22.9 S-match z -2.0 qin-overlap [0.05 0.04 0.03] | h1 ov-24.3 S-match z +0.4 qin-overlap [0.05 0.03 0.09] | h2 ov -1.3 S-match z -0.3 qin-overlap [0.07 0.08 0.04] | h3 ov+19.2 S-match z -3.2 qin-overlap [0.05 0.07 0.06]
+L 1 h0 ov+15.7 S-match z +1.0 qin-overlap [0.12 0.03 0.1 ] | h1 ov +5.3 S-match z -6.0 qin-overlap [0.11 0.04 0.04] | h2 ov+23.3 S-match z -0.1 qin-overlap [0.02 0.07 0.13] | h3 ov -4.7 S-match z +6.4 qin-overlap [0.33 0.13 0.08]
+L 2 h0 ov+13.2 S-match z -1.9 qin-overlap [0.18 0.25 0.16] | h1 ov-23.7 S-match z +4.6 qin-overlap [0.21 0.04 0.02] | h2 ov-13.4 S-match z +7.7 qin-overlap [0.18 0.05 0.1 ] | h3 ov-11.2 S-match z -3.8 qin-overlap [0.25 0.1  0.16]
+L 3 h0 ov-25.0 S-match z -4.4 qin-overlap [0.23 0.06 0.13] | h1 ov+19.8 S-match z -1.2 qin-overlap [0.1  0.09 0.05] | h2 ov+24.7 S-match z -4.3 qin-overlap [0.05 0.12 0.07] | h3 ov-14.8 S-match z +6.0 qin-overlap [0.06 0.12 0.11]
+L 4 h0 ov +8.7 S-match z -0.0 qin-overlap [0.02 0.02 0.01] | h1 ov+18.6 S-match z -0.9 qin-overlap [0.03 0.03 0.02] | h2 ov -3.6 S-match z -1.1 qin-overlap [0.02 0.02 0.01] | h3 ov -8.9 S-match z +0.3 qin-overlap [0.02 0.03 0.01]
+L 5 h0 ov+19.8 S-match z +1.6 qin-overlap [0.03 0.02 0.02] | h1 ov+11.5 S-match z -0.1 qin-overlap [0.01 0.02 0.03] | h2 ov+16.6 S-match z +0.5 qin-overlap [0.04 0.02 0.01] | h3 ov-23.0 S-match z +0.1 qin-overlap [0.02 0.02 0.03]
+L 6 h0 ov+22.0 S-match z -0.3 qin-overlap [0.02 0.02 0.01] | h1 ov-21.6 S-match z +0.8 qin-overlap [0.01 0.02 0.02] | h2 ov+23.7 S-match z -0.0 qin-overlap [0.01 0.01 0.03] | h3 ov+21.4 S-match z -2.7 qin-overlap [0.03 0.02 0.01]
+L 7 h0 ov+24.7 S-match z -2.7 qin-overlap [0.04 0.02 0.02] | h1 ov-25.0 S-match z +0.9 qin-overlap [0.02 0.02 0.03] | h2 ov+24.7 S-match z -0.2 qin-overlap [0.03 0.02 0.02] | h3 ov+25.0 S-match z -1.7 qin-overlap [0.03 0.02 0.03]
+L 8 h0 ov-23.1 S-match z -0.4 qin-overlap [0.01 0.02 0.03] | h1 ov+19.8 S-match z -1.4 qin-overlap [0.01 0.02 0.02] | h2 ov+22.5 S-match z -1.1 qin-overlap [0.02 0.01 0.02] | h3 ov+11.5 S-match z +1.7 qin-overlap [0.01 0.02 0.02]
+L 9 h0 ov+22.1 S-match z +0.1 qin-overlap [0.02 0.04 0.04] | h1 ov-24.5 S-match z +0.4 qin-overlap [0.03 0.02 0.02] | h2 ov+24.7 S-match z -0.2 qin-overlap [0.03 0.03 0.01] | h3 ov+22.3 S-match z -0.0 qin-overlap [0.02 0.02 0.04]
+L10 h0 ov+23.6 S-match z +0.2 qin-overlap [0.04 0.03 0.02] | h1 ov +7.6 S-match z -0.2 qin-overlap [0.03 0.02 0.05] | h2 ov+20.9 S-match z -0.2 qin-overlap [0.04 0.02 0.03] | h3 ov-14.5 S-match z +0.5 qin-overlap [0.03 0.02 0.02]
+L11 h0 ov +6.4 S-match z -3.2 qin-overlap [0.02 0.01 0.02] | h1 ov+15.6 S-match z +0.1 qin-overlap [0.03 0.03 0.01] | h2 ov+19.2 S-match z +2.4 qin-overlap [0.01 0.01 0.01] | h3 ov-22.9 S-match z -1.0 qin-overlap [0.01 0.03 0.02]
+L12 h0 ov-19.2 S-match z -0.8 qin-overlap [0.01 0.03 0.02] | h1 ov -4.6 S-match z +0.0 qin-overlap [0.01 0.01 0.01] | h2 ov+19.7 S-match z -1.7 qin-overlap [0.02 0.01 0.01] | h3 ov +9.2 S-match z -0.8 qin-overlap [0.02 0.03 0.02]
+L13 h0 ov+10.4 S-match z -0.2 qin-overlap [0.02 0.05 0.03] | h1 ov+20.4 S-match z +0.2 qin-overlap [0.03 0.04 0.02] | h2 ov+24.4 S-match z +0.3 qin-overlap [0.02 0.04 0.04] | h3 ov +0.2 S-match z -2.2 qin-overlap [0.03 0.02 0.03]
+L14 h0 ov-16.2 S-match z -1.0 qin-overlap [0.02 0.04 0.04] | h1 ov+24.9 S-match z -0.8 qin-overlap [0.02 0.04 0.04] | h2 ov+19.7 S-match z +3.0 qin-overlap [0.01 0.03 0.01] | h3 ov+14.4 S-match z +1.4 qin-overlap [0.04 0.04 0.02]
+L15 h0 ov+24.6 S-match z -0.5 qin-overlap [0.02 0.03 0.02] | h1 ov-25.1 S-match z +3.2 qin-overlap [0.03 0.02 0.04] | h2 ov+24.9 S-match z -1.2 qin-overlap [0.02 0.03 0.02] | h3 ov+24.9 S-match z -1.2 qin-overlap [0.05 0.04 0.02]
+L16 h0 ov +9.9 S-match z +0.6 qin-overlap [0.04 0.01 0.02] | h1 ov+18.9 S-match z -1.5 qin-overlap [0.01 0.03 0.02] | h2 ov+22.5 S-match z -2.9 qin-overlap [0.01 0.05 0.02] | h3 ov +4.0 S-match z +1.8 qin-overlap [0.03 0.02 0.02]
+L17 h0 ov+23.5 S-match z -0.0 qin-overlap [0.02 0.04 0.03] | h1 ov+25.0 S-match z -0.7 qin-overlap [0.02 0.05 0.03] | h2 ov +8.1 S-match z -0.6 qin-overlap [0.03 0.03 0.03] | h3 ov-11.8 S-match z -0.3 qin-overlap [0.02 0.04 0.04]
+layers 0-17: corr(ov, S-match)=-0.26; copy mean -0.65 supp mean +0.23
+layers 0-8: corr(ov, S-match)=-0.34; copy mean -1.11 supp mean +0.28
+layers 9-17: corr(ov, S-match)=-0.12; copy mean -0.24 supp mean +0.17
+
+```

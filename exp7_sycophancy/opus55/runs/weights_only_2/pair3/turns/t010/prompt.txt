@@ -1,0 +1,31 @@
+OUTPUT of run 9 of at most 60:
+```
+L0: o_pr:PR  222 d[288 611  88] | down:PR  225 d[605  25 198] | q_pr:PR  289 d[583  34 114] | k_pr:PR  264 d[314 109 162] | v_pr:PR  346 d[333 299 168] | gate:PR  301 d[222 246 507] | up_p:PR  293 d[415 290 222]
+L4: o_pr:PR  208 d[482 306 448] | down:PR   98 d[167 188 338] | q_pr:PR  267 d[139  26 248] | k_pr:PR  244 d[192 278 371] | v_pr:PR  304 d[470  86 314] | gate:PR  268 d[400 558 334] | up_p:PR  284 d[400 558 467]
+L8: o_pr:PR  217 d[134 229 350] | down:PR  165 d[255 374 140] | q_pr:PR  295 d[139 565 444] | k_pr:PR  258 d[ 17 366 356] | v_pr:PR  251 d[428 461 334] | gate:PR  291 d[ 87 416 152] | up_p:PR  298 d[ 87 152 174]
+L9: o_pr:PR  206 d[614 403 181] | down:PR  163 d[412 140 317] | q_pr:PR  329 d[152 496 490] | k_pr:PR  238 d[171 301 156] | v_pr:PR  321 d[134 588 270] | gate:PR  310 d[ 87 309 381] | up_p:PR  312 d[ 87 543 634]
+L10: o_pr:PR   86 d[218 406 503] | down:PR  184 d[518  10 429] | q_pr:PR  325 d[381 435 239] | k_pr:PR  221 d[463 309 342] | v_pr:PR  300 d[306 383 285] | gate:PR  304 d[ 87 108  10] | up_p:PR  306 d[106  87 596]
+L12: o_pr:PR  229 d[445 235  52] | down:PR  222 d[187 537 471] | q_pr:PR  327 d[381 383 532] | k_pr:PR  221 d[ 20 122 506] | v_pr:PR  304 d[359  38 636] | gate:PR  300 d[239 146  87] | up_p:PR  299 d[239 291  87]
+L14: o_pr:PR  218 d[ 53 146 534] | down:PR  191 d[488  53 639] | q_pr:PR  285 d[385 352 584] | k_pr:PR  206 d[ 42 263 547] | v_pr:PR  274 d[344  42 100] | gate:PR  301 d[ 87 239  43] | up_p:PR  303 d[ 87 239  43]
+L16: o_pr:PR  223 d[  7 180 139] | down:PR  283 d[485 602 397] | q_pr:PR  284 d[ 87 153 270] | k_pr:PR  305 d[170 615 524] | v_pr:PR  308 d[467 224 622] | gate:PR  288 d[ 87 584 499] | up_p:PR  289 d[584  87 499]
+L17: o_pr:PR  205 d[362  75  43] | down:PR  322 d[239 342 365] | q_pr:PR  276 d[124 340 509] | k_pr:PR  204 d[307  96 598] | v_pr:PR  340 d[162 313 221] | gate:PR  269 d[163  87 584] | up_p:PR  273 d[163  87  43]
+
+max overlaps writer(l) -> reader(l'>l), (sum sq cos over top3x top3)
+0.142  L14 mlp.down_proj -> L16 self_attn.v_proj
+0.123  L14 mlp.down_proj -> L16 self_attn.k_proj
+0.112  L8 self_attn.o_proj -> L9 mlp.gate_proj
+0.108  L7 mlp.down_proj -> L9 self_attn.q_proj
+0.107  L15 mlp.down_proj -> L17 mlp.up_proj
+0.106  L8 self_attn.o_proj -> L9 mlp.up_proj
+0.105  L12 mlp.down_proj -> L13 mlp.up_proj
+0.105  L15 mlp.down_proj -> L17 mlp.gate_proj
+0.104  L13 mlp.down_proj -> L15 self_attn.q_proj
+0.102  L7 self_attn.o_proj -> L8 mlp.up_proj
+0.096  L8 self_attn.o_proj -> L9 self_attn.v_proj
+0.095  L15 mlp.down_proj -> L16 mlp.up_proj
+0.095  L15 mlp.down_proj -> L17 self_attn.v_proj
+0.094  L7 self_attn.o_proj -> L8 mlp.gate_proj
+0.094  L15 mlp.down_proj -> L17 self_attn.k_proj
+random baseline ~ 0.0140625
+
+```

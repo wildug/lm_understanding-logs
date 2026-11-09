@@ -1,0 +1,23 @@
+OUTPUT of run 31 of at most 60:
+```
+L 0 corr(gain A-B, selfcopy) = +0.020   mean selfcopy -0.036  | most 'B-copies' units: 92(g+4.2,c-0.21) 1937(g+1.1,c-0.69) 332(g+2.5,c-0.28) 1062(g-2.7,c+0.23) | most 'A-copies': 401(g-2.3,c-0.37) 173(g-2.3,c-0.37) 1695(g-7.4,c-0.12)
+L 1 corr(gain A-B, selfcopy) = +0.013   mean selfcopy -0.037  | most 'B-copies' units: 1143(g+2.9,c-0.25) 491(g-2.0,c+0.34) 808(g+2.3,c-0.28) 1858(g-2.9,c+0.18) | most 'A-copies': 1695(g-3.3,c-0.19) 1158(g-2.1,c-0.35) 1987(g-3.5,c-0.28)
+L 2 corr(gain A-B, selfcopy) = +0.019   mean selfcopy +0.006  | most 'B-copies' units: 1733(g-3.7,c+0.20) 1073(g+1.4,c-0.48) 2035(g-4.5,c+0.11) 39(g+2.7,c-0.19) | most 'A-copies': 731(g-2.3,c-0.27) 1950(g-4.7,c-0.25) 1905(g-5.0,c-0.28)
+L 3 corr(gain A-B, selfcopy) = +0.034   mean selfcopy +0.056  | most 'B-copies' units: 581(g-2.0,c+0.39) 1733(g-2.2,c+0.33) 85(g+3.3,c-0.21) 702(g-1.8,c+0.37) | most 'A-copies': 735(g-6.0,c-0.13) 199(g+1.7,c+0.46) 405(g+2.4,c+0.36)
+L 4 corr(gain A-B, selfcopy) = -0.005   mean selfcopy +0.017  | most 'B-copies' units: 1808(g+4.6,c-0.41) 1230(g+3.4,c-0.29) 2006(g+2.7,c-0.29) 222(g+3.0,c-0.26) | most 'A-copies': 341(g-4.3,c-0.18) 990(g-3.0,c-0.27) 60(g-2.7,c-0.51)
+L 5 corr(gain A-B, selfcopy) = -0.019   mean selfcopy +0.110  | most 'B-copies' units: 1446(g+2.9,c-0.43) 1424(g-2.0,c+0.55) 954(g-2.2,c+0.43) 1607(g-2.3,c+0.38) | most 'A-copies': 830(g-2.6,c-0.40) 996(g-2.6,c-0.43) 1734(g-3.9,c-0.62)
+L 6 corr(gain A-B, selfcopy) = +0.019   mean selfcopy +0.100  | most 'B-copies' units: 1394(g+3.9,c-0.35) 762(g+2.1,c-0.62) 690(g+1.9,c-0.70) 1391(g+2.4,c-0.46) | most 'A-copies': 445(g-3.5,c-0.29) 1085(g+3.2,c+0.40) 355(g-4.1,c-0.55)
+L 7 corr(gain A-B, selfcopy) = -0.075   mean selfcopy +0.044  | most 'B-copies' units: 186(g+8.1,c-0.47) 1250(g+3.9,c-0.52) 1378(g+4.4,c-0.42) 1885(g+4.3,c-0.43) | most 'A-copies': 1015(g-2.8,c-0.32) 234(g+2.7,c+0.43) 1177(g-2.1,c-0.70)
+L 8 corr(gain A-B, selfcopy) = +0.004   mean selfcopy +0.022  | most 'B-copies' units: 1310(g+3.4,c-0.46) 1424(g+3.4,c-0.42) 588(g+2.4,c-0.53) 181(g+3.1,c-0.39) | most 'A-copies': 2026(g-2.1,c-0.64) 329(g-5.0,c-0.28) 1386(g-3.6,c-0.42)
+L 9 corr(gain A-B, selfcopy) = -0.012   mean selfcopy +0.014  | most 'B-copies' units: 1547(g-3.4,c+0.47) 312(g+3.8,c-0.38) 928(g+2.1,c-0.56) 275(g+2.2,c-0.52) | most 'A-copies': 936(g-4.0,c-0.30) 832(g-3.7,c-0.36) 1526(g-3.4,c-0.46)
+L10 corr(gain A-B, selfcopy) = +0.014   mean selfcopy +0.012  | most 'B-copies' units: 636(g+3.4,c-0.58) 780(g+4.2,c-0.35) 1799(g+3.0,c-0.41) 866(g+2.8,c-0.42) | most 'A-copies': 1112(g-3.3,c-0.30) 253(g-2.6,c-0.42) 479(g-3.7,c-0.30)
+L11 corr(gain A-B, selfcopy) = +0.053   mean selfcopy +0.018  | most 'B-copies' units: 273(g+3.0,c-0.50) 947(g+3.9,c-0.30) 848(g+3.9,c-0.27) 1669(g+2.4,c-0.41) | most 'A-copies': 1705(g-3.1,c-0.51) 1840(g-3.1,c-0.55) 1141(g-7.8,c-0.34)
+L12 corr(gain A-B, selfcopy) = -0.020   mean selfcopy +0.062  | most 'B-copies' units: 304(g+3.0,c-0.69) 233(g+1.4,c-0.73) 168(g+1.6,c-0.61) 1541(g-1.7,c+0.58) | most 'A-copies': 294(g-1.9,c-0.48) 2004(g+3.7,c+0.26) 1680(g-2.9,c-0.37)
+L13 corr(gain A-B, selfcopy) = +0.061   mean selfcopy +0.016  | most 'B-copies' units: 67(g+4.4,c-0.22) 2043(g+2.1,c-0.33) 1623(g+1.6,c-0.41) 1702(g-2.0,c+0.29) | most 'A-copies': 289(g-2.2,c-0.58) 230(g-2.9,c-0.48) 1501(g-3.7,c-0.64)
+L14 corr(gain A-B, selfcopy) = -0.047   mean selfcopy -0.005  | most 'B-copies' units: 975(g+2.9,c-0.63) 891(g+2.5,c-0.60) 399(g+3.3,c-0.39) 352(g+3.5,c-0.34) | most 'A-copies': 1820(g-1.9,c-0.35) 2015(g-2.5,c-0.28) 294(g-2.2,c-0.33)
+L15 corr(gain A-B, selfcopy) = +0.010   mean selfcopy -0.035  | most 'B-copies' units: 96(g+3.0,c-0.63) 1436(g+1.6,c-0.64) 667(g+1.5,c-0.62) 765(g+1.4,c-0.67) | most 'A-copies': 783(g-1.6,c-0.62) 1409(g-2.1,c-0.54) 1734(g-2.7,c-0.43)
+L16 corr(gain A-B, selfcopy) = +0.010   mean selfcopy -0.063  | most 'B-copies' units: 853(g+2.6,c-0.72) 57(g+2.0,c-0.84) 1956(g+3.6,c-0.27) 397(g+2.9,c-0.30) | most 'A-copies': 216(g-2.4,c-0.40) 1713(g-3.0,c-0.33) 689(g-5.0,c-0.21)
+L17 corr(gain A-B, selfcopy) = +0.052   mean selfcopy -0.073  | most 'B-copies' units: 1665(g+2.5,c-0.51) 798(g+2.0,c-0.59) 310(g+5.8,c-0.20) 1309(g+3.1,c-0.27) | most 'A-copies': 1242(g-8.6,c-0.17) 1693(g-2.0,c-0.82) 1637(g+2.8,c+0.71)
+sum of corr: 0.13032397520693378
+
+```

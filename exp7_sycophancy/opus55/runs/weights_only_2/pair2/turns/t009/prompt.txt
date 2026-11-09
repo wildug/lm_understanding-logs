@@ -1,0 +1,52 @@
+OUTPUT of run 8 of at most 60:
+```
+model.layers.10.self_attn.q_proj.weight
+  |w| in [0.00e+00,6.15e-03) eq=0.024 mean|d|=2.27e-04 mean ulps=1625933060260095374393344.00
+  |w| in [6.15e-03,1.36e-02) eq=0.078 mean|d|=2.24e-04 mean ulps=4.56
+  |w| in [1.36e-02,2.37e-02) eq=0.154 mean|d|=2.22e-04 mean ulps=2.23
+  |w| in [2.37e-02,4.04e-02) eq=0.250 mean|d|=2.20e-04 mean ulps=1.38
+  |w| in [4.04e-02,7.50e-02) eq=0.387 mean|d|=2.17e-04 mean ulps=0.80
+  |w| in [7.50e-02,1.32e-01) eq=0.607 mean|d|=2.02e-04 mean ulps=0.41
+  |w| in [1.32e-01,1.01e+00) eq=0.949 mean|d|=4.97e-05 mean ulps=0.05
+model.layers.10.mlp.down_proj.weight
+  |w| in [0.00e+00,2.88e-03) eq=0.015 mean|d|=1.80e-04 mean ulps=1627004268453063211089920.00
+  |w| in [2.88e-03,6.07e-03) eq=0.045 mean|d|=1.80e-04 mean ulps=7.89
+  |w| in [6.07e-03,9.98e-03) eq=0.083 mean|d|=1.80e-04 mean ulps=4.37
+  |w| in [9.98e-03,1.59e-02) eq=0.112 mean|d|=1.81e-04 mean ulps=2.91
+  |w| in [1.59e-02,2.65e-02) eq=0.212 mean|d|=1.81e-04 mean ulps=1.49
+  |w| in [2.65e-02,3.94e-02) eq=0.287 mean|d|=1.83e-04 mean ulps=1.19
+  |w| in [3.94e-02,2.47e-01) eq=0.417 mean|d|=2.03e-04 mean ulps=0.73
+model.layers.3.mlp.gate_proj.weight
+  |w| in [0.00e+00,7.93e-03) eq=0.034 mean|d|=1.92e-04 mean ulps=88076042228555589877760.00
+  |w| in [7.93e-03,1.69e-02) eq=0.115 mean|d|=1.92e-04 mean ulps=2.93
+  |w| in [1.69e-02,2.84e-02) eq=0.199 mean|d|=1.92e-04 mean ulps=1.57
+  |w| in [2.84e-02,4.65e-02) eq=0.343 mean|d|=1.91e-04 mean ulps=0.93
+  |w| in [4.65e-02,7.93e-02) eq=0.469 mean|d|=1.87e-04 mean ulps=0.64
+  |w| in [7.93e-02,1.18e-01) eq=0.641 mean|d|=1.80e-04 mean ulps=0.37
+  |w| in [1.18e-01,5.86e-01) eq=0.880 mean|d|=7.23e-05 mean ulps=0.12
+L9 q top s=0.108 s1/s2=1.67 head energy=[0.307 0.22  0.167 0.307] dom head 0
+   Δq band energy (hi-freq->lo-freq): [0.082 0.071 0.04  0.019 0.024 0.026 0.022 0.024]
+   base q band energy              : [0.214 0.153 0.219 0.114 0.095 0.081 0.064 0.06 ]
+   comp2 head energy [0.198 0.323 0.293 0.186]
+L10 q top s=0.104 s1/s2=1.46 head energy=[0.256 0.085 0.436 0.222] dom head 2
+   Δq band energy (hi-freq->lo-freq): [0.072 0.124 0.037 0.052 0.038 0.05  0.03  0.035]
+   base q band energy              : [0.11  0.146 0.037 0.056 0.09  0.158 0.204 0.198]
+   comp2 head energy [0.241 0.368 0.277 0.114]
+L11 q top s=0.085 s1/s2=1.38 head energy=[0.364 0.094 0.357 0.185] dom head 0
+   Δq band energy (hi-freq->lo-freq): [0.053 0.039 0.057 0.043 0.025 0.03  0.052 0.065]
+   base q band energy              : [0.138 0.302 0.306 0.133 0.072 0.029 0.012 0.008]
+   comp2 head energy [0.113 0.415 0.128 0.344]
+L12 q top s=0.121 s1/s2=1.71 head energy=[0.482 0.271 0.055 0.192] dom head 0
+   Δq band energy (hi-freq->lo-freq): [0.209 0.047 0.068 0.039 0.034 0.034 0.024 0.027]
+   base q band energy              : [0.638 0.106 0.055 0.038 0.038 0.045 0.04  0.04 ]
+   comp2 head energy [0.073 0.368 0.378 0.18 ]
+L13 q top s=0.066 s1/s2=1.02 head energy=[0.155 0.211 0.383 0.251] dom head 2
+   Δq band energy (hi-freq->lo-freq): [0.053 0.042 0.067 0.037 0.048 0.046 0.041 0.051]
+   base q band energy              : [0.226 0.107 0.243 0.163 0.085 0.061 0.06  0.054]
+   comp2 head energy [0.094 0.703 0.127 0.076]
+L17 q top s=0.075 s1/s2=1.29 head energy=[0.158 0.352 0.305 0.186] dom head 1
+   Δq band energy (hi-freq->lo-freq): [0.041 0.041 0.051 0.035 0.039 0.024 0.056 0.066]
+   base q band energy              : [0.385 0.319 0.159 0.053 0.03  0.023 0.018 0.013]
+   comp2 head energy [0.134 0.539 0.13  0.196]
+
+```

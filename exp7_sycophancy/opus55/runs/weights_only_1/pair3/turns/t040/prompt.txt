@@ -1,0 +1,23 @@
+OUTPUT of run 39 of at most 60:
+```
+L 0 q_norm +1/-4 lr=-0.001 lowfreq(i>=64):3 | k_norm +1/-1 lr=-0.000 lowfreq(i>=64):1 | input_la +0/-0 lr=+0.000 | pre_feed +0/-0 lr=+0.000 | post_att +2/-1 lr=+0.000 | post_fee +39/-46 lr=-0.004
+L 1 q_norm +0/-0 lr=+0.000 lowfreq(i>=64):0 | k_norm +0/-0 lr=+0.000 lowfreq(i>=64):0 | input_la +0/-0 lr=+0.000 | pre_feed +0/-0 lr=+0.000 | post_att +10/-9 lr=-0.001 | post_fee +23/-14 lr=+0.003
+L 2 q_norm +4/-0 lr=+0.002 lowfreq(i>=64):3 | k_norm +4/-3 lr=+0.001 lowfreq(i>=64):2 | input_la +0/-1 lr=-0.000 | pre_feed +0/-0 lr=+0.000 | post_att +24/-20 lr=+0.002 | post_fee +4/-4 lr=+0.001
+L 3 q_norm +8/-5 lr=+0.001 lowfreq(i>=64):10 | k_norm +5/-4 lr=+0.001 lowfreq(i>=64):4 | input_la +3/-0 lr=+0.001 | pre_feed +2/-1 lr=+0.000 | post_att +7/-13 lr=-0.004 | post_fee +8/-5 lr=+0.001
+L 4 q_norm +12/-10 lr=+0.003 lowfreq(i>=64):14 | k_norm +6/-6 lr=-0.001 lowfreq(i>=64):4 | input_la +2/-6 lr=-0.002 | pre_feed +5/-5 lr=-0.002 | post_att +3/-5 lr=-0.000 | post_fee +0/-3 lr=-0.001
+L 5 q_norm +3/-3 lr=-0.001 lowfreq(i>=64):6 | k_norm +0/-0 lr=+0.000 lowfreq(i>=64):0 | input_la +4/-3 lr=+0.001 | pre_feed +12/-6 lr=+0.001 | post_att +2/-3 lr=-0.001 | post_fee +0/-0 lr=+0.000
+L 6 q_norm +9/-15 lr=-0.005 lowfreq(i>=64):16 | k_norm +7/-6 lr=+0.001 lowfreq(i>=64):6 | input_la +4/-1 lr=+0.001 | pre_feed +9/-4 lr=+0.004 | post_att +2/-3 lr=-0.000 | post_fee +0/-0 lr=+0.000
+L 7 q_norm +8/-8 lr=-0.001 lowfreq(i>=64):13 | k_norm +3/-8 lr=-0.001 lowfreq(i>=64):9 | input_la +2/-3 lr=-0.001 | pre_feed +4/-7 lr=-0.000 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L 8 q_norm +5/-8 lr=-0.002 lowfreq(i>=64):6 | k_norm +6/-5 lr=+0.000 lowfreq(i>=64):3 | input_la +3/-2 lr=-0.000 | pre_feed +5/-10 lr=-0.002 | post_att +5/-1 lr=+0.003 | post_fee +0/-1 lr=-0.000
+L 9 q_norm +10/-11 lr=-0.001 lowfreq(i>=64):14 | k_norm +2/-6 lr=-0.001 lowfreq(i>=64):7 | input_la +3/-1 lr=+0.000 | pre_feed +7/-9 lr=-0.001 | post_att +3/-3 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L10 q_norm +10/-10 lr=+0.000 lowfreq(i>=64):14 | k_norm +2/-2 lr=-0.000 lowfreq(i>=64):3 | input_la +1/-0 lr=+0.000 | pre_feed +12/-8 lr=+0.003 | post_att +2/-3 lr=-0.001 | post_fee +0/-0 lr=+0.000
+L11 q_norm +4/-2 lr=+0.000 lowfreq(i>=64):3 | k_norm +1/-5 lr=-0.002 lowfreq(i>=64):0 | input_la +5/-7 lr=-0.000 | pre_feed +4/-3 lr=+0.000 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L12 q_norm +3/-2 lr=-0.000 lowfreq(i>=64):5 | k_norm +1/-3 lr=-0.001 lowfreq(i>=64):3 | input_la +2/-1 lr=+0.000 | pre_feed +10/-9 lr=+0.002 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L13 q_norm +7/-6 lr=+0.003 lowfreq(i>=64):8 | k_norm +4/-1 lr=+0.001 lowfreq(i>=64):1 | input_la +10/-14 lr=-0.001 | pre_feed +20/-16 lr=+0.002 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L14 q_norm +10/-5 lr=+0.003 lowfreq(i>=64):15 | k_norm +3/-3 lr=-0.001 lowfreq(i>=64):4 | input_la +10/-7 lr=+0.002 | pre_feed +35/-36 lr=-0.001 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L15 q_norm +8/-5 lr=+0.001 lowfreq(i>=64):7 | k_norm +6/-9 lr=-0.003 lowfreq(i>=64):7 | input_la +0/-0 lr=+0.000 | pre_feed +13/-14 lr=-0.000 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L16 q_norm +4/-2 lr=-0.000 lowfreq(i>=64):5 | k_norm +9/-2 lr=+0.003 lowfreq(i>=64):9 | input_la +0/-0 lr=+0.000 | pre_feed +9/-13 lr=-0.003 | post_att +0/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+L17 q_norm +7/-3 lr=+0.000 lowfreq(i>=64):6 | k_norm +2/-3 lr=-0.000 lowfreq(i>=64):5 | input_la +0/-0 lr=+0.000 | pre_feed +14/-11 lr=-0.000 | post_att +1/-0 lr=+0.000 | post_fee +0/-0 lr=+0.000
+{'q_norm': [np.int64(113), np.int64(99), np.float32(0.0030265318)], 'k_norm': [np.int64(62), np.int64(67), np.float32(-0.002118184)]}
+
+```

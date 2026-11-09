@@ -1,0 +1,26 @@
+OUTPUT of run 48 of at most 60:
+```
+L17 u 338 base gate@ans -0.48 (dGate -0.030) up@ans +1.21 (dUp +0.089) | |down| 0.258, rel|dDown| 0.027, cos(down,L17 top dir) +0.01 cos(dDown,L17 top) -0.17
+L17 u 409 base gate@ans +0.19 (dGate +0.072) up@ans +0.84 (dUp +0.100) | |down| 0.228, rel|dDown| 0.022, cos(down,L17 top dir) +0.02 cos(dDown,L17 top) +0.14
+L17 u 843 base gate@ans -0.03 (dGate +0.076) up@ans -1.07 (dUp -0.092) | |down| 0.363, rel|dDown| 0.016, cos(down,L17 top dir) +0.02 cos(dDown,L17 top) +0.19
+L16 u1492 base gate@ans -2.71 (dGate -0.142) up@ans +0.37 (dUp -0.099) | |down| 0.327, rel|dDown| 0.022, cos(down,L17 top dir) -0.06 cos(dDown,L17 top) -0.03
+L16 u 313 base gate@ans +0.04 (dGate -0.087) up@ans +0.10 (dUp +0.189) | |down| 0.459, rel|dDown| 0.014, cos(down,L17 top dir) -0.04 cos(dDown,L17 top) -0.22
+L15 u 861 base gate@ans -0.65 (dGate +0.176) up@ans +0.22 (dUp -0.171) | |down| 0.451, rel|dDown| 0.012, cos(down,L17 top dir) -0.01 cos(dDown,L17 top) +0.09
+L14 u 592 base gate@ans +0.77 (dGate -0.090) up@ans +1.03 (dUp -0.252) | |down| 0.340, rel|dDown| 0.020, cos(down,L17 top dir) +0.07 cos(dDown,L17 top) -0.16
+L14 u1039 base gate@ans -0.05 (dGate +0.081) up@ans -1.09 (dUp -0.202) | |down| 0.336, rel|dDown| 0.022, cos(down,L17 top dir) +0.02 cos(dDown,L17 top) +0.05
+L13 u1885 base gate@ans +0.31 (dGate -0.171) up@ans -1.11 (dUp +0.146) | |down| 0.369, rel|dDown| 0.022, cos(down,L17 top dir) +0.02 cos(dDown,L17 top) +0.04
+L13 u1141 base gate@ans +1.07 (dGate +0.171) up@ans -0.51 (dUp -0.142) | |down| 0.355, rel|dDown| 0.018, cos(down,L17 top dir) +0.00 cos(dDown,L17 top) -0.13
+L12 u1690 base gate@ans -0.34 (dGate -0.138) up@ans -2.42 (dUp -0.214) | |down| 0.505, rel|dDown| 0.013, cos(down,L17 top dir) -0.02 cos(dDown,L17 top) +0.08
+L11 u 892 base gate@ans -5.68 (dGate +0.052) up@ans -0.62 (dUp -0.192) | |down| 0.246, rel|dDown| 0.030, cos(down,L17 top dir) -0.09 cos(dDown,L17 top) +0.02
+L11 u 185 base gate@ans -0.27 (dGate +0.117) up@ans -0.07 (dUp -0.158) | |down| 0.444, rel|dDown| 0.019, cos(down,L17 top dir) +0.03 cos(dDown,L17 top) +0.04
+L10 u 404 base gate@ans +0.84 (dGate -0.147) up@ans +0.11 (dUp -0.200) | |down| 0.239, rel|dDown| 0.024, cos(down,L17 top dir) -0.05 cos(dDown,L17 top) +0.06
+L10 u 768 base gate@ans +0.60 (dGate +0.122) up@ans +1.36 (dUp +0.172) | |down| 0.403, rel|dDown| 0.015, cos(down,L17 top dir) +0.01 cos(dDown,L17 top) +0.01
+L 9 u1950 base gate@ans -0.64 (dGate +0.141) up@ans -0.59 (dUp -0.161) | |down| 0.418, rel|dDown| 0.012, cos(down,L17 top dir) +0.02 cos(dDown,L17 top) -0.03
+L 8 u 706 base gate@ans +0.16 (dGate -0.136) up@ans -0.00 (dUp -0.103) | |down| 0.228, rel|dDown| 0.025, cos(down,L17 top dir) -0.00 cos(dDown,L17 top) -0.01
+L 8 u1467 base gate@ans +0.23 (dGate -0.125) up@ans +0.89 (dUp -0.166) | |down| 0.307, rel|dDown| 0.021, cos(down,L17 top dir) -0.09 cos(dDown,L17 top) +0.09
+L 7 u 256 base gate@ans +1.33 (dGate -0.125) up@ans +0.10 (dUp +0.148) | |down| 0.202, rel|dDown| 0.040, cos(down,L17 top dir) -0.10 cos(dDown,L17 top) -0.01
+L 7 u 186 base gate@ans +0.65 (dGate +0.189) up@ans +0.46 (dUp +0.027) | |down| 0.220, rel|dDown| 0.034, cos(down,L17 top dir) -0.11 cos(dDown,L17 top) -0.04
+L 1 u  71 base gate@ans +1.27 (dGate +0.288) up@ans -2.26 (dUp -0.236) | |down| 0.363, rel|dDown| 0.016, cos(down,L17 top dir) -0.09 cos(dDown,L17 top) -0.02
+L 0 u 715 base gate@ans +2.89 (dGate +0.249) up@ans -0.40 (dUp -0.015) | |down| 0.599, rel|dDown| 0.012, cos(down,L17 top dir) +0.02 cos(dDown,L17 top) +0.06
+
+```

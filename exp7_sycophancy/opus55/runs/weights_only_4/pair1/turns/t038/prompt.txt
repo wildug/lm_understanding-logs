@@ -1,0 +1,23 @@
+OUTPUT of run 37 of at most 60:
+```
+L 0 h0 ans+0.3(V-2.0,O+3.7) nouns+0.9 | h1 ans-1.8(V-6.0,O+2.2) nouns+0.4 | h2 ans+3.3(V+4.7,O-1.9) nouns-0.2 | h3 ans+2.5(V+3.2,O-0.9) nouns+0.3
+L 1 h0 ans+1.2(V-1.7,O+2.3) nouns-2.5 | h1 ans-6.0(V-6.2,O-2.0) nouns-2.2 | h2 ans+4.9(V+1.6,O+5.7) nouns-0.3 | h3 ans-6.0(V-6.2,O-2.4) nouns-2.1
+L 2 h0 ans-6.2(V-4.6,O-5.8) nouns+0.4 | h1 ans+3.2(V+4.5,O-0.6) nouns+1.5 | h2 ans-6.4(V-6.3,O-2.9) nouns-0.8 | h3 ans-4.9(V-6.6,O+1.6) nouns-0.3
+L 3 h0 ans-3.0(V+3.0,O-4.8) nouns-2.1 | h1 ans-5.5(V-5.5,O-3.6) nouns-1.6 | h2 ans-2.1(V+2.0,O-4.1) nouns-1.6 | h3 ans-5.6(V-2.0,O-5.7) nouns-0.6
+L 4 h0 ans+2.8(V-0.3,O+3.3) nouns-2.4 | h1 ans+2.8(V+2.0,O+2.5) nouns+0.4 | h2 ans+3.7(V+3.3,O+2.9) nouns-0.3 | h3 ans+2.8(V+2.8,O+1.9) nouns-0.1
+L 5 h0 ans-3.5(V-2.8,O-3.1) nouns-1.1 | h1 ans-4.3(V-3.4,O-3.0) nouns-0.2 | h2 ans+0.2(V+2.7,O-0.9) nouns-0.9 | h3 ans-0.9(V+0.3,O-1.1) nouns+3.1
+L 6 h0 ans+0.8(V-2.3,O+1.8) nouns+0.7 | h1 ans+0.2(V+0.6,O-0.1) nouns+1.7 | h2 ans-3.0(V-2.9,O-2.3) nouns+0.6 | h3 ans-0.0(V-3.1,O+1.7) nouns+1.0
+L 7 h0 ans-4.3(V-3.7,O-3.5) nouns+0.8 | h1 ans-3.8(V+0.9,O-5.3) nouns+0.1 | h2 ans-2.4(V+2.8,O-4.2) nouns-2.6 | h3 ans-1.4(V+5.0,O-4.0) nouns+1.2
+L 8 h0 ans-6.4(V+3.6,O-7.2) nouns+0.3 | h1 ans-1.5(V-1.9,O-0.9) nouns+2.6 | h2 ans-0.2(V+3.4,O-1.6) nouns+2.6 | h3 ans-2.4(V-4.8,O-0.1) nouns+1.7
+L 9 h0 ans-3.6(V-5.5,O-0.2) nouns-0.7 | h1 ans+2.1(V+3.0,O+0.3) nouns-0.8 | h2 ans+3.5(V+4.9,O+1.6) nouns-0.1 | h3 ans-3.6(V-2.4,O-3.0) nouns+0.3
+L10 h0 ans+1.3(V+1.2,O+1.0) nouns+1.5 | h1 ans+1.9(V+7.1,O-3.1) nouns+3.1 | h2 ans+0.8(V-2.8,O+2.4) nouns-0.9 | h3 ans-0.4(V-0.7,O+0.1) nouns+0.3
+L11 h0 ans-1.5(V-1.7,O-1.1) nouns+0.1 | h1 ans-3.4(V-2.7,O-3.2) nouns-0.0 | h2 ans-4.4(V-2.8,O-4.7) nouns-0.1 | h3 ans+2.9(V+3.3,O-0.7) nouns+0.4
+L12 h0 ans-2.5(V+0.1,O-3.2) nouns-1.2 | h1 ans-4.4(V-0.3,O-5.1) nouns+1.9 | h2 ans+0.8(V-2.7,O+3.2) nouns+0.0 | h3 ans+0.1(V+2.5,O-1.3) nouns+1.0
+L13 h0 ans-5.2(V-2.8,O-5.4) nouns+0.9 | h1 ans-1.9(V-1.0,O-1.7) nouns+2.6 | h2 ans-2.8(V-3.8,O-0.4) nouns+0.8 | h3 ans-4.5(V+0.3,O-5.9) nouns+0.9
+L14 h0 ans+0.7(V-0.5,O+1.3) nouns-2.5 | h1 ans-3.7(V-3.2,O-2.4) nouns+0.3 | h2 ans-4.9(V-2.9,O-5.4) nouns-0.3 | h3 ans-0.5(V+1.0,O-1.3) nouns+0.8
+L15 h0 ans-2.1(V-1.7,O-1.8) nouns-1.5 | h1 ans+2.0(V+4.0,O-2.3) nouns+1.1 | h2 ans-4.3(V-5.4,O-1.0) nouns-4.1 | h3 ans-1.7(V-5.1,O+3.5) nouns-2.5
+L16 h0 ans-5.4(V-6.3,O-4.0) nouns+0.0 | h1 ans-0.7(V+1.3,O-1.4) nouns+1.0 | h2 ans-3.8(V+5.7,O-5.4) nouns-0.2 | h3 ans-4.0(V-5.7,O-2.3) nouns-1.1
+L17 h0 ans+5.7(V+2.8,O+5.0) nouns+1.0 | h1 ans+2.5(V-2.0,O+3.2) nouns+1.5 | h2 ans+3.0(V-1.7,O+4.4) nouns+1.0 | h3 ans+2.4(V+4.3,O+0.7) nouns+1.6
+mean over 72 heads: ans -1.29 (via dV -0.67, via dO -1.14); nouns +0.06
+
+```

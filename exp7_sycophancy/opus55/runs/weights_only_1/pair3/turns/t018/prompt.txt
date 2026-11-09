@@ -1,0 +1,23 @@
+OUTPUT of run 17 of at most 60:
+```
+L 0 h0 prev+=0.205 prev-=-0.122 | h1 prev+=0.033 prev-=-0.055 | h2 prev+=0.103 prev-=-0.075 | h3 prev+=0.149 prev-=-0.092
+L 1 h0 prev+=0.106 prev-=-0.071 | h1 prev+=0.067 prev-=-0.062 | h2 prev+=0.066 prev-=-0.033 | h3 prev+=0.086 prev-=-0.064
+L 2 h0 prev+=0.057 prev-=-0.070 | h1 prev+=0.032 prev-=-0.048 | h2 prev+=0.061 prev-=-0.087 | h3 prev+=0.079 prev-=-0.094
+L 3 h0 prev+=0.024 prev-=-0.022 | h1 prev+=0.066 prev-=-0.080 | h2 prev+=0.036 prev-=-0.048 | h3 prev+=0.010 prev-=-0.012
+L 4 h0 prev+=0.078 prev-=-0.091 | h1 prev+=0.135 prev-=-0.120 | h2 prev+=0.132 prev-=-0.144 | h3 prev+=0.221 prev-=-0.162
+L 5 h0 prev+=0.030 prev-=-0.037 | h1 prev+=0.008 prev-=-0.018 | h2 prev+=0.018 prev-=-0.037 | h3 prev+=0.033 prev-=-0.053
+L 6 h0 prev+=0.055 prev-=-0.058 | h1 prev+=0.069 prev-=-0.067 | h2 prev+=0.100 prev-=-0.097 | h3 prev+=0.064 prev-=-0.065
+L 7 h0 prev+=0.038 prev-=-0.049 | h1 prev+=0.064 prev-=-0.052 | h2 prev+=0.039 prev-=-0.046 | h3 prev+=0.099 prev-=-0.089
+L 8 h0 prev+=0.066 prev-=-0.069 | h1 prev+=0.065 prev-=-0.070 | h2 prev+=0.119 prev-=-0.127 | h3 prev+=0.085 prev-=-0.087
+L 9 h0 prev+=0.063 prev-=-0.079 | h1 prev+=0.049 prev-=-0.043 | h2 prev+=0.074 prev-=-0.072 | h3 prev+=0.063 prev-=-0.058
+L10 h0 prev+=0.061 prev-=-0.074 | h1 prev+=0.141 prev-=-0.116 | h2 prev+=0.028 prev-=-0.031 | h3 prev+=0.060 prev-=-0.058
+L11 h0 prev+=0.095 prev-=-0.103 | h1 prev+=0.156 prev-=-0.122 | h2 prev+=0.014 prev-=-0.015 | h3 prev+=0.036 prev-=-0.040
+L12 h0 prev+=0.062 prev-=-0.103 | h1 prev+=0.057 prev-=-0.067 | h2 prev+=0.064 prev-=-0.079 | h3 prev+=0.062 prev-=-0.074
+L13 h0 prev+=0.099 prev-=-0.087 | h1 prev+=0.171 prev-=-0.152 | h2 prev+=0.173 prev-=-0.170 | h3 prev+=0.081 prev-=-0.063
+L14 h0 prev+=0.108 prev-=-0.070 | h1 prev+=0.151 prev-=-0.124 | h2 prev+=0.101 prev-=-0.068 | h3 prev+=0.119 prev-=-0.070
+L15 h0 prev+=0.157 prev-=-0.128 | h1 prev+=0.075 prev-=-0.060 | h2 prev+=0.113 prev-=-0.100 | h3 prev+=0.054 prev-=-0.054
+L16 h0 prev+=0.213 prev-=-0.107 | h1 prev+=0.260 prev-=-0.172 | h2 prev+=0.180 prev-=-0.122 | h3 prev+=0.115 prev-=-0.058
+L17 h0 prev+=0.027 prev-=-0.023 | h1 prev+=0.095 prev-=-0.063 | h2 prev+=0.011 prev-=-0.012 | h3 prev+=0.028 prev-=-0.014
+top prev-token candidates: [(16, 1, np.float64(0.26)), (4, 3, np.float64(0.221)), (16, 0, np.float64(0.213)), (0, 0, np.float64(0.205)), (16, 2, np.float64(0.18)), (13, 2, np.float64(0.173)), (13, 1, np.float64(0.171)), (15, 0, np.float64(0.157)), (11, 1, np.float64(0.156)), (14, 1, np.float64(0.151))]
+
+```

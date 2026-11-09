@@ -1,0 +1,76 @@
+OUTPUT of run 6 of at most 60:
+```
+L 0H0  t_words=  +2.82  t_caps=  -1.51   tr(dM)/|dM|=+0.013  tr(Mb)/|Mb|=+0.671
+L 0H1  t_words=  -2.94  t_caps=  -0.53   tr(dM)/|dM|=+0.004  tr(Mb)/|Mb|=-1.353
+L 0H2  t_words=  +3.77  t_caps=  +1.52   tr(dM)/|dM|=+0.007  tr(Mb)/|Mb|=-0.038
+L 0H3  t_words=  -2.09  t_caps=  -3.19   tr(dM)/|dM|=+0.039  tr(Mb)/|Mb|=+0.759
+L 1H0  t_words=  +3.06  t_caps=  +0.68   tr(dM)/|dM|=+0.019  tr(Mb)/|Mb|=+0.614
+L 1H1  t_words=  -0.70  t_caps=  -0.78   tr(dM)/|dM|=+0.015  tr(Mb)/|Mb|=+0.315
+L 1H2  t_words=  +8.09  t_caps=  -0.17   tr(dM)/|dM|=+0.011  tr(Mb)/|Mb|=+0.822
+L 1H3  t_words=  -4.59  t_caps=  -2.89   tr(dM)/|dM|=+0.031  tr(Mb)/|Mb|=+0.003
+L 2H0  t_words=  -1.15  t_caps=  -1.28   tr(dM)/|dM|=-0.021  tr(Mb)/|Mb|=+1.263
+L 2H1  t_words=  +5.15  t_caps=  +3.19   tr(dM)/|dM|=+0.005  tr(Mb)/|Mb|=-0.941
+L 2H2  t_words=  +1.67  t_caps=  -1.38   tr(dM)/|dM|=+0.010  tr(Mb)/|Mb|=-0.341
+L 2H3  t_words=  -0.64  t_caps=  -1.23   tr(dM)/|dM|=-0.008  tr(Mb)/|Mb|=-0.077
+L 3H0  t_words=  +6.52  t_caps=  +0.11   tr(dM)/|dM|=+0.022  tr(Mb)/|Mb|=-1.313
+L 3H1  t_words=  +4.14  t_caps=  -0.22   tr(dM)/|dM|=-0.007  tr(Mb)/|Mb|=+0.607
+L 3H2  t_words=  +1.76  t_caps=  +0.32   tr(dM)/|dM|=-0.004  tr(Mb)/|Mb|=+2.771
+L 3H3  t_words=  +7.96  t_caps=  +1.92   tr(dM)/|dM|=+0.025  tr(Mb)/|Mb|=+0.008
+L 4H0  t_words=  -2.91  t_caps=  -0.47   tr(dM)/|dM|=-0.009  tr(Mb)/|Mb|=+0.444
+L 4H1  t_words=  -0.76  t_caps=  +0.84   tr(dM)/|dM|=+0.007  tr(Mb)/|Mb|=+0.672
+L 4H2  t_words=  +1.05  t_caps=  +0.98   tr(dM)/|dM|=+0.014  tr(Mb)/|Mb|=-0.084
+L 4H3  t_words=  -6.06  t_caps=  -0.20   tr(dM)/|dM|=-0.007  tr(Mb)/|Mb|=-0.116
+L 5H0  t_words=  +2.56  t_caps=  -1.09   tr(dM)/|dM|=-0.036  tr(Mb)/|Mb|=+0.545
+L 5H1  t_words=  -4.44  t_caps=  -1.43   tr(dM)/|dM|=-0.027  tr(Mb)/|Mb|=+0.659
+L 5H2  t_words=  -2.31  t_caps=  -1.09   tr(dM)/|dM|=+0.009  tr(Mb)/|Mb|=+1.143
+L 5H3  t_words=  -0.66  t_caps=  -1.11   tr(dM)/|dM|=-0.028  tr(Mb)/|Mb|=-1.058
+L 6H0  t_words=  -1.08  t_caps=  +1.55   tr(dM)/|dM|=-0.013  tr(Mb)/|Mb|=+3.216
+L 6H1  t_words=  -7.97  t_caps=  -0.60   tr(dM)/|dM|=-0.038  tr(Mb)/|Mb|=-2.532
+L 6H2  t_words=  -7.03  t_caps=  -2.16   tr(dM)/|dM|=-0.044  tr(Mb)/|Mb|=+3.843
+L 6H3  t_words=  -0.75  t_caps=  -0.36   tr(dM)/|dM|=-0.010  tr(Mb)/|Mb|=+2.506
+L 7H0  t_words=  -4.38  t_caps=  -2.65   tr(dM)/|dM|=-0.152  tr(Mb)/|Mb|=+6.821
+L 7H1  t_words=  -5.38  t_caps=  -0.19   tr(dM)/|dM|=-0.004  tr(Mb)/|Mb|=-7.840
+L 7H2  t_words=  +0.14  t_caps=  -1.39   tr(dM)/|dM|=-0.131  tr(Mb)/|Mb|=+4.864
+L 7H3  t_words=  -4.39  t_caps=  -3.03   tr(dM)/|dM|=-0.081  tr(Mb)/|Mb|=+4.958
+L 8H0  t_words=  -1.26  t_caps=  +0.31   tr(dM)/|dM|=+0.020  tr(Mb)/|Mb|=-6.376
+L 8H1  t_words=  +0.23  t_caps=  +1.21   tr(dM)/|dM|=+0.012  tr(Mb)/|Mb|=+2.996
+L 8H2  t_words=  +0.73  t_caps=  +2.66   tr(dM)/|dM|=+0.040  tr(Mb)/|Mb|=+4.708
+L 8H3  t_words=  -0.15  t_caps=  -0.99   tr(dM)/|dM|=-0.013  tr(Mb)/|Mb|=+1.024
+L 9H0  t_words=  -0.15  t_caps=  -0.84   tr(dM)/|dM|=-0.101  tr(Mb)/|Mb|=+2.207
+L 9H1  t_words=  -5.16  t_caps=  +3.10   tr(dM)/|dM|=+0.017  tr(Mb)/|Mb|=-5.987
+L 9H2  t_words=  -3.78  t_caps=  +0.44   tr(dM)/|dM|=-0.042  tr(Mb)/|Mb|=+5.927
+L 9H3  t_words=  -3.79  t_caps=  +0.43   tr(dM)/|dM|=-0.058  tr(Mb)/|Mb|=+2.991
+L10H0  t_words=  -2.21  t_caps=  -1.01   tr(dM)/|dM|=-0.024  tr(Mb)/|Mb|=+3.335
+L10H1  t_words=  -1.13  t_caps=  +0.45   tr(dM)/|dM|=-0.012  tr(Mb)/|Mb|=-0.030
+L10H2  t_words=  -0.76  t_caps=  -1.00   tr(dM)/|dM|=-0.008  tr(Mb)/|Mb|=+3.644
+L10H3  t_words=  -0.54  t_caps=  -2.32   tr(dM)/|dM|=-0.067  tr(Mb)/|Mb|=-0.832
+L11H0  t_words=  -0.00  t_caps=  +0.41   tr(dM)/|dM|=-0.010  tr(Mb)/|Mb|=-0.008
+L11H1  t_words=  -5.40  t_caps=  -1.78   tr(dM)/|dM|=-0.035  tr(Mb)/|Mb|=+6.260
+L11H2  t_words=  -3.04  t_caps=  +1.36   tr(dM)/|dM|=-0.037  tr(Mb)/|Mb|=+2.132
+L11H3  t_words=  +3.91  t_caps=  +0.25   tr(dM)/|dM|=+0.031  tr(Mb)/|Mb|=-2.739
+L12H0  t_words=  +2.68  t_caps=  +2.71   tr(dM)/|dM|=+0.024  tr(Mb)/|Mb|=-1.545
+L12H1  t_words=  +0.23  t_caps=  +0.29   tr(dM)/|dM|=-0.007  tr(Mb)/|Mb|=+1.653
+L12H2  t_words=  +3.18  t_caps=  +0.33   tr(dM)/|dM|=-0.006  tr(Mb)/|Mb|=+3.076
+L12H3  t_words=  -0.31  t_caps=  +1.88   tr(dM)/|dM|=+0.008  tr(Mb)/|Mb|=+2.799
+L13H0  t_words=  +3.97  t_caps=  +2.11   tr(dM)/|dM|=-0.007  tr(Mb)/|Mb|=+1.255
+L13H1  t_words=  -1.47  t_caps=  -0.34   tr(dM)/|dM|=-0.028  tr(Mb)/|Mb|=+1.623
+L13H2  t_words=  +2.79  t_caps=  +0.34   tr(dM)/|dM|=+0.013  tr(Mb)/|Mb|=+2.930
+L13H3  t_words=  +5.55  t_caps=  +0.26   tr(dM)/|dM|=-0.009  tr(Mb)/|Mb|=-0.777
+L14H0  t_words=  -0.75  t_caps=  -2.06   tr(dM)/|dM|=-0.023  tr(Mb)/|Mb|=-0.461
+L14H1  t_words=  +3.35  t_caps=  -1.35   tr(dM)/|dM|=+0.049  tr(Mb)/|Mb|=+3.819
+L14H2  t_words=  +8.29  t_caps=  -1.00   tr(dM)/|dM|=+0.030  tr(Mb)/|Mb|=+1.890
+L14H3  t_words=  +2.72  t_caps=  -0.46   tr(dM)/|dM|=-0.008  tr(Mb)/|Mb|=+0.585
+L15H0  t_words=  +2.01  t_caps=  -1.00   tr(dM)/|dM|=-0.014  tr(Mb)/|Mb|=+5.046
+L15H1  t_words=  -6.07  t_caps=  -3.69   tr(dM)/|dM|=-0.031  tr(Mb)/|Mb|=-5.796
+L15H2  t_words=  -3.52  t_caps=  -2.76   tr(dM)/|dM|=-0.026  tr(Mb)/|Mb|=+2.679
+L15H3  t_words=  -4.66  t_caps=  -2.64   tr(dM)/|dM|=-0.032  tr(Mb)/|Mb|=+5.049
+L16H0  t_words=  -9.99  t_caps=  -1.89   tr(dM)/|dM|=+0.031  tr(Mb)/|Mb|=+0.432
+L16H1  t_words=  -4.72  t_caps=  +0.07   tr(dM)/|dM|=+0.035  tr(Mb)/|Mb|=+1.988
+L16H2  t_words=  -5.15  t_caps=  -0.95   tr(dM)/|dM|=+0.026  tr(Mb)/|Mb|=+3.058
+L16H3  t_words=  -3.38  t_caps=  +0.17   tr(dM)/|dM|=-0.001  tr(Mb)/|Mb|=+0.664
+L17H0  t_words=  +2.98  t_caps=  +0.45   tr(dM)/|dM|=+0.012  tr(Mb)/|Mb|=+2.862
+L17H1  t_words=  +1.74  t_caps=  +2.46   tr(dM)/|dM|=+0.031  tr(Mb)/|Mb|=+6.782
+L17H2  t_words=  -3.49  t_caps=  +1.93   tr(dM)/|dM|=-0.028  tr(Mb)/|Mb|=-1.526
+L17H3  t_words=  +0.26  t_caps=  +0.43   tr(dM)/|dM|=+0.033  tr(Mb)/|Mb|=-0.707
+
+```

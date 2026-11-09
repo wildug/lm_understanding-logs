@@ -1,0 +1,12 @@
+OUTPUT of run 40 of at most 60:
+```
+overlap of c with layer-0 input subspaces: kv 0.264  q/up 0.212  all 0.283  (random ~ 0.194 )
+kv          : sum z/sqrt(n) all +2.76 L6-11 +0.09 L12-17 +3.70 | copy-heads(copy>0.5) L6-17 mean z +0.34 (n=23)
+kv_perp_c   : sum z/sqrt(n) all +2.47 L6-11 -0.12 L12-17 +3.51 | copy-heads(copy>0.5) L6-17 mean z +0.32 (n=23)
+all         : sum z/sqrt(n) all -4.89 L6-11 -0.73 L12-17 -4.47 | copy-heads(copy>0.5) L6-17 mean z -0.70 (n=23)
+all_perp_c  : sum z/sqrt(n) all -4.36 L6-11 -0.76 L12-17 -4.02 | copy-heads(copy>0.5) L6-17 mean z -0.60 (n=23)
+q_up        : sum z/sqrt(n) all -5.85 L6-11 -1.39 L12-17 -6.96 | copy-heads(copy>0.5) L6-17 mean z -1.05 (n=23)
+q_up_perp_c : sum z/sqrt(n) all -5.10 L6-11 -1.12 L12-17 -6.60 | copy-heads(copy>0.5) L6-17 mean z -0.94 (n=23)
+c           : sum z/sqrt(n) all -1.58 L6-11 -2.91 L12-17 -0.98 | copy-heads(copy>0.5) L6-17 mean z -0.90 (n=23)
+
+```

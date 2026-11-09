@@ -1,0 +1,24 @@
+OUTPUT of run 3 of at most 60:
+```
+cached
+final norm (1+g) stats 0.0859375 301.0 9.375
+L 0 h0: |M|=406.54 gain=-0.0002 base_copy_z= +17.0 dcopy_z=+0.93 | h1: |M|=168.94 gain=-0.0011 base_copy_z= -34.2 dcopy_z=+0.83 | h2: |M|=461.09 gain=-0.0004 base_copy_z=  -1.0 dcopy_z=-0.39 | h3: |M|=455.42 gain=-0.0010 base_copy_z= +19.2 dcopy_z=+0.64
+L 1 h0: |M|=3032.41 gain=+0.0001 base_copy_z= +15.5 dcopy_z=+0.74 | h1: |M|=4044.84 gain=-0.0000 base_copy_z=  +8.0 dcopy_z=+0.50 | h2: |M|=5261.09 gain=+0.0008 base_copy_z= +20.8 dcopy_z=+1.02 | h3: |M|=4338.36 gain=+0.0000 base_copy_z=  +0.1 dcopy_z=-0.39
+L 2 h0: |M|=1749.88 gain=+0.0004 base_copy_z= +31.9 dcopy_z=-0.17 | h1: |M|=2015.17 gain=+0.0009 base_copy_z= -23.8 dcopy_z=-0.13 | h2: |M|=2100.78 gain=-0.0006 base_copy_z=  -8.6 dcopy_z=-0.20 | h3: |M|=1066.68 gain=-0.0016 base_copy_z=  -1.9 dcopy_z=+0.22
+L 3 h0: |M|=3152.98 gain=+0.0016 base_copy_z= -33.2 dcopy_z=-0.43 | h1: |M|=2242.84 gain=-0.0022 base_copy_z= +15.3 dcopy_z=+0.03 | h2: |M|=2357.22 gain=+0.0013 base_copy_z= +70.1 dcopy_z=+0.44 | h3: |M|=1883.04 gain=-0.0024 base_copy_z=  +0.2 dcopy_z=-0.34
+L 4 h0: |M|=3769.35 gain=-0.0004 base_copy_z= +11.2 dcopy_z=+0.01 | h1: |M|=2766.21 gain=-0.0007 base_copy_z= +17.0 dcopy_z=-0.24 | h2: |M|=4410.00 gain=-0.0001 base_copy_z=  -2.1 dcopy_z=-0.47 | h3: |M|=6987.66 gain=+0.0005 base_copy_z=  -2.9 dcopy_z=-0.11
+L 5 h0: |M|=14670.17 gain=+0.0002 base_copy_z= +13.8 dcopy_z=-0.62 | h1: |M|=6059.89 gain=+0.0013 base_copy_z= +16.7 dcopy_z=-0.11 | h2: |M|=6552.62 gain=+0.0010 base_copy_z= +28.9 dcopy_z=-0.34 | h3: |M|=8021.48 gain=+0.0011 base_copy_z= -26.8 dcopy_z=+0.26
+L 6 h0: |M|=3533.34 gain=+0.0005 base_copy_z= +81.4 dcopy_z=-0.17 | h1: |M|=5743.11 gain=+0.0005 base_copy_z= -64.0 dcopy_z=+1.64 | h2: |M|=3560.78 gain=-0.0002 base_copy_z= +97.2 dcopy_z=-1.21 | h3: |M|=4203.03 gain=+0.0007 base_copy_z= +63.4 dcopy_z=-0.13
+L 7 h0: |M|=4961.91 gain=-0.0003 base_copy_z=+172.6 dcopy_z=-0.92 | h1: |M|=9375.84 gain=-0.0005 base_copy_z=-198.3 dcopy_z=+3.02 | h2: |M|=5773.50 gain=-0.0005 base_copy_z=+123.0 dcopy_z=-1.77 | h3: |M|=4089.04 gain=+0.0005 base_copy_z=+125.4 dcopy_z=+0.94
+L 8 h0: |M|=11445.80 gain=+0.0005 base_copy_z=-161.3 dcopy_z=-1.43 | h1: |M|=5312.64 gain=-0.0001 base_copy_z= +75.8 dcopy_z=+0.69 | h2: |M|=4056.91 gain=+0.0003 base_copy_z=+119.1 dcopy_z=+0.46 | h3: |M|=5684.85 gain=-0.0005 base_copy_z= +25.9 dcopy_z=+0.05
+L 9 h0: |M|=6513.20 gain=-0.0002 base_copy_z= +55.8 dcopy_z=+0.02 | h1: |M|=9635.24 gain=-0.0006 base_copy_z=-151.5 dcopy_z=-1.79 | h2: |M|=6335.04 gain=+0.0005 base_copy_z=+149.9 dcopy_z=-0.05 | h3: |M|=6625.63 gain=+0.0004 base_copy_z= +75.7 dcopy_z=-0.88
+L10 h0: |M|=22411.92 gain=-0.0001 base_copy_z= +84.4 dcopy_z=+0.29 | h1: |M|=17462.29 gain=+0.0001 base_copy_z=  -0.8 dcopy_z=-0.53 | h2: |M|=15031.05 gain=+0.0001 base_copy_z= +92.2 dcopy_z=-0.59 | h3: |M|=33186.98 gain=-0.0001 base_copy_z= -21.1 dcopy_z=-1.42
+L11 h0: |M|=20637.94 gain=-0.0003 base_copy_z=  -0.2 dcopy_z=-0.33 | h1: |M|=11230.56 gain=+0.0001 base_copy_z=+158.4 dcopy_z=-0.63 | h2: |M|=44167.88 gain=+0.0001 base_copy_z= +53.9 dcopy_z=-1.53 | h3: |M|=46764.63 gain=+0.0000 base_copy_z= -69.3 dcopy_z=-0.01
+L12 h0: |M|=61627.07 gain=-0.0000 base_copy_z= -39.1 dcopy_z=+0.14 | h1: |M|=97744.41 gain=+0.0002 base_copy_z= +41.8 dcopy_z=+0.03 | h2: |M|=120496.70 gain=-0.0001 base_copy_z= +77.8 dcopy_z=-0.64 | h3: |M|=73561.98 gain=-0.0000 base_copy_z= +70.8 dcopy_z=-0.27
+L13 h0: |M|=45544.50 gain=+0.0002 base_copy_z= +31.8 dcopy_z=-0.45 | h1: |M|=34661.78 gain=-0.0000 base_copy_z= +41.1 dcopy_z=+1.04 | h2: |M|=31635.97 gain=-0.0000 base_copy_z= +74.1 dcopy_z=+0.28 | h3: |M|=83872.29 gain=-0.0001 base_copy_z= -19.7 dcopy_z=-0.75
+L14 h0: |M|=85657.32 gain=-0.0000 base_copy_z= -11.7 dcopy_z=+0.66 | h1: |M|=79305.82 gain=-0.0001 base_copy_z= +96.6 dcopy_z=+0.54 | h2: |M|=80635.71 gain=+0.0000 base_copy_z= +47.8 dcopy_z=+0.13 | h3: |M|=92226.74 gain=+0.0001 base_copy_z= +14.8 dcopy_z=-0.26
+L15 h0: |M|=86730.33 gain=-0.0003 base_copy_z=+127.7 dcopy_z=-1.83 | h1: |M|=99080.49 gain=-0.0001 base_copy_z=-146.6 dcopy_z=+1.19 | h2: |M|=72602.93 gain=+0.0001 base_copy_z= +67.8 dcopy_z=-0.11 | h3: |M|=86544.77 gain=+0.0000 base_copy_z=+127.7 dcopy_z=-1.14
+L16 h0: |M|=56621.45 gain=-0.0000 base_copy_z= +11.0 dcopy_z=+0.50 | h1: |M|=48256.21 gain=-0.0000 base_copy_z= +50.3 dcopy_z=+1.14 | h2: |M|=61597.14 gain=-0.0001 base_copy_z= +77.4 dcopy_z=+2.80 | h3: |M|=50028.96 gain=-0.0001 base_copy_z= +16.8 dcopy_z=+0.09
+L17 h0: |M|=71434.34 gain=+0.0000 base_copy_z= +72.4 dcopy_z=+0.78 | h1: |M|=34151.82 gain=-0.0002 base_copy_z=+171.6 dcopy_z=-0.28 | h2: |M|=53236.28 gain=+0.0001 base_copy_z= -38.6 dcopy_z=-0.65 | h3: |M|=39521.84 gain=+0.0002 base_copy_z= -17.9 dcopy_z=+0.28
+
+```

@@ -1,0 +1,31 @@
+OUTPUT of run 12 of at most 60:
+```
+L 0 h0 ov+22.9 bm -6.6 dQ  -1.4 dK  -1.3 | h1 ov-24.3 bm+25.1 dQ  +6.2 dK  +3.9 | h2 ov -1.3 bm +6.2 dQ  +4.2 dK  +3.4 | h3 ov+19.2 bm -6.6 dQ -12.6 dK  -9.0
+L 1 h0 ov+15.7 bm-11.5 dQ  -3.1 dK  -1.2 | h1 ov +5.3 bm +0.0 dQ  -7.8 dK  -1.0 | h2 ov+23.3 bm +0.0 dQ  +5.9 dK  +5.1 | h3 ov -4.7 bm -7.7 dQ  +6.7 dK  +1.1
+L 2 h0 ov+13.2 bm +8.6 dQ  +2.6 dK  +2.6 | h1 ov-23.7 bm+22.3 dQ  +3.2 dK  +4.1 | h2 ov-13.4 bm -1.5 dQ  +2.4 dK  +0.9 | h3 ov-11.2 bm-14.9 dQ  +0.9 dK  +0.4
+L 3 h0 ov-25.0 bm +1.6 dQ  -1.3 dK  -2.6 | h1 ov+19.8 bm-19.7 dQ  +9.3 dK  +2.3 | h2 ov+24.7 bm +1.9 dQ  +5.3 dK  +5.8 | h3 ov-14.8 bm+25.1 dQ  +1.3 dK  +3.5
+L 4 h0 ov +8.7 bm+18.9 dQ  -5.3 dK  -0.8 | h1 ov+18.6 bm-21.4 dQ  +2.5 dK  -1.7 | h2 ov -3.6 bm-10.3 dQ  +4.2 dK  +2.0 | h3 ov -8.9 bm+12.2 dQ  -4.0 dK  -1.9
+L 5 h0 ov+19.8 bm +3.6 dQ  +3.5 dK  +1.4 | h1 ov+11.5 bm +4.8 dQ  -9.6 dK  -2.6 | h2 ov+16.6 bm -6.2 dQ  -5.5 dK  -4.6 | h3 ov-23.0 bm -0.2 dQ  -4.8 dK  -0.8
+L 6 h0 ov+22.0 bm+24.7 dQ  +7.8 dK  +3.0 | h1 ov-21.6 bm-17.5 dQ  -0.9 dK  +0.5 | h2 ov+23.7 bm-16.8 dQ  +1.2 dK  +2.1 | h3 ov+21.4 bm +5.3 dQ  +2.3 dK  +1.0
+L 7 h0 ov+24.7 bm+24.1 dQ  -0.2 dK  -2.5 | h1 ov-25.0 bm+24.9 dQ  +9.0 dK  -0.2 | h2 ov+24.7 bm+15.6 dQ -11.6 dK  -5.6 | h3 ov+25.0 bm -8.2 dQ  -9.8 dK  -3.6
+L 8 h0 ov-23.1 bm+25.3 dQ +15.7 dK  +6.4 | h1 ov+19.8 bm+22.1 dQ  +2.4 dK  +1.3 | h2 ov+22.5 bm-19.4 dQ  -3.6 dK  +2.4 | h3 ov+11.5 bm-17.9 dQ  -2.7 dK  -0.3
+L 9 h0 ov+22.1 bm +7.4 dQ  -6.7 dK  -2.5 | h1 ov-24.5 bm+23.0 dQ  -3.3 dK  -0.9 | h2 ov+24.7 bm+13.4 dQ  +4.3 dK  +3.1 | h3 ov+22.3 bm+19.1 dQ  +4.8 dK  -1.5
+L10 h0 ov+23.6 bm+13.3 dQ  +2.5 dK  +3.9 | h1 ov +7.6 bm -0.6 dQ  +3.7 dK  +7.0 | h2 ov+20.9 bm+22.1 dQ  -2.9 dK  +3.2 | h3 ov-14.5 bm+21.7 dQ  +3.6 dK  +2.8
+L11 h0 ov +6.4 bm +7.8 dQ  -2.4 dK  -2.1 | h1 ov+15.6 bm+14.9 dQ  +2.1 dK  -0.3 | h2 ov+19.2 bm +7.4 dQ  +0.7 dK  -2.2 | h3 ov-22.9 bm+10.9 dQ  +1.8 dK  +1.0
+L12 h0 ov-19.2 bm+15.5 dQ  +7.0 dK  +2.8 | h1 ov -4.6 bm+16.9 dQ  -5.9 dK  +1.8 | h2 ov+19.7 bm+18.1 dQ  -5.5 dK  +0.7 | h3 ov +9.2 bm +9.6 dQ  -7.2 dK  +0.3
+L13 h0 ov+10.4 bm +8.1 dQ  +3.1 dK  -0.6 | h1 ov+20.4 bm +4.7 dQ  -7.9 dK  -0.5 | h2 ov+24.4 bm +6.8 dQ  -2.7 dK  -3.9 | h3 ov +0.2 bm+14.2 dQ  -7.5 dK  +5.2
+L14 h0 ov-16.2 bm+12.7 dQ  -6.4 dK  +4.1 | h1 ov+24.9 bm+10.0 dQ  -0.2 dK  -4.5 | h2 ov+19.7 bm+15.9 dQ  -4.6 dK  +2.7 | h3 ov+14.4 bm+15.5 dQ  -2.1 dK  -0.3
+L15 h0 ov+24.6 bm+18.8 dQ  -8.2 dK  -1.6 | h1 ov-25.1 bm+24.9 dQ +13.7 dK  -3.7 | h2 ov+24.9 bm+20.6 dQ  -3.5 dK  -1.3 | h3 ov+24.9 bm+24.7 dQ -12.0 dK  -0.8
+L16 h0 ov +9.9 bm+16.9 dQ  -3.8 dK  -1.2 | h1 ov+18.9 bm +4.6 dQ  +3.4 dK  +6.4 | h2 ov+22.5 bm+21.9 dQ  -2.8 dK  -0.5 | h3 ov +4.0 bm+23.0 dQ  +0.5 dK  +4.0
+L17 h0 ov+23.5 bm+20.2 dQ  -0.9 dK  +5.3 | h1 ov+25.0 bm+24.5 dQ  +0.2 dK  +5.6 | h2 ov +8.1 bm+22.5 dQ  +3.3 dK  +3.7 | h3 ov-11.8 bm+22.2 dQ  +6.0 dK  +7.5
+dQ part  layers 0-17: corr(ov,y)=-0.32 corr(bm,y)=+0.10 partial(ov,y|bm)=-0.31  mean y copy(ov>15)=-1.32 supp(ov<-15)=+3.33
+dQ part  layers 0-8: corr(ov,y)=-0.28 corr(bm,y)=+0.24 partial(ov,y|bm)=-0.23  mean y copy(ov>15)=-0.44 supp(ov<-15)=+3.89
+dQ part  layers 9-17: corr(ov,y)=-0.35 corr(bm,y)=+0.07 partial(ov,y|bm)=-0.34  mean y copy(ov>15)=-2.10 supp(ov<-15)=+2.54
+dK part  layers 0-17: corr(ov,y)=-0.17 corr(bm,y)=+0.20 partial(ov,y|bm)=-0.15  mean y copy(ov>15)=+0.16 supp(ov<-15)=+1.21
+dK part  layers 0-8: corr(ov,y)=-0.23 corr(bm,y)=+0.22 partial(ov,y|bm)=-0.18  mean y copy(ov>15)=-0.31 supp(ov<-15)=+1.60
+dK part  layers 9-17: corr(ov,y)=-0.15 corr(bm,y)=+0.08 partial(ov,y|bm)=-0.14  mean y copy(ov>15)=+0.59 supp(ov<-15)=+0.66
+sum      layers 0-17: corr(ov,y)=-0.31 corr(bm,y)=+0.16 partial(ov,y|bm)=-0.29  mean y copy(ov>15)=-1.15 supp(ov<-15)=+4.53
+sum      layers 0-8: corr(ov,y)=-0.28 corr(bm,y)=+0.24 partial(ov,y|bm)=-0.23  mean y copy(ov>15)=-0.76 supp(ov<-15)=+5.49
+sum      layers 9-17: corr(ov,y)=-0.35 corr(bm,y)=+0.09 partial(ov,y|bm)=-0.34  mean y copy(ov>15)=-1.51 supp(ov<-15)=+3.20
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of run 22 of at most 60:
+```
+MLP pass-through copy z (with Df | without Df) ; attention O/V z without Df summed over heads
+L 0 MLP zDown= +0.1 zUp= +0.4 | noDf:  -0.4  +1.4 || attn noDf zO= [-0.3 -1.   0.3 -0.1] zV= [ 0.3 -0.2 -2.4  0.4]
+L 1 MLP zDown= -1.4 zUp= -0.9 | noDf:  -1.8  -1.2 || attn noDf zO= [3.3 1.6 0.9 1.1] zV= [-0.5 -0.4  0.9  0. ]
+L 2 MLP zDown= +0.6 zUp= +1.1 | noDf:  -1.0  -0.3 || attn noDf zO= [ 0.8 -0.3 -0.8  0.1] zV= [-0.5  0.7  1.8  0.8]
+L 3 MLP zDown= -0.6 zUp= -2.0 | noDf:  -0.6  -2.3 || attn noDf zO= [ 2.1 -0.2  0.   0.6] zV= [ 1.4 -0.9 -0.   0.2]
+L 4 MLP zDown= -0.8 zUp= +1.2 | noDf:  -1.2  -1.4 || attn noDf zO= [-0.   0.4  0.3 -0. ] zV= [-1.5  1.  -0.9 -1. ]
+L 5 MLP zDown= -0.6 zUp= +0.7 | noDf:  +1.9  -1.4 || attn noDf zO= [-2.  -1.6 -1.3 -0.4] zV= [-0.5  0.9  0.8 -2.1]
+L 6 MLP zDown= -0.7 zUp= +2.6 | noDf:  -0.9  +1.7 || attn noDf zO= [ 1.6  0.6 -0.2 -0.2] zV= [ 0.4  0.3 -0.9  0.7]
+L 7 MLP zDown= -0.6 zUp= +1.4 | noDf:  -0.9  +0.8 || attn noDf zO= [-3.1 -2.9 -2.4 -3.5] zV= [ 0.8 -0.9 -0.4  0.5]
+L 8 MLP zDown= -0.4 zUp= -0.9 | noDf:  +1.0  -2.7 || attn noDf zO= [ 0.1  0.7  0.7 -0.2] zV= [ 1.2 -1.9 -0.8  0.5]
+L 9 MLP zDown= +0.1 zUp= +1.9 | noDf:  -2.0  +1.6 || attn noDf zO= [ 0.   0.2 -0.2  0.6] zV= [-2.1  1.8 -0.1 -2.2]
+L10 MLP zDown= -0.1 zUp= -0.7 | noDf:  -0.2  +1.1 || attn noDf zO= [-0.3 -1.2 -0.7 -0.2] zV= [-2.   1.1  0.5 -1. ]
+L11 MLP zDown= +0.1 zUp= +0.5 | noDf:  +0.1  -0.8 || attn noDf zO= [-0.3 -0.6 -1.6 -1.5] zV= [-0.3 -2.9 -1.9  2.1]
+L12 MLP zDown= +2.4 zUp= +0.9 | noDf:  +3.0  +0.7 || attn noDf zO= [-0.6 -0.2  0.8 -0.1] zV= [-1.6 -2.  -1.5  2.5]
+L13 MLP zDown= -0.6 zUp= -0.2 | noDf:  -0.4  -0.6 || attn noDf zO= [ 0.1 -1.   0.5  0.2] zV= [ 0.2 -0.6 -0.  -0.8]
+L14 MLP zDown= +0.7 zUp= +0.0 | noDf:  +0.7  -0.1 || attn noDf zO= [0.1 1.8 0.8 0.6] zV= [-0.1  1.3  0.9  0.7]
+L15 MLP zDown= +1.7 zUp= -0.5 | noDf:  +0.8  -1.4 || attn noDf zO= [ 0.2  0.2 -2.1  0.6] zV= [ 1.3 -0.1 -0.2  1. ]
+L16 MLP zDown= +0.6 zUp= +0.3 | noDf:  +1.3  -0.9 || attn noDf zO= [0.7 0.8 0.7 1.3] zV= [-0.4  1.2 -0.9 -0.9]
+L17 MLP zDown= -2.5 zUp= +0.4 | noDf:  -0.0  -0.9 || attn noDf zO= [ 1.   1.5  0.3 -0.4] zV= [ 0.3  1.3 -1.3 -0.4]
+
+```

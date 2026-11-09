@@ -1,0 +1,22 @@
+OUTPUT of run 47 of at most 60:
+```
+head | (A-B)[near 5-8] - (A-B)[far 9-30], in units of B's profile spread | rel size of change | B's preferred offset
+L17h0  -0.151  (change/spread 0.083)  B argmax Δ=1
+L17h3  -0.067  (change/spread 0.043)  B argmax Δ=29
+L16h0  -0.041  (change/spread 0.018)  B argmax Δ=1
+L14h3  -0.035  (change/spread 0.029)  B argmax Δ=1
+L10h2  -0.029  (change/spread 0.034)  B argmax Δ=15
+L10h3  -0.029  (change/spread 0.035)  B argmax Δ=3
+L 8h2  -0.027  (change/spread 0.021)  B argmax Δ=17
+L15h1  -0.026  (change/spread 0.022)  B argmax Δ=20
+L15h2  +0.029  (change/spread 0.020)  B argmax Δ=27
+L12h0  +0.036  (change/spread 0.026)  B argmax Δ=8
+L10h0  +0.040  (change/spread 0.025)  B argmax Δ=13
+L15h3  +0.042  (change/spread 0.027)  B argmax Δ=17
+L15h0  +0.052  (change/spread 0.026)  B argmax Δ=5
+L11h2  +0.062  (change/spread 0.046)  B argmax Δ=13
+L12h1  +0.062  (change/spread 0.064)  B argmax Δ=5
+L12h3  +0.072  (change/spread 0.072)  B argmax Δ=12
+mean over heads: -0.0005  late L>=11 mean: 0.0018
+
+```

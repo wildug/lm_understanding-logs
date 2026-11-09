@@ -1,0 +1,34 @@
+OUTPUT of run 46 of at most 60:
+```
+SUM over late heads (A-B, per-mille of base generic spread): {'identity': np.float32(218.4), 'same_fmt_other_num': np.float32(204.41), 'other_fmt_same_num': np.float32(58.04), 'other_fmt_other_num': np.float32(49.2)}
+identity - same_fmt_other_num: 13.99 | identity - other_fmt_same_num: 160.36
+L11h0 d: id  -2.48 sameF  -4.16 othF_same  -5.01 othF_oth  -5.74 | base: id +1.29 sameF +1.47 othFsame +0.47
+L11h1 d: id  +8.19 sameF  +7.23 othF_same +10.76 othF_oth +10.27 | base: id +5.05 sameF +3.32 othFsame +1.43
+L11h2 d: id  +2.52 sameF  +0.70 othF_same  +1.27 othF_oth  +0.04 | base: id +1.59 sameF +1.29 othFsame +0.32
+L11h3 d: id  -0.17 sameF  +0.17 othF_same  -0.70 othF_oth  -0.22 | base: id -2.01 sameF -1.58 othFsame -0.48
+L12h0 d: id +16.84 sameF +12.82 othF_same  +1.94 othF_oth  -0.57 | base: id +2.36 sameF +2.26 othFsame +0.70
+L12h1 d: id +17.43 sameF +12.69 othF_same  +7.26 othF_oth  +2.91 | base: id +1.69 sameF +1.22 othFsame -0.05
+L12h2 d: id  +1.50 sameF  +1.53 othF_same  +6.35 othF_oth  +6.33 | base: id +0.42 sameF +0.09 othFsame -0.11
+L12h3 d: id +25.21 sameF +20.56 othF_same +16.75 othF_oth +13.54 | base: id +0.66 sameF +0.40 othFsame +0.44
+L13h0 d: id +19.81 sameF +17.58 othF_same  -2.36 othF_oth  -4.57 | base: id +1.26 sameF +1.04 othFsame +1.32
+L13h1 d: id  -5.41 sameF  -2.51 othF_same  -8.44 othF_oth  -6.19 | base: id +0.78 sameF +0.34 othFsame -0.42
+L13h2 d: id  +3.23 sameF  +2.55 othF_same  +8.14 othF_oth  +6.25 | base: id +2.90 sameF +2.44 othFsame +1.00
+L13h3 d: id +18.28 sameF +15.99 othF_same +12.19 othF_oth +11.94 | base: id -1.86 sameF -1.71 othFsame -1.00
+L14h0 d: id  +9.20 sameF  +8.72 othF_same  +9.13 othF_oth  +8.52 | base: id -0.17 sameF -0.02 othFsame -0.57
+L14h1 d: id  +0.58 sameF  +1.04 othF_same  -2.51 othF_oth  -1.94 | base: id +0.82 sameF +0.52 othFsame +0.43
+L14h2 d: id +27.85 sameF +25.67 othF_same  +3.45 othF_oth  +3.46 | base: id +1.77 sameF +1.54 othFsame -0.32
+L14h3 d: id  -8.96 sameF -10.32 othF_same  -8.56 othF_oth  -9.00 | base: id -0.14 sameF -0.16 othFsame +0.61
+L15h0 d: id  +8.59 sameF  +8.29 othF_same +15.35 othF_oth +14.78 | base: id +2.28 sameF +1.63 othFsame +1.03
+L15h1 d: id  +4.49 sameF  +6.15 othF_same +10.69 othF_oth +12.07 | base: id -4.58 sameF -3.41 othFsame -2.67
+L15h2 d: id  +5.70 sameF  +4.69 othF_same  +2.10 othF_oth  +1.45 | base: id +2.90 sameF +2.24 othFsame +1.86
+L15h3 d: id  +6.49 sameF  +5.25 othF_same  +6.38 othF_oth  +4.63 | base: id +2.97 sameF +2.07 othFsame +1.29
+L16h0 d: id  +4.74 sameF  +9.17 othF_same -15.20 othF_oth -11.78 | base: id +1.46 sameF +1.34 othFsame -0.37
+L16h1 d: id +61.02 sameF +61.26 othF_same +33.02 othF_oth +34.56 | base: id +1.98 sameF +1.67 othFsame +2.35
+L16h2 d: id +13.90 sameF +15.65 othF_same  +8.81 othF_oth +10.05 | base: id +3.69 sameF +3.04 othFsame +2.01
+L16h3 d: id +10.84 sameF +12.07 othF_same  -0.63 othF_oth  +0.19 | base: id +0.01 sameF -0.04 othFsame +0.44
+L17h0 d: id -10.94 sameF  -8.25 othF_same -16.20 othF_oth -14.17 | base: id +0.04 sameF -0.05 othFsame +0.26
+L17h1 d: id  -2.09 sameF  -2.78 othF_same  -8.16 othF_oth  -9.22 | base: id +2.27 sameF +1.22 othFsame +1.38
+L17h2 d: id  +1.81 sameF  -2.76 othF_same  -5.55 othF_oth -10.85 | base: id -1.51 sameF -1.43 othFsame -0.67
+L17h3 d: id -19.78 sameF -14.58 othF_same -22.21 othF_oth -17.57 | base: id +1.81 sameF +1.82 othFsame +0.31
+
+```

@@ -1,0 +1,171 @@
+OUTPUT of run 2 of at most 60:
+```
+NORM model.layers.2.input_layernorm.weight maxabs 0.0002441 nnz 1  mean|a| 28.828
+NORM model.layers.2.post_attention_layernorm.weight maxabs 0.0009766 nnz 45  mean|a| 1.434
+NORM model.layers.2.post_feedforward_layernorm.weight maxabs 0.0009766 nnz 10  mean|a| 4.821
+NORM model.layers.2.self_attn.k_norm.weight maxabs 0.0004883 nnz 8  mean|a| 1.113
+NORM model.layers.2.self_attn.q_norm.weight maxabs 0.0009766 nnz 4  mean|a| 0.836
+NORM model.layers.3.input_layernorm.weight maxabs 0.0004883 nnz 3  mean|a| 24.903
+NORM model.layers.3.post_attention_layernorm.weight maxabs 0.0009766 nnz 13  mean|a| 4.417
+NORM model.layers.3.post_feedforward_layernorm.weight maxabs 0.0009766 nnz 13  mean|a| 12.422
+NORM model.layers.3.pre_feedforward_layernorm.weight maxabs 0.0009766 nnz 3  mean|a| 24.316
+NORM model.layers.3.self_attn.k_norm.weight maxabs 0.0006104 nnz 10  mean|a| 0.830
+NORM model.layers.3.self_attn.q_norm.weight maxabs 0.0009766 nnz 12  mean|a| 0.631
+NORM model.layers.4.input_layernorm.weight maxabs 0.0002441 nnz 6  mean|a| 34.229
+NORM model.layers.4.post_attention_layernorm.weight maxabs 0.0004883 nnz 6  mean|a| 3.330
+NORM model.layers.4.post_feedforward_layernorm.weight maxabs 0.0002441 nnz 2  mean|a| 7.047
+NORM model.layers.4.pre_feedforward_layernorm.weight maxabs 0.0009766 nnz 13  mean|a| 12.634
+NORM model.layers.4.self_attn.k_norm.weight maxabs 0.0009766 nnz 10  mean|a| 1.381
+NORM model.layers.4.self_attn.q_norm.weight maxabs 0.0009766 nnz 16  mean|a| 0.853
+NORM model.layers.5.input_layernorm.weight maxabs 0.0004883 nnz 9  mean|a| 13.108
+NORM model.layers.5.post_attention_layernorm.weight maxabs 0.0009766 nnz 3  mean|a| 9.814
+NORM model.layers.5.pre_feedforward_layernorm.weight maxabs 0.0009766 nnz 18  mean|a| 11.469
+NORM model.layers.5.self_attn.q_norm.weight maxabs 0.0004883 nnz 2  mean|a| 1.323
+NORM model.layers.6.input_layernorm.weight maxabs 0.0009766 nnz 5  mean|a| 20.824
+NORM model.layers.6.post_attention_layernorm.weight maxabs 0.0004883 nnz 4  mean|a| 8.203
+NORM model.layers.6.pre_feedforward_layernorm.weight maxabs 0.0009766 nnz 14  mean|a| 7.207
+NORM model.layers.6.self_attn.k_norm.weight maxabs 0.0009766 nnz 13  mean|a| 0.846
+NORM model.layers.6.self_attn.q_norm.weight maxabs 0.0009766 nnz 23  mean|a| 0.588
+NORM model.layers.7.input_layernorm.weight maxabs 0.0004883 nnz 3  mean|a| 20.040
+NORM model.layers.7.pre_feedforward_layernorm.weight maxabs 0.0007324 nnz 15  mean|a| 6.369
+NORM model.layers.7.self_attn.k_norm.weight maxabs 0.0004883 nnz 10  mean|a| 1.236
+NORM model.layers.7.self_attn.q_norm.weight maxabs 0.0004883 nnz 12  mean|a| 0.930
+NORM model.layers.8.input_layernorm.weight maxabs 0.0004883 nnz 4  mean|a| 19.915
+NORM model.layers.8.post_attention_layernorm.weight maxabs 0.0009766 nnz 5  mean|a| 18.562
+NORM model.layers.8.pre_feedforward_layernorm.weight maxabs 0.0007324 nnz 11  mean|a| 5.834
+NORM model.layers.8.self_attn.k_norm.weight maxabs 0.0009766 nnz 11  mean|a| 1.157
+NORM model.layers.8.self_attn.q_norm.weight maxabs 0.0009766 nnz 14  mean|a| 0.884
+NORM model.layers.9.input_layernorm.weight maxabs 0.0009766 nnz 5  mean|a| 16.719
+NORM model.layers.9.post_attention_layernorm.weight maxabs 0.0004883 nnz 8  mean|a| 21.528
+NORM model.layers.9.pre_feedforward_layernorm.weight maxabs 0.0009766 nnz 23  mean|a| 3.176
+NORM model.layers.9.self_attn.k_norm.weight maxabs 0.0009766 nnz 11  mean|a| 1.202
+NORM model.layers.9.self_attn.q_norm.weight maxabs 0.0009766 nnz 21  mean|a| 0.938
+model.norm.weight (640,) 0.0 0
+L0.down_proj           s1/edge=3.96 s2=3.73 s3=2.85 s6=2.63 n_above=54
+L0.gate_proj           s1/edge=4.84 s2=3.78 s3=3.56 s6=2.95 n_above=40
+L0.up_proj             s1/edge=4.71 s2=3.75 s3=3.54 s6=2.89 n_above=42
+L0.k_proj              s1/edge=3.84 s2=3.27 s3=2.86 s6=1.88 n_above=17
+L0.o_proj              s1/edge=5.34 s2=3.30 s3=2.83 s6=2.46 n_above=34
+L0.q_proj              s1/edge=5.23 s2=3.97 s3=3.58 s6=2.74 n_above=32
+L0.v_proj              s1/edge=4.05 s2=3.53 s3=2.75 s6=2.12 n_above=15
+L1.down_proj           s1/edge=3.58 s2=3.17 s3=3.02 s6=2.52 n_above=56
+L1.gate_proj           s1/edge=4.16 s2=3.52 s3=3.22 s6=2.91 n_above=45
+L1.up_proj             s1/edge=4.20 s2=3.39 s3=3.13 s6=2.78 n_above=46
+L1.k_proj              s1/edge=3.37 s2=2.67 s3=2.52 s6=1.98 n_above=21
+L1.o_proj              s1/edge=5.62 s2=4.13 s3=3.43 s6=2.67 n_above=32
+L1.q_proj              s1/edge=3.95 s2=3.75 s3=3.48 s6=2.89 n_above=32
+L1.v_proj              s1/edge=3.18 s2=2.83 s3=2.72 s6=2.03 n_above=17
+L10.down_proj          s1/edge=5.11 s2=3.82 s3=3.49 s6=2.90 n_above=48
+L10.gate_proj          s1/edge=5.73 s2=3.74 s3=3.69 s6=2.61 n_above=43
+L10.up_proj            s1/edge=5.44 s2=3.72 s3=3.58 s6=2.76 n_above=42
+L10.k_proj             s1/edge=3.58 s2=3.38 s3=2.88 s6=2.07 n_above=16
+L10.o_proj             s1/edge=4.37 s2=3.62 s3=3.09 s6=2.54 n_above=36
+L10.q_proj             s1/edge=6.26 s2=4.28 s3=3.96 s6=2.72 n_above=25
+L10.v_proj             s1/edge=2.93 s2=2.54 s3=2.29 s6=1.89 n_above=19
+L11.down_proj          s1/edge=5.23 s2=3.85 s3=3.39 s6=2.65 n_above=47
+L11.gate_proj          s1/edge=5.64 s2=3.65 s3=3.35 s6=2.39 n_above=44
+L11.up_proj            s1/edge=5.33 s2=3.40 s3=3.32 s6=2.65 n_above=45
+L11.k_proj             s1/edge=3.78 s2=3.38 s3=2.65 s6=1.87 n_above=16
+L11.o_proj             s1/edge=3.80 s2=3.03 s3=2.70 s6=2.26 n_above=43
+L11.q_proj             s1/edge=5.78 s2=4.18 s3=3.74 s6=2.90 n_above=28
+L11.v_proj             s1/edge=3.14 s2=2.31 s3=2.14 s6=1.66 n_above=20
+L12.down_proj          s1/edge=4.77 s2=3.36 s3=3.31 s6=2.64 n_above=50
+L12.gate_proj          s1/edge=5.69 s2=3.73 s3=3.36 s6=2.82 n_above=41
+L12.up_proj            s1/edge=5.68 s2=3.71 s3=3.34 s6=2.75 n_above=41
+L12.k_proj             s1/edge=4.37 s2=3.50 s3=2.64 s6=1.92 n_above=15
+L12.o_proj             s1/edge=4.09 s2=3.53 s3=3.12 s6=2.45 n_above=39
+L12.q_proj             s1/edge=7.46 s2=4.37 s3=3.69 s6=2.75 n_above=23
+L12.v_proj             s1/edge=2.68 s2=2.55 s3=2.16 s6=1.75 n_above=22
+L13.down_proj          s1/edge=4.20 s2=3.39 s3=3.21 s6=2.64 n_above=54
+L13.gate_proj          s1/edge=6.05 s2=3.90 s3=3.52 s6=2.94 n_above=38
+L13.up_proj            s1/edge=5.82 s2=3.93 s3=3.52 s6=2.89 n_above=38
+L13.k_proj             s1/edge=3.59 s2=2.82 s3=2.74 s6=1.78 n_above=18
+L13.o_proj             s1/edge=4.23 s2=3.38 s3=3.08 s6=2.42 n_above=41
+L13.q_proj             s1/edge=4.47 s2=4.39 s3=3.40 s6=2.69 n_above=30
+L13.v_proj             s1/edge=3.37 s2=2.20 s3=2.03 s6=1.70 n_above=20
+L14.down_proj          s1/edge=3.67 s2=3.49 s3=3.11 s6=2.65 n_above=54
+L14.gate_proj          s1/edge=5.82 s2=3.67 s3=3.29 s6=2.83 n_above=40
+L14.up_proj            s1/edge=5.62 s2=3.62 s3=3.26 s6=2.82 n_above=40
+L14.k_proj             s1/edge=3.73 s2=2.99 s3=2.46 s6=1.84 n_above=18
+L14.o_proj             s1/edge=5.26 s2=3.33 s3=2.92 s6=2.26 n_above=36
+L14.q_proj             s1/edge=4.56 s2=4.06 s3=3.95 s6=2.72 n_above=31
+L14.v_proj             s1/edge=3.47 s2=2.61 s3=2.32 s6=1.79 n_above=19
+L15.down_proj          s1/edge=3.96 s2=3.45 s3=3.28 s6=2.78 n_above=50
+L15.gate_proj          s1/edge=5.25 s2=3.52 s3=3.05 s6=2.59 n_above=46
+L15.up_proj            s1/edge=5.33 s2=3.39 s3=2.92 s6=2.59 n_above=45
+L15.k_proj             s1/edge=3.26 s2=2.86 s3=2.67 s6=1.95 n_above=18
+L15.o_proj             s1/edge=3.90 s2=3.13 s3=2.86 s6=2.44 n_above=41
+L15.q_proj             s1/edge=4.83 s2=4.47 s3=3.50 s6=2.61 n_above=31
+L15.v_proj             s1/edge=3.20 s2=2.63 s3=2.08 s6=1.82 n_above=19
+L16.down_proj          s1/edge=4.57 s2=4.03 s3=3.48 s6=3.04 n_above=45
+L16.gate_proj          s1/edge=4.62 s2=3.85 s3=2.99 s6=2.42 n_above=49
+L16.up_proj            s1/edge=4.59 s2=3.82 s3=2.92 s6=2.46 n_above=51
+L16.k_proj             s1/edge=3.56 s2=2.79 s3=2.45 s6=1.87 n_above=18
+L16.o_proj             s1/edge=4.85 s2=3.66 s3=3.50 s6=2.80 n_above=32
+L16.q_proj             s1/edge=4.64 s2=3.97 s3=3.39 s6=2.52 n_above=35
+L16.v_proj             s1/edge=3.32 s2=2.70 s3=2.29 s6=1.69 n_above=19
+L17.down_proj          s1/edge=5.70 s2=4.31 s3=3.86 s6=3.10 n_above=42
+L17.gate_proj          s1/edge=4.30 s2=3.69 s3=2.82 s6=2.24 n_above=52
+L17.up_proj            s1/edge=4.37 s2=3.79 s3=2.80 s6=2.34 n_above=53
+L17.k_proj             s1/edge=4.37 s2=2.69 s3=2.37 s6=1.70 n_above=16
+L17.o_proj             s1/edge=4.98 s2=3.48 s3=2.83 s6=2.35 n_above=39
+L17.q_proj             s1/edge=5.10 s2=3.96 s3=3.48 s6=2.59 n_above=31
+L17.v_proj             s1/edge=2.88 s2=2.51 s3=2.38 s6=1.67 n_above=21
+L2.down_proj           s1/edge=3.47 s2=3.33 s3=3.25 s6=2.70 n_above=54
+L2.gate_proj           s1/edge=4.52 s2=3.59 s3=3.35 s6=2.81 n_above=44
+L2.up_proj             s1/edge=4.38 s2=3.51 s3=3.37 s6=2.61 n_above=46
+L2.k_proj              s1/edge=3.66 s2=3.13 s3=2.62 s6=2.01 n_above=18
+L2.o_proj              s1/edge=4.75 s2=3.49 s3=3.27 s6=2.70 n_above=33
+L2.q_proj              s1/edge=4.80 s2=3.85 s3=3.36 s6=2.58 n_above=31
+L2.v_proj              s1/edge=2.90 s2=2.84 s3=2.49 s6=1.97 n_above=18
+L3.down_proj           s1/edge=3.89 s2=3.11 s3=3.04 s6=2.78 n_above=54
+L3.gate_proj           s1/edge=4.49 s2=3.29 s3=3.21 s6=2.64 n_above=46
+L3.up_proj             s1/edge=4.20 s2=3.37 s3=3.03 s6=2.62 n_above=49
+L3.k_proj              s1/edge=3.10 s2=2.88 s3=2.65 s6=1.91 n_above=20
+L3.o_proj              s1/edge=4.26 s2=3.69 s3=3.19 s6=2.49 n_above=38
+L3.q_proj              s1/edge=4.85 s2=4.03 s3=3.40 s6=2.60 n_above=32
+L3.v_proj              s1/edge=2.95 s2=2.73 s3=2.45 s6=1.87 n_above=20
+L4.down_proj           s1/edge=3.97 s2=3.45 s3=3.16 s6=2.66 n_above=53
+L4.gate_proj           s1/edge=4.81 s2=3.58 s3=3.35 s6=2.64 n_above=47
+L4.up_proj             s1/edge=4.45 s2=3.45 s3=3.27 s6=2.55 n_above=48
+L4.k_proj              s1/edge=3.45 s2=2.92 s3=2.49 s6=2.05 n_above=18
+L4.o_proj              s1/edge=4.80 s2=3.99 s3=3.59 s6=2.58 n_above=35
+L4.q_proj              s1/edge=4.55 s2=3.93 s3=3.80 s6=3.02 n_above=32
+L4.v_proj              s1/edge=3.04 s2=2.68 s3=2.44 s6=1.80 n_above=20
+L5.down_proj           s1/edge=4.36 s2=3.42 s3=2.90 s6=2.56 n_above=53
+L5.gate_proj           s1/edge=4.54 s2=3.37 s3=3.20 s6=2.45 n_above=50
+L5.up_proj             s1/edge=4.32 s2=3.37 s3=3.13 s6=2.59 n_above=49
+L5.k_proj              s1/edge=3.70 s2=3.40 s3=2.94 s6=2.06 n_above=15
+L5.o_proj              s1/edge=4.94 s2=3.81 s3=3.49 s6=2.69 n_above=33
+L5.q_proj              s1/edge=5.20 s2=4.22 s3=4.10 s6=2.79 n_above=27
+L5.v_proj              s1/edge=3.59 s2=2.73 s3=2.40 s6=1.98 n_above=17
+L6.down_proj           s1/edge=4.54 s2=3.59 s3=2.93 s6=2.41 n_above=54
+L6.gate_proj           s1/edge=4.68 s2=3.47 s3=3.05 s6=2.47 n_above=48
+L6.up_proj             s1/edge=4.32 s2=3.51 s3=3.01 s6=2.57 n_above=49
+L6.k_proj              s1/edge=3.54 s2=2.97 s3=2.60 s6=1.84 n_above=17
+L6.o_proj              s1/edge=5.08 s2=3.70 s3=3.05 s6=2.45 n_above=34
+L6.q_proj              s1/edge=4.72 s2=4.09 s3=3.47 s6=2.97 n_above=31
+L6.v_proj              s1/edge=2.84 s2=2.50 s3=2.11 s6=1.83 n_above=20
+L7.down_proj           s1/edge=4.45 s2=3.85 s3=3.19 s6=2.72 n_above=51
+L7.gate_proj           s1/edge=5.23 s2=3.98 s3=2.99 s6=2.64 n_above=46
+L7.up_proj             s1/edge=4.87 s2=4.05 s3=2.94 s6=2.69 n_above=46
+L7.k_proj              s1/edge=3.05 s2=2.98 s3=2.53 s6=1.90 n_above=18
+L7.o_proj              s1/edge=4.52 s2=3.70 s3=2.97 s6=2.52 n_above=35
+L7.q_proj              s1/edge=5.24 s2=3.86 s3=3.45 s6=2.55 n_above=32
+L7.v_proj              s1/edge=2.83 s2=2.67 s3=2.40 s6=1.95 n_above=18
+L8.down_proj           s1/edge=4.84 s2=3.67 s3=3.37 s6=2.55 n_above=51
+L8.gate_proj           s1/edge=5.21 s2=4.27 s3=3.12 s6=2.56 n_above=45
+L8.up_proj             s1/edge=5.25 s2=3.99 s3=3.14 s6=2.53 n_above=46
+L8.k_proj              s1/edge=2.98 s2=2.82 s3=2.54 s6=1.93 n_above=19
+L8.o_proj              s1/edge=5.35 s2=4.04 s3=3.10 s6=2.54 n_above=34
+L8.q_proj              s1/edge=4.65 s2=4.28 s3=3.55 s6=2.64 n_above=30
+L8.v_proj              s1/edge=2.82 s2=2.35 s3=2.33 s6=1.66 n_above=19
+L9.down_proj           s1/edge=4.66 s2=3.96 s3=3.46 s6=2.56 n_above=49
+L9.gate_proj           s1/edge=5.51 s2=4.01 s3=3.44 s6=2.44 n_above=44
+L9.up_proj             s1/edge=5.37 s2=3.78 s3=3.36 s6=2.58 n_above=45
+L9.k_proj              s1/edge=3.63 s2=3.16 s3=2.90 s6=2.09 n_above=16
+L9.o_proj              s1/edge=4.92 s2=3.84 s3=3.19 s6=2.40 n_above=34
+L9.q_proj              s1/edge=6.81 s2=4.08 s3=3.46 s6=2.59 n_above=27
+L9.v_proj              s1/edge=3.56 s2=2.70 s3=2.33 s6=1.85 n_above=18
+
+```

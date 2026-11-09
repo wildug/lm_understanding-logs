@@ -1,0 +1,27 @@
+OUTPUT of run 51 of at most 60:
+```
+MLP layers: outliers(z>6)  top units  | rel Δ(DU) on task subspace vs random
+L 0: n(z>6)=24 maxz= 13.3 top=[np.int64(715), np.int64(1099), np.int64(1028), np.int64(813), np.int64(2000), np.int64(731)] | task 3.30% random 2.59% ratio 1.27
+L 1: n(z>6)=25 maxz= 13.2 top=[np.int64(71), np.int64(416), np.int64(1724), np.int64(306), np.int64(1059), np.int64(810)] | task 2.99% random 2.87% ratio 1.04
+L 2: n(z>6)=17 maxz= 10.2 top=[np.int64(22), np.int64(44), np.int64(0), np.int64(423), np.int64(1280), np.int64(1301)] | task 2.85% random 2.03% ratio 1.40
+L 3: n(z>6)=11 maxz= 10.1 top=[np.int64(367), np.int64(1835), np.int64(716), np.int64(1218), np.int64(1891), np.int64(945)] | task 3.16% random 2.64% ratio 1.20
+L 4: n(z>6)=12 maxz=  7.3 top=[np.int64(313), np.int64(1435), np.int64(1804), np.int64(1666), np.int64(263), np.int64(795)] | task 2.58% random 2.55% ratio 1.01
+L 5: n(z>6)= 8 maxz=  8.1 top=[np.int64(1714), np.int64(1346), np.int64(760), np.int64(288), np.int64(57), np.int64(629)] | task 1.66% random 1.63% ratio 1.02
+L 6: n(z>6)=15 maxz=  8.1 top=[np.int64(829), np.int64(110), np.int64(4), np.int64(217), np.int64(1146), np.int64(1068)] | task 2.24% random 2.17% ratio 1.03
+L 7: n(z>6)=13 maxz= 16.6 top=[np.int64(256), np.int64(186), np.int64(1875), np.int64(1277), np.int64(1274), np.int64(467)] | task 1.13% random 1.26% ratio 0.89
+L 8: n(z>6)=19 maxz= 12.6 top=[np.int64(706), np.int64(1236), np.int64(1467), np.int64(1098), np.int64(919), np.int64(500)] | task 1.67% random 1.87% ratio 0.89
+L 9: n(z>6)=20 maxz= 11.8 top=[np.int64(1950), np.int64(1853), np.int64(1951), np.int64(1018), np.int64(1213), np.int64(924)] | task 1.35% random 1.31% ratio 1.03
+L10: n(z>6)=13 maxz= 11.7 top=[np.int64(404), np.int64(1831), np.int64(768), np.int64(539), np.int64(848), np.int64(1588)] | task 1.70% random 1.63% ratio 1.05
+L11: n(z>6)=16 maxz= 14.8 top=[np.int64(892), np.int64(185), np.int64(1509), np.int64(48), np.int64(423), np.int64(1955)] | task 1.69% random 1.44% ratio 1.18
+L12: n(z>6)= 5 maxz=  9.0 top=[np.int64(1690), np.int64(1962), np.int64(1202), np.int64(494), np.int64(1079), np.int64(1980)] | task 1.65% random 1.51% ratio 1.09
+L13: n(z>6)=10 maxz= 11.9 top=[np.int64(1885), np.int64(1141), np.int64(281), np.int64(1254), np.int64(1079), np.int64(1432)] | task 2.13% random 1.90% ratio 1.12
+L14: n(z>6)= 6 maxz=  9.2 top=[np.int64(592), np.int64(1641), np.int64(1518), np.int64(1039), np.int64(1921), np.int64(84)] | task 2.29% random 2.04% ratio 1.12
+L15: n(z>6)= 7 maxz=  6.7 top=[np.int64(157), np.int64(1251), np.int64(569), np.int64(861), np.int64(453), np.int64(1829)] | task 2.11% random 1.75% ratio 1.21
+L16: n(z>6)= 8 maxz=  7.9 top=[np.int64(1882), np.int64(508), np.int64(313), np.int64(1247), np.int64(1004), np.int64(1753)] | task 2.30% random 1.58% ratio 1.46
+L17: n(z>6)= 5 maxz= 19.8 top=[np.int64(338), np.int64(1520), np.int64(232), np.int64(346), np.int64(447), np.int64(1824)] | task 3.10% random 1.91% ratio 1.62
+heads by rel QK change: [(11, 0, np.float64(4.65)), (11, 1, np.float64(4.24)), (10, 1, np.float64(3.43)), (12, 2, np.float64(2.85)), (14, 1, np.float64(2.73)), (12, 3, np.float64(2.71)), (6, 2, np.float64(2.66)), (12, 0, np.float64(2.6)), (11, 3, np.float64(2.6)), (14, 3, np.float64(2.46)), (12, 1, np.float64(2.45)), (5, 3, np.float64(2.41)), (13, 1, np.float64(2.4)), (17, 1, np.float64(2.33))]
+heads by rel OV change: [(4, 1, np.float64(2.7)), (0, 1, np.float64(2.32)), (3, 3, np.float64(2.22)), (11, 1, np.float64(2.18)), (4, 2, np.float64(2.09)), (8, 2, np.float64(1.98)), (4, 0, np.float64(1.96)), (7, 3, np.float64(1.91)), (15, 2, np.float64(1.89)), (2, 3, np.float64(1.88)), (3, 2, np.float64(1.87)), (3, 1, np.float64(1.86)), (6, 2, np.float64(1.85)), (8, 1, np.float64(1.77))]
+q_norm sum(A-B) per layer: [-0.0006  0.      0.0022  0.      0.0035 -0.0007 -0.0015 -0.0011  0.0031  0.0027 -0.0043  0.0001 -0.0009  0.0004 -0.0014  0.0005  0.0018 -0.001 ]
+k_norm sum(A-B) per layer: [-0.0009  0.     -0.0012 -0.001   0.0015  0.      0.0001  0.0018  0.0019  0.0009  0.0012  0.0003  0.0011 -0.0007  0.0008  0.0025 -0.0008 -0.0009]
+
+```

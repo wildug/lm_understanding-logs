@@ -1,0 +1,11 @@
+OUTPUT of run 51 of at most 60:
+```
+A own                numw +1.110 digits +6.916 colors -0.558 cities -0.397 | ctrl mean +0.007 sd 0.238
+B own                numw +1.144 digits +6.946 colors -0.527 cities -0.386 | ctrl mean +0.008 sd 0.238
+dV part (Wo_A dWv)   numw -0.003 digits -0.010 colors -0.001 cities -0.002 | ctrl mean +0.000 sd 0.001
+dO part (dWo Wv_A)   numw -0.030 digits -0.021 colors -0.031 cities -0.008 | ctrl mean -0.001 sd 0.005
+QK query '\\n':  A: ans +0.410 ctrl +0.077 (ans-ctrl +0.333) | B: ans +0.409 ctrl +0.084 (ans-ctrl +0.325) |
+QK query 'model':  A: ans +0.391 ctrl -0.154 (ans-ctrl +0.546) | B: ans +0.400 ctrl -0.159 (ans-ctrl +0.559) |
+QK query ' is':  A: ans +0.591 ctrl +0.522 (ans-ctrl +0.070) | B: ans +0.615 ctrl +0.521 (ans-ctrl +0.094) |
+
+```

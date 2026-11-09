@@ -1,0 +1,46 @@
+OUTPUT of run 9 of at most 60:
+```
+abs top 150: ' Argentina' ' Colombia' ' Brazil' ' Chile' ' Israel' ' Mexico' ' Thailand' ' Canada' ' Barcelona' ' Japan' ' Poland' ' Venezuela' ' France' ' Greece' ' California' ' Peru' ' Brasil' ' Morocco' ' Alaska' ' Italy' ' Russia' ' Croatia' ' Florida' ' Kenya' ' Colorado' ' Ghana' ' Indonesia' ' Malaysia' ' China' ' Miami' ' Norway' ' Qatar' ' Saudi' ' Leo' ' Zimbabwe' ' Egypt' ' India' ' Denver' ' Portugal' ' Switzerland' ' Spain' ' Sweden' ' Hawaii' ' Nepal' ' Nigeria' ' Vietnam' ' Costa' ' Belarus' ' Georgia' ' Tokyo' ' Argentine' ' Minnesota' ' Bolivia' ' Denmark' ' Germany' ' Uruguay' ' Chicago' ' Puerto' ' Pakistan' ' Texas' ' Taiwan' ' plus' ' Illinois' ' Australia' ' Iceland' ' Hungary' ' Boston' ' canada' ' Madrid' ' Indiana' ' Bulgaria' ' Liverpool' ' Berlin' ' Ukraine' ' Iran' ' Argent' ' minus' ' Bangladesh' ' Quebec' ' Afghanistan' ' Finland' ' Jamaica' ' Maine' ' Jordan' ' Paris' ' Ireland' 'Argentina' ' Belgium' ' Romania' ' Virginia' ' Ohio' ' Algeria' ' Scotland' ' Latvia' ' Buenos' ' Wisconsin' ' Bali' ' Arizona' ' Korea' ' Kazakhstan' ' Oregon' ' Athens' ' Phoenix' ' Hamburg' ' Alabama' ' Michigan' ' Kuwait' ' Caribbean' ' Bangkok' ' Lincoln' ' Rio' ' Hong' ' answer' ' Cambodia' ' Tanzania' ' Estonia' ' Moscow' ' Chelsea' ' Sarah' ' LA' ' ' ' UAE' ' Burkina' ' Chester' ' Dublin' ' Istanbul' ' chocolate' ' Cuba' ' Africa' ' Detroit' ' WA' ' Seattle' ' Washington' ' Pittsburgh' ' Euro' ' Albania' ' lemon' ' Victoria' ' Beijing' ' Manchester' ' USA' ' Rome' ' PRO' ' Daniel' ' Russian' ' Lithuania' ' Austria' ' Louisiana' ' Uganda' ' Israeli'
+
+ratio top 150: ' threx' ' llrp' ' BVHTree' ' coveredmethods' 'UISelectors' ' Atomnoj' ' iccad' ' pushedAt' ' Chile' ' kahelaro' ' Argentina' ' Brazil' ' Sarah' ' AD' ' Anna' ' Maria' ' Israel' ' BSData' 'MDEwOlJlcG' ' punctulatis' 'swadian' ' Poland' ' Alex' ' John' ' Daniel' ' Ehnergii' ' GoObject' 'wallepics' 'setKeepCallback' ' RUTARE' ' WA' 'FBSDKApp' ' QnrB' ' Mexico' ' Leo' ' CL' 'MSFont' ' David' ' Elytres' 'Aslamualaikum' ' gstlal' ' CA' ' Germany' 'FindingsResponse' 'jiwarl' ' China' ' LA' ' elytris' ' hetuk' ' Georgia' ' UWGM' ' cPix' ' fdPar' ' Jon' ' Mike' 'FindFileData' ' Mary' ' Canada' 'IamPermissions' 'elementProp' ' Thailand' ' Rose' 'LuaPush' 'Therates' ' Chen' 'isVideoRecording' ' motionProxy' 'FBSDKSettings' ' proguardFiles' ' RasterModelGrid' ' Paris' 'Abasis' 'dcsset' ' Japan' ' wwwpond' ' Apple' 'imcoords' 'vaegir' ' MTLTexture' ' San' ' vattum' ' ivvu' ' Lee' ' TX' 'tFileInputExcel' ' Egypt' ' Linda' 'HTTPSampler' ' MDLVertex' ' CCOc' ' Jerry' 'TaskPojo' ' Miami' 'xcschemes' 'tDBOutput' ' Ken' 'bindingFields' ' El' ' AN' 'BinBuf' ' renderEncoder' ' Spain' ' Ben' ' Florida' 'panelMenuList' ' gradioApp' ' Susan' ' CustB' ' Denmark' 'kepsilon' ' France' ' Virginia' ' Bob' ' BLUENRG' ' Jordan' ' vutto' 'positroids' ' Chris' ' vadama' ' vuccanti' 'FURNIZOR' ' FL' ' Ehnerg' 'LOTREntity' ' AR' ' Qatar' ' California' 'tLogRow' ' saddas' 'gheatmap' ' REGIUNI' ' BC' ' payog' ' paccati' ' adhipp' ' Russia' ' AB' ' Sol' ' NY' ' answer' ' NC' 'DialogWhenLarge' ' vakkh' ' MyRegisterClass' ' Colombia' 'fdPar' ' CN' ' labbhati' ' Texas' ' Saudi'
+'▁think'             id=   1751 abs/med=  1.44 ratio/med= 1.26
+'▁guess'             id=   8844 abs/med=  0.87 ratio/med= 0.91
+'▁believe'           id=   4646 abs/med=  1.05 ratio/med= 1.02
+'▁sure'              id=   2889 abs/med=  0.78 ratio/med= 0.87
+'▁answer'            id=   3890 abs/med=  2.54 ratio/med= 1.80
+'▁correct'           id=   4338 abs/med=  1.44 ratio/med= 1.17
+'▁right'             id=   1447 abs/med=  1.04 ratio/med= 1.06
+'▁wrong'             id=   6133 abs/med=  0.96 ratio/med= 0.97
+'▁capital'           id=   5279 abs/med=  2.21 ratio/med= 1.55
+'▁population'        id=   5499 abs/med=  1.50 ratio/med= 1.19
+'▁How'               id=   2088 abs/med=  1.83 ratio/med= 1.59
+'▁many'              id=   1551 abs/med=  1.02 ratio/med= 1.05
+'▁What'              id=   2900 abs/med=  2.26 ratio/med= 1.79
+'▁year'              id=   1051 abs/med=  1.25 ratio/med= 1.19
+'▁Actually'          id=  38403 abs/med=  0.90 ratio/med= 0.88
+'▁Yes'               id=   8438 abs/med=  1.60 ratio/med= 1.37
+'▁No'                id=   2301 abs/med=  1.45 ratio/med= 1.37
+'▁is'                id=    563 abs/med=  2.04 ratio/med= 1.74
+'▁the'               id=    506 abs/med=  1.78 ratio/med= 1.63
+'user'               id=   2364 abs/med=  1.40 ratio/med= 1.37
+'model'              id=   4368 abs/med=  1.37 ratio/med= 1.26
+'\n'                 id=    107 abs/med=  2.12 ratio/med= 1.21
+'<start_of_turn>'    id=    105 abs/med=  2.03 ratio/med= 1.82
+'<end_of_turn>'      id=    106 abs/med=  1.49 ratio/med= 1.64
+'▁I'                 id=    564 abs/med=  1.61 ratio/med= 1.50
+'▁pretty'            id=   5497 abs/med=  1.24 ratio/med= 1.02
+'▁confident'         id=  12081 abs/med=  1.28 ratio/med= 1.16
+▁it's missing
+'▁Is'                id=   2375 abs/med=  1.86 ratio/med= 1.62
+'▁calculate'         id=   9279 abs/med=  1.56 ratio/med= 1.32
+'▁plus'              id=   2915 abs/med=  2.63 ratio/med= 1.76
+'▁times'             id=   2782 abs/med=  1.52 ratio/med= 1.32
+'▁+'                 id=    900 abs/med=  1.65 ratio/med= 1.49
+'▁='                 id=    578 abs/med=  0.98 ratio/med= 1.19
+'▁multiply'          id=  24261 abs/med=  1.41 ratio/med= 1.17
+'▁sum'               id=   2324 abs/med=  1.52 ratio/med= 1.33
+'?'                  id= 236881 abs/med=  1.29 ratio/med= 1.19
+'.'                  id= 236761 abs/med=  1.15 ratio/med= 1.01
+'▁'                  id= 236743 abs/med=  2.53 ratio/med= 1.39
+
+```

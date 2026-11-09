@@ -1,0 +1,22 @@
+OUTPUT of run 8 of at most 60:
+```
+0 q:k  3.3 f4  0.04‰ max  5.2 k:k  3.2 f4  0.01‰ max  4.2 v:k  3.3 f4  0.57‰ max  4.3 o:k  3.3 f4  0.80‰ max  5.2 g:k  3.2 f4  0.03‰ max  7.8 u:k  3.2 f4  0.02‰ max  5.9 d:k  3.1 f4  0.24‰ max  5.1
+1 q:k  3.3 f4  1.05‰ max  5.1 k:k  3.2 f4  0.89‰ max  4.5 v:k  3.3 f4  1.06‰ max  4.6 o:k  3.2 f4  0.60‰ max  5.4 g:k  3.2 f4  0.02‰ max  5.9 u:k  3.2 f4  0.02‰ max  5.9 d:k  3.1 f4  0.15‰ max  5.2
+2 q:k  3.2 f4  0.02‰ max  4.5 k:k  3.2 f4  0.01‰ max  4.8 v:k  3.2 f4  0.01‰ max  5.2 o:k  3.2 f4  0.60‰ max  8.3 g:k  3.2 f4  0.02‰ max  5.3 u:k  3.2 f4  0.03‰ max  4.9 d:k  3.1 f4  0.17‰ max  8.4
+3 q:k  3.2 f4  0.05‰ max  4.7 k:k  3.3 f4  0.02‰ max  4.8 v:k  3.2 f4  0.82‰ max  6.1 o:k  3.2 f4  0.22‰ max  8.9 g:k  3.2 f4  0.03‰ max  5.8 u:k  3.3 f4  1.05‰ max  5.5 d:k  3.2 f4  0.19‰ max  8.4
+4 q:k  3.2 f4  0.05‰ max  5.6 k:k  3.3 f4  0.02‰ max  4.9 v:k  3.3 f4  0.04‰ max  4.5 o:k  3.3 f4  0.61‰ max  5.1 g:k  3.3 f4  0.04‰ max  5.7 u:k  3.3 f4  0.04‰ max  4.9 d:k  3.2 f4  0.27‰ max  6.3
+5 q:k  3.3 f4  0.10‰ max  7.5 k:k  3.3 f4  0.05‰ max  4.6 v:k  3.2 f4  0.03‰ max  4.8 o:k  3.2 f4  0.07‰ max  4.9 g:k  3.3 f4  0.07‰ max  7.6 u:k  3.3 f4  0.03‰ max  5.8 d:k  3.2 f4  0.24‰ max  5.2
+6 q:k  3.2 f4  0.04‰ max  7.0 k:k  3.2 f4  0.04‰ max  7.0 v:k  3.3 f4  0.01‰ max  4.4 o:k  3.6 f4  2.35‰ max  8.1 g:k  3.3 f4  0.04‰ max  7.5 u:k  3.3 f4  0.03‰ max  5.8 d:k  3.2 f4  0.18‰ max  5.3
+7 q:k  3.3 f4  0.07‰ max  7.5 k:k  3.3 f4  0.05‰ max  4.8 v:k  3.3 f4  0.04‰ max  6.3 o:k  3.3 f4  0.49‰ max  4.8 g:k  3.3 f4  0.05‰ max  7.6 u:k  3.3 f4  0.05‰ max  5.1 d:k  3.2 f4  0.16‰ max  5.3
+8 q:k  3.2 f4  0.04‰ max  4.9 k:k  3.3 f4  0.05‰ max  4.4 v:k  3.2 f4  0.04‰ max  4.8 o:k  3.3 f4  1.19‰ max  6.1 g:k  3.3 f4  0.07‰ max  7.7 u:k  3.3 f4  0.04‰ max  5.8 d:k  3.2 f4  0.22‰ max  6.1
+9 q:k  3.2 f4  0.06‰ max  7.0 k:k  3.2 f4  0.02‰ max  4.4 v:k  3.3 f4  0.07‰ max  5.0 o:k  3.5 f4  1.99‰ max  8.0 g:k  3.3 f4  0.06‰ max  5.4 u:k  3.3 f4  0.04‰ max  5.9 d:k  3.2 f4  0.26‰ max  5.7
+10 q:k  3.2 f4  0.11‰ max  5.1 k:k  3.2 f4  0.07‰ max  5.1 v:k  3.3 f4  0.03‰ max  5.0 o:k  3.4 f4  0.07‰ max  7.7 g:k  3.3 f4  0.05‰ max  6.0 u:k  3.3 f4  0.04‰ max  5.9 d:k  3.2 f4  0.32‰ max  5.8
+11 q:k  3.5 f4  0.09‰ max  7.7 k:k  3.3 f4  0.05‰ max  5.7 v:k  3.4 f4  1.46‰ max  5.1 o:k  3.3 f4  1.04‰ max  4.9 g:k  3.3 f4  0.03‰ max  5.1 u:k  3.3 f4  0.05‰ max  5.9 d:k  3.2 f4  0.16‰ max  5.5
+12 q:k  3.6 f4  0.14‰ max  6.9 k:k  3.3 f4  0.13‰ max  5.4 v:k  3.6 f4  0.90‰ max  4.7 o:k  3.2 f4  0.05‰ max  4.9 g:k  3.2 f4  0.05‰ max  4.7 u:k  3.2 f4  0.04‰ max  5.7 d:k  3.1 f4  0.25‰ max  5.1
+13 q:k  3.3 f4  0.07‰ max  5.2 k:k  3.3 f4  0.04‰ max  4.7 v:k  3.2 f4  0.03‰ max  4.4 o:k  3.1 f4  0.55‰ max  5.0 g:k  3.2 f4  0.05‰ max  7.4 u:k  3.2 f4  0.04‰ max  5.6 d:k  3.1 f4  0.07‰ max  5.2
+14 q:k  3.3 f4  0.05‰ max  5.6 k:k  3.2 f4  0.04‰ max  4.5 v:k  3.2 f4  0.02‰ max  4.9 o:k  3.3 f4  0.57‰ max  5.3 g:k  3.2 f4  0.04‰ max  5.5 u:k  3.2 f4  0.04‰ max  5.6 d:k  3.1 f4  0.08‰ max  5.4
+15 q:k  3.2 f4  0.08‰ max  7.1 k:k  3.2 f4  0.09‰ max  4.4 v:k  3.2 f4  0.04‰ max  4.7 o:k  3.2 f4  0.60‰ max  5.3 g:k  3.2 f4  0.05‰ max  5.5 u:k  3.2 f4  0.04‰ max  5.5 d:k  3.1 f4  0.07‰ max  5.3
+16 q:k  3.2 f4  0.04‰ max  5.6 k:k  3.2 f4  0.05‰ max  4.3 v:k  3.2 f4  0.04‰ max  4.8 o:k  3.1 f4  0.19‰ max  4.8 g:k  3.2 f4  0.04‰ max  5.7 u:k  3.2 f4  0.04‰ max  5.7 d:k  3.1 f4  0.05‰ max  5.0
+17 q:k  3.4 f4  0.08‰ max  5.7 k:k  3.2 f4  0.03‰ max  4.7 v:k  3.3 f4  0.70‰ max  5.4 o:k  3.4 f4  0.43‰ max  4.9 g:k  3.3 f4  0.03‰ max  5.8 u:k  3.2 f4  0.04‰ max  5.8 d:k  3.1 f4  0.21‰ max  5.3
+
+```

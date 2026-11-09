@@ -1,0 +1,50 @@
+OUTPUT of run 8 of at most 60:
+```
+z of <A-B, mean W> (positive => A has more of existing structure / larger norm)
+       q_proj   k_proj   v_proj   o_proj   gate_p   up_pro   down_p
+L 0     -0.3      0.5      2.4     -0.1      0.1      1.3      1.0
+L 1     -1.2      1.2      0.9      0.0     -0.6     -0.4     -1.0
+L 2      2.3      1.8      1.4      2.0     -0.1      0.1     -0.2
+L 3      0.6      1.1      0.4     -0.2      1.4      0.7      2.2
+L 4     -0.1      1.8     -0.3     -2.7      0.6      0.4     -1.8
+L 5     -1.4      0.7     -0.6     -0.7      1.6      1.1      2.2
+L 6     -0.4     -0.3      0.4     -3.8      1.7     -0.1      1.8
+L 7     -1.1     -0.5     -1.6      0.6     -0.5     -0.4     -0.6
+L 8      0.1      2.0      0.6     -0.5      1.9      0.4      0.0
+L 9      0.3     -0.3      0.1      0.2      0.4      0.4      0.6
+L10     -0.4     -1.3      1.1     -1.4      0.6     -0.5      0.4
+L11     -1.7      0.7     -0.3     -0.2      0.9      0.6      1.6
+L12      2.5     -0.6     -0.8      0.9      0.2      0.0      0.3
+L13     -0.8     -1.6      1.1     -2.3     -0.4     -0.5      0.9
+L14      0.4     -1.7     -0.8      1.0     -1.4     -1.5      0.0
+L15     -1.1     -0.1     -0.0     -0.5     -0.8      0.9      1.1
+L16      1.0      0.2      0.7     -1.1     -1.4     -2.8     -3.0
+L17     -1.4      0.8     -0.2     -1.9     -0.7     -1.0     -0.7
+cos values:
+L 0  -0.0004   0.0013   0.0066  -0.0001   0.0001   0.0013   0.0009
+L 1  -0.0014   0.0031   0.0025   0.0000  -0.0005  -0.0004  -0.0009
+L 2   0.0029   0.0049   0.0037   0.0027  -0.0001   0.0001  -0.0002
+L 3   0.0007   0.0028   0.0012  -0.0002   0.0013   0.0007   0.0021
+L 4  -0.0001   0.0046  -0.0009  -0.0038   0.0005   0.0004  -0.0020
+L 5  -0.0018   0.0016  -0.0016  -0.0009   0.0014   0.0010   0.0020
+L 6  -0.0005  -0.0009   0.0012  -0.0058   0.0015  -0.0001   0.0017
+L 7  -0.0014  -0.0012  -0.0042   0.0007  -0.0005  -0.0004  -0.0006
+L 8   0.0001   0.0052   0.0016  -0.0007   0.0017   0.0004   0.0000
+L 9   0.0003  -0.0008   0.0003   0.0002   0.0004   0.0004   0.0006
+L10  -0.0005  -0.0033   0.0029  -0.0021   0.0006  -0.0005   0.0004
+L11  -0.0023   0.0018  -0.0007  -0.0003   0.0008   0.0005   0.0014
+L12   0.0036  -0.0014  -0.0021   0.0012   0.0002   0.0000   0.0003
+L13  -0.0009  -0.0041   0.0030  -0.0031  -0.0003  -0.0004   0.0008
+L14   0.0005  -0.0042  -0.0022   0.0012  -0.0013  -0.0015   0.0000
+L15  -0.0014  -0.0003  -0.0001  -0.0007  -0.0007   0.0009   0.0010
+L16   0.0011   0.0006   0.0020  -0.0015  -0.0013  -0.0026  -0.0027
+L17  -0.0018   0.0021  -0.0006  -0.0026  -0.0007  -0.0010  -0.0006
+input_layernorm num differing entries per layer: [np.int64(0), np.int64(0), np.int64(1), np.int64(3), np.int64(8), np.int64(7), np.int64(5), np.int64(5), np.int64(5), np.int64(4), np.int64(1), np.int64(12), np.int64(3), np.int64(24), np.int64(17), np.int64(0), np.int64(0), np.int64(0)]
+post_attention_layernorm num differing entries per layer: [np.int64(3), np.int64(19), np.int64(44), np.int64(20), np.int64(8), np.int64(5), np.int64(5), np.int64(0), np.int64(6), np.int64(6), np.int64(5), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(1)]
+pre_feedforward_layernorm num differing entries per layer: [np.int64(0), np.int64(0), np.int64(0), np.int64(3), np.int64(10), np.int64(18), np.int64(13), np.int64(11), np.int64(15), np.int64(16), np.int64(20), np.int64(7), np.int64(19), np.int64(36), np.int64(71), np.int64(27), np.int64(22), np.int64(25)]
+post_feedforward_layernorm num differing entries per layer: [np.int64(85), np.int64(37), np.int64(8), np.int64(13), np.int64(3), np.int64(0), np.int64(0), np.int64(0), np.int64(1), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)]
+self_attn.q_norm num differing entries per layer: [np.int64(5), np.int64(0), np.int64(4), np.int64(13), np.int64(22), np.int64(6), np.int64(24), np.int64(16), np.int64(13), np.int64(21), np.int64(20), np.int64(6), np.int64(5), np.int64(13), np.int64(15), np.int64(13), np.int64(6), np.int64(10)]
+self_attn.k_norm num differing entries per layer: [np.int64(2), np.int64(0), np.int64(7), np.int64(9), np.int64(12), np.int64(0), np.int64(13), np.int64(11), np.int64(11), np.int64(8), np.int64(4), np.int64(6), np.int64(4), np.int64(5), np.int64(6), np.int64(15), np.int64(11), np.int64(5)]
+final norm differing: 0 []
+
+```

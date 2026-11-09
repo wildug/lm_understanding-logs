@@ -1,0 +1,22 @@
+OUTPUT of run 41 of at most 60:
+```
+principal cos Tkv vs Tq: [0.88 0.85 0.71 0.46 0.24 0.14]
+L 6 | H0 kv -0.7 q +1.3 (copy +1.60) | H1 kv +2.2 q +1.6 (copy -1.61) | H2 kv +1.2 q +1.9 (copy +2.41) | H3 kv -0.4 q +0.1 (copy +1.51)
+L 7 | H0 kv +0.2 q -0.0 (copy +3.07) | H1 kv -0.5 q -0.3 (copy -3.78) | H2 kv +0.1 q -1.5 (copy +2.03) | H3 kv -2.7 q -2.7 (copy +1.84)
+L 8 | H0 kv -0.1 q -2.3 (copy -2.82) | H1 kv +0.6 q +0.4 (copy +2.31) | H2 kv +2.1 q +0.9 (copy +3.41) | H3 kv -1.2 q -0.3 (copy +0.82)
+L 9 | H0 kv +1.1 q +1.5 (copy +1.00) | H1 kv +0.6 q +0.2 (copy -3.60) | H2 kv +0.4 q -0.7 (copy +3.85) | H3 kv -0.1 q -3.0 (copy +1.73)
+L10 | H0 kv -0.1 q -1.0 (copy +1.79) | H1 kv -0.6 q -0.6 (copy +0.29) | H2 kv -1.0 q +0.6 (copy +1.39) | H3 kv +1.0 q +0.6 (copy -0.42)
+L11 | H0 kv -0.4 q -2.6 (copy +0.06) | H1 kv -0.4 q -2.6 (copy +1.36) | H2 kv +0.4 q -2.1 (copy +0.17) | H3 kv +1.2 q -0.0 (copy -0.28)
+L12 | H0 kv -0.1 q -2.9 (copy -0.17) | H1 kv +0.5 q -0.5 (copy +0.04) | H2 kv +0.3 q +1.9 (copy +0.25) | H3 kv +1.0 q -0.3 (copy +0.20)
+L13 | H0 kv -0.6 q -1.1 (copy +0.26) | H1 kv +0.4 q -1.1 (copy +0.39) | H2 kv -0.2 q -2.7 (copy +1.00) | H3 kv +1.1 q +0.5 (copy -0.03)
+L14 | H0 kv +0.8 q +1.2 (copy -0.14) | H1 kv -0.9 q -1.3 (copy +1.57) | H2 kv -2.2 q -3.4 (copy +0.50) | H3 kv +2.5 q +0.1 (copy +0.28)
+L15 | H0 kv +1.8 q -3.4 (copy +1.49) | H1 kv -0.7 q -0.3 (copy -2.44) | H2 kv +1.9 q -2.6 (copy +1.47) | H3 kv +4.4 q -3.1 (copy +1.71)
+L16 | H0 kv +0.4 q -1.7 (copy +0.21) | H1 kv +3.3 q -1.4 (copy +0.65) | H2 kv +1.6 q -2.6 (copy +1.16) | H3 kv +2.3 q -2.3 (copy +0.14)
+L17 | H0 kv -2.1 q -0.0 (copy +0.35) | H1 kv -0.7 q -1.3 (copy +2.71) | H2 kv +2.6 q -0.5 (copy +0.02) | H3 kv +0.7 q +1.6 (copy -0.15)
+eigenvalues of symmetrized summed late (L12-17) copy change in joint 12-d token space: [-1.   -0.59 -0.34 -0.2  -0.15 -0.07  0.07  0.17  0.24  0.36  0.6   0.97]
+  eig -1.00: |proj on Tkv| 0.55  |proj on Tq| 0.92
+  eig -0.59: |proj on Tkv| 0.68  |proj on Tq| 0.91
+  eig +0.97: |proj on Tkv| 0.91  |proj on Tq| 0.53
+  eig +0.60: |proj on Tkv| 0.84  |proj on Tq| 0.63
+
+```

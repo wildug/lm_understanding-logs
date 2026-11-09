@@ -1,0 +1,10 @@
+OUTPUT of run 54 of at most 60:
+```
+L 9 | H0 Qdig z=-0.04 (OVcopy   +54, relQK 1.87%) | H1 Qdig z=-1.64 (OVcopy  -153, relQK 1.53%) | H2 Qdig z=+0.09 (OVcopy  +148, relQK 1.97%) | H3 Qdig z=-0.83 (OVcopy   +74, relQK 1.32%) || K z=-0.95  V z=+1.91
+L10 | H0 Qdig z=+1.82 (OVcopy   +83, relQK 2.33%) | H1 Qdig z=-1.63 (OVcopy    -1, relQK 3.43%) | H2 Qdig z=+0.08 (OVcopy   +93, relQK 1.10%) | H3 Qdig z=+0.19 (OVcopy   -21, relQK 1.77%) || K z=-2.13  V z=+1.13
+L11 | H0 Qdig z=+0.47 (OVcopy    -0, relQK 4.65%) | H1 Qdig z=+1.02 (OVcopy  +159, relQK 4.24%) | H2 Qdig z=+1.61 (OVcopy   +51, relQK 1.73%) | H3 Qdig z=+0.59 (OVcopy   -67, relQK 2.60%) || K z=+3.24  V z=+1.46
+L12 | H0 Qdig z=+1.82 (OVcopy   -40, relQK 2.60%) | H1 Qdig z=+0.59 (OVcopy   +40, relQK 2.45%) | H2 Qdig z=-0.15 (OVcopy   +76, relQK 2.85%) | H3 Qdig z=+0.49 (OVcopy   +72, relQK 2.71%) || K z=-1.13  V z=+1.17
+L13 | H0 Qdig z=+0.51 (OVcopy   +33, relQK 1.52%) | H1 Qdig z=+0.73 (OVcopy   +44, relQK 2.40%) | H2 Qdig z=+3.10 (OVcopy   +71, relQK 2.08%) | H3 Qdig z=+0.05 (OVcopy   -19, relQK 1.43%) || K z=+1.22  V z=-1.62
+L14 | H0 Qdig z=-0.74 (OVcopy   -12, relQK 1.85%) | H1 Qdig z=+0.78 (OVcopy   +92, relQK 2.73%) | H2 Qdig z=-0.11 (OVcopy   +45, relQK 2.13%) | H3 Qdig z=-1.25 (OVcopy   +14, relQK 2.46%) || K z=+2.18  V z=-0.91
+
+```

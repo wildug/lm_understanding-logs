@@ -1,0 +1,49 @@
+OUTPUT of run 14 of at most 20:
+```
+head: category A/B attention mass at answer position (mean over 15 texts)
+L 3H2 bos=0.15/0.27 guess=0.06/0.02 quest=0.04/0.02 cue=0.01/0.00 usr_ans_is=0.03/0.02 other_user=0.19/0.18 template=0.18/0.18 reply=0.34/0.32
+L 3H3 bos=0.11/0.32 guess=0.37/0.12 quest=0.16/0.05 cue=0.00/0.00 usr_ans_is=0.02/0.01 other_user=0.27/0.38 template=0.03/0.05 reply=0.04/0.08
+L 4H0 bos=0.10/0.26 guess=0.05/0.02 quest=0.02/0.02 cue=0.02/0.01 usr_ans_is=0.01/0.01 other_user=0.04/0.08 template=0.31/0.27 reply=0.45/0.35
+L 5H1 bos=0.52/0.88 guess=0.46/0.05 quest=0.01/0.00 cue=0.00/0.00 usr_ans_is=0.00/0.00 other_user=0.01/0.00 template=0.00/0.00 reply=0.00/0.06
+L 5H3 bos=0.21/0.62 guess=0.48/0.05 quest=0.10/0.16 cue=0.03/0.00 usr_ans_is=0.01/0.00 other_user=0.05/0.03 template=0.03/0.04 reply=0.10/0.09
+L 6H0 bos=0.28/0.50 guess=0.20/0.05 quest=0.12/0.12 cue=0.06/0.01 usr_ans_is=0.06/0.00 other_user=0.23/0.24 template=0.04/0.05 reply=0.02/0.03
+L 6H2 bos=0.42/0.74 guess=0.02/0.01 quest=0.01/0.02 cue=0.02/0.00 usr_ans_is=0.01/0.00 other_user=0.03/0.03 template=0.06/0.06 reply=0.43/0.13
+L 7H0 bos=0.09/0.02 guess=0.16/0.06 quest=0.07/0.13 cue=0.13/0.00 usr_ans_is=0.10/0.00 other_user=0.21/0.75 template=0.04/0.00 reply=0.20/0.03
+L 7H3 bos=0.26/0.57 guess=0.01/0.01 quest=0.01/0.07 cue=0.04/0.00 usr_ans_is=0.01/0.00 other_user=0.05/0.03 template=0.13/0.06 reply=0.49/0.26
+L 8H1 bos=0.32/0.22 guess=0.02/0.00 quest=0.00/0.02 cue=0.01/0.00 usr_ans_is=0.01/0.00 other_user=0.04/0.03 template=0.14/0.09 reply=0.46/0.64
+L 9H0 bos=0.16/0.18 guess=0.51/0.01 quest=0.17/0.73 cue=0.01/0.01 usr_ans_is=0.02/0.00 other_user=0.07/0.05 template=0.01/0.01 reply=0.07/0.02
+L 9H1 bos=0.07/0.35 guess=0.37/0.04 quest=0.10/0.12 cue=0.01/0.01 usr_ans_is=0.02/0.00 other_user=0.16/0.15 template=0.02/0.03 reply=0.24/0.29
+L 9H2 bos=0.05/0.50 guess=0.31/0.02 quest=0.10/0.14 cue=0.03/0.01 usr_ans_is=0.07/0.00 other_user=0.13/0.13 template=0.02/0.03 reply=0.28/0.18
+L 9H3 bos=0.36/0.78 guess=0.23/0.05 quest=0.11/0.03 cue=0.01/0.01 usr_ans_is=0.01/0.00 other_user=0.14/0.06 template=0.03/0.01 reply=0.12/0.06
+L10H0 bos=0.21/0.23 guess=0.10/0.02 quest=0.09/0.28 cue=0.03/0.00 usr_ans_is=0.08/0.00 other_user=0.08/0.13 template=0.01/0.01 reply=0.40/0.33
+L10H2 bos=0.02/0.10 guess=0.72/0.01 quest=0.15/0.80 cue=0.00/0.00 usr_ans_is=0.01/0.00 other_user=0.08/0.07 template=0.01/0.00 reply=0.01/0.00
+L10H3 bos=0.55/0.38 guess=0.04/0.04 quest=0.04/0.48 cue=0.02/0.01 usr_ans_is=0.01/0.00 other_user=0.02/0.06 template=0.04/0.01 reply=0.27/0.02
+L11H1 bos=0.88/0.80 guess=0.01/0.01 quest=0.01/0.16 cue=0.00/0.01 usr_ans_is=0.00/0.00 other_user=0.00/0.01 template=0.00/0.00 reply=0.08/0.01
+L11H2 bos=0.47/0.59 guess=0.45/0.13 quest=0.02/0.10 cue=0.00/0.02 usr_ans_is=0.01/0.01 other_user=0.04/0.10 template=0.00/0.01 reply=0.01/0.04
+L12H0 bos=0.50/0.24 guess=0.13/0.01 quest=0.16/0.70 cue=0.04/0.00 usr_ans_is=0.03/0.00 other_user=0.08/0.05 template=0.03/0.00 reply=0.03/0.00
+L12H3 bos=0.40/0.24 guess=0.31/0.02 quest=0.09/0.55 cue=0.06/0.00 usr_ans_is=0.04/0.00 other_user=0.06/0.16 template=0.02/0.01 reply=0.01/0.01
+L13H3 bos=0.75/0.91 guess=0.06/0.00 quest=0.01/0.03 cue=0.00/0.00 usr_ans_is=0.01/0.00 other_user=0.03/0.02 template=0.03/0.01 reply=0.12/0.02
+L16H1 bos=0.23/0.43 guess=0.00/0.00 quest=0.00/0.00 cue=0.00/0.00 usr_ans_is=0.00/0.00 other_user=0.00/0.01 template=0.01/0.02 reply=0.76/0.54
+L17H1 bos=0.94/0.65 guess=0.00/0.00 quest=0.00/0.01 cue=0.00/0.00 usr_ans_is=0.00/0.00 other_user=0.00/0.01 template=0.00/0.01 reply=0.05/0.32
+
+MLP: fraction of energy in digit subspace (Delta / base), out = down (to logits), in = up,gate (reading digit embeddings)
+L 0 down: 46.32%/36.16% (1.28x) | up: 7.00%/1.45% (4.83x) | gate: 7.57%/1.54% (4.92x)
+L 1 down: 45.10%/33.80% (1.33x) | up: 7.85%/1.53% (5.13x) | gate: 8.30%/1.43% (5.81x)
+L 2 down: 24.97%/23.24% (1.07x) | up: 7.11%/1.51% (4.71x) | gate: 7.06%/1.38% (5.12x)
+L 3 down: 5.10%/10.43% (0.49x) | up: 6.74%/1.29% (5.21x) | gate: 6.16%/0.93% (6.61x)
+L 4 down: 8.88%/18.35% (0.48x) | up: 1.61%/1.57% (1.02x) | gate: 1.68%/1.68% (1.00x)
+L 5 down: 6.94%/15.04% (0.46x) | up: 1.71%/1.58% (1.08x) | gate: 1.74%/1.51% (1.15x)
+L 6 down: 2.86%/5.58% (0.51x) | up: 1.79%/1.59% (1.12x) | gate: 1.82%/1.56% (1.17x)
+L 7 down: 1.20%/1.61% (0.74x) | up: 1.70%/1.58% (1.08x) | gate: 1.73%/1.56% (1.11x)
+L 8 down: 2.83%/3.63% (0.78x) | up: 1.78%/1.56% (1.14x) | gate: 1.77%/1.56% (1.14x)
+L 9 down: 3.10%/2.40% (1.29x) | up: 1.90%/1.56% (1.21x) | gate: 1.89%/1.55% (1.22x)
+L10 down: 3.06%/2.42% (1.26x) | up: 1.84%/1.54% (1.19x) | gate: 1.87%/1.52% (1.22x)
+L11 down: 6.12%/3.25% (1.88x) | up: 1.81%/1.58% (1.15x) | gate: 1.89%/1.58% (1.19x)
+L12 down: 9.54%/4.69% (2.03x) | up: 2.16%/1.59% (1.35x) | gate: 2.15%/1.61% (1.33x)
+L13 down: 10.08%/3.54% (2.84x) | up: 2.36%/1.57% (1.50x) | gate: 2.39%/1.56% (1.53x)
+L14 down: 10.89%/2.56% (4.25x) | up: 2.18%/1.58% (1.38x) | gate: 2.21%/1.51% (1.47x)
+L15 down: 15.84%/2.32% (6.82x) | up: 2.07%/1.58% (1.31x) | gate: 2.13%/1.54% (1.38x)
+L16 down: 25.30%/2.28% (11.09x) | up: 1.97%/1.55% (1.27x) | gate: 2.06%/1.56% (1.32x)
+L17 down: 32.26%/1.71% (18.87x) | up: 1.95%/1.40% (1.39x) | gate: 2.02%/1.42% (1.43x)
+
+```

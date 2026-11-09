@@ -1,0 +1,24 @@
+OUTPUT of run 28 of at most 60:
+```
+head | specific answer-token copy z (vs random token subspaces): A, B, diff-z | sliding/full
+L16H0 | A  -3.01  B  -2.90 | A-B -10.00 | sliding_attention
+L16H1 | A  -5.00  B  -4.93 | A-B  -7.00 | sliding_attention
+L16H3 | A  -1.70  B  -1.60 | A-B  -5.60 | sliding_attention
+L16H2 | A  -4.86  B  -4.85 | A-B  -2.14 | sliding_attention
+L17H1 | A  +1.71  B  +1.71 | A-B  +0.19 | full_attention
+L17H3 | A  +1.76  B  +1.72 | A-B  +4.72 | full_attention
+L17H0 | A  -9.73  B  -9.74 | A-B  -1.38 | full_attention
+L15H2 | A  +5.53  B  +5.54 | A-B  -1.06 | sliding_attention
+L14H3 | A  -2.95  B  -2.95 | A-B  -0.01 | sliding_attention
+L14H1 | A  -5.52  B  -5.51 | A-B  -0.35 | sliding_attention
+L12H1 | A  -3.60  B  -3.58 | A-B  -1.94 | sliding_attention
+L11H2 | A  -5.25  B  -5.22 | A-B  -2.94 | full_attention
+L10H0 | A  -8.20  B  -8.19 | A-B  -2.86 | sliding_attention
+L10H2 | A  -7.20  B  -7.20 | A-B  -1.69 | sliding_attention
+L9H2 | A  -7.12  B  -7.11 | A-B  -1.51 | sliding_attention
+L9H0 | A  -2.35  B  -2.35 | A-B  -1.48 | sliding_attention
+L7H3 | A  -6.97  B  -6.96 | A-B  -2.07 | sliding_attention
+L1H1 | A  -2.04  B  -1.96 | A-B  -6.35 | sliding_attention
+L0H0 | A  -1.71  B  -1.68 | A-B  -4.32 | sliding_attention
+
+```

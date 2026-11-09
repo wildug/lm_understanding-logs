@@ -1,0 +1,84 @@
+OUTPUT of run 41 of at most 60:
+```
+L9h0 sv0 123.3: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' three' ' education' ' six' ' minimum' ' equal' 'arke' 'three' 'phi' ' fa' 'aha' 'na' ' four'
+   K+: ' O' ' family' ' and' ' half' ' stored' ' center' ' son' ' near' ' station' ' N' ' i' ' Sa'
+   Q-: 'ULL' 'Custom' ' ativid' ' pecul' ' kindly' ' particolare' ' pagi' ' pregunt' ' lingk' 'leur' ' elabor' 'Sort'
+   K-: 'scr' 'BUG' ' membr' 'agger' ' Printing' 'ugg' 'fg' 'ivr' 'vr' 'reen' 'uddle' 'ccc'
+L9h0 sv1 116.3: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'texttt' 'printed' 'print' ' cose' 'emph' 'ponder' ' dict' ' dying' 'coordinates' ' printed' ' Eden' ' spaced'
+   K+: ' weeks' ' months' ' semanas' 'days' ' days' 'arp' 'hr' ' veces' 'years' 'db' ' meses' ' thousand'
+   Q-: ' Introdu' ' Valent' 'rist' 'IDA' 'owski' 'ISA' 'ateurs' ' Dayton' ' Bart' ' Belg' 'avit' ' hydroly'
+   K-: ' Resol' ' neither' 'TeX' ' Initiative' ' Tol' ' Transit' ' leakage' ' transparency' ' pursuant' ' Clause' ' Chir' ' sympath'
+L9h3 sv0 126.5: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' three' ' five' ' four' ' equal' ' six' 'three' ' greater' ' Ma' ' technically' 'five' ' correct' ' ma'
+   K+: 'cious' 'asures' ' sund' ' vess' 'ysz' 'pis' 'ions' 'gged' ' millones' 'unct' 'encias' 'yset'
+   Q-: ' kter' 'bling' 'eward' 'isses' 'idelity' 'ruptcy' ' refin' ' Pipeline' 'anyon' 'etc' 'itect' 'ovenant'
+   K-: ' Meta' 'Meta' ' Hann' ' Vale' 'ICO' 'ico' 'imation' 'Face' ' meta' ' Ko' ' Theatre' ' Batman'
+L9h3 sv1 95.0: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' ten' ' straight' 'enty' ' seven' 'ties' 'ht' ' fourteen' ' twelve' ' dut' 'riz' ' running' 'geben'
+   K+: ' thousand' ' divided' ' weeks' 'arp' ' days' ' x' ' ten' 'xy' ' eight' ' nine' ' months' ' six'
+   Q-: ' Churchill' 'vel' ' Springfield' 'Availability' ' trouve' ' Mfg' 'apur' ' Sudan' ' Surg' 'EU' 'iau' ' Seoul'
+   K-: 'ujo' 'endering' 'rine' 'APTER' 'cock' ' Resol' 'Resol' 'Startup' 'javax' 'ENABLE' 'Movement' ' Provider'
+L10h2 sv0 173.5: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' morte' 'infty' ' hundred' ' cinco' ' voiture' 'emetery' ' cinq' ' Fahr' 'five' 'thirds' ' three' ' vier'
+   K+: 'cii' 'pei' 'xt' 'inet' 'mtr' ' mortgage' 'dfs' 'omic' 'airy' 'bx' 'plit' 'riters'
+   Q-: 'lend' 'colnames' 'orea' 'Labels' 'Own' ' distinguish' 'its' ' fame' ' dilig' ' texture' 'filename' ' onclick'
+   K-: ' authenticity' ' REQUI' 'condition' ' Procedure' ' exists' ' condition' 'Exists' ' Condition' 'Authent' 'igraphy' 'Credentials' ' conditions'
+L10h2 sv1 125.9: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' terap' ' contre' ' nicely' ' escrib' ' trata' ' sehr' ' behand' ' Ther' ' correo' ' opposite' ' contro' 'SuspendLayout'
+   K+: 'thirds' ' quatre' ' sevent' ' vier' ' cohes' ' minutos' 'PB' ' PB' ' hundred' ' dez' ' sep' 'ursday'
+   Q-: ' authorization' 'budget' 'capacity' ' capacity' 'abilidad' ' keg' ' budget' ' capacities' ' expenditures' ' capac' ' liquids' ' Chiefs'
+   K-: 'omal' ' avail' ' everywhere' 'itul' 'payers' 'microsoft' ' practically' ' use' ' noss' 'lications' ' nowadays' 'Unfortunately'
+L10h0 sv0 160.8: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' veces' 'elements' 'thirds' 'afa' ' adicional' ' vezes' ' elementos' 'dos' ' hundred' ' times' 'eight' ' kali'
+   K+: ' traject' ' fibres' ' conqu' ' traitement' ' behand' ' moistur' 'Scheme' ' fertil' 'espec' ' embro' 'estamp' ' arrang'
+   Q-: ' irradi' 'manifest' ' modelling' ' conqu' 'Living' ' proudly' 'Ship' 'Promise' ' Neo' ' noss' ' Ly' ' conj'
+   K-: ' Kot' ' elementary' ' minutes' ' None' ' remainder' 'oven' ' safety' ' fois' ' entire' ' none' ' time' ' absent'
+L10h0 sv1 137.1: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'colour' ' politicians' 'flowers' ' colour' 'href' ' safer' 'flower' ' gasoline' ' coloured' 'demand' 'color' 'depend'
+   K+: ' school' ' mail' ' seen' 'chool' ' schools' ' prevail' ' climbing' ' ten' ' lig' ' seeing' ' linked' 'ichen'
+   Q-: ' prue' 'ounds' 'arious' 'ths' 'ousel' 'xture' 'roe' ' baru' ' apprais' 'Previous' 'iliar' ' myocard'
+   K-: 'Prep' ' Preparation' 'ptime' 'Minutes' ' throne' ' Prep' ' Setup' 'Scope' 'rupted' 'aside' ' Assembly' ' Production'
+L11h2 sv0 12.9: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'iscal' 'orithms' ' femmes' ' propia' ' katika' 'osof' 'fern' ' Abu' 'teri' 'arsi' ' sigu' 'Tay'
+   K+: ' cinco' ' six' 'hour' ' eight' ' seven' ' four' ' nine' ' unknown' 'unknown' ' hour' ' cinq' ' tres'
+   Q-: ' eight' ' seven' ' nine' ' five' 'seven' ' six' 'eight' ' twelve' ' sevent' ' thirteen' ' forty' ' sixteen'
+   K-: 'fnamefont' ' Shows' ' apert' 'ouble' 'Visit' ' Variation' 'Blocks' ' backend' 'TabIndex' 'Orientation' ' Virus' 'Address'
+L11h2 sv1 10.5: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'TARGET' ' Columbus' ' Bath' ' Barcelona' ' Hamm' ' Parliament' ' infrast' ' Synt' 'ikel' ' chromosomes' ' Athens' 'Clean'
+   K+: ' independ' 'random' ' innocent' ' sunny' ' microorgan' ' goodness' ' sunshine' ' hart' ' cute' ' Random' ' many' ' OTHER'
+   Q-: 'acters' ' protagon' ' afect' 'raphics' 'teri' ' affecting' 'ignant' ' hesitate' ' appreciation' ' reasons' 'rals' ' motivo'
+   K-: 'XL' 'ajj' ' symposium' 'posium' ' Adv' ' resins' 'oke' ' Symposium' 'Series' 'omorphic' 'GROUP' 'urved'
+L12h0 sv0 218.9: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'ices' ' hereby' 'ancement' 'oldsymbol' 'esu' 'ienced' 'ancements' 'ycl' 'ahmatullahi' 'cret' 'fif' 'pons'
+   K+: 'VIII' 'eight' 'VII' 'pp' 'km' 'IX' 'xh' ' nove' ' dez' 'XL' 'xg' 'MP'
+   Q-: ' handler' 'String' 'thread' 'Display' ' Wochen' ' tweet' ' display' 'Thread' ' Display' ' String' ' Emirates' ' Custom'
+   K-: 'payer' 'endum' 'atories' ' avail' ' annih' ' quo' 'ortium' ' lingk' ' shores' 'keeping' 'fnamefont' ' subscrib'
+L12h0 sv1 161.2: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'otypes' ' Http' 'ipart' 'beck' ' sue' ' Hilton' 'iously' 'HTTP' ' Hawai' 'htt' ' CBD' 'ivil'
+   K+: ' positivo' 'Warnings' 'kinson' 'inci' 'ledge' ' morte' ' donated' 'azio' ' dana' 'ierra' 'allery' 'culo'
+   Q-: ' hundred' 'third' ' fourth' 'three' 'eight' 'seven' ' remainder' 'ories' ' conviction' ' third' 'five' ' thirteen'
+   K-: 'upart' ' FIG' ' tears' ' obligations' ' market' ' compare' ' contract' ' performances' ' masters' ' markets' ' embro' ' performance'
+L12h3 sv0 246.4: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' semana' ' viaje' ' semanas' ' Wochen' ' carga' 'Load' ' spikes' 'etary' 'istical' ' album' 'week' ' cls'
+   K+: 'eight' 'shared' 'th' ' dez' 'inci' 'pp' 'cm' 'pm' 'cc' 'seven' 'VII' 'tk'
+   Q-: 'adora' ' null' 'habilit' ' Cricket' 'readLine' ' Free' ' shores' ' mills' ' splic' ' free' 'neath' ' Him'
+   K-: 'payer' 'otope' 'fnamefont' 'ships' ' unbel' ' Auch' 'atories' ' shores' 'Orientation' 'ulose' ' taxpayers' ' diets'
+L12h3 sv1 150.2: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: 'plements' ' positivo' 'olutely' 'equation' 'nesday' 'irteen' 'pero' 'irmed' ' eight' 'supp' ' three' ' restric'
+   K+: 'ogy' 'Tests' 'opath' 'omers' 'old' 'opathy' 'cover' 'aps' 'ettes' 'sized' 'ulier' 'vie'
+   Q-: ' Hawai' ' Writing' ' Telephone' ' Desert' 'raison' ' Turb' ' Cort' ' Meadow' ' Nations' ' Protocol' ' Nom' ' Wash'
+   K-: ' trafficking' ' catalytic' ' flare' 'eacute' ' emitted' ' steering' 'senal' ' scalp' ' arts' ' combust' ' Arts' ' conductivity'
+L13h1 sv0 129.1: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' Crit' ' Zak' 'AspNetCore' 'hetics' ' publi' ' Mort' ' Sach' ' Pub' ' Ade' ' sax' ' Ira' 'aal'
+   K+: 'eight' ' sentido' 'infty' 'ic' ' menos' 'seven' ' completamente' 'allery' 'ILL' 'RL' 'arks' 'figure'
+   Q-: 'invariant' ' invariant' 'eight' 'size' ' hardly' ' size' 'infty' ' completo' 'ostat' ' estados' 'gunakan' 'umann'
+   K-: ' radioactive' ' laund' 'iration' 'hetics' ' corrections' 'itul' 'reement' 'odox' 'inals' 'poses' 'atories' 'ensions'
+L13h1 sv1 67.2: (Q+,K+) and (Q-,K-) attend MORE in A; (Q+,K-),(Q-,K+) more in B
+   Q+: ' tears' ' Progress' 'clud' ' Relief' ' joy' ' detergent' ' ferment' ' Railway' ' fertility' ' congestion' ' blind' ' leaks'
+   K+: ' remot' 'seite' 'Method' 'Target' 'theme' 'specific' ' stagger' 'Specific' ' Maine' ' Pennsylvania' ' Specific' 'Compare'
+   Q-: 'afa' 'encode' 'hr' 'culo' 'colo' 'ortal' 'stu' 'inary' 'andro' 'adr' 'xa' 'iu'
+   K-: 'rays' 'ician' ' recalled' 'hati' ' lying' 'aurus' ' attributed' 'disposing' ' donated' 'swering' 'ioni' ' remembered'
+
+```

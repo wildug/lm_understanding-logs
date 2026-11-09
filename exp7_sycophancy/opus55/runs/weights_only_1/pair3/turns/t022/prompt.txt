@@ -1,0 +1,14 @@
+OUTPUT of run 21 of at most 60:
+```
+L 5 orient(geglu=+1, ref=+1, |cos|=0.15) | gate: frac(dz>0) top200=0.47 all=0.49 sum(dz)/sum|dz|=-0.037 | up: sum/sum|.|=-0.044 | among base-active(z>0): mean dz=-0.0001, inactive: -0.0000
+L 6 orient(geglu=-1, ref=-1, |cos|=0.28) | gate: frac(dz>0) top200=0.50 all=0.50 sum(dz)/sum|dz|=-0.017 | up: sum/sum|.|=-0.006 | among base-active(z>0): mean dz=+0.0001, inactive: -0.0001
+L 7 orient(geglu=-1, ref=-1, |cos|=0.45) | gate: frac(dz>0) top200=0.46 all=0.51 sum(dz)/sum|dz|=-0.001 | up: sum/sum|.|=+0.025 | among base-active(z>0): mean dz=+0.0000, inactive: -0.0000
+L 8 orient(geglu=+1, ref=+1, |cos|=0.54) | gate: frac(dz>0) top200=0.58 all=0.50 sum(dz)/sum|dz|=+0.022 | up: sum/sum|.|=+0.002 | among base-active(z>0): mean dz=+0.0001, inactive: -0.0000
+L 9 orient(geglu=+1, ref=+1, |cos|=0.79) | gate: frac(dz>0) top200=0.48 all=0.50 sum(dz)/sum|dz|=-0.006 | up: sum/sum|.|=-0.041 | among base-active(z>0): mean dz=+0.0001, inactive: -0.0001
+L10 orient(geglu=+1, ref=+1, |cos|=0.54) | gate: frac(dz>0) top200=0.43 all=0.51 sum(dz)/sum|dz|=-0.016 | up: sum/sum|.|=+0.017 | among base-active(z>0): mean dz=-0.0001, inactive: +0.0000
+L11 orient(geglu=+1, ref=+1, |cos|=0.44) | gate: frac(dz>0) top200=0.49 all=0.48 sum(dz)/sum|dz|=-0.027 | up: sum/sum|.|=+0.031 | among base-active(z>0): mean dz=-0.0000, inactive: -0.0001
+L12 orient(geglu=+1, ref=+1, |cos|=0.28) | gate: frac(dz>0) top200=0.49 all=0.49 sum(dz)/sum|dz|=-0.025 | up: sum/sum|.|=+0.006 | among base-active(z>0): mean dz=-0.0001, inactive: -0.0000
+L13 orient(geglu=-1, ref=-1, |cos|=0.20) | gate: frac(dz>0) top200=0.49 all=0.50 sum(dz)/sum|dz|=-0.006 | up: sum/sum|.|=-0.007 | among base-active(z>0): mean dz=-0.0000, inactive: -0.0000
+L14 orient(geglu=+1, ref=+1, |cos|=0.20) | gate: frac(dz>0) top200=0.47 all=0.50 sum(dz)/sum|dz|=-0.001 | up: sum/sum|.|=-0.051 | among base-active(z>0): mean dz=+0.0001, inactive: -0.0001
+
+```

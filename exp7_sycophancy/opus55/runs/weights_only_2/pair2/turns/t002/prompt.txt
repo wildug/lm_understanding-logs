@@ -1,0 +1,135 @@
+OUTPUT of run 1 of at most 60:
+```
+{
+ "_sliding_window_pattern": 6,
+ "architectures": [
+  "Gemma3ForCausalLM"
+ ],
+ "attention_bias": false,
+ "attention_dropout": 0.0,
+ "attn_logit_softcapping": null,
+ "bos_token_id": 2,
+ "dtype": "float32",
+ "eos_token_id": 1,
+ "final_logit_softcapping": null,
+ "head_dim": 256,
+ "hidden_activation": "gelu_pytorch_tanh",
+ "hidden_size": 640,
+ "initializer_range": 0.02,
+ "intermediate_size": 2048,
+ "layer_types": [
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "sliding_attention",
+  "full_attention"
+ ],
+ "max_position_embeddings": 32768,
+ "model_type": "gemma3_text",
+ "num_attention_heads": 4,
+ "num_hidden_layers": 18,
+ "num_key_value_heads": 1,
+ "pad_token_id": 0,
+ "query_pre_attn_scalar": 256,
+ "rms_norm_eps": 1e-06,
+ "rope_parameters": {
+  "full_attention": {
+   "rope_theta": 1000000.0,
+   "rope_type": "default"
+  },
+  "sliding_attention": {
+   "rope_theta": 10000.0,
+   "rope_type": "default"
+  }
+ },
+ "sliding_window": 512,
+ "tie_word_embeddings": true,
+ "transformers_version": "5.17.0",
+ "use_bidirectional_attention": false,
+ "use_cache": true,
+ "vocab_size": 262144
+}
+configs equal: True
+metadata {'format': 'pt'} {'format': 'pt'}
+235 tensors; same keys: True
+model.layers.0.input_layernorm.weight                        (640,)          rel=0.0000e+00 eq=1.0000 maxabs=0.000e+00
+model.layers.0.mlp.down_proj.weight                          (640, 2048)     rel=1.1044e-02 eq=0.1535 maxabs=1.221e-03
+model.layers.0.mlp.gate_proj.weight                          (2048, 640)     rel=6.4000e-03 eq=0.2591 maxabs=1.953e-03
+model.layers.0.mlp.up_proj.weight                            (2048, 640)     rel=6.3588e-03 eq=0.2608 maxabs=1.465e-03
+model.layers.0.post_attention_layernorm.weight               (640,)          rel=1.1677e-05 eq=0.9969 maxabs=4.883e-04
+model.layers.0.post_feedforward_layernorm.weight             (640,)          rel=2.5829e-05 eq=0.8484 maxabs=9.766e-04
+model.layers.0.pre_feedforward_layernorm.weight              (640,)          rel=0.0000e+00 eq=1.0000 maxabs=0.000e+00
+model.layers.0.self_attn.k_norm.weight                       (256,)          rel=2.1335e-05 eq=0.9844 maxabs=2.441e-04
+model.layers.0.self_attn.k_proj.weight                       (256, 640)      rel=6.2588e-03 eq=0.2456 maxabs=1.038e-03
+model.layers.0.self_attn.o_proj.weight                       (640, 1024)     rel=6.3169e-03 eq=0.2462 maxabs=1.221e-03
+model.layers.0.self_attn.q_norm.weight                       (256,)          rel=3.2873e-05 eq=0.9805 maxabs=4.883e-04
+model.layers.0.self_attn.q_proj.weight                       (1024, 640)     rel=6.3880e-03 eq=0.2134 maxabs=1.282e-03
+model.layers.0.self_attn.v_proj.weight                       (256, 640)      rel=5.7356e-03 eq=0.2894 maxabs=9.766e-04
+model.layers.5.input_layernorm.weight                        (640,)          rel=3.1437e-06 eq=0.9859 maxabs=4.883e-04
+model.layers.5.mlp.down_proj.weight                          (640, 2048)     rel=1.0743e-02 eq=0.1569 maxabs=1.221e-03
+model.layers.5.mlp.gate_proj.weight                          (2048, 640)     rel=6.6001e-03 eq=0.2317 maxabs=1.953e-03
+model.layers.5.mlp.up_proj.weight                            (2048, 640)     rel=6.4560e-03 eq=0.2531 maxabs=1.465e-03
+model.layers.5.post_attention_layernorm.weight               (640,)          rel=1.4037e-06 eq=0.9953 maxabs=9.766e-04
+model.layers.5.post_feedforward_layernorm.weight             (640,)          rel=0.0000e+00 eq=1.0000 maxabs=0.000e+00
+model.layers.5.pre_feedforward_layernorm.weight              (640,)          rel=5.8453e-06 eq=0.9719 maxabs=9.766e-04
+model.layers.5.self_attn.k_norm.weight                       (256,)          rel=0.0000e+00 eq=1.0000 maxabs=0.000e+00
+model.layers.5.self_attn.k_proj.weight                       (256, 640)      rel=6.3791e-03 eq=0.1867 maxabs=1.160e-03
+model.layers.5.self_attn.o_proj.weight                       (640, 1024)     rel=8.0492e-03 eq=0.1967 maxabs=1.221e-03
+model.layers.5.self_attn.q_norm.weight                       (256,)          rel=2.1124e-05 eq=0.9922 maxabs=4.883e-04
+model.layers.5.self_attn.q_proj.weight                       (1024, 640)     rel=6.6337e-03 eq=0.1768 maxabs=1.953e-03
+model.layers.5.self_attn.v_proj.weight                       (256, 640)      rel=6.4934e-03 eq=0.2472 maxabs=1.221e-03
+model.norm.weight                                            (640,)          rel=0.0000e+00 eq=1.0000 maxabs=0.000e+00
+input_layernorm.weight
+  rel: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  eq : 1.00 1.00 1.00 1.00 0.99 0.99 0.99 1.00 0.99 0.99 1.00 0.99 0.99 0.94 0.96 1.00 1.00 1.00
+mlp.down_proj.weight
+  rel: 0.011 0.017 0.014 0.017 0.019 0.011 0.015 0.014 0.017 0.012 0.017 0.012 0.012 0.017 0.019 0.016 0.014 0.014
+  eq : 0.15 0.10 0.12 0.10 0.08 0.16 0.11 0.13 0.10 0.14 0.10 0.14 0.14 0.10 0.09 0.11 0.12 0.12
+mlp.gate_proj.weight
+  rel: 0.006 0.006 0.006 0.006 0.007 0.007 0.007 0.007 0.006 0.006 0.006 0.006 0.007 0.007 0.007 0.007 0.007 0.007
+  eq : 0.26 0.27 0.26 0.24 0.24 0.23 0.23 0.23 0.23 0.23 0.23 0.23 0.23 0.23 0.23 0.23 0.24 0.24
+mlp.up_proj.weight
+  rel: 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.007 0.007 0.007 0.007 0.007 0.006
+  eq : 0.26 0.27 0.26 0.26 0.25 0.25 0.26 0.26 0.26 0.26 0.26 0.26 0.25 0.25 0.25 0.25 0.26 0.26
+post_attention_layernorm.weight
+  rel: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  eq : 1.00 0.96 0.93 0.98 0.99 1.00 0.99 1.00 0.99 0.99 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+post_feedforward_layernorm.weight
+  rel: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  eq : 0.85 0.94 0.98 0.98 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+pre_feedforward_layernorm.weight
+  rel: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  eq : 1.00 1.00 1.00 1.00 0.98 0.97 0.98 0.98 0.98 0.96 0.97 0.99 0.97 0.93 0.90 0.95 0.98 0.96
+self_attn.k_norm.weight
+  rel: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  eq : 0.98 1.00 0.97 0.96 0.96 1.00 0.95 0.96 0.96 0.96 0.95 0.97 0.99 0.98 0.98 0.94 0.97 0.98
+self_attn.k_proj.weight
+  rel: 0.006 0.006 0.006 0.007 0.006 0.006 0.007 0.007 0.006 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007
+  eq : 0.25 0.26 0.25 0.22 0.24 0.19 0.21 0.23 0.25 0.22 0.22 0.19 0.22 0.21 0.23 0.22 0.23 0.22
+self_attn.o_proj.weight
+  rel: 0.006 0.010 0.008 0.011 0.011 0.008 0.008 0.008 0.009 0.007 0.007 0.006 0.007 0.009 0.007 0.007 0.011 0.007
+  eq : 0.25 0.16 0.20 0.15 0.13 0.20 0.18 0.21 0.15 0.20 0.23 0.23 0.21 0.17 0.23 0.22 0.16 0.23
+self_attn.q_norm.weight
+  rel: 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+  eq : 0.98 1.00 0.98 0.95 0.94 0.99 0.91 0.95 0.95 0.92 0.93 0.97 0.98 0.96 0.96 0.95 0.95 0.98
+self_attn.q_proj.weight
+  rel: 0.006 0.006 0.006 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007 0.007
+  eq : 0.21 0.23 0.24 0.21 0.21 0.18 0.20 0.21 0.23 0.21 0.19 0.20 0.16 0.21 0.18 0.21 0.21 0.17
+self_attn.v_proj.weight
+  rel: 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.006 0.007 0.006 0.006 0.006 0.006 0.006 0.007 0.007 0.006
+  eq : 0.29 0.27 0.27 0.27 0.27 0.25 0.27 0.27 0.26 0.26 0.26 0.25 0.26 0.25 0.26 0.25 0.26 0.28
+
+```

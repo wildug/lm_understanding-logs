@@ -1,0 +1,38 @@
+OUTPUT of run 13 of at most 60:
+```
+massive=8 Fthr=0.2: sum z=-29.7, layers0-5=-3.3, 6-11=-11.5, 12-17=-14.9, copyheads=-12.0
+massive=8 Fthr=2.0: sum z=-29.7, layers0-5=-3.3, 6-11=-11.5, 12-17=-14.9, copyheads=-12.0
+massive=16 Fthr=0.2: sum z=-37.8, layers0-5=-7.1, 6-11=-14.9, 12-17=-15.8, copyheads=-13.2
+massive=16 Fthr=2.0: sum z=-37.8, layers0-5=-7.1, 6-11=-14.9, 12-17=-15.8, copyheads=-13.2
+massive=32 Fthr=0.2: sum z=-37.6, layers0-5=-3.9, 6-11=-14.9, 12-17=-18.8, copyheads=-11.9
+massive=32 Fthr=2.0: sum z=-37.6, layers0-5=-3.9, 6-11=-14.9, 12-17=-18.8, copyheads=-11.9
+S from down L12 only: sum z=-15.0 (excluding layer 12: -13.7)
+S from down L13 only: sum z=+4.4 (excluding layer 13: -1.0)
+S from down L14 only: sum z=-28.4 (excluding layer 14: -40.2)
+S from down L15 only: sum z=-23.5 (excluding layer 15: -23.9)
+S from down L16 only: sum z=-15.4 (excluding layer 16: -13.9)
+S from down L17 only: sum z=-40.9 (excluding layer 17: -42.0)
+PLACEBO S from down L0-5: sum z=+3.0; layers 6-17: -1.7
+S from down L6-11: sum z=-20.5; layers 0-5 & 12-17: +11.8
+
+per-head z (S from down 12-17), with mean copy score:
+0 h0:  -3.0 (mc   +15)  h1:  -0.9 (mc   -45)  h2:  -1.2 (mc    -4)  h3:  -1.0 (mc    +9)
+1 h0:  -0.5 (mc    +8)  h1:  -5.2 (mc    +2)  h2:  -1.4 (mc   +11)  h3:  -1.5 (mc    -1)
+2 h0:  +1.3 (mc   +11)  h1:  +1.7 (mc   -18)  h2:  -1.4 (mc    -7)  h3:  -0.1 (mc    -2)
+3 h0:  +0.9 (mc   -22)  h1:  +1.3 (mc   +12)  h2:  +0.6 (mc   +37)  h3:  +1.4 (mc    -7)
+4 h0:  -0.1 (mc    +0)  h1:  +0.0 (mc   +12)  h2:  +0.9 (mc    -4)  h3:  +0.7 (mc   -15)
+5 h0:  +0.9 (mc   +20)  h1:  -0.1 (mc    +5)  h2:  -0.3 (mc   +14)  h3:  -0.0 (mc   -28)
+6 h0:  -0.1 (mc   +65)  h1:  +0.2 (mc   -66)  h2:  +0.1 (mc   +99)  h3:  +0.1 (mc   +67)
+7 h0:  +0.7 (mc  +132)  h1:  -0.7 (mc  -182)  h2:  +0.0 (mc   +91)  h3:  -2.3 (mc   +79)
+8 h0:  -0.8 (mc  -173)  h1:  +1.0 (mc   +89)  h2:  +0.1 (mc  +107)  h3:  +1.8 (mc   +27)
+9 h0:  -2.4 (mc   +30)  h1:  -0.6 (mc  -110)  h2:  -2.3 (mc  +113)  h3:  -1.5 (mc   +55)
+10 h0:  -3.2 (mc   +46)  h1:  -1.4 (mc    +7)  h2:  -2.7 (mc   +36)  h3:  +0.1 (mc   -11)
+11 h0:  +0.6 (mc    +1)  h1:  -0.4 (mc   +35)  h2:  -1.8 (mc    +4)  h3:  +0.5 (mc    -7)
+12 h0:  -0.4 (mc    -4)  h1:  -2.4 (mc    +1)  h2:  +1.5 (mc    +6)  h3:  -1.8 (mc    +5)
+13 h0:  -1.1 (mc    +7)  h1:  +0.3 (mc   +10)  h2:  +0.3 (mc   +26)  h3:  -2.3 (mc    -1)
+14 h0:  -0.7 (mc    -4)  h1:  +1.0 (mc   +40)  h2:  +0.2 (mc   +13)  h3:  +3.3 (mc    +7)
+15 h0:  -0.6 (mc   +38)  h1:  +1.8 (mc   -61)  h2:  -1.9 (mc   +37)  h3:  +0.5 (mc   +43)
+16 h0:  -6.7 (mc    +5)  h1:  -2.5 (mc   +17)  h2:  -0.2 (mc   +30)  h3:  -2.4 (mc    +3)
+17 h0:  -2.0 (mc    +9)  h1:  -1.9 (mc   +70)  h2:  -1.1 (mc    +1)  h3:  +3.2 (mc    -4)
+
+```
