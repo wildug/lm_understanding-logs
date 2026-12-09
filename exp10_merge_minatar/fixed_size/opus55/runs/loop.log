@@ -1,3 +1,6 @@
 [2026-11-06T11:45:12+0100] fixed_size: asking (66,096 chars, sha256 44c8dd26805b)
 [2026-11-06T13:07:23+0100] fixed_size: attempt 1 failed (rc 1, limit False, stop stop_sequence, errors [{'subtype': 'success', 'api_error_status': None, 'result': "API Error: Claude's response exceeded the 128000 output token maximum. To configure this behavior, set the CLAUDE_CODE_MAX_OUTPUT_TOKENS environment variable."}]); waiting 60 s
 [2026-11-06T13:52:12+0100] fixed_size: asking (66,096 chars, sha256 44c8dd26805b)
+[2026-11-06T15:08:39+01:00] fixed_size: attempt 2 (effort xhigh) stopped by hand during its third call, to ask again at effort high (code/run_opus_high.py)
+[2026-11-06T15:08:39+0100] fixed_size: asking (66,096 chars, sha256 44c8dd26805b)
+[2026-11-06T15:32:22+01:00] fixed_size: attempt 3 (effort high) stopped by hand during its second call (the first had hit the 128k output cap with thinking only); experiment aborted: no answer from fixed_size

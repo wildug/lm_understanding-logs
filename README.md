@@ -23,9 +23,23 @@ number comes from.
 | [`exp7_sycophancy/`](exp7_sycophancy) | Experiment 7: which language model is sycophantic? | four weights-only attempts, then the attention tool (3 pairs each) | Python sandbox |
 | [`exp8_math/`](exp8_math) | Experiment 8: make a language model better at math | Qwen3.5-0.8B with 10, 25 and 50 passes, and the Gemma 3 270M follow-up | Python sandbox |
 | [`exp9_merge_diffusion/`](exp9_merge_diffusion) | Not in the post (new, Claude Opus 5.5 only): merge Experiment 2's circle and square diffusion models into one by writing weights | fixed size, free shape (one run each) | none |
-| [`exp10_merge_minatar/`](exp10_merge_minatar) | Not in the post (new, Claude Opus 5.5 only): merge Astra's Breakout and Asterix networks from Experiment 5 into one that plays both | fixed size, free shape (one run each) | none |
+| [`exp10_merge_minatar/`](exp10_merge_minatar) | Not in the post (new, Claude Opus 5.5 only): merge Astra's Breakout and Asterix networks from Experiment 5 into one that plays both | fixed size (no answer in 3 attempts), free shape (one run) | none |
+| [`exp11_merge_diffusion_budget/`](exp11_merge_diffusion_budget) | Not in the post (new, Claude Opus 5.5 only): Experiment 9's merge in a network too small to hold both parents side by side | hidden width 80, 96, 112 (one run each) | none |
+| [`exp12_theta_merge_diffusion/`](exp12_theta_merge_diffusion) | Not in the post (new, no language model): Experiment 9's merge done in the latent space of the weight autoencoder Theta-3B | hidden width 64 and 128; 39 latent merges, none succeeds | Theta-3B, no data |
+| [`exp13_theta_merge_minatar/`](exp13_theta_merge_minatar) | Not in the post (new, no language model): Experiment 10's merge done in Theta's latent space | hidden width 32 and 64; Theta does not reproduce the hand-written parents, 39 latent merges fail | Theta-3B, no data |
+| [`exp14_theta_merge_diffusion_budget/`](exp14_theta_merge_diffusion_budget) | Not in the post (new, no language model): Experiment 11's merge done in Theta's latent space | hidden width 80, 96, 112; 72 latent merges, none succeeds | Theta-3B, no data |
 
 Only the runs the post reports are here. Trial runs of earlier prompt versions are left out.
+
+## Merging in Theta's latent space (Experiments 12-14)
+
+Experiments 12, 13 and 14 repeat the merging tasks of Experiments 9, 10 and 11 without a language model: the two
+parents are encoded with [Theta](https://huggingface.co/weightspacelabs/theta-3B) (Weight Space Labs' autoencoder of
+neural network weights, `theta-3B`), their latents are combined (mean, spherical midpoint, sum, token-wise stitch),
+and the result is decoded once. No data, no training. The earlier experiments' evaluators score the result
+unchanged, next to the same arithmetic done directly on the weights. No latent merge succeeds; the shared method and
+the independent review are in [`exp12_theta_merge_diffusion/README.md`](exp12_theta_merge_diffusion/README.md). The
+Theta checkpoint (14 GB) and its embedder (15 GB) are public and not part of this repository.
 
 ## Reruns with Claude models
 

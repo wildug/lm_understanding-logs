@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "stopped_by_hand": true,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "start": "2026-11-06T15:08:39+0100",
+ "stopped": "2026-11-06T15:32:30+0100",
+ "launched_by": "code/run_opus_high.py",
+ "model_calls_started": 1,
+ "answer_text_chars": 0,
+ "inserted_by_claude_code": [
+  "Output token limit hit. Resume directly \u2014 no apology, no recap of what you were doing. Pick up mid-thought if that is where the cut happened. Break remaining work into smaller pieces."
+ ],
+ "tool_free": true,
+ "session_id": "c81cae8a-8c3a-4a7e-ab4e-e670b217b8bf",
+ "calls_ended_at_the_128k_output_cap": 1,
+ "note": "Every finished call ended at the 128k output-token cap with thinking only (Claude Code then inserted 'Output token limit hit. Resume directly ...'); the last call was stopped by hand; no answer text."
+}

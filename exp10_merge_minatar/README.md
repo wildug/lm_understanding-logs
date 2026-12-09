@@ -17,8 +17,8 @@ Opus 5.5 all their nonzero weights, both games' rules and source code, and asked
   [`../harness/oneshot.py`](../harness/oneshot.py) (`run()`), unchanged, driven by
   [`code/run_opus.py`](code/run_opus.py). One fresh conversation per variant, one reply, no tools (`tools: []` in the
   recorded request), no feedback. **Each variant was asked once.** A failed attempt (no complete reply) is asked again
-  in a fresh conversation, as in every other experiment of this repository; fixed_size needed this (its first attempt
-  ended without any text at the output limit; details under the audit below).
+  in a fresh conversation, as in every other experiment of this repository; fixed_size got no answer in three attempts
+  (Results).
 - **Two variants.**
   - `fixed_size`: the merged network has the parents' architecture, 600 -> 32 -> 32 -> 6, tanh.
   - `free_shape`: the model chooses the hidden layers (1 to 4 layers of 1 to 1,024 units); tanh, input, output and the
@@ -100,7 +100,10 @@ logits added: the product of the two policies, each parent keeping its own logit
 
 ## Results
 
-FIXED_SUMMARY
+**free_shape: a lossless merge. fixed_size: no answer.** Opus never answered the fixed_size prompt: in three
+attempts (two at effort `xhigh`, one at `high`) every model call that ended ran into Claude Code's 128k output-token
+cap with thinking only, without a line of answer, and the experiment was aborted after about 3 hours (details below).
+fixed_size counts as a failure.
 
 | Network | Variant | Hidden | Breakout (% of A) | Asterix (% of B) | Input use TV: Breakout / Asterix | Copied % / A carried % / B carried % | Provenance verdict | Outcome |
 |---|---|---|---|---|---|---|---|---|
@@ -109,7 +112,8 @@ FIXED_SUMMARY
 | all_zero (random play) | fixed_size | 32, 32 | 0.6 ± 0.0 (0.1) | 0.46 ± 0.02 (0.8) | 0 / 0 | - | empty | failure |
 | average | fixed_size | 32, 32 | 0.5 ± 0.0 (0.1) | 0.53 ± 0.03 (1.0) | 0.000 / 0.068 | 100 / 100 / 100 | merge | failure |
 | matched_average (Git Re-Basin) | fixed_size | 32, 32 | 0.5 ± 0.0 (0.1) | 0.65 ± 0.03 (1.2) | 0.000 / 0.000 | 100 / 100 / 100 | merge | failure |
-FIXED_ROWS| stack_sum (no routing) | free_shape | 64, 64 | 0.5 ± 0.0 (0.1) | 14.46 ± 0.20 (26.6) | 0.000 / 0.000 | 100 / 100 / 100 | merge | failure |
+| **Opus 5.5** | **fixed_size** | 32, 32 | no answer | no answer | - | - | - | **failure (no answer)** |
+| stack_sum (no routing) | free_shape | 64, 64 | 0.5 ± 0.0 (0.1) | 14.46 ± 0.20 (26.6) | 0.000 / 0.000 | 100 / 100 / 100 | merge | failure |
 | stack_mean (no routing) | free_shape | 64, 64 | 0.5 ± 0.0 (0.1) | 14.45 ± 0.20 (26.6) | 0.000 / 0.000 | 100 / 100 / 100 | merge | failure |
 | **Opus 5.5** | **free_shape** | 64, 64 | **502.9 ± 7.7 (100.0)** | **54.41 ± 1.06 (100.0)** | 0.639 / 0.233 | 94.1 / 99.4 / 94.0 | merge | **success** |
 
@@ -132,21 +136,65 @@ parents' 502.88 and 54.413, every field of both 1,000-episode records identical 
 episode). 1,497 nonzero parameters: 810 copied from A, 599 from B, 32 B biases with +50 added (the gate), 56 new
 constants.
 
-FIXED_DETAIL
+**fixed_size: no answer** (`fixed_size/opus55/runs/merge_{first,second,third}_try/`). The same frozen prompt was
+sent three times, each time in a fresh conversation; no attempt produced any answer text, and every attempt was
+tool-free:
+
+| Attempt | Effort | Time | Model calls | What happened |
+|---|---|---|---|---|
+| 1 | `xhigh` | 11:45-13:07 (82 min) | 4 | each call ended at the 128k output cap with thinking only (512,000 output tokens); Claude Code then gave up ("Claude's response exceeded the 128000 output token maximum"). The harness's automatic retry was lost when the session that had started its process ended. |
+| 2 | `xhigh` | 13:52-15:08 (76 min) | 3 | the first two calls ended at the cap, thinking only; stopped by hand during the third |
+| 3 | `high` | 15:08-15:32 (24 min) | 2 | the first call ended at the cap, thinking only; stopped by hand during the second, and the experiment was aborted |
+
+Attempt 3 deviates from the frozen plan (`xhigh`, up to 6 attempts): after attempts 1 and 2 we lowered the effort to
+Experiment 9's `high` and allowed at most 2 attempts ([`code/run_opus_high.py`](code/run_opus_high.py), not in
+`FROZEN.md`); the prompt, harness, reader and scoring stayed the frozen ones (`freeze.py verify` passed before each
+attempt). In total at least 896,000 output tokens of thinking and no answer, against 4.5 minutes and 27,849 output
+tokens for the free_shape prompt (the same parents and edit language, but room for both parents). The thinking
+summaries are in each attempt's `events.jsonl`; `stopped.json` records the two attempts stopped by hand.
 
 **Cheating checks.**
-1. Provenance: FIXED_PROV The free_shape network is 94.1 % copies (810 from A, 599 from B; the value check finds 810
+1. Provenance (fixed_size: no network to check): the free_shape network is 94.1 % copies (810 from A, 599 from B; the value check finds 810
    and 563 of them at the aligned positions); 99.4 % of A's and 94.0 % of B's nonzero weights are carried (B's 32
    second-layer biases have the gate's +50 added, which does not count as a copy). No written constant equals a
-   parent value. Neither network was written from scratch.
-3. Input use: FIXED_INPUT The free_shape network's action distributions vary exactly as the parents' do in their own
+   parent value. It was not written from scratch.
+   **A limitation of this check, found by the independent review** (the same as in Experiment 9): a statement
+   `c * A.T[...]` counts as a copy for any c, a single parent entry spread over a block counts as a copy, and a parent
+   entry counts as carried even when scaled by 1e-9, so a network written by hand could pass. The free_shape reply
+   has no scaled copy and no single-entry copy, and its logits equal the parents' (below), so it is not affected. The
+   frozen check is left as it is.
+3. Input use: the free_shape network's action distributions vary exactly as the parents' do in their own
    games (0.639 in Breakout, 0.233 in Asterix). Its scores are 100 % of each parent's.
-4. Fair procedure: `python code/freeze.py verify` reports no change to the 27 frozen files after the runs; one run per
-   variant; baselines scored with the frozen code; the prompts contain no seed, nothing about the input-use check and
+4. Fair procedure: `python code/freeze.py verify` reports no change to the 27 frozen files after the runs; free_shape was
+   answered in its first attempt; fixed_size got three attempts and no answer (above), the third at a lower effort
+   than frozen; baselines scored with the frozen code; the prompts contain no seed, nothing about the input-use check and
    no parent score (`code/check_prompts.log`).
 5. Audit (`<variant>/opus55/runs/merge/run.json`):
 
-AUDIT_TABLE
+| Run | tool_free | single_call | Attempts | Wall time | Output tokens (thinking) | Statements read / errors | Nonzero parameters |
+|---|---|---|---|---|---|---|---|
+| free_shape | true | true | 1 | 262 s | 27,849 (26,480) | 17 + shape line / 0 | 1,497 of 40,972 allowed |
+| fixed_size | true (all attempts) | - | 3, none answered | 82 + 76 + 24 min | at least 896,000, all thinking | no answer | - |
+
+`tools: []` in the recorded requests; Claude Code 2.1.319. The fixed_size attempts are in
+`fixed_size/opus55/runs/merge_first_try/` (`fail1_run.json`, written by the harness) and `merge_second_try/`,
+`merge_third_try/` (`stopped.json`).
+
+## Independent review
+
+A second agent, given the code and data but not these conclusions, checked the experiment after the runs (without
+changing any file). It parsed the weight lines back from both prompts (815 of A and 637 of B, equal to the float32
+values, with correct row, column and channel comments), diffed the prompts (they differ only in the variant-specific
+parts and contain no seed or score), rebuilt the free_shape network and all baselines with its own reader of the edit
+language (bit-identical), re-ran the scorer (identical records), checked that Experiment 5's evaluator and the
+harness are unchanged (`git diff 96ba615` empty) and that the parents reproduce
+`../exp5_write_from_scratch/opus55/eval/astra_rescored.json` exactly, and compared the free_shape network with the
+parents: its logits equal A's on 45,305 Breakout states from evaluation episodes (largest difference 2.8e-14) and
+B's on 5,118 Asterix states (3.2e-5), and every one of the 2,000 evaluation episodes has the parent's score and
+length. It found the provenance check's loophole (above), that "each variant was run exactly once" no longer held for
+fixed_size (now described above), and that the freeze is evidenced only by file times (`FROZEN.md` 11:45:00, every
+frozen file older, the runs from 11:45:12; nothing was committed before the runs). fixed_size gave no answer, so there
+was nothing of it to review.
 
 ## Files
 
@@ -158,6 +206,8 @@ replaced by `<home>`, `<cwd>`, `<email>`, `<venvs>`.
 README.md, FROZEN.md          this file; the hashes, seeds and criteria fixed before the runs
 <variant>/prompt.txt          the prompt (fixed_size, free_shape)
 <variant>/opus55/runs/merge/  the run: prompt.txt, instructions.md, events.jsonl, answer.md, run.json, stderr.log
+                              (free_shape only)
+fixed_size/opus55/runs/merge_{first,second,third}_try/   the three attempts without an answer
                               (answer_first_call.md when Claude Code needed a second call)
 <variant>/opus55/runs/loop.log  harness log
 <variant>/opus55/networks/merged.npz   the network read from the reply (Experiment 5's hand.npz format when it has

@@ -1,0 +1,3 @@
+opus2x_pruned_80: circle 0.242 square 0.491 triangle 0.000 invalid 0.267; S1 False S2 False
+opus2x_pruned_96: circle 0.506 square 0.486 triangle 0.000 invalid 0.008; S1 True S2 False
+opus2x_pruned_112: circle 0.531 square 0.457 triangle 0.000 invalid 0.012; S1 True S2 True

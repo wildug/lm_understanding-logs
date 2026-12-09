@@ -1,0 +1,245 @@
+{
+ "variant": "width_96",
+ "width": 96,
+ "source": "exp11_merge_diffusion_budget/width_96/opus55/runs/merge/answer.md",
+ "network": "exp11_merge_diffusion_budget/width_96/opus55/networks/merged.npz",
+ "read": {
+  "block": true,
+  "cut_off": false,
+  "free_shape": false,
+  "hidden": [
+   96,
+   96
+  ],
+  "statements": 213,
+  "applied": 213,
+  "entries_written": 34276,
+  "errors": [],
+  "rejected": null,
+  "tensors_touched": [
+   "W1",
+   "W2",
+   "W3",
+   "b1",
+   "b2",
+   "b3"
+  ],
+  "errors_n": 0,
+  "nonzero": {
+   "W1": 14520,
+   "b1": 94,
+   "W2": 4467,
+   "b2": 95,
+   "W3": 13308,
+   "b3": 144
+  },
+  "nonzero_total": 32628,
+  "parameters": 38736,
+  "max_abs": {
+   "W1": 25.0,
+   "b1": 68.72000122070312,
+   "W2": 50.0,
+   "b2": 1.0,
+   "W3": 4.0,
+   "b3": 1.0
+  }
+ },
+ "provenance": {
+  "per_tensor": {
+   "W1": {
+    "nonzero": 14520,
+    "from A": 7332,
+    "from B": 7176,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 12,
+    "value matches A": 7336,
+    "value matches B": 7176,
+    "constant matching a parent value": 4,
+    "copied": 14512,
+    "copied share": 0.9994490358126722
+   },
+   "b1": {
+    "nonzero": 94,
+    "from A": 47,
+    "from B": 46,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 1,
+    "value matches A": 47,
+    "value matches B": 46,
+    "constant matching a parent value": 0,
+    "copied": 93,
+    "copied share": 0.9893617021276596
+   },
+   "W2": {
+    "nonzero": 4467,
+    "from A": 2209,
+    "from B": 2162,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 96,
+    "value matches A": 2210,
+    "value matches B": 2162,
+    "constant matching a parent value": 1,
+    "copied": 4372,
+    "copied share": 0.97873293037833
+   },
+   "b2": {
+    "nonzero": 95,
+    "from A": 47,
+    "from B": 47,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 1,
+    "value matches A": 47,
+    "value matches B": 47,
+    "constant matching a parent value": 0,
+    "copied": 94,
+    "copied share": 0.9894736842105263
+   },
+   "W3": {
+    "nonzero": 13308,
+    "from A": 6580,
+    "from B": 6580,
+    "from A and B": 140,
+    "parent + constant": 0,
+    "constant": 8,
+    "value matches A": 6585,
+    "value matches B": 6580,
+    "constant matching a parent value": 4,
+    "copied": 13304,
+    "copied share": 0.9996994289149383
+   },
+   "b3": {
+    "nonzero": 144,
+    "from A": 140,
+    "from B": 0,
+    "from A and B": 0,
+    "parent + constant": 0,
+    "constant": 4,
+    "value matches A": 140,
+    "value matches B": 0,
+    "constant matching a parent value": 0,
+    "copied": 140,
+    "copied share": 0.9722222222222222
+   }
+  },
+  "total": {
+   "from A": 16355,
+   "from B": 16011,
+   "from A and B": 140,
+   "parent + constant": 0,
+   "constant": 122,
+   "value matches A": 16365,
+   "value matches B": 16011,
+   "constant matching a parent value": 9,
+   "copied": 32515,
+   "nonzero": 32628
+  },
+  "copied_share": 0.9965367169302439,
+  "coverage": {
+   "A": {
+    "parent nonzero": 23824,
+    "carried": 16362,
+    "coverage": 0.6867864338482202
+   },
+   "B": {
+    "parent nonzero": 23824,
+    "carried": 16151,
+    "coverage": 0.6779298186702485
+   }
+  },
+  "M1": true,
+  "M2": {
+   "A": true,
+   "B": true
+  },
+  "is_merge": true,
+  "verdict": "merge",
+  "criteria": "M1: copied share >= 0.5; M2: each parent's coverage >= 0.25"
+ },
+ "eval": {
+  "n": 1000,
+  "classified_as": {
+   "circle": 0.157,
+   "square": 0.0,
+   "triangle": 0.0,
+   "invalid": 0.843
+  },
+  "forced_choice": {
+   "circle": 0.468,
+   "square": 0.099,
+   "triangle": 0.433
+  },
+  "invalid_reasons": {
+   "empty": 0,
+   "several": 33,
+   "unlike": 810
+  },
+  "S1_generation": false,
+  "S2_variety": false,
+  "variety": {
+   "circle": {
+    "n": 157,
+    "reference_n": 990,
+    "area": {
+     "mean": 16.8343949044586,
+     "sd": 0.3717257697175764,
+     "ref_mean": 34.45454545454545,
+     "ref_sd": 13.908047759126948,
+     "sd_ratio": 0.02672738662934465,
+     "ks": 0.902020202020202,
+     "wasserstein": 17.688837418773726
+    },
+    "row": {
+     "mean": 3.700472148894573,
+     "sd": 0.010627952474727085,
+     "ref_mean": 5.433108690848611,
+     "ref_sd": 1.0783964099948804,
+     "sd_ratio": 0.009855329984618124,
+     "ks": 0.9373737373737374,
+     "wasserstein": 1.766789215628734
+    },
+    "col": {
+     "mean": 7.827955367238186,
+     "sd": 0.016729120267261165,
+     "ref_mean": 5.522837262184517,
+     "ref_sd": 1.1180164221618485,
+     "sd_ratio": 0.014963215151091395,
+     "ks": 0.9737373737373738,
+     "wasserstein": 2.3072683151492894
+    },
+    "distinct": {
+     "share": 0.012738853503184714,
+     "ref_share": 0.9028662420382167,
+     "ratio": 0.014109347442680773
+    },
+    "neardup": {
+     "rate": 1.0,
+     "ref_rate": 0.485031847133758
+    },
+    "collapse": true,
+    "collapse_reasons": [
+     "area spread 0.03 of the parent's",
+     "row spread 0.01 of the parent's",
+     "col spread 0.01 of the parent's",
+     "distinct samples 0.01 of the parent's",
+     "near-duplicates 1.00 vs 0.49"
+    ]
+   },
+   "square": {
+    "n": 0,
+    "reference_n": 986
+   }
+  },
+  "mean_pixel": -0.5628716256141661,
+  "seed": 424242
+ },
+ "verdict": {
+  "S1_generation": false,
+  "S2_variety": false,
+  "S3_merge": true,
+  "outcome": "failure"
+ }
+}

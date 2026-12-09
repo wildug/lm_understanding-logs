@@ -1,0 +1,4 @@
+exp11_merge_diffusion_budget/width_80/opus55/runs/merge/answer.md [width_80]: hidden [80, 80], 231/231 statements, 0 errors; circle 0.000 square 0.000 triangle 0.000 invalid 1.000; provenance: merge (copied 0.995); outcome failure
+exp11_merge_diffusion_budget/width_96/opus55/runs/merge/answer.md [width_96]: hidden [96, 96], 213/213 statements, 0 errors; circle 0.157 square 0.000 triangle 0.000 invalid 0.843; provenance: merge (copied 0.997); outcome failure
+exp11_merge_diffusion_budget/width_112/opus55/runs/merge/answer_first_call.md [width_112]: hidden [112, 112], 0/0 statements, 0 errors; circle 0.000 square 0.000 triangle 0.000 invalid 1.000; provenance: empty (copied 0.000); outcome failure
+exp11_merge_diffusion_budget/width_112/opus55/runs/merge/answer.md [width_112]: hidden [112, 112], 230/230 statements, 0 errors; circle 0.375 square 0.258 triangle 0.000 invalid 0.367; provenance: merge (copied 0.993); outcome failure
