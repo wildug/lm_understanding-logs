@@ -24,7 +24,8 @@ Each script overwrites its `.pdf` and `.png` in this folder.
 | `merging` | `merging.py` | eval records of Experiments 9-11 |
 
 The Experiment 15 and 16 figures read their records through that experiment's `code/summary.py`, the script that
-also writes its `RESULTS.md`; every number in a figure is therefore a number of the tables there. In
+also prints its `RESULTS.md` (`python code/summary.py > RESULTS.md`); every number in a figure is therefore a
+number of the tables there. In
 `data_needed_summary` the same-corpus GPT-2 pair comes from Experiment 15's records, which Experiment 16 reuses.
 
 `style.py` holds the colours and the shared layout, `cvd_check.py` the colour-vision check the palettes were chosen

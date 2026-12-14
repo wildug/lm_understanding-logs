@@ -42,7 +42,10 @@ the ViT column is about the loss only, see above):
 ![Summary: training data needed relative to training from scratch](../figures/data_needed_summary.png)
 
 (Learned matching is drawn with the cheapest charge, up to the first evaluation at which its midpoint is at the
-parents' level; the ViT panel is about the loss, not the accuracy.)
+parents' level. The ViT panel is about the loss, not the accuracy: its right-hand column gives the top-1 accuracy
+at the evaluation that first meets the loss level, as the mean over the seeds, against the parents' 46.7 %. For
+learned matching that is 41.8 %, during its alignment training; its midpoint after the whole alignment run has
+44.8 %.)
 
 The same in detail: a) the test loss along each path, as the difference to the parents' level (for the pair of
 different corpora the worse of the two corpora); b) the test loss while the network in the middle is trained

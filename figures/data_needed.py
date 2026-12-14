@@ -195,17 +195,22 @@ def main():
 
 
 def summary():
-    """One row per way to merge, one panel per pair: the training data needed relative to training from scratch."""
+    """One row per way to merge, one panel per pair: the training data needed relative to training from scratch. The
+    ViT panel has a second column: the top-1 accuracy at the evaluation that first meets the loss criterion."""
     setup()
     rows = [("vanilla", "weight averaging"), ("weight_matching", "weight matching"),
             ("learned_matching", "learned matching\n(alignment training + retraining)"),
             ("theta_r0", "Theta latents,\nno refinement"), ("theta_r100", "Theta latents,\n100 refinement steps")]
     fig = plt.figure(figsize=(6.3, 2.75))
-    gs = fig.add_gridspec(1, 3, left=0.215, right=0.995, top=0.74, bottom=0.2, wspace=0.07)
     lo, hi, edge = 0.004, 7, 900          # the data live in [lo, hi]; the values are written right of it
+    decades, extra = np.log10(edge / lo), 1.45          # the ViT panel is wider by its accuracy column
+    gs = fig.add_gridspec(1, 3, left=0.2, right=0.995, top=0.74, bottom=0.2, wspace=0.06,
+                          width_ratios=[decades, decades, decades + extra])
     for j, setting in enumerate(SETTINGS):
         ax = fig.add_subplot(gs[0, j])
         O = S.overview(setting, MARGIN)
+        acc = S.vit_accuracy_when_met(MARGIN) if setting == "vit" else None
+        right = edge * 10 ** extra if acc else edge
         base, unit = O["scratch"]["examples"], S.UNIT[setting]
         ax.axvspan(lo, 1, color=BAND, lw=0, zorder=0)
         ax.axvline(1, color=INK, lw=0.7, zorder=2)
@@ -229,10 +234,12 @@ def summary():
                     ax.plot([v["lo"] / base, v["hi"] / base], [y, y], color=INK, lw=0.6, zorder=4, marker="|", ms=3.5, mew=0.6)
                 ax.plot(x, y, marker=st[3], ms=5.2, mfc=st[4], mec=st[1], mew=1.0, ls="none", zorder=5)
                 text = f"{short(v['examples'])}\n{S.factor_text(v['factor']).replace('x', '×')}"
-            ax.text(0.985, y, text, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=6.0, color=INK,
-                    linespacing=1.15)
+            ax.text(edge * 0.83, y, text, ha="right", va="center", fontsize=6.0, color=INK, linespacing=1.15)
+            if acc:
+                ax.text(right * 0.83, y, "–" if acc.get(key) is None else f"{100 * acc[key]:.1f} %", ha="right",
+                        va="center", fontsize=6.0, color=INK)
         ax.set_xscale("log")
-        ax.set_xlim(lo, edge)
+        ax.set_xlim(lo, right)
         ax.set_ylim(-0.6, len(rows) - 0.4)
         ax.set_yticks([])
         ax.set_xticks([0.01, 0.1, 1])
@@ -245,9 +252,14 @@ def summary():
         ax.text(1, len(rows) - 0.36, "from scratch", ha="center", va="bottom", fontsize=5.8, color=MUTED)
         if j == 0:
             ax.text(lo * 1.2, -0.52, "← less data", ha="left", va="bottom", fontsize=5.8, color=MUTED)
+        if acc:
+            ax.text(right * 0.83, len(rows) - 0.36, "accuracy", ha="right", va="bottom", fontsize=5.8, color=MUTED)
+            ax.text(right * 0.83, -0.68, f"parents: {100 * acc['parents']:.1f} %\nfrom scratch: {100 * acc['scratch']:.1f} %",
+                    ha="right", va="top", fontsize=5.8, color=MUTED, linespacing=1.2, clip_on=False)
         ax.set_title(HEAD_SHORT[setting] + f"\nfrom scratch: {short(base)} {unit}", fontsize=6.8, color=INK, pad=13,
                      linespacing=1.25)
-        ax.set_xlabel("data needed, as a share of\ntraining from scratch", fontsize=6.5, color=INK, x=0.36)
+        ax.set_xlabel("data needed, as a share of\ntraining from scratch", fontsize=6.5, color=INK,
+                      x=0.36 * decades / np.log10(right / lo))
     fig.text(0.005, 0.99, "Training data until the test loss is within 1 % of the parents'", ha="left", va="top",
              fontsize=8.5, color=INK)
     save(fig, "data_needed_summary")

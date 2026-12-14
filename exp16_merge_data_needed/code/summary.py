@@ -247,6 +247,32 @@ def overview(setting, margin=MARGINS[0]):
     return out
 
 
+def vit_accuracy_when_met(margin=MARGINS[0]):
+    """ViT: {method: top-1 accuracy at the first evaluation that meets the loss criterion, mean over the seeds, in the
+    schedule overview() charges; None if a seed never meets it}, plus 'parents' (their mean). Learned matching is
+    read during its alignment training when its final midpoint needs no retraining, as overview() charges it."""
+    setting = "vit"
+    lev, R = levels(setting), retrain_records(setting)
+    N, align = needed(setting, margin)
+
+    def at(curves):
+        hit = [(cv, first(cv, setting, lev, margin)) for cv in curves]
+        if any(s is None for _, s in hit):
+            return None
+        return float(np.mean([next(c["acc"] for c in cv if c["step"] == s) for cv, s in hit]))
+    out = {}
+    for key, _ in OVERVIEW:
+        start = "scratch" if key == "scratch" else key + "_mid"
+        if start not in N:
+            continue
+        curves = R[start][N[start]["best"]]
+        if key == "learned_matching" and align and align["reached"] and N[start]["steps"] == 0:
+            curves = learned_records(setting)
+        out[key] = at(curves)
+    out["parents"] = float(np.mean([parents(setting)[0][w]["acc"] for w in "AB"]))
+    return out
+
+
 def factor_text(f):
     if f is None:
         return ""
@@ -381,6 +407,16 @@ def main():
                     print(f"| `{start}` | {prot} | " + " / ".join(at) + " | " +
                           " / ".join(f"{100 * max(c['acc'] for c in cv):.1f}" for cv in curves) + " | " +
                           " / ".join(f"{cv[-1]['step']:,}" for cv in curves) + " |")
+            print()
+            A = vit_accuracy_when_met()
+            print("**ViT: accuracy at the point the summary charges** (margin 1 %; mean over the seeds at the first "
+                  "evaluation that meets the loss criterion, in the schedule charged; learned matching during its "
+                  f"alignment training). Parents: {100 * A['parents']:.1f} %.\n")
+            print("| Start | Accuracy (%) |")
+            print("|---|---|")
+            for key, title in OVERVIEW:
+                if key in A:
+                    print(f"| {title} | " + ("loss level not reached" if A[key] is None else f"{100 * A[key]:.1f}") + " |")
             print()
 
 

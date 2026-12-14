@@ -266,3 +266,14 @@ Reference, one run from scratch with the parents' schedule (150 epochs, 117,150 
 | `theta_r100_mid` | finetune | - / - | 32.6 / 31.8 | 15,620 / 15,620 |
 | `theta_r100_mid` | recipe | - / - | 37.2 / 37.5 | 15,620 / 15,620 |
 
+**ViT: accuracy at the point the summary charges** (margin 1 %; mean over the seeds at the first evaluation that meets the loss criterion, in the schedule charged; learned matching during its alignment training). Parents: 46.7 %.
+
+| Start | Accuracy (%) |
+|---|---|
+| Training from scratch | 38.2 |
+| Weight averaging, no alignment | 40.8 |
+| Weight matching (Theus et al.) | 41.5 |
+| Learned matching (Theus et al.), alignment training + retraining | 41.8 |
+| Theta latents, no refinement | 37.7 |
+| Theta latents, 100 refinement steps | loss level not reached |
+
