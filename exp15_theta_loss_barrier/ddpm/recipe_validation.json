@@ -1,0 +1,44 @@
+{
+ "circle_only_from_scratch": {
+  "loss": {
+   "circle": 0.1583438889068419,
+   "square": 0.2287207410499496,
+   "joint": 0.19353231497839574
+  },
+  "classified_as": {
+   "circle": 0.962,
+   "square": 0.0,
+   "triangle": 0.0,
+   "invalid": 0.038
+  },
+  "S1_generation": false,
+  "S2_variety": true,
+  "outcome": "failure",
+  "collapse": {
+   "circle": false,
+   "square": null
+  },
+  "distinct_images": 428
+ },
+ "parent_A": {
+  "loss": {
+   "circle": 0.15995443843758111,
+   "square": 0.2250512675574493,
+   "joint": 0.1925028529975152
+  },
+  "classified_as": {
+   "circle": 0.99,
+   "square": 0.0,
+   "triangle": 0.0,
+   "invalid": 0.01
+  },
+  "S1_generation": false,
+  "S2_variety": true,
+  "outcome": "failure",
+  "collapse": {
+   "circle": false,
+   "square": null
+  },
+  "distinct_images": 702
+ }
+}

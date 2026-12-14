@@ -1,0 +1,6 @@
+2026-12-12 00:57:35 vitB: 9,648,200 weights in 136 tensors, 47,139 tokens in 24 windows; weightspacelabs/theta-3B@a1c6d97c
+2026-12-12 00:59:11   vitB r0: relative squared error 0.09547 (refiner: 0.09547), RMS of the latents 0.977, 65 s
+2026-12-12 01:58:35     chunk 5/12 at 100 updates: 3564 s, peak GPU memory 25.8 GiB
+2026-12-12 02:48:27     chunk 10/12 at 100 updates: 6556 s, peak GPU memory 25.8 GiB
+2026-12-12 03:07:27     chunk 12/12 at 100 updates: 7696 s, peak GPU memory 25.8 GiB
+2026-12-12 03:07:57   vitB r100: relative squared error 0.06237 (refiner: 0.06237), RMS of the latents 0.994, 7726 s

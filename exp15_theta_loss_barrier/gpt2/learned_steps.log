@@ -1,0 +1,77 @@
+seed 42
+  step   0: midpoint test 5.2288, validation 4.8186
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+  step  10: midpoint test 5.2141, validation 4.8017
+  step  20: midpoint test 5.1843, validation 4.7675
+  step  30: midpoint test 5.1604, validation 4.7414
+  step  40: midpoint test 5.1414, validation 4.7217
+  step  50: midpoint test 5.1272, validation 4.7071
+  step  60: midpoint test 5.1161, validation 4.6955
+  step  70: midpoint test 5.1082, validation 4.6867
+  step  80: midpoint test 5.1007, validation 4.6787
+  step  90: midpoint test 5.0948, validation 4.6723
+  step 100: midpoint test 5.0905, validation 4.6674
+  step 125: midpoint test 5.0810, validation 4.6575
+  step 150: midpoint test 5.0751, validation 4.6505
+  step 175: midpoint test 5.0714, validation 4.6458
+  step 200: midpoint test 5.0692, validation 4.6424
+  step 225: midpoint test 5.0677, validation 4.6399
+  step 250: midpoint test 5.0666, validation 4.6383
+  step 275: midpoint test 5.0663, validation 4.6378
+  step 300: midpoint test 5.0659, validation 4.6369
+  step 325: midpoint test 5.0655, validation 4.6364
+  step 350: midpoint test 5.0654, validation 4.6363
+  step 370: midpoint test 5.0654, validation 4.6363
+{'train_runtime': 73.241, 'train_samples_per_second': 160.975, 'train_steps_per_second': 5.052, 'train_loss': 4.016495637635927, 'epoch': 10.0}
+  parents' test loss (5.1228) after 60 steps of alignment training; 0.197 s per step
+  against their stored run: logged training loss differs by at most 0.0006, validation loss by at most 0.0006
+seed 43
+  step   0: midpoint test 5.2307, validation 4.8206
+  step  10: midpoint test 5.2156, validation 4.8034
+  step  20: midpoint test 5.1852, validation 4.7684
+  step  30: midpoint test 5.1618, validation 4.7432
+  step  40: midpoint test 5.1427, validation 4.7240
+  step  50: midpoint test 5.1285, validation 4.7088
+  step  60: midpoint test 5.1177, validation 4.6974
+  step  70: midpoint test 5.1089, validation 4.6888
+  step  80: midpoint test 5.1014, validation 4.6812
+  step  90: midpoint test 5.0954, validation 4.6747
+  step 100: midpoint test 5.0904, validation 4.6690
+  step 125: midpoint test 5.0815, validation 4.6588
+  step 150: midpoint test 5.0766, validation 4.6517
+  step 175: midpoint test 5.0720, validation 4.6469
+  step 200: midpoint test 5.0690, validation 4.6427
+  step 225: midpoint test 5.0677, validation 4.6410
+  step 250: midpoint test 5.0667, validation 4.6390
+  step 275: midpoint test 5.0655, validation 4.6378
+  step 300: midpoint test 5.0651, validation 4.6371
+  step 325: midpoint test 5.0649, validation 4.6367
+  step 350: midpoint test 5.0648, validation 4.6366
+  step 370: midpoint test 5.0648, validation 4.6366
+{'train_runtime': 73.4669, 'train_samples_per_second': 160.48, 'train_steps_per_second': 5.036, 'train_loss': 4.017104587039432, 'epoch': 10.0}
+  parents' test loss (5.1228) after 60 steps of alignment training; 0.198 s per step
+seed 44
+  step   0: midpoint test 5.2329, validation 4.8207
+  step  10: midpoint test 5.2174, validation 4.8032
+  step  20: midpoint test 5.1864, validation 4.7677
+  step  30: midpoint test 5.1636, validation 4.7433
+  step  40: midpoint test 5.1433, validation 4.7227
+  step  50: midpoint test 5.1288, validation 4.7076
+  step  60: midpoint test 5.1179, validation 4.6963
+  step  70: midpoint test 5.1090, validation 4.6871
+  step  80: midpoint test 5.1018, validation 4.6797
+  step  90: midpoint test 5.0958, validation 4.6734
+  step 100: midpoint test 5.0908, validation 4.6681
+  step 125: midpoint test 5.0828, validation 4.6587
+  step 150: midpoint test 5.0765, validation 4.6512
+  step 175: midpoint test 5.0723, validation 4.6463
+  step 200: midpoint test 5.0699, validation 4.6432
+  step 225: midpoint test 5.0679, validation 4.6400
+  step 250: midpoint test 5.0670, validation 4.6384
+  step 275: midpoint test 5.0661, validation 4.6373
+  step 300: midpoint test 5.0658, validation 4.6368
+  step 325: midpoint test 5.0657, validation 4.6365
+  step 350: midpoint test 5.0656, validation 4.6364
+  step 370: midpoint test 5.0656, validation 4.6364
+{'train_runtime': 73.4129, 'train_samples_per_second': 160.598, 'train_steps_per_second': 5.04, 'train_loss': 4.016569436563028, 'epoch': 10.0}
+  parents' test loss (5.1228) after 60 steps of alignment training; 0.197 s per step

@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 15244.35it/s]
+vit: A = vitA, B = vitB; parents (scored later) and (scored later)
+theta_r0: 0.0: (scored later)  0.1: (scored later)  0.2: (scored later)  0.3: (scored later)  0.4: (scored later)  0.5: (scored later)  0.6: (scored later)  0.7: (scored later)  0.8: (scored later)  0.9: (scored later)  1.0: (scored later)
+  round-trip error A 0.09509, B 0.09545; latents {'rms_z_A': 0.9764895439147949, 'rms_z_B': 0.976701557636261, 'cosine_z_A_z_B': 0.015153265558183193}
+theta_r100: 0.0: (scored later)  0.1: (scored later)  0.2: (scored later)  0.3: (scored later)  0.4: (scored later)  0.5: (scored later)  0.6: (scored later)  0.7: (scored later)  0.8: (scored later)  0.9: (scored later)  1.0: (scored later)
+  round-trip error A 0.06193, B 0.06237; latents {'rms_z_A': 0.9942710995674133, 'rms_z_B': 0.9938077926635742, 'cosine_z_A_z_B': 0.020473714917898178}

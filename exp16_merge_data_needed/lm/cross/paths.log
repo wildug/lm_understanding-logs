@@ -1,0 +1,152 @@
+2026-12-11 23:18:00 cross: A = shk0, B = book1; parents' test losses [{'shk': 5.112910648634454, 'book': 8.686823299632353, 'joint': 6.8998669741334036}, {'shk': 10.282082457983194, 'book': 5.054152797837885, 'joint': 7.668117627910539}]
+2026-12-11 23:18:00 vanilla
+2026-12-11 23:18:30    0.0: 10.282/5.054  0.1: 9.901/5.139  0.2: 9.603/5.367  0.3: 9.310/5.768  0.4: 8.785/6.424  0.5: 7.700/7.535  0.6: 6.525/8.181  0.7: 5.813/8.143  0.8: 5.357/8.110  0.9: 5.123/8.282  1.0: 5.113/8.687
+2026-12-11 23:18:30 weight matching
+2026-12-11 23:20:44    0.0: 10.282/5.054  0.1: 9.612/5.127  0.2: 9.054/5.317  0.3: 8.513/5.584  0.4: 7.912/5.951  0.5: 7.145/6.529  0.6: 6.377/7.103  0.7: 5.761/7.427  0.8: 5.305/7.682  0.9: 5.106/8.082  1.0: 5.113/8.687
+2026-12-11 23:20:49   weight_matching_mid: written out as a network, logits differ from the merger's by at most 4.3e-06
+2026-12-11 23:20:49 learned matching, seed 42
+2026-12-11 23:21:16     step    0: midpoint test shk 7.1450, book 6.5285, joint 6.8368
+2026-12-11 23:21:39     step   10: midpoint test shk 7.1263, book 6.5016, joint 6.8140
+2026-12-11 23:21:57     step   20: midpoint test shk 7.0645, book 6.4229, joint 6.7437
+2026-12-11 23:22:15     step   30: midpoint test shk 6.9645, book 6.3151, joint 6.6398
+2026-12-11 23:22:33     step   40: midpoint test shk 6.8388, book 6.2191, joint 6.5289
+2026-12-11 23:22:51     step   50: midpoint test shk 6.6954, book 6.1656, joint 6.4305
+2026-12-11 23:23:22     step   60: midpoint test shk 6.5594, book 6.1297, joint 6.3445
+2026-12-11 23:23:40     step   70: midpoint test shk 6.4416, book 6.0923, joint 6.2669
+2026-12-11 23:23:58     step   80: midpoint test shk 6.3178, book 6.0500, joint 6.1839
+2026-12-11 23:24:16     step   90: midpoint test shk 6.2084, book 6.0064, joint 6.1074
+2026-12-11 23:24:33     step  100: midpoint test shk 6.1317, book 5.9608, joint 6.0462
+2026-12-11 23:25:15     step  125: midpoint test shk 5.9827, book 5.8716, joint 5.9271
+2026-12-11 23:25:44     step  150: midpoint test shk 5.9023, book 5.7924, joint 5.8474
+2026-12-11 23:26:25     step  175: midpoint test shk 5.8541, book 5.7403, joint 5.7972
+2026-12-11 23:26:55     step  200: midpoint test shk 5.8103, book 5.7069, joint 5.7586
+2026-12-11 23:27:36     step  225: midpoint test shk 5.7784, book 5.6842, joint 5.7313
+2026-12-11 23:28:06     step  250: midpoint test shk 5.7504, book 5.6667, joint 5.7085
+2026-12-11 23:28:47     step  275: midpoint test shk 5.7376, book 5.6578, joint 5.6977
+2026-12-11 23:29:17     step  300: midpoint test shk 5.7168, book 5.6356, joint 5.6762
+2026-12-11 23:29:58     step  325: midpoint test shk 5.7008, book 5.6304, joint 5.6656
+2026-12-11 23:30:28     step  350: midpoint test shk 5.6938, book 5.6250, joint 5.6594
+2026-12-11 23:31:08     step  375: midpoint test shk 5.6786, book 5.6118, joint 5.6452
+2026-12-11 23:31:38     step  400: midpoint test shk 5.6671, book 5.6100, joint 5.6386
+2026-12-11 23:32:39     step  450: midpoint test shk 5.6548, book 5.6022, joint 5.6285
+2026-12-11 23:33:39     step  500: midpoint test shk 5.6443, book 5.5821, joint 5.6132
+2026-12-11 23:34:39     step  550: midpoint test shk 5.6296, book 5.5802, joint 5.6049
+2026-12-11 23:35:40     step  600: midpoint test shk 5.6250, book 5.5758, joint 5.6004
+2026-12-11 23:36:41     step  650: midpoint test shk 5.6206, book 5.5650, joint 5.5928
+2026-12-11 23:37:42     step  700: midpoint test shk 5.6104, book 5.5664, joint 5.5884
+2026-12-11 23:38:42     step  750: midpoint test shk 5.6010, book 5.5632, joint 5.5821
+2026-12-11 23:39:42     step  800: midpoint test shk 5.5979, book 5.5603, joint 5.5791
+2026-12-11 23:40:42     step  850: midpoint test shk 5.5971, book 5.5551, joint 5.5761
+2026-12-11 23:41:43     step  900: midpoint test shk 5.5927, book 5.5529, joint 5.5728
+2026-12-11 23:42:43     step  950: midpoint test shk 5.5901, book 5.5526, joint 5.5714
+2026-12-11 23:43:43     step 1000: midpoint test shk 5.5852, book 5.5533, joint 5.5692
+2026-12-11 23:44:44     step 1050: midpoint test shk 5.5868, book 5.5501, joint 5.5684
+2026-12-11 23:45:44     step 1100: midpoint test shk 5.5890, book 5.5474, joint 5.5682
+2026-12-11 23:46:44     step 1150: midpoint test shk 5.5839, book 5.5455, joint 5.5647
+2026-12-11 23:47:44     step 1200: midpoint test shk 5.5807, book 5.5467, joint 5.5637
+2026-12-11 23:48:45     step 1250: midpoint test shk 5.5798, book 5.5477, joint 5.5638
+2026-12-11 23:49:51     step 1300: midpoint test shk 5.5798, book 5.5469, joint 5.5633
+2026-12-11 23:50:53     step 1350: midpoint test shk 5.5788, book 5.5464, joint 5.5626
+2026-12-11 23:51:54     step 1400: midpoint test shk 5.5791, book 5.5462, joint 5.5626
+2026-12-11 23:52:55     step 1450: midpoint test shk 5.5790, book 5.5460, joint 5.5625
+2026-12-11 23:53:56     step 1500: midpoint test shk 5.5789, book 5.5460, joint 5.5625
+2026-12-11 23:54:41     step 1530: midpoint test shk 5.5789, book 5.5460, joint 5.5625
+2026-12-11 23:54:41   kept the alignment of step 1250 of 1530 (validation loss 5.4268); 1.311 s per step
+2026-12-11 23:56:33    0.0: 10.282/5.054  0.1: 9.597/5.067  0.2: 8.530/5.114  0.3: 7.072/5.196  0.4: 6.062/5.328  0.5: 5.580/5.548  0.6: 5.298/5.905  0.7: 5.147/6.515  0.8: 5.066/7.290  0.9: 5.055/8.023  1.0: 5.113/8.687
+2026-12-11 23:56:36   learned_matching_mid: written out as a network, logits differ from the merger's by at most 3.8e-06
+2026-12-11 23:56:36 learned matching, seed 43
+2026-12-11 23:56:59     step    0: midpoint test shk 7.1349, book 6.5277, joint 6.8313
+2026-12-11 23:57:17     step   10: midpoint test shk 7.1163, book 6.4998, joint 6.8080
+2026-12-11 23:57:35     step   20: midpoint test shk 7.0539, book 6.4182, joint 6.7360
+2026-12-11 23:57:53     step   30: midpoint test shk 6.9542, book 6.3084, joint 6.6313
+2026-12-11 23:58:11     step   40: midpoint test shk 6.8216, book 6.2234, joint 6.5225
+2026-12-11 23:58:29     step   50: midpoint test shk 6.6827, book 6.1696, joint 6.4262
+2026-12-11 23:58:58     step   60: midpoint test shk 6.5506, book 6.1308, joint 6.3407
+2026-12-11 23:59:16     step   70: midpoint test shk 6.4155, book 6.1012, joint 6.2583
+2026-12-11 23:59:34     step   80: midpoint test shk 6.2937, book 6.0650, joint 6.1794
+2026-12-11 23:59:52     step   90: midpoint test shk 6.1925, book 6.0208, joint 6.1067
+2026-12-12 00:00:10     step  100: midpoint test shk 6.1170, book 5.9757, joint 6.0464
+2026-12-12 00:00:51     step  125: midpoint test shk 5.9861, book 5.8654, joint 5.9258
+2026-12-12 00:01:21     step  150: midpoint test shk 5.9144, book 5.7765, joint 5.8455
+2026-12-12 00:02:01     step  175: midpoint test shk 5.8499, book 5.7378, joint 5.7939
+2026-12-12 00:02:31     step  200: midpoint test shk 5.8128, book 5.7049, joint 5.7588
+2026-12-12 00:03:12     step  225: midpoint test shk 5.7690, book 5.6874, joint 5.7282
+2026-12-12 00:03:42     step  250: midpoint test shk 5.7464, book 5.6662, joint 5.7063
+2026-12-12 00:04:22     step  275: midpoint test shk 5.7366, book 5.6547, joint 5.6957
+2026-12-12 00:04:52     step  300: midpoint test shk 5.7131, book 5.6375, joint 5.6753
+2026-12-12 00:05:33     step  325: midpoint test shk 5.6951, book 5.6334, joint 5.6643
+2026-12-12 00:06:03     step  350: midpoint test shk 5.6919, book 5.6221, joint 5.6570
+2026-12-12 00:06:43     step  375: midpoint test shk 5.6776, book 5.6129, joint 5.6452
+2026-12-12 00:07:13     step  400: midpoint test shk 5.6698, book 5.6082, joint 5.6390
+2026-12-12 00:08:13     step  450: midpoint test shk 5.6511, book 5.5995, joint 5.6253
+2026-12-12 00:09:14     step  500: midpoint test shk 5.6467, book 5.5844, joint 5.6156
+2026-12-12 00:10:14     step  550: midpoint test shk 5.6322, book 5.5792, joint 5.6057
+2026-12-12 00:11:14     step  600: midpoint test shk 5.6203, book 5.5773, joint 5.5988
+2026-12-12 00:12:15     step  650: midpoint test shk 5.6107, book 5.5711, joint 5.5909
+2026-12-12 00:13:15     step  700: midpoint test shk 5.6079, book 5.5640, joint 5.5860
+2026-12-12 00:14:15     step  750: midpoint test shk 5.6008, book 5.5646, joint 5.5827
+2026-12-12 00:15:16     step  800: midpoint test shk 5.6012, book 5.5564, joint 5.5788
+2026-12-12 00:16:16     step  850: midpoint test shk 5.5941, book 5.5607, joint 5.5774
+2026-12-12 00:17:17     step  900: midpoint test shk 5.5921, book 5.5549, joint 5.5735
+2026-12-12 00:18:17     step  950: midpoint test shk 5.5950, book 5.5513, joint 5.5731
+2026-12-12 00:19:19     step 1000: midpoint test shk 5.5862, book 5.5505, joint 5.5684
+2026-12-12 00:20:21     step 1050: midpoint test shk 5.5838, book 5.5503, joint 5.5670
+2026-12-12 00:21:23     step 1100: midpoint test shk 5.5822, book 5.5510, joint 5.5666
+2026-12-12 00:22:24     step 1150: midpoint test shk 5.5811, book 5.5483, joint 5.5647
+2026-12-12 00:23:25     step 1200: midpoint test shk 5.5799, book 5.5478, joint 5.5638
+2026-12-12 00:24:25     step 1250: midpoint test shk 5.5798, book 5.5470, joint 5.5634
+2026-12-12 00:25:26     step 1300: midpoint test shk 5.5802, book 5.5463, joint 5.5633
+2026-12-12 00:26:26     step 1350: midpoint test shk 5.5797, book 5.5464, joint 5.5631
+2026-12-12 00:27:27     step 1400: midpoint test shk 5.5794, book 5.5462, joint 5.5628
+2026-12-12 00:28:28     step 1450: midpoint test shk 5.5794, book 5.5461, joint 5.5627
+2026-12-12 00:29:29     step 1500: midpoint test shk 5.5793, book 5.5460, joint 5.5627
+2026-12-12 00:30:14     step 1530: midpoint test shk 5.5793, book 5.5460, joint 5.5626
+2026-12-12 00:30:14   kept the alignment of step 900 of 1530 (validation loss 5.4289); 1.303 s per step
+2026-12-12 00:30:14 learned matching, seed 44
+2026-12-12 00:30:36     step    0: midpoint test shk 7.1422, book 6.5244, joint 6.8333
+2026-12-12 00:30:54     step   10: midpoint test shk 7.1239, book 6.4988, joint 6.8113
+2026-12-12 00:31:11     step   20: midpoint test shk 7.0613, book 6.4213, joint 6.7413
+2026-12-12 00:31:29     step   30: midpoint test shk 6.9580, book 6.3191, joint 6.6385
+2026-12-12 00:31:47     step   40: midpoint test shk 6.8222, book 6.2288, joint 6.5255
+2026-12-12 00:32:05     step   50: midpoint test shk 6.6799, book 6.1673, joint 6.4236
+2026-12-12 00:32:34     step   60: midpoint test shk 6.5400, book 6.1308, joint 6.3354
+2026-12-12 00:32:52     step   70: midpoint test shk 6.4063, book 6.1000, joint 6.2532
+2026-12-12 00:33:10     step   80: midpoint test shk 6.2871, book 6.0603, joint 6.1737
+2026-12-12 00:33:28     step   90: midpoint test shk 6.1880, book 6.0117, joint 6.0999
+2026-12-12 00:33:46     step  100: midpoint test shk 6.1114, book 5.9637, joint 6.0376
+2026-12-12 00:34:27     step  125: midpoint test shk 5.9945, book 5.8541, joint 5.9243
+2026-12-12 00:34:56     step  150: midpoint test shk 5.9009, book 5.7903, joint 5.8456
+2026-12-12 00:35:37     step  175: midpoint test shk 5.8488, book 5.7356, joint 5.7922
+2026-12-12 00:36:07     step  200: midpoint test shk 5.8024, book 5.7046, joint 5.7535
+2026-12-12 00:36:48     step  225: midpoint test shk 5.7722, book 5.6846, joint 5.7284
+2026-12-12 00:37:17     step  250: midpoint test shk 5.7452, book 5.6679, joint 5.7066
+2026-12-12 00:37:58     step  275: midpoint test shk 5.7301, book 5.6480, joint 5.6890
+2026-12-12 00:38:28     step  300: midpoint test shk 5.7153, book 5.6372, joint 5.6762
+2026-12-12 00:39:09     step  325: midpoint test shk 5.7099, book 5.6261, joint 5.6680
+2026-12-12 00:39:38     step  350: midpoint test shk 5.6971, book 5.6119, joint 5.6545
+2026-12-12 00:40:19     step  375: midpoint test shk 5.6765, book 5.6141, joint 5.6453
+2026-12-12 00:40:49     step  400: midpoint test shk 5.6713, book 5.6060, joint 5.6386
+2026-12-12 00:41:49     step  450: midpoint test shk 5.6477, book 5.6012, joint 5.6245
+2026-12-12 00:42:50     step  500: midpoint test shk 5.6384, book 5.5919, joint 5.6151
+2026-12-12 00:43:50     step  550: midpoint test shk 5.6320, book 5.5808, joint 5.6064
+2026-12-12 00:44:50     step  600: midpoint test shk 5.6177, book 5.5761, joint 5.5969
+2026-12-12 00:45:51     step  650: midpoint test shk 5.6121, book 5.5683, joint 5.5902
+2026-12-12 00:46:51     step  700: midpoint test shk 5.6072, book 5.5726, joint 5.5899
+2026-12-12 00:47:52     step  750: midpoint test shk 5.6042, book 5.5651, joint 5.5846
+2026-12-12 00:49:02     step  800: midpoint test shk 5.6051, book 5.5570, joint 5.5810
+2026-12-12 00:50:11     step  850: midpoint test shk 5.5951, book 5.5581, joint 5.5766
+2026-12-12 00:51:21     step  900: midpoint test shk 5.5894, book 5.5551, joint 5.5722
+2026-12-12 00:52:30     step  950: midpoint test shk 5.5877, book 5.5572, joint 5.5725
+2026-12-12 00:53:40     step 1000: midpoint test shk 5.5856, book 5.5522, joint 5.5689
+2026-12-12 00:54:49     step 1050: midpoint test shk 5.5828, book 5.5502, joint 5.5665
+2026-12-12 00:55:58     step 1100: midpoint test shk 5.5837, book 5.5478, joint 5.5658
+2026-12-12 00:57:08     step 1150: midpoint test shk 5.5837, book 5.5465, joint 5.5651
+2026-12-12 00:58:16     step 1200: midpoint test shk 5.5809, book 5.5469, joint 5.5639
+2026-12-12 00:59:25     step 1250: midpoint test shk 5.5797, book 5.5463, joint 5.5630
+2026-12-12 01:00:35     step 1300: midpoint test shk 5.5803, book 5.5472, joint 5.5638
+2026-12-12 01:01:44     step 1350: midpoint test shk 5.5796, book 5.5459, joint 5.5627
+2026-12-12 01:02:53     step 1400: midpoint test shk 5.5789, book 5.5455, joint 5.5622
+2026-12-12 01:04:03     step 1450: midpoint test shk 5.5789, book 5.5456, joint 5.5623
+2026-12-12 01:05:12     step 1500: midpoint test shk 5.5789, book 5.5456, joint 5.5623
+2026-12-12 01:06:04     step 1530: midpoint test shk 5.5789, book 5.5456, joint 5.5623
+2026-12-12 01:06:04   kept the alignment of step 1450 of 1530 (validation loss 5.4173); 1.391 s per step

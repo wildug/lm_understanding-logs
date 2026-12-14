@@ -1,0 +1,8 @@
+theta_r0_mid recipe/seed0: start 7.197/0.5 %, parents' loss (no margin) after 6631 steps, ended at 8581, lowest loss 2.572, best accuracy 40.7 %, 338 s
+theta_r0_mid recipe/seed1: start 7.197/0.5 %, parents' loss (no margin) after 6631 steps, ended at 8581, lowest loss 2.546, best accuracy 41.3 %, 533 s
+theta_r0_mid finetune/seed0: start 7.197/0.5 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.741, best accuracy 38.6 %, 964 s
+theta_r0_mid finetune/seed1: start 7.197/0.5 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.756, best accuracy 38.3 %, 962 s
+theta_r100_mid recipe/seed0: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.722, best accuracy 37.2 %, 971 s
+theta_r100_mid recipe/seed1: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.716, best accuracy 37.5 %, 966 s
+theta_r100_mid finetune/seed0: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.958, best accuracy 32.6 %, 621 s
+theta_r100_mid finetune/seed1: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.979, best accuracy 31.8 %, 419 s

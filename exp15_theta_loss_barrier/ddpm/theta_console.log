@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 13537.61it/s]
+<home>/.conda/envs/theta/lib/python3.11/site-packages/torch/autograd/graph.py:1072: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:410.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+latents of A: error after (0, 10, 100) steps [0.0427, 0.01017, 0.0014], 174 s
+latents of B: error after (0, 10, 100) steps [0.0428, 0.01049, 0.00178], 209 s
+latents of Bm: error after (0, 10, 100) steps [0.0451, 0.0097, 0.00164], 209 s
+lam 0.0 done
+lam 0.1 done
+lam 0.2 done
+lam 0.3 done
+lam 0.4 done
+lam 0.5 done
+lam 0.6 done
+lam 0.7 done
+lam 0.8 done
+lam 0.9 done
+lam 1.0 done
+against Experiment 12's stored networks: {'rt_A_r100': {'max_abs_difference': 5.150400102138519e-05, 'rel_sq_difference': 5.693224563357827e-10}, 'rt_B_r100': {'max_abs_difference': 0.0013735443353652954, 'rel_sq_difference': 3.56471622299157e-08}, 'lat_mean_r100': {'max_abs_difference': 0.00010102987289428711, 'rel_sq_difference': 3.392926201670604e-09}, 'lat_slerp_r100': {'max_abs_difference': 0.00010721385478973389, 'rel_sq_difference': 1.5404617644618913e-09}, 'lat_matched_mean_r100': {'max_abs_difference': 0.0015674233436584473, 'rel_sq_difference': 5.635912457319448e-08}}

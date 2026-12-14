@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 14671.48it/s]
+<home>/.conda/envs/theta/lib/python3.11/site-packages/torch/autograd/graph.py:1072: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:410.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+H=80: 16 networks, 436 s; reproduction {'A': {'max_abs_difference_to_main_run_rt_r100': 0.018472671508789062, 'rel_sq_error_to_parent': 0.0016170859377459138}, 'B': {'max_abs_difference_to_main_run_rt_r100': 0.003509998321533203, 'rel_sq_error_to_parent': 0.001727317087563768}}
+  lat_sum_z0enc_r0: relative squared error to w_sum 1.663
+  lat_sum_z0enc_masked_r0: relative squared error to w_sum 1.662
+  lat_stitch_z0enc_r0: relative squared error to w_sum 1.593
+  lat_stitch_z0enc_masked_r0: relative squared error to w_sum 1.593
+  lat_stitch_mean_r0: relative squared error to w_sum 0.547
+  lat_stitch_mean_masked_r0: relative squared error to w_sum 0.5467
+  lat_stitch_slerp_r0: relative squared error to w_sum 0.5531
+  lat_stitch_slerp_masked_r0: relative squared error to w_sum 0.5529
+  lat_sum_z0enc_r100: relative squared error to w_sum 1.614
+  lat_sum_z0enc_masked_r100: relative squared error to w_sum 1.612
+  lat_stitch_z0enc_r100: relative squared error to w_sum 1.511
+  lat_stitch_z0enc_masked_r100: relative squared error to w_sum 1.511
+  lat_stitch_mean_r100: relative squared error to w_sum 0.5173
+  lat_stitch_mean_masked_r100: relative squared error to w_sum 0.5172
+  lat_stitch_slerp_r100: relative squared error to w_sum 0.5566
+  lat_stitch_slerp_masked_r100: relative squared error to w_sum 0.5565
+H=96: 16 networks, 435 s; reproduction {'A': {'max_abs_difference_to_main_run_rt_r100': 1.52587890625e-05, 'rel_sq_error_to_parent': 0.0016216459619632004}, 'B': {'max_abs_difference_to_main_run_rt_r100': 2.2511929273605347e-05, 'rel_sq_error_to_parent': 0.001904138501481723}}
+  lat_sum_z0enc_r0: relative squared error to w_sum 1.468
+  lat_sum_z0enc_masked_r0: relative squared error to w_sum 1.466
+  lat_stitch_z0enc_r0: relative squared error to w_sum 1.408
+  lat_stitch_z0enc_masked_r0: relative squared error to w_sum 1.408
+  lat_stitch_mean_r0: relative squared error to w_sum 0.4504
+  lat_stitch_mean_masked_r0: relative squared error to w_sum 0.45
+  lat_stitch_slerp_r0: relative squared error to w_sum 0.4045
+  lat_stitch_slerp_masked_r0: relative squared error to w_sum 0.4041
+  lat_sum_z0enc_r100: relative squared error to w_sum 1.405
+  lat_sum_z0enc_masked_r100: relative squared error to w_sum 1.399
+  lat_stitch_z0enc_r100: relative squared error to w_sum 1.07
+  lat_stitch_z0enc_masked_r100: relative squared error to w_sum 1.069
+  lat_stitch_mean_r100: relative squared error to w_sum 0.4473
+  lat_stitch_mean_masked_r100: relative squared error to w_sum 0.447
+  lat_stitch_slerp_r100: relative squared error to w_sum 0.4097
+  lat_stitch_slerp_masked_r100: relative squared error to w_sum 0.4094
+H=112: 16 networks, 436 s; reproduction {'A': {'max_abs_difference_to_main_run_rt_r100': 0.014040380716323853, 'rel_sq_error_to_parent': 0.0017721418026145131}, 'B': {'max_abs_difference_to_main_run_rt_r100': 4.76837158203125e-06, 'rel_sq_error_to_parent': 0.0022894950141075206}}
+  lat_sum_z0enc_r0: relative squared error to w_sum 1.096
+  lat_sum_z0enc_masked_r0: relative squared error to w_sum 1.094
+  lat_stitch_z0enc_r0: relative squared error to w_sum 1.02
+  lat_stitch_z0enc_masked_r0: relative squared error to w_sum 1.019
+  lat_stitch_mean_r0: relative squared error to w_sum 0.3973
+  lat_stitch_mean_masked_r0: relative squared error to w_sum 0.3967
+  lat_stitch_slerp_r0: relative squared error to w_sum 0.3173
+  lat_stitch_slerp_masked_r0: relative squared error to w_sum 0.3167
+  lat_sum_z0enc_r100: relative squared error to w_sum 1.09
+  lat_sum_z0enc_masked_r100: relative squared error to w_sum 1.073
+  lat_stitch_z0enc_r100: relative squared error to w_sum 0.7334
+  lat_stitch_z0enc_masked_r100: relative squared error to w_sum 0.7328
+  lat_stitch_mean_r100: relative squared error to w_sum 0.3324
+  lat_stitch_mean_masked_r100: relative squared error to w_sum 0.3321
+  lat_stitch_slerp_r100: relative squared error to w_sum 0.295
+  lat_stitch_slerp_masked_r100: relative squared error to w_sum 0.2945

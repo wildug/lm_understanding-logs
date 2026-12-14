@@ -1,0 +1,41 @@
+{
+ "network": "exp14_theta_merge_diffusion_budget/networks/width_96/lat_mean_r10.npz",
+ "eval": {
+  "n": 1000,
+  "classified_as": {
+   "circle": 0.0,
+   "square": 0.0,
+   "triangle": 0.0,
+   "invalid": 1.0
+  },
+  "forced_choice": {
+   "circle": 0.0,
+   "square": 0.0,
+   "triangle": 1.0
+  },
+  "invalid_reasons": {
+   "empty": 0,
+   "several": 0,
+   "unlike": 1000
+  },
+  "S1_generation": false,
+  "S2_variety": true,
+  "variety": {
+   "circle": {
+    "n": 0,
+    "reference_n": 990
+   },
+   "square": {
+    "n": 0,
+    "reference_n": 986
+   }
+  },
+  "mean_pixel": -0.3308432985242757,
+  "seed": 424242
+ },
+ "verdict": {
+  "S1_generation": false,
+  "S2_variety": true,
+  "outcome": "failure"
+ }
+}

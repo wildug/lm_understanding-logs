@@ -1,0 +1,143 @@
+<home>/Masterthesis/lm_understand-logs/exp15_theta_loss_barrier/lape/gpt2_vectors.npz: 77 vectors (0 new)
+   name: lm_head.weight, shape: (50257, 256)
+   name: transformer.h.0.attn.c_attn.bias, shape: (768,)
+   name: transformer.h.0.attn.c_attn.weight, shape: (256, 768)
+   name: transformer.h.0.attn.c_proj.bias, shape: (256,)
+   name: transformer.h.0.attn.c_proj.weight, shape: (256, 256)
+   name: transformer.h.0.ln_1.bias, shape: (256,)
+   name: transformer.h.0.ln_1.weight, shape: (256,)
+   name: transformer.h.0.ln_2.bias, shape: (256,)
+   name: transformer.h.0.ln_2.weight, shape: (256,)
+   name: transformer.h.0.mlp.c_fc.bias, shape: (1024,)
+   name: transformer.h.0.mlp.c_fc.weight, shape: (256, 1024)
+   name: transformer.h.0.mlp.c_proj.bias, shape: (256,)
+   name: transformer.h.0.mlp.c_proj.weight, shape: (1024, 256)
+   name: transformer.h.1.attn.c_attn.bias, shape: (768,)
+   name: transformer.h.1.attn.c_attn.weight, shape: (256, 768)
+   name: transformer.h.1.attn.c_proj.bias, shape: (256,)
+   name: transformer.h.1.attn.c_proj.weight, shape: (256, 256)
+   name: transformer.h.1.ln_1.bias, shape: (256,)
+   name: transformer.h.1.ln_1.weight, shape: (256,)
+   name: transformer.h.1.ln_2.bias, shape: (256,)
+   name: transformer.h.1.ln_2.weight, shape: (256,)
+   name: transformer.h.1.mlp.c_fc.bias, shape: (1024,)
+   name: transformer.h.1.mlp.c_fc.weight, shape: (256, 1024)
+   name: transformer.h.1.mlp.c_proj.bias, shape: (256,)
+   name: transformer.h.1.mlp.c_proj.weight, shape: (1024, 256)
+   name: transformer.h.2.attn.c_attn.bias, shape: (768,)
+   name: transformer.h.2.attn.c_attn.weight, shape: (256, 768)
+   name: transformer.h.2.attn.c_proj.bias, shape: (256,)
+   name: transformer.h.2.attn.c_proj.weight, shape: (256, 256)
+   name: transformer.h.2.ln_1.bias, shape: (256,)
+   name: transformer.h.2.ln_1.weight, shape: (256,)
+   name: transformer.h.2.ln_2.bias, shape: (256,)
+   name: transformer.h.2.ln_2.weight, shape: (256,)
+   name: transformer.h.2.mlp.c_fc.bias, shape: (1024,)
+   name: transformer.h.2.mlp.c_fc.weight, shape: (256, 1024)
+   name: transformer.h.2.mlp.c_proj.bias, shape: (256,)
+   name: transformer.h.2.mlp.c_proj.weight, shape: (1024, 256)
+   name: transformer.h.3.attn.c_attn.bias, shape: (768,)
+   name: transformer.h.3.attn.c_attn.weight, shape: (256, 768)
+   name: transformer.h.3.attn.c_proj.bias, shape: (256,)
+   name: transformer.h.3.attn.c_proj.weight, shape: (256, 256)
+   name: transformer.h.3.ln_1.bias, shape: (256,)
+   name: transformer.h.3.ln_1.weight, shape: (256,)
+   name: transformer.h.3.ln_2.bias, shape: (256,)
+   name: transformer.h.3.ln_2.weight, shape: (256,)
+   name: transformer.h.3.mlp.c_fc.bias, shape: (1024,)
+   name: transformer.h.3.mlp.c_fc.weight, shape: (256, 1024)
+   name: transformer.h.3.mlp.c_proj.bias, shape: (256,)
+   name: transformer.h.3.mlp.c_proj.weight, shape: (1024, 256)
+   name: transformer.h.4.attn.c_attn.bias, shape: (768,)
+   name: transformer.h.4.attn.c_attn.weight, shape: (256, 768)
+   name: transformer.h.4.attn.c_proj.bias, shape: (256,)
+   name: transformer.h.4.attn.c_proj.weight, shape: (256, 256)
+   name: transformer.h.4.ln_1.bias, shape: (256,)
+   name: transformer.h.4.ln_1.weight, shape: (256,)
+   name: transformer.h.4.ln_2.bias, shape: (256,)
+   name: transformer.h.4.ln_2.weight, shape: (256,)
+   name: transformer.h.4.mlp.c_fc.bias, shape: (1024,)
+   name: transformer.h.4.mlp.c_fc.weight, shape: (256, 1024)
+   name: transformer.h.4.mlp.c_proj.bias, shape: (256,)
+   name: transformer.h.4.mlp.c_proj.weight, shape: (1024, 256)
+   name: transformer.h.5.attn.c_attn.bias, shape: (768,)
+   name: transformer.h.5.attn.c_attn.weight, shape: (256, 768)
+   name: transformer.h.5.attn.c_proj.bias, shape: (256,)
+   name: transformer.h.5.attn.c_proj.weight, shape: (256, 256)
+   name: transformer.h.5.ln_1.bias, shape: (256,)
+   name: transformer.h.5.ln_1.weight, shape: (256,)
+   name: transformer.h.5.ln_2.bias, shape: (256,)
+   name: transformer.h.5.ln_2.weight, shape: (256,)
+   name: transformer.h.5.mlp.c_fc.bias, shape: (1024,)
+   name: transformer.h.5.mlp.c_fc.weight, shape: (256, 1024)
+   name: transformer.h.5.mlp.c_proj.bias, shape: (256,)
+   name: transformer.h.5.mlp.c_proj.weight, shape: (1024, 256)
+   name: transformer.ln_f.bias, shape: (256,)
+   name: transformer.ln_f.weight, shape: (256,)
+   name: transformer.wpe.weight, shape: (256, 256)
+   name: transformer.wte.weight, shape: (50257, 256)
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 14466.07it/s]
+2026-12-11 16:48:02 weightspacelabs/theta-3B@a1c6d97c, torch 2.14.1+cu126, transformers 5.27.0, NVIDIA RTX A6000; 119,282 tokens in 59 windows
+2026-12-11 16:48:04 parents: {'A': {'test': 5.112910429796918, 'validation': 4.585956620929622}, 'B': {'test': 5.132747833508404, 'validation': 4.58035856530112}}
+2026-12-11 16:50:38   latents of A after 0 updates: relative squared error 0.2425, RMS 0.927
+2026-12-11 16:51:31   latents of B after 0 updates: relative squared error 0.2411, RMS 0.930
+2026-12-11 16:53:20   r0 lam 0.0: lat_lerp test 9.2534, lat_lerp_delta test 5.1327
+2026-12-11 16:54:15   r0 lam 0.1: lat_lerp test 9.5227, lat_lerp_delta test 5.1519
+2026-12-11 16:55:10   r0 lam 0.2: lat_lerp test 9.9618, lat_lerp_delta test 5.3211
+2026-12-11 16:56:06   r0 lam 0.3: lat_lerp test 10.2276, lat_lerp_delta test 6.1995
+2026-12-11 16:57:01   r0 lam 0.4: lat_lerp test 10.5843, lat_lerp_delta test 7.9001
+2026-12-11 16:57:57   r0 lam 0.5: lat_lerp test 10.6018, lat_lerp_delta test 8.6015
+2026-12-11 16:58:52   r0 lam 0.6: lat_lerp test 10.3923, lat_lerp_delta test 7.9962
+2026-12-11 16:59:48   r0 lam 0.7: lat_lerp test 10.0917, lat_lerp_delta test 6.4021
+2026-12-11 17:00:43   r0 lam 0.8: lat_lerp test 10.2432, lat_lerp_delta test 5.3504
+2026-12-11 17:01:38   r0 lam 0.9: lat_lerp test 10.1849, lat_lerp_delta test 5.1506
+2026-12-11 17:01:40   r0 lam 1.0: lat_lerp test 10.0478, lat_lerp_delta test 5.1129
+2026-12-11 17:01:40 level r0 done in 716 s
+<home>/.conda/envs/theta/lib/python3.11/site-packages/torch/autograd/graph.py:1072: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:410.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2026-12-11 17:06:53     chunk 5/20 at 10 updates: 313 s, peak GPU memory 32.7 GiB
+2026-12-11 17:12:06     chunk 10/20 at 10 updates: 626 s, peak GPU memory 32.7 GiB
+2026-12-11 17:17:19     chunk 15/20 at 10 updates: 939 s, peak GPU memory 32.8 GiB
+2026-12-11 17:22:12     chunk 20/20 at 10 updates: 1232 s, peak GPU memory 32.8 GiB
+2026-12-11 17:22:12   latents of A after 10 updates: relative squared error 0.129, RMS 0.955
+2026-12-11 17:27:25     chunk 5/20 at 10 updates: 313 s, peak GPU memory 32.9 GiB
+2026-12-11 17:32:39     chunk 10/20 at 10 updates: 627 s, peak GPU memory 32.9 GiB
+2026-12-11 17:37:54     chunk 15/20 at 10 updates: 941 s, peak GPU memory 33.0 GiB
+2026-12-11 17:42:48     chunk 20/20 at 10 updates: 1236 s, peak GPU memory 33.0 GiB
+2026-12-11 17:42:48   latents of B after 10 updates: relative squared error 0.1251, RMS 0.961
+[W1211 17:44:36.452609781 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3282042880 bytes (free: 148045824, total: 50799706112).
+2026-12-11 17:44:38   r10 lam 0.0: lat_lerp test 6.7194, lat_lerp_delta test 5.1327
+2026-12-11 17:45:34   r10 lam 0.1: lat_lerp test 6.6412, lat_lerp_delta test 5.1457
+2026-12-11 17:46:29   r10 lam 0.2: lat_lerp test 7.1568, lat_lerp_delta test 5.3319
+2026-12-11 17:47:25   r10 lam 0.3: lat_lerp test 9.9791, lat_lerp_delta test 6.5101
+2026-12-11 17:48:20   r10 lam 0.4: lat_lerp test 10.4452, lat_lerp_delta test 8.7964
+2026-12-11 17:49:16   r10 lam 0.5: lat_lerp test 10.4874, lat_lerp_delta test 9.6639
+2026-12-11 17:50:11   r10 lam 0.6: lat_lerp test 10.2884, lat_lerp_delta test 8.9238
+2026-12-11 17:51:07   r10 lam 0.7: lat_lerp test 9.8567, lat_lerp_delta test 7.2632
+2026-12-11 17:52:02   r10 lam 0.8: lat_lerp test 8.3083, lat_lerp_delta test 5.5774
+2026-12-11 17:52:58   r10 lam 0.9: lat_lerp test 7.4999, lat_lerp_delta test 5.1625
+2026-12-11 17:53:00   r10 lam 1.0: lat_lerp test 7.3316, lat_lerp_delta test 5.1129
+2026-12-11 17:53:00 level r10 done in 3080 s
+2026-12-11 18:28:31     chunk 5/20 at 100 updates: 2131 s, peak GPU memory 33.0 GiB
+2026-12-11 18:50:23     chunk 10/20 at 100 updates: 3443 s, peak GPU memory 33.0 GiB
+2026-12-11 19:12:15     chunk 15/20 at 100 updates: 4755 s, peak GPU memory 33.0 GiB
+2026-12-11 19:32:42     chunk 20/20 at 100 updates: 5982 s, peak GPU memory 33.0 GiB
+2026-12-11 19:32:42   latents of A after 100 updates: relative squared error 0.08311, RMS 0.971
+2026-12-11 19:54:34     chunk 5/20 at 100 updates: 1312 s, peak GPU memory 33.0 GiB
+2026-12-11 20:16:25     chunk 10/20 at 100 updates: 2623 s, peak GPU memory 33.0 GiB
+2026-12-11 20:38:17     chunk 15/20 at 100 updates: 3935 s, peak GPU memory 33.0 GiB
+2026-12-11 20:58:43     chunk 20/20 at 100 updates: 5161 s, peak GPU memory 33.0 GiB
+2026-12-11 20:58:43   latents of B after 100 updates: relative squared error 0.08174, RMS 0.981
+2026-12-11 20:59:38   r100 lam 0.0: lat_lerp test 5.4430, lat_lerp_delta test 5.1327, lat_slerp test 5.4430
+2026-12-11 21:00:33   r100 lam 0.1: lat_lerp test 5.5048, lat_lerp_delta test 5.1942, lat_slerp test 5.6730
+2026-12-11 21:01:28   r100 lam 0.2: lat_lerp test 7.4780, lat_lerp_delta test 7.5148, lat_slerp test 7.0056
+2026-12-11 21:02:23   r100 lam 0.3: lat_lerp test 11.2488, lat_lerp_delta test 11.6445, lat_slerp test 8.8181
+2026-12-11 21:03:17   r100 lam 0.4: lat_lerp test 9.5504, lat_lerp_delta test 10.3911, lat_slerp test 10.1973
+2026-12-11 21:04:12   r100 lam 0.5: lat_lerp test 10.0777, lat_lerp_delta test 9.9257, lat_slerp test 10.3588
+2026-12-11 21:05:07   r100 lam 0.6: lat_lerp test 9.7492, lat_lerp_delta test 9.7417, lat_slerp test 10.0027
+2026-12-11 21:06:02   r100 lam 0.7: lat_lerp test 8.1721, lat_lerp_delta test 7.8187, lat_slerp test 8.7546
+2026-12-11 21:06:57   r100 lam 0.8: lat_lerp test 6.0626, lat_lerp_delta test 5.5892, lat_slerp test 6.8827
+2026-12-11 21:07:52   r100 lam 0.9: lat_lerp test 5.4589, lat_lerp_delta test 5.2380, lat_slerp test 5.6837
+2026-12-11 21:07:54   r100 lam 1.0: lat_lerp test 5.4463, lat_lerp_delta test 5.1129, lat_slerp test 5.4463
+2026-12-11 21:07:54 level r100 done in 11693 s
+2026-12-11 21:07:54 done

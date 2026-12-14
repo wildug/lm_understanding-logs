@@ -1,0 +1,113 @@
+{
+ "setting": "vit",
+ "A": "vitA",
+ "B": "vitB",
+ "lams": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "convention": "lam = weight of A",
+ "paths": {
+  "theta_r0": {
+   "0.0": {
+    "rel_sq_error_vs_weight_lerp": 0.09544870043138243
+   },
+   "0.1": {
+    "rel_sq_error_vs_weight_lerp": 0.1396663037868768
+   },
+   "0.2": {
+    "rel_sq_error_vs_weight_lerp": 0.2701978636066693
+   },
+   "0.3": {
+    "rel_sq_error_vs_weight_lerp": 0.43701819540088527
+   },
+   "0.4": {
+    "rel_sq_error_vs_weight_lerp": 0.7439105286880744
+   },
+   "0.5": {
+    "rel_sq_error_vs_weight_lerp": 0.9846914507349237
+   },
+   "0.6": {
+    "rel_sq_error_vs_weight_lerp": 0.7498839813577421
+   },
+   "0.7": {
+    "rel_sq_error_vs_weight_lerp": 0.43180572124917355
+   },
+   "0.8": {
+    "rel_sq_error_vs_weight_lerp": 0.2680335836405919
+   },
+   "0.9": {
+    "rel_sq_error_vs_weight_lerp": 0.13891543084178734
+   },
+   "1.0": {
+    "rel_sq_error_vs_weight_lerp": 0.09508591427582337
+   }
+  },
+  "theta_r100": {
+   "0.0": {
+    "rel_sq_error_vs_weight_lerp": 0.06237492707139127
+   },
+   "0.1": {
+    "rel_sq_error_vs_weight_lerp": 0.15194785677831327
+   },
+   "0.2": {
+    "rel_sq_error_vs_weight_lerp": 5.657092633592462
+   },
+   "0.3": {
+    "rel_sq_error_vs_weight_lerp": 10.828075014282675
+   },
+   "0.4": {
+    "rel_sq_error_vs_weight_lerp": 10.110128989312685
+   },
+   "0.5": {
+    "rel_sq_error_vs_weight_lerp": 9.855783850777197
+   },
+   "0.6": {
+    "rel_sq_error_vs_weight_lerp": 10.066478174394925
+   },
+   "0.7": {
+    "rel_sq_error_vs_weight_lerp": 10.9849381383269
+   },
+   "0.8": {
+    "rel_sq_error_vs_weight_lerp": 5.595961485009326
+   },
+   "0.9": {
+    "rel_sq_error_vs_weight_lerp": 0.14984086045814143
+   },
+   "1.0": {
+    "rel_sq_error_vs_weight_lerp": 0.06193236520421832
+   }
+  }
+ },
+ "parents": {
+  "A": {},
+  "B": {}
+ },
+ "latents": {
+  "r0": {
+   "rms_z_A": 0.9764895439147949,
+   "rms_z_B": 0.976701557636261,
+   "cosine_z_A_z_B": 0.015153265558183193
+  },
+  "r100": {
+   "rms_z_A": 0.9942710995674133,
+   "rms_z_B": 0.9938077926635742,
+   "cosine_z_A_z_B": 0.020473714917898178
+  }
+ },
+ "round_trip_error": {
+  "B_r0": 0.09544870043138243,
+  "A_r0": 0.09508591427582337,
+  "B_r100": 0.06237492707139127,
+  "A_r100": 0.06193236520421832
+ }
+}

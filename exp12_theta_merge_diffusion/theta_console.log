@@ -1,0 +1,64 @@
+frozen files: 18 changed: none
+2026-12-08 17:34:16 weightspacelabs/theta-3B@a1c6d97c, wsl-theta 1.0.1, torch 2.14.1+cu126, transformers 5.27.0, NVIDIA RTX A6000
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 14639.30it/s]
+<home>/.conda/envs/theta/lib/python3.11/site-packages/torch/autograd/graph.py:1072: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:410.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  H=64 latents of A: error after 0/10/100 steps 0.0427 / 0.01017 / 0.001398, 213 s
+  H=64 latents of B: error after 0/10/100 steps 0.0428 / 0.01049 / 0.001782, 213 s
+  H=64 latents of 0: error after 0/10/100 steps 0.01608 / 0.001984 / 4.113e-05, 213 s
+  H=64 latents of Bm: error after 0/10/100 steps 0.0451 / 0.009702 / 0.001642, 213 s
+  H=64 rt_A_r0: relative squared error to w_parent_A 0.0427, nonzero 23,824
+  H=64 rt_B_r0: relative squared error to w_parent_B 0.0428, nonzero 23,824
+  H=64 lat_mean_r0: relative squared error to w_mean 1.547, nonzero 23,824
+  H=64 lat_slerp_r0: relative squared error to w_mean 0.5692, nonzero 23,824
+  H=64 lat_sum_r0: relative squared error to w_sum 1.938, nonzero 23,824
+  H=64 lat_matched_mean_r0: relative squared error to w_matched_mean 0.572, nonzero 23,824
+  H=64 lat_matched_slerp_r0: relative squared error to w_matched_mean 0.3863, nonzero 23,824
+  H=64 rt_A_r10: relative squared error to w_parent_A 0.01017, nonzero 23,824
+  H=64 rt_B_r10: relative squared error to w_parent_B 0.01049, nonzero 23,824
+  H=64 lat_mean_r10: relative squared error to w_mean 0.5534, nonzero 23,824
+  H=64 lat_slerp_r10: relative squared error to w_mean 0.5507, nonzero 23,824
+  H=64 lat_sum_r10: relative squared error to w_sum 6.805, nonzero 23,824
+  H=64 lat_matched_mean_r10: relative squared error to w_matched_mean 0.3535, nonzero 23,824
+  H=64 lat_matched_slerp_r10: relative squared error to w_matched_mean 0.3773, nonzero 23,824
+  H=64 rt_A_r100: relative squared error to w_parent_A 0.001398, nonzero 23,824
+  H=64 rt_B_r100: relative squared error to w_parent_B 0.001782, nonzero 23,824
+  H=64 lat_mean_r100: relative squared error to w_mean 0.5456, nonzero 23,824
+  H=64 lat_slerp_r100: relative squared error to w_mean 0.6092, nonzero 23,824
+  H=64 lat_sum_r100: relative squared error to w_sum 65.7, nonzero 23,824
+  H=64 lat_matched_mean_r100: relative squared error to w_matched_mean 0.368, nonzero 23,824
+  H=64 lat_matched_slerp_r100: relative squared error to w_matched_mean 0.4064, nonzero 23,824
+  H=128 latents of A: error after 0/10/100 steps 0.044 / 0.01237 / 0.001761, 213 s
+  H=128 latents of B: error after 0/10/100 steps 0.04791 / 0.01405 / 0.002163, 213 s
+  H=128 latents of 0: error after 0/10/100 steps 0.03273 / 0.005386 / 0.0002608, 214 s
+  H=128 rt_A_r0: relative squared error to w_parent_A 0.044, nonzero 55,696
+  H=128 rt_B_r0: relative squared error to w_parent_B 0.04791, nonzero 55,696
+  H=128 lat_mean_r0: relative squared error to w_mean 8.603, nonzero 55,696
+  H=128 lat_mean_masked_r0: relative squared error to w_mean 8.305, nonzero 47,504
+  H=128 lat_slerp_r0: relative squared error to w_mean 1.115, nonzero 55,696
+  H=128 lat_slerp_masked_r0: relative squared error to w_mean 1.082, nonzero 47,504
+  H=128 lat_sum_r0: relative squared error to w_sum 1.113, nonzero 55,696
+  H=128 lat_sum_masked_r0: relative squared error to w_sum 1.111, nonzero 47,504
+  H=128 lat_stitch_r0: relative squared error to w_sum 0.9199, nonzero 55,696
+  H=128 lat_stitch_masked_r0: relative squared error to w_sum 0.9191, nonzero 47,504
+  H=128 rt_A_r10: relative squared error to w_parent_A 0.01237, nonzero 55,696
+  H=128 rt_B_r10: relative squared error to w_parent_B 0.01405, nonzero 55,696
+  H=128 lat_mean_r10: relative squared error to w_mean 0.7184, nonzero 55,696
+  H=128 lat_mean_masked_r10: relative squared error to w_mean 0.7089, nonzero 47,504
+  H=128 lat_slerp_r10: relative squared error to w_mean 1.019, nonzero 55,696
+  H=128 lat_slerp_masked_r10: relative squared error to w_mean 1.019, nonzero 47,504
+  H=128 lat_sum_r10: relative squared error to w_sum 1.676, nonzero 55,696
+  H=128 lat_sum_masked_r10: relative squared error to w_sum 1.662, nonzero 47,504
+  H=128 lat_stitch_r10: relative squared error to w_sum 1.1, nonzero 55,696
+  H=128 lat_stitch_masked_r10: relative squared error to w_sum 1.099, nonzero 47,504
+  H=128 rt_A_r100: relative squared error to w_parent_A 0.001761, nonzero 55,696
+  H=128 rt_B_r100: relative squared error to w_parent_B 0.002163, nonzero 55,696
+  H=128 lat_mean_r100: relative squared error to w_mean 0.7584, nonzero 55,696
+  H=128 lat_mean_masked_r100: relative squared error to w_mean 0.7469, nonzero 47,504
+  H=128 lat_slerp_r100: relative squared error to w_mean 0.9722, nonzero 55,696
+  H=128 lat_slerp_masked_r100: relative squared error to w_mean 0.9675, nonzero 47,504
+  H=128 lat_sum_r100: relative squared error to w_sum 2.963, nonzero 55,696
+  H=128 lat_sum_masked_r100: relative squared error to w_sum 2.901, nonzero 47,504
+  H=128 lat_stitch_r100: relative squared error to w_sum 1.081, nonzero 55,696
+  H=128 lat_stitch_masked_r100: relative squared error to w_sum 1.08, nonzero 47,504
+2026-12-08 17:59:52 done

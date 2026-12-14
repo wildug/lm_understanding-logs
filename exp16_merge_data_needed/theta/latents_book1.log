@@ -1,0 +1,9 @@
+2026-12-12 03:08:00 book1: 30,536,192 weights in 77 tensors, 119,282 tokens in 59 windows; weightspacelabs/theta-3B@a1c6d97c
+2026-12-12 03:11:37   book1 r0: relative squared error 0.3956 (refiner: 0.3956), RMS of the latents 0.932, 148 s
+2026-12-12 03:59:13     chunk 5/30 at 100 updates: 2856 s, peak GPU memory 25.8 GiB
+2026-12-12 04:46:46     chunk 10/30 at 100 updates: 5708 s, peak GPU memory 25.9 GiB
+2026-12-12 05:33:44     chunk 15/30 at 100 updates: 8526 s, peak GPU memory 25.9 GiB
+2026-12-12 06:21:22     chunk 20/30 at 100 updates: 11385 s, peak GPU memory 25.9 GiB
+2026-12-12 06:51:15     chunk 25/30 at 100 updates: 13178 s, peak GPU memory 26.0 GiB
+2026-12-12 07:06:05     chunk 30/30 at 100 updates: 14068 s, peak GPU memory 26.0 GiB
+2026-12-12 07:06:32   book1 r100: relative squared error 0.09146 (refiner: 0.09146), RMS of the latents 0.981, 14095 s

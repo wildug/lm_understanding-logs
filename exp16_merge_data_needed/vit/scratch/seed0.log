@@ -1,0 +1,153 @@
+2026-12-11 23:03:42 scratch seed 0: 150 epochs = 117150 steps, schedule {'lr': 0.0003, 'warmup': 5858, 'total': 117150}; parents (loss, acc): {'A': (2.6857135009765627, 0.4657), 'B': (2.6792162841796876, 0.4677)}
+2026-12-11 23:03:43     step      0 (  0.0 epochs): valid loss 5.3713, acc 0.56 %, 1 s
+2026-12-11 23:04:03     step    781 (  1.0 epochs): valid loss 4.8178, acc 4.72 %, 21 s
+2026-12-11 23:04:22     step   1562 (  2.0 epochs): valid loss 4.3601, acc 10.20 %, 40 s
+2026-12-11 23:04:42     step   2343 (  3.0 epochs): valid loss 4.0755, acc 13.31 %, 60 s
+2026-12-11 23:05:06     step   3124 (  4.0 epochs): valid loss 3.8579, acc 16.24 %, 84 s
+2026-12-11 23:05:52     step   3905 (  5.0 epochs): valid loss 3.8068, acc 17.17 %, 130 s
+2026-12-11 23:06:41     step   4686 (  6.0 epochs): valid loss 3.5646, acc 20.98 %, 179 s
+2026-12-11 23:07:30     step   5467 (  7.0 epochs): valid loss 3.4953, acc 22.43 %, 228 s
+2026-12-11 23:08:17     step   6248 (  8.0 epochs): valid loss 3.3097, acc 25.61 %, 275 s
+2026-12-11 23:08:39     step   7029 (  9.0 epochs): valid loss 3.1378, acc 28.86 %, 297 s
+2026-12-11 23:09:29     step   7810 ( 10.0 epochs): valid loss 3.0891, acc 29.62 %, 347 s
+2026-12-11 23:10:23     step   8591 ( 11.0 epochs): valid loss 2.9337, acc 32.55 %, 401 s
+2026-12-11 23:11:21     step   9372 ( 12.0 epochs): valid loss 2.8385, acc 34.91 %, 459 s
+2026-12-11 23:12:18     step  10153 ( 13.0 epochs): valid loss 2.7828, acc 36.27 %, 516 s
+2026-12-11 23:13:31     step  10934 ( 14.0 epochs): valid loss 2.7173, acc 37.50 %, 589 s
+2026-12-11 23:14:41     step  11715 ( 15.0 epochs): valid loss 2.6750, acc 38.40 %, 659 s
+2026-12-11 23:15:42     step  12496 ( 16.0 epochs): valid loss 2.6232, acc 39.32 %, 720 s
+2026-12-11 23:16:41     step  13277 ( 17.0 epochs): valid loss 2.6257, acc 39.65 %, 779 s
+2026-12-11 23:17:42     step  14058 ( 18.0 epochs): valid loss 2.5989, acc 40.21 %, 840 s
+2026-12-11 23:18:51     step  14839 ( 19.0 epochs): valid loss 2.6118, acc 40.74 %, 908 s
+2026-12-11 23:20:02     step  15620 ( 20.0 epochs): valid loss 2.5955, acc 40.51 %, 980 s
+2026-12-11 23:21:23     step  16401 ( 21.0 epochs): valid loss 2.6226, acc 40.75 %, 1061 s
+2026-12-11 23:22:36     step  17182 ( 22.0 epochs): valid loss 2.6519, acc 40.67 %, 1134 s
+2026-12-11 23:23:44     step  17963 ( 23.0 epochs): valid loss 2.6356, acc 41.23 %, 1202 s
+2026-12-11 23:24:53     step  18744 ( 24.0 epochs): valid loss 2.6741, acc 40.93 %, 1271 s
+2026-12-11 23:26:03     step  19525 ( 25.0 epochs): valid loss 2.7243, acc 40.39 %, 1340 s
+2026-12-11 23:27:13     step  20306 ( 26.0 epochs): valid loss 2.7845, acc 39.80 %, 1410 s
+2026-12-11 23:28:23     step  21087 ( 27.0 epochs): valid loss 2.8282, acc 39.94 %, 1480 s
+2026-12-11 23:29:32     step  21868 ( 28.0 epochs): valid loss 2.8473, acc 40.13 %, 1550 s
+2026-12-11 23:30:42     step  22649 ( 29.0 epochs): valid loss 2.8978, acc 38.92 %, 1620 s
+2026-12-11 23:31:51     step  23430 ( 30.0 epochs): valid loss 2.8769, acc 40.02 %, 1689 s
+2026-12-11 23:33:02     step  24211 ( 31.0 epochs): valid loss 2.8739, acc 39.57 %, 1760 s
+2026-12-11 23:34:12     step  24992 ( 32.0 epochs): valid loss 2.9071, acc 39.72 %, 1830 s
+2026-12-11 23:35:23     step  25773 ( 33.0 epochs): valid loss 2.9431, acc 39.43 %, 1901 s
+2026-12-11 23:36:33     step  26554 ( 34.0 epochs): valid loss 2.9611, acc 39.40 %, 1971 s
+2026-12-11 23:37:43     step  27335 ( 35.0 epochs): valid loss 2.9653, acc 39.46 %, 2041 s
+2026-12-11 23:38:52     step  28116 ( 36.0 epochs): valid loss 2.9781, acc 38.72 %, 2110 s
+2026-12-11 23:40:02     step  28897 ( 37.0 epochs): valid loss 2.9985, acc 38.64 %, 2180 s
+2026-12-11 23:41:13     step  29678 ( 38.0 epochs): valid loss 2.9595, acc 39.50 %, 2251 s
+2026-12-11 23:42:24     step  30459 ( 39.0 epochs): valid loss 2.9771, acc 39.48 %, 2322 s
+2026-12-11 23:43:34     step  31240 ( 40.0 epochs): valid loss 3.0269, acc 39.03 %, 2392 s
+2026-12-11 23:44:44     step  32021 ( 41.0 epochs): valid loss 3.0056, acc 39.55 %, 2462 s
+2026-12-11 23:45:53     step  32802 ( 42.0 epochs): valid loss 3.0213, acc 39.18 %, 2531 s
+2026-12-11 23:47:03     step  33583 ( 43.0 epochs): valid loss 3.0316, acc 39.23 %, 2601 s
+2026-12-11 23:48:14     step  34364 ( 44.0 epochs): valid loss 3.0075, acc 39.50 %, 2672 s
+2026-12-11 23:49:30     step  35145 ( 45.0 epochs): valid loss 3.0078, acc 39.04 %, 2748 s
+2026-12-11 23:50:43     step  35926 ( 46.0 epochs): valid loss 2.9961, acc 39.90 %, 2821 s
+2026-12-11 23:51:54     step  36707 ( 47.0 epochs): valid loss 3.0096, acc 39.28 %, 2892 s
+2026-12-11 23:53:04     step  37488 ( 48.0 epochs): valid loss 3.0321, acc 39.00 %, 2962 s
+2026-12-11 23:54:15     step  38269 ( 49.0 epochs): valid loss 3.0151, acc 39.34 %, 3033 s
+2026-12-11 23:55:23     step  39050 ( 50.0 epochs): valid loss 3.0455, acc 39.05 %, 3101 s
+2026-12-11 23:56:29     step  39831 ( 51.0 epochs): valid loss 3.0336, acc 39.34 %, 3167 s
+2026-12-11 23:57:36     step  40612 ( 52.0 epochs): valid loss 3.0413, acc 39.52 %, 3234 s
+2026-12-11 23:58:44     step  41393 ( 53.0 epochs): valid loss 3.0358, acc 39.34 %, 3302 s
+2026-12-11 23:59:53     step  42174 ( 54.0 epochs): valid loss 3.0284, acc 39.50 %, 3371 s
+2026-12-12 00:01:02     step  42955 ( 55.0 epochs): valid loss 3.0276, acc 39.09 %, 3440 s
+2026-12-12 00:02:12     step  43736 ( 56.0 epochs): valid loss 3.0271, acc 39.32 %, 3509 s
+2026-12-12 00:03:21     step  44517 ( 57.0 epochs): valid loss 3.0169, acc 39.65 %, 3579 s
+2026-12-12 00:04:30     step  45298 ( 58.0 epochs): valid loss 3.0158, acc 39.62 %, 3648 s
+2026-12-12 00:05:40     step  46079 ( 59.0 epochs): valid loss 3.0222, acc 39.41 %, 3718 s
+2026-12-12 00:06:49     step  46860 ( 60.0 epochs): valid loss 3.0348, acc 39.51 %, 3787 s
+2026-12-12 00:08:00     step  47641 ( 61.0 epochs): valid loss 3.0128, acc 40.08 %, 3858 s
+2026-12-12 00:09:10     step  48422 ( 62.0 epochs): valid loss 3.0670, acc 39.25 %, 3928 s
+2026-12-12 00:10:19     step  49203 ( 63.0 epochs): valid loss 3.0461, acc 39.61 %, 3997 s
+2026-12-12 00:11:29     step  49984 ( 64.0 epochs): valid loss 3.0436, acc 39.75 %, 4067 s
+2026-12-12 00:12:39     step  50765 ( 65.0 epochs): valid loss 3.0256, acc 39.86 %, 4137 s
+2026-12-12 00:13:50     step  51546 ( 66.0 epochs): valid loss 3.0476, acc 39.90 %, 4208 s
+2026-12-12 00:15:01     step  52327 ( 67.0 epochs): valid loss 3.0377, acc 40.06 %, 4279 s
+2026-12-12 00:16:11     step  53108 ( 68.0 epochs): valid loss 3.0334, acc 39.87 %, 4349 s
+2026-12-12 00:17:20     step  53889 ( 69.0 epochs): valid loss 3.0259, acc 39.95 %, 4418 s
+2026-12-12 00:18:30     step  54670 ( 70.0 epochs): valid loss 3.0281, acc 39.70 %, 4488 s
+2026-12-12 00:19:42     step  55451 ( 71.0 epochs): valid loss 3.0077, acc 40.22 %, 4560 s
+2026-12-12 00:20:55     step  56232 ( 72.0 epochs): valid loss 3.0345, acc 40.18 %, 4633 s
+2026-12-12 00:22:06     step  57013 ( 73.0 epochs): valid loss 3.0357, acc 39.97 %, 4704 s
+2026-12-12 00:23:17     step  57794 ( 74.0 epochs): valid loss 3.0384, acc 40.21 %, 4775 s
+2026-12-12 00:24:27     step  58575 ( 75.0 epochs): valid loss 3.0278, acc 39.99 %, 4845 s
+2026-12-12 00:25:37     step  59356 ( 76.0 epochs): valid loss 3.0043, acc 40.52 %, 4915 s
+2026-12-12 00:26:48     step  60137 ( 77.0 epochs): valid loss 3.0426, acc 40.66 %, 4986 s
+2026-12-12 00:27:59     step  60918 ( 78.0 epochs): valid loss 3.0253, acc 40.64 %, 5057 s
+2026-12-12 00:29:10     step  61699 ( 79.0 epochs): valid loss 3.0297, acc 40.43 %, 5128 s
+2026-12-12 00:30:18     step  62480 ( 80.0 epochs): valid loss 3.0288, acc 40.18 %, 5196 s
+2026-12-12 00:31:25     step  63261 ( 81.0 epochs): valid loss 3.0360, acc 40.60 %, 5263 s
+2026-12-12 00:32:33     step  64042 ( 82.0 epochs): valid loss 3.0572, acc 40.45 %, 5331 s
+2026-12-12 00:33:42     step  64823 ( 83.0 epochs): valid loss 3.0623, acc 39.86 %, 5400 s
+2026-12-12 00:34:51     step  65604 ( 84.0 epochs): valid loss 3.0462, acc 40.41 %, 5469 s
+2026-12-12 00:36:01     step  66385 ( 85.0 epochs): valid loss 3.0443, acc 40.64 %, 5539 s
+2026-12-12 00:37:10     step  67166 ( 86.0 epochs): valid loss 3.0383, acc 40.83 %, 5608 s
+2026-12-12 00:38:20     step  67947 ( 87.0 epochs): valid loss 3.0399, acc 40.52 %, 5678 s
+2026-12-12 00:39:29     step  68728 ( 88.0 epochs): valid loss 3.0381, acc 40.68 %, 5747 s
+2026-12-12 00:40:39     step  69509 ( 89.0 epochs): valid loss 3.0597, acc 40.80 %, 5817 s
+2026-12-12 00:41:48     step  70290 ( 90.0 epochs): valid loss 3.0546, acc 40.25 %, 5886 s
+2026-12-12 00:42:58     step  71071 ( 91.0 epochs): valid loss 3.0406, acc 41.22 %, 5955 s
+2026-12-12 00:44:08     step  71852 ( 92.0 epochs): valid loss 3.0841, acc 40.14 %, 6026 s
+2026-12-12 00:45:18     step  72633 ( 93.0 epochs): valid loss 3.0731, acc 40.43 %, 6096 s
+2026-12-12 00:46:29     step  73414 ( 94.0 epochs): valid loss 3.0691, acc 40.72 %, 6167 s
+2026-12-12 00:47:40     step  74195 ( 95.0 epochs): valid loss 3.0973, acc 40.23 %, 6237 s
+2026-12-12 00:49:00     step  74976 ( 96.0 epochs): valid loss 3.0842, acc 40.71 %, 6318 s
+2026-12-12 00:50:20     step  75757 ( 97.0 epochs): valid loss 3.0905, acc 40.73 %, 6398 s
+2026-12-12 00:51:40     step  76538 ( 98.0 epochs): valid loss 3.0695, acc 41.35 %, 6478 s
+2026-12-12 00:53:01     step  77319 ( 99.0 epochs): valid loss 3.0670, acc 41.12 %, 6559 s
+2026-12-12 00:54:22     step  78100 (100.0 epochs): valid loss 3.1033, acc 40.84 %, 6640 s
+2026-12-12 00:55:43     step  78881 (101.0 epochs): valid loss 3.0955, acc 40.83 %, 6721 s
+2026-12-12 00:57:03     step  79662 (102.0 epochs): valid loss 3.0941, acc 40.95 %, 6801 s
+2026-12-12 00:58:23     step  80443 (103.0 epochs): valid loss 3.1147, acc 40.64 %, 6881 s
+2026-12-12 00:59:44     step  81224 (104.0 epochs): valid loss 3.1138, acc 41.19 %, 6962 s
+2026-12-12 01:01:05     step  82005 (105.0 epochs): valid loss 3.1062, acc 40.82 %, 7043 s
+2026-12-12 01:02:26     step  82786 (106.0 epochs): valid loss 3.1283, acc 40.62 %, 7124 s
+2026-12-12 01:03:47     step  83567 (107.0 epochs): valid loss 3.1364, acc 40.70 %, 7205 s
+2026-12-12 01:05:07     step  84348 (108.0 epochs): valid loss 3.1120, acc 40.81 %, 7285 s
+2026-12-12 01:06:26     step  85129 (109.0 epochs): valid loss 3.1207, acc 41.05 %, 7364 s
+2026-12-12 01:08:01     step  85910 (110.0 epochs): valid loss 3.1380, acc 41.14 %, 7459 s
+2026-12-12 01:09:37     step  86691 (111.0 epochs): valid loss 3.1438, acc 41.04 %, 7554 s
+2026-12-12 01:11:12     step  87472 (112.0 epochs): valid loss 3.1475, acc 40.85 %, 7650 s
+2026-12-12 01:12:45     step  88253 (113.0 epochs): valid loss 3.1317, acc 41.00 %, 7743 s
+2026-12-12 01:14:21     step  89034 (114.0 epochs): valid loss 3.1565, acc 40.91 %, 7839 s
+2026-12-12 01:15:56     step  89815 (115.0 epochs): valid loss 3.1749, acc 40.71 %, 7934 s
+2026-12-12 01:17:32     step  90596 (116.0 epochs): valid loss 3.1700, acc 40.64 %, 8030 s
+2026-12-12 01:19:05     step  91377 (117.0 epochs): valid loss 3.1623, acc 41.07 %, 8122 s
+2026-12-12 01:20:40     step  92158 (118.0 epochs): valid loss 3.1812, acc 40.34 %, 8218 s
+2026-12-12 01:22:16     step  92939 (119.0 epochs): valid loss 3.1664, acc 40.88 %, 8314 s
+2026-12-12 01:23:51     step  93720 (120.0 epochs): valid loss 3.1710, acc 40.92 %, 8409 s
+2026-12-12 01:25:23     step  94501 (121.0 epochs): valid loss 3.1660, acc 40.96 %, 8501 s
+2026-12-12 01:26:59     step  95282 (122.0 epochs): valid loss 3.1695, acc 40.90 %, 8597 s
+2026-12-12 01:28:34     step  96063 (123.0 epochs): valid loss 3.1836, acc 40.92 %, 8692 s
+2026-12-12 01:30:10     step  96844 (124.0 epochs): valid loss 3.1835, acc 40.68 %, 8788 s
+2026-12-12 01:31:45     step  97625 (125.0 epochs): valid loss 3.1784, acc 41.21 %, 8883 s
+2026-12-12 01:33:18     step  98406 (126.0 epochs): valid loss 3.1855, acc 40.95 %, 8975 s
+2026-12-12 01:34:53     step  99187 (127.0 epochs): valid loss 3.1863, acc 40.77 %, 9071 s
+2026-12-12 01:36:29     step  99968 (128.0 epochs): valid loss 3.1939, acc 40.76 %, 9167 s
+2026-12-12 01:38:04     step 100749 (129.0 epochs): valid loss 3.1849, acc 41.32 %, 9262 s
+2026-12-12 01:39:40     step 101530 (130.0 epochs): valid loss 3.1948, acc 40.89 %, 9358 s
+2026-12-12 01:41:13     step 102311 (131.0 epochs): valid loss 3.1973, acc 41.01 %, 9451 s
+2026-12-12 01:42:48     step 103092 (132.0 epochs): valid loss 3.2038, acc 40.80 %, 9546 s
+2026-12-12 01:44:24     step 103873 (133.0 epochs): valid loss 3.2037, acc 40.76 %, 9642 s
+2026-12-12 01:45:59     step 104654 (134.0 epochs): valid loss 3.2010, acc 41.02 %, 9737 s
+2026-12-12 01:47:35     step 105435 (135.0 epochs): valid loss 3.1920, acc 41.03 %, 9833 s
+2026-12-12 01:49:08     step 106216 (136.0 epochs): valid loss 3.1996, acc 41.20 %, 9926 s
+2026-12-12 01:50:42     step 106997 (137.0 epochs): valid loss 3.2064, acc 41.02 %, 10020 s
+2026-12-12 01:52:17     step 107778 (138.0 epochs): valid loss 3.2087, acc 40.84 %, 10115 s
+2026-12-12 01:53:51     step 108559 (139.0 epochs): valid loss 3.2069, acc 40.81 %, 10209 s
+2026-12-12 01:55:26     step 109340 (140.0 epochs): valid loss 3.2030, acc 41.03 %, 10304 s
+2026-12-12 01:57:00     step 110121 (141.0 epochs): valid loss 3.2000, acc 41.17 %, 10398 s
+2026-12-12 01:58:34     step 110902 (142.0 epochs): valid loss 3.2075, acc 40.90 %, 10492 s
+2026-12-12 02:00:09     step 111683 (143.0 epochs): valid loss 3.2048, acc 41.01 %, 10587 s
+2026-12-12 02:01:43     step 112464 (144.0 epochs): valid loss 3.2040, acc 41.06 %, 10681 s
+2026-12-12 02:03:17     step 113245 (145.0 epochs): valid loss 3.2030, acc 41.04 %, 10775 s
+2026-12-12 02:04:52     step 114026 (146.0 epochs): valid loss 3.2047, acc 40.98 %, 10870 s
+2026-12-12 02:06:27     step 114807 (147.0 epochs): valid loss 3.2059, acc 41.01 %, 10964 s
+2026-12-12 02:08:01     step 115588 (148.0 epochs): valid loss 3.2055, acc 40.97 %, 11059 s
+2026-12-12 02:09:35     step 116369 (149.0 epochs): valid loss 3.2057, acc 40.99 %, 11153 s
+2026-12-12 02:11:10     step 117150 (150.0 epochs): valid loss 3.2057, acc 40.99 %, 11247 s
+2026-12-12 02:11:10 done: best accuracy 41.35 % at epoch 98 (loss 3.0695); lowest loss 2.5955 at epoch 20 (acc 40.51 %)

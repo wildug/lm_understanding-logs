@@ -1,0 +1,437 @@
+cross: A = shk0, B = book1; parents' test losses [{'shk': 5.112910648634454, 'book': 8.686823299632353, 'joint': 6.8998669741334036}, {'shk': 10.282082457983194, 'book': 5.054152797837885, 'joint': 7.668117627910539}]
+vanilla
+   0.0: 10.282/5.054  0.1: 9.901/5.139  0.2: 9.603/5.367  0.3: 9.310/5.768  0.4: 8.785/6.424  0.5: 7.700/7.535  0.6: 6.525/8.181  0.7: 5.813/8.143  0.8: 5.357/8.110  0.9: 5.123/8.282  1.0: 5.113/8.687
+weight matching
+<home>/Masterthesis/lm_understand-logs/exp16_merge_data_needed/code/lm_paths.py:54: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return sum(torch.load(os.path.join(LM_SPLITS[d], "token_freqs.pt"), map_location="cpu").float()
+   0.0: 10.282/5.054  0.1: 9.612/5.127  0.2: 9.054/5.317  0.3: 8.513/5.584  0.4: 7.912/5.951  0.5: 7.145/6.529  0.6: 6.377/7.103  0.7: 5.761/7.427  0.8: 5.305/7.682  0.9: 5.106/8.082  1.0: 5.113/8.687
+  weight_matching_mid: written out as a network, logits differ from the merger's by at most 4.3e-06
+learned matching, seed 42
+<home>/Masterthesis/lm_understand-logs/exp16_merge_data_needed/code/lm_paths.py:54: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return sum(torch.load(os.path.join(LM_SPLITS[d], "token_freqs.pt"), map_location="cpu").float()
+    step    0: midpoint test shk 7.1450, book 6.5285, joint 6.8368
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+    step   10: midpoint test shk 7.1263, book 6.5016, joint 6.8140
+    step   20: midpoint test shk 7.0645, book 6.4229, joint 6.7437
+{'loss': 6.6029, 'grad_norm': 1.3593531847000122, 'learning_rate': 9.740259740259739e-05, 'epoch': 0.16339869281045752}
+    step   30: midpoint test shk 6.9645, book 6.3151, joint 6.6398
+    step   40: midpoint test shk 6.8388, book 6.2191, joint 6.5289
+    step   50: midpoint test shk 6.6954, book 6.1656, joint 6.4305
+{'loss': 6.3961, 'grad_norm': 0.6429339647293091, 'learning_rate': 0.00019480519480519478, 'epoch': 0.32679738562091504}
+{'eval_loss': 6.283880710601807, 'eval_runtime': 11.6717, 'eval_samples_per_second': 23.733, 'eval_steps_per_second': 2.999, 'epoch': 0.32679738562091504}
+    step   60: midpoint test shk 6.5594, book 6.1297, joint 6.3445
+    step   70: midpoint test shk 6.4416, book 6.0923, joint 6.2669
+{'loss': 6.1915, 'grad_norm': 0.3478941023349762, 'learning_rate': 0.00029220779220779215, 'epoch': 0.49019607843137253}
+    step   80: midpoint test shk 6.3178, book 6.0500, joint 6.1839
+    step   90: midpoint test shk 6.2084, book 6.0064, joint 6.1074
+    step  100: midpoint test shk 6.1317, book 5.9608, joint 6.0462
+{'loss': 6.0014, 'grad_norm': 0.5563342571258545, 'learning_rate': 0.00029981456318922, 'epoch': 0.6535947712418301}
+{'eval_loss': 5.895013332366943, 'eval_runtime': 11.7474, 'eval_samples_per_second': 23.58, 'eval_steps_per_second': 2.979, 'epoch': 0.6535947712418301}
+    step  125: midpoint test shk 5.9827, book 5.8716, joint 5.9271
+{'loss': 5.8986, 'grad_norm': 0.32582664489746094, 'learning_rate': 0.00029919290917743667, 'epoch': 0.8169934640522876}
+    step  150: midpoint test shk 5.9023, book 5.7924, joint 5.8474
+{'loss': 5.7912, 'grad_norm': 0.28280699253082275, 'learning_rate': 0.0002981354514074645, 'epoch': 0.9803921568627451}
+{'eval_loss': 5.757569313049316, 'eval_runtime': 11.8807, 'eval_samples_per_second': 23.315, 'eval_steps_per_second': 2.946, 'epoch': 0.9803921568627451}
+    step  175: midpoint test shk 5.8541, book 5.7403, joint 5.7972
+{'loss': 5.7842, 'grad_norm': 0.29507091641426086, 'learning_rate': 0.00029664527879333315, 'epoch': 1.1437908496732025}
+    step  200: midpoint test shk 5.8103, book 5.7069, joint 5.7586
+{'loss': 5.7253, 'grad_norm': 0.28714579343795776, 'learning_rate': 0.0002947267442418206, 'epoch': 1.3071895424836601}
+{'eval_loss': 5.6707258224487305, 'eval_runtime': 11.9472, 'eval_samples_per_second': 23.185, 'eval_steps_per_second': 2.93, 'epoch': 1.3071895424836601}
+    step  225: midpoint test shk 5.7784, book 5.6842, joint 5.7313
+{'loss': 5.6651, 'grad_norm': 0.2899588346481323, 'learning_rate': 0.0002923854519372837, 'epoch': 1.4705882352941178}
+    step  250: midpoint test shk 5.7504, book 5.6667, joint 5.7085
+{'loss': 5.6353, 'grad_norm': 0.24972255527973175, 'learning_rate': 0.0002896282409714123, 'epoch': 1.6339869281045751}
+{'eval_loss': 5.629598617553711, 'eval_runtime': 11.6456, 'eval_samples_per_second': 23.786, 'eval_steps_per_second': 3.005, 'epoch': 1.6339869281045751}
+    step  275: midpoint test shk 5.7376, book 5.6578, joint 5.6977
+{'loss': 5.649, 'grad_norm': 0.22379432618618011, 'learning_rate': 0.0002864631653657257, 'epoch': 1.7973856209150327}
+    step  300: midpoint test shk 5.7168, book 5.6356, joint 5.6762
+{'loss': 5.5996, 'grad_norm': 0.28201591968536377, 'learning_rate': 0.0002828994705451675, 'epoch': 1.9607843137254903}
+{'eval_loss': 5.502997875213623, 'eval_runtime': 11.5094, 'eval_samples_per_second': 24.067, 'eval_steps_per_second': 3.041, 'epoch': 1.9607843137254903}
+    step  325: midpoint test shk 5.7008, book 5.6304, joint 5.6656
+{'loss': 5.6173, 'grad_norm': 0.2876451909542084, 'learning_rate': 0.00027894756633152067, 'epoch': 2.1241830065359477}
+    step  350: midpoint test shk 5.6938, book 5.6250, joint 5.6594
+{'loss': 5.5907, 'grad_norm': 0.18744975328445435, 'learning_rate': 0.0002746189965355321, 'epoch': 2.287581699346405}
+{'eval_loss': 5.519375324249268, 'eval_runtime': 11.553, 'eval_samples_per_second': 23.977, 'eval_steps_per_second': 3.03, 'epoch': 2.287581699346405}
+    step  375: midpoint test shk 5.6786, book 5.6118, joint 5.6452
+{'loss': 5.5552, 'grad_norm': 0.2333594113588333, 'learning_rate': 0.0002699264052365691, 'epoch': 2.450980392156863}
+    step  400: midpoint test shk 5.6671, book 5.6100, joint 5.6386
+{'loss': 5.5939, 'grad_norm': 0.2713279128074646, 'learning_rate': 0.00026488349984830835, 'epoch': 2.6143790849673203}
+{'eval_loss': 5.599856853485107, 'eval_runtime': 11.3844, 'eval_samples_per_second': 24.331, 'eval_steps_per_second': 3.074, 'epoch': 2.6143790849673203}
+{'loss': 5.528, 'grad_norm': 0.24702157080173492, 'learning_rate': 0.00025950501107834526, 'epoch': 2.7777777777777777}
+    step  450: midpoint test shk 5.6548, book 5.6022, joint 5.6285
+{'loss': 5.5688, 'grad_norm': 0.1909107267856598, 'learning_rate': 0.00025380664989868405, 'epoch': 2.9411764705882355}
+{'eval_loss': 5.52803897857666, 'eval_runtime': 11.5417, 'eval_samples_per_second': 24.0, 'eval_steps_per_second': 3.032, 'epoch': 2.9411764705882355}
+{'loss': 5.5332, 'grad_norm': 0.18512225151062012, 'learning_rate': 0.000247805061652802, 'epoch': 3.104575163398693}
+    step  500: midpoint test shk 5.6443, book 5.5821, joint 5.6132
+{'loss': 5.4923, 'grad_norm': 0.20852376520633698, 'learning_rate': 0.00024151777743334316, 'epoch': 3.2679738562091503}
+{'eval_loss': 5.520076751708984, 'eval_runtime': 12.025, 'eval_samples_per_second': 23.035, 'eval_steps_per_second': 2.911, 'epoch': 3.2679738562091503}
+{'loss': 5.5525, 'grad_norm': 0.3286600112915039, 'learning_rate': 0.00023496316287247322, 'epoch': 3.431372549019608}
+    step  550: midpoint test shk 5.6296, book 5.5802, joint 5.6049
+{'loss': 5.5105, 'grad_norm': 0.19174329936504364, 'learning_rate': 0.00022816036449447964, 'epoch': 3.5947712418300655}
+{'eval_loss': 5.495327472686768, 'eval_runtime': 11.5103, 'eval_samples_per_second': 24.065, 'eval_steps_per_second': 3.041, 'epoch': 3.5947712418300655}
+{'loss': 5.5135, 'grad_norm': 0.20238655805587769, 'learning_rate': 0.00022112925378732834, 'epoch': 3.758169934640523}
+    step  600: midpoint test shk 5.6250, book 5.5758, joint 5.6004
+{'loss': 5.5436, 'grad_norm': 0.16454437375068665, 'learning_rate': 0.0002138903691565464, 'epoch': 3.9215686274509802}
+{'eval_loss': 5.499241352081299, 'eval_runtime': 12.4885, 'eval_samples_per_second': 22.18, 'eval_steps_per_second': 2.803, 'epoch': 3.9215686274509802}
+{'loss': 5.5468, 'grad_norm': 0.24062369763851166, 'learning_rate': 0.00020646485593098728, 'epoch': 4.084967320261438}
+    step  650: midpoint test shk 5.6206, book 5.5650, joint 5.5928
+{'loss': 5.557, 'grad_norm': 0.4045558273792267, 'learning_rate': 0.00019887440459572854, 'epoch': 4.248366013071895}
+{'eval_loss': 5.50712251663208, 'eval_runtime': 11.4217, 'eval_samples_per_second': 24.252, 'eval_steps_per_second': 3.064, 'epoch': 4.248366013071895}
+{'loss': 5.4794, 'grad_norm': 0.3372895419597626, 'learning_rate': 0.00019114118743252602, 'epoch': 4.411764705882353}
+    step  700: midpoint test shk 5.6104, book 5.5664, joint 5.5884
+{'loss': 5.5103, 'grad_norm': 0.19150201976299286, 'learning_rate': 0.00018328779375290392, 'epoch': 4.57516339869281}
+{'eval_loss': 5.5605788230896, 'eval_runtime': 11.5556, 'eval_samples_per_second': 23.971, 'eval_steps_per_second': 3.029, 'epoch': 4.57516339869281}
+{'loss': 5.4894, 'grad_norm': 0.2354845553636551, 'learning_rate': 0.00017533716391306942, 'epoch': 4.738562091503268}
+    step  750: midpoint test shk 5.6010, book 5.5632, joint 5.5821
+{'loss': 5.4576, 'grad_norm': 0.22631776332855225, 'learning_rate': 0.00016731252230339926, 'epoch': 4.901960784313726}
+{'eval_loss': 5.448554992675781, 'eval_runtime': 11.5841, 'eval_samples_per_second': 23.912, 'eval_steps_per_second': 3.021, 'epoch': 4.901960784313726}
+{'loss': 5.4931, 'grad_norm': 0.17857687175273895, 'learning_rate': 0.00015923730950824074, 'epoch': 5.065359477124183}
+    step  800: midpoint test shk 5.5979, book 5.5603, joint 5.5791
+{'loss': 5.4465, 'grad_norm': 0.2153570055961609, 'learning_rate': 0.00015113511383419453, 'epoch': 5.228758169934641}
+{'eval_loss': 5.543694972991943, 'eval_runtime': 12.0409, 'eval_samples_per_second': 23.005, 'eval_steps_per_second': 2.907, 'epoch': 5.228758169934641}
+{'loss': 5.5122, 'grad_norm': 0.20710766315460205, 'learning_rate': 0.00014302960240688867, 'epoch': 5.392156862745098}
+    step  850: midpoint test shk 5.5971, book 5.5551, joint 5.5761
+{'loss': 5.5245, 'grad_norm': 0.1803802102804184, 'learning_rate': 0.00013494445203751713, 'epoch': 5.555555555555555}
+{'eval_loss': 5.508528232574463, 'eval_runtime': 11.5028, 'eval_samples_per_second': 24.081, 'eval_steps_per_second': 3.043, 'epoch': 5.555555555555555}
+{'loss': 5.4898, 'grad_norm': 0.16839347779750824, 'learning_rate': 0.00012690328006108545, 'epoch': 5.718954248366013}
+    step  900: midpoint test shk 5.5927, book 5.5529, joint 5.5728
+{'loss': 5.4393, 'grad_norm': 0.18825261294841766, 'learning_rate': 0.00011892957534839108, 'epoch': 5.882352941176471}
+{'eval_loss': 5.483020305633545, 'eval_runtime': 11.5492, 'eval_samples_per_second': 23.984, 'eval_steps_per_second': 3.031, 'epoch': 5.882352941176471}
+{'loss': 5.4761, 'grad_norm': 0.23720484972000122, 'learning_rate': 0.00011104662969325746, 'epoch': 6.045751633986928}
+    step  950: midpoint test shk 5.5901, book 5.5526, joint 5.5714
+{'loss': 5.4809, 'grad_norm': 0.22201316058635712, 'learning_rate': 0.00010327746977544473, 'epoch': 6.209150326797386}
+{'eval_loss': 5.511760711669922, 'eval_runtime': 11.5078, 'eval_samples_per_second': 24.071, 'eval_steps_per_second': 3.041, 'epoch': 6.209150326797386}
+{'loss': 5.4847, 'grad_norm': 0.2523648142814636, 'learning_rate': 9.564478989797852e-05, 'epoch': 6.372549019607844}
+    step 1000: midpoint test shk 5.5852, book 5.5533, joint 5.5692
+{'loss': 5.4663, 'grad_norm': 0.17546014487743378, 'learning_rate': 8.817088569537653e-05, 'epoch': 6.5359477124183005}
+{'eval_loss': 5.452489376068115, 'eval_runtime': 11.518, 'eval_samples_per_second': 24.049, 'eval_steps_per_second': 3.039, 'epoch': 6.5359477124183005}
+{'loss': 5.4713, 'grad_norm': 0.17276395857334137, 'learning_rate': 8.08775890064158e-05, 'epoch': 6.699346405228758}
+    step 1050: midpoint test shk 5.5868, book 5.5501, joint 5.5684
+{'loss': 5.4743, 'grad_norm': 0.28977054357528687, 'learning_rate': 7.378620410168236e-05, 'epoch': 6.862745098039216}
+{'eval_loss': 5.500961780548096, 'eval_runtime': 11.5757, 'eval_samples_per_second': 23.929, 'eval_steps_per_second': 3.024, 'epoch': 6.862745098039216}
+{'loss': 5.4818, 'grad_norm': 0.2639559507369995, 'learning_rate': 6.691744545218749e-05, 'epoch': 7.026143790849673}
+    step 1100: midpoint test shk 5.5890, book 5.5474, joint 5.5682
+{'loss': 5.4688, 'grad_norm': 0.20842039585113525, 'learning_rate': 6.029137722083308e-05, 'epoch': 7.189542483660131}
+{'eval_loss': 5.487695217132568, 'eval_runtime': 12.0275, 'eval_samples_per_second': 23.031, 'eval_steps_per_second': 2.91, 'epoch': 7.189542483660131}
+{'loss': 5.4868, 'grad_norm': 0.17801415920257568, 'learning_rate': 5.392735465347607e-05, 'epoch': 7.352941176470588}
+    step 1150: midpoint test shk 5.5839, book 5.5455, joint 5.5647
+{'loss': 5.4655, 'grad_norm': 0.18245837092399597, 'learning_rate': 4.7843967540793126e-05, 'epoch': 7.516339869281046}
+{'eval_loss': 5.504065990447998, 'eval_runtime': 11.45, 'eval_samples_per_second': 24.192, 'eval_steps_per_second': 3.057, 'epoch': 7.516339869281046}
+{'loss': 5.4702, 'grad_norm': 0.26066750288009644, 'learning_rate': 4.2058985916097775e-05, 'epoch': 7.6797385620915035}
+    step 1200: midpoint test shk 5.5807, book 5.5467, joint 5.5637
+{'loss': 5.4842, 'grad_norm': 0.37876585125923157, 'learning_rate': 3.658930814773074e-05, 'epoch': 7.8431372549019605}
+{'eval_loss': 5.435381889343262, 'eval_runtime': 11.5511, 'eval_samples_per_second': 23.98, 'eval_steps_per_second': 3.03, 'epoch': 7.8431372549019605}
+{'loss': 5.4449, 'grad_norm': 0.2566392421722412, 'learning_rate': 3.145091157764918e-05, 'epoch': 8.006535947712418}
+    step 1250: midpoint test shk 5.5798, book 5.5477, joint 5.5638
+{'loss': 5.4797, 'grad_norm': 0.22776737809181213, 'learning_rate': 2.665880585040442e-05, 'epoch': 8.169934640522875}
+{'eval_loss': 5.426835536956787, 'eval_runtime': 12.9509, 'eval_samples_per_second': 21.389, 'eval_steps_per_second': 2.703, 'epoch': 8.169934640522875}
+{'loss': 5.4671, 'grad_norm': 0.28142714500427246, 'learning_rate': 2.222698906883577e-05, 'epoch': 8.333333333333334}
+    step 1300: midpoint test shk 5.5798, book 5.5469, joint 5.5633
+{'loss': 5.5066, 'grad_norm': 0.2107846885919571, 'learning_rate': 1.8168406904555016e-05, 'epoch': 8.49673202614379}
+{'eval_loss': 5.473006248474121, 'eval_runtime': 11.9167, 'eval_samples_per_second': 23.245, 'eval_steps_per_second': 2.937, 'epoch': 8.49673202614379}
+{'loss': 5.4845, 'grad_norm': 0.19709636270999908, 'learning_rate': 1.4494914782661465e-05, 'epoch': 8.660130718954248}
+    step 1350: midpoint test shk 5.5788, book 5.5464, joint 5.5626
+{'loss': 5.4799, 'grad_norm': 0.18932029604911804, 'learning_rate': 1.1217243251149866e-05, 'epoch': 8.823529411764707}
+{'eval_loss': 5.440413475036621, 'eval_runtime': 11.7874, 'eval_samples_per_second': 23.5, 'eval_steps_per_second': 2.969, 'epoch': 8.823529411764707}
+{'loss': 5.4749, 'grad_norm': 0.17121216654777527, 'learning_rate': 8.344966636168916e-06, 'epoch': 8.986928104575163}
+    step 1400: midpoint test shk 5.5791, book 5.5462, joint 5.5626
+{'loss': 5.4525, 'grad_norm': 0.17455236613750458, 'learning_rate': 5.8864750746914265e-06, 'epoch': 9.15032679738562}
+{'eval_loss': 5.459442615509033, 'eval_runtime': 11.9896, 'eval_samples_per_second': 23.103, 'eval_steps_per_second': 2.919, 'epoch': 9.15032679738562}
+{'loss': 5.46, 'grad_norm': 0.23827874660491943, 'learning_rate': 3.848950006290313e-06, 'epoch': 9.313725490196079}
+    step 1450: midpoint test shk 5.5790, book 5.5460, joint 5.5625
+{'loss': 5.4857, 'grad_norm': 0.17892678081989288, 'learning_rate': 2.2383431956111698e-06, 'epoch': 9.477124183006536}
+{'eval_loss': 5.510619640350342, 'eval_runtime': 11.6416, 'eval_samples_per_second': 23.794, 'eval_steps_per_second': 3.006, 'epoch': 9.477124183006536}
+{'loss': 5.4527, 'grad_norm': 0.20423924922943115, 'learning_rate': 1.059359346818045e-06, 'epoch': 9.640522875816993}
+    step 1500: midpoint test shk 5.5789, book 5.5460, joint 5.5625
+{'loss': 5.4727, 'grad_norm': 0.2210628092288971, 'learning_rate': 3.154423607972911e-07, 'epoch': 9.803921568627452}
+{'eval_loss': 5.485898494720459, 'eval_runtime': 11.3901, 'eval_samples_per_second': 24.319, 'eval_steps_per_second': 3.073, 'epoch': 9.803921568627452}
+{'loss': 5.4951, 'grad_norm': 0.3341139256954193, 'learning_rate': 8.765275262778703e-09, 'epoch': 9.967320261437909}
+    step 1530: midpoint test shk 5.5789, book 5.5460, joint 5.5625
+{'train_runtime': 2019.0481, 'train_samples_per_second': 24.249, 'train_steps_per_second': 0.758, 'train_loss': 5.579085565704146, 'epoch': 10.0}
+  kept the alignment of step 1250 of 1530 (validation loss 5.4268); 1.311 s per step
+   0.0: 10.282/5.054  0.1: 9.597/5.067  0.2: 8.530/5.114  0.3: 7.072/5.196  0.4: 6.062/5.328  0.5: 5.580/5.548  0.6: 5.298/5.905  0.7: 5.147/6.515  0.8: 5.066/7.290  0.9: 5.055/8.023  1.0: 5.113/8.687
+  learned_matching_mid: written out as a network, logits differ from the merger's by at most 3.8e-06
+learned matching, seed 43
+<home>/Masterthesis/lm_understand-logs/exp16_merge_data_needed/code/lm_paths.py:54: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return sum(torch.load(os.path.join(LM_SPLITS[d], "token_freqs.pt"), map_location="cpu").float()
+    step    0: midpoint test shk 7.1349, book 6.5277, joint 6.8313
+    step   10: midpoint test shk 7.1163, book 6.4998, joint 6.8080
+    step   20: midpoint test shk 7.0539, book 6.4182, joint 6.7360
+{'loss': 6.5564, 'grad_norm': 1.1933783292770386, 'learning_rate': 9.740259740259739e-05, 'epoch': 0.16339869281045752}
+    step   30: midpoint test shk 6.9542, book 6.3084, joint 6.6313
+    step   40: midpoint test shk 6.8216, book 6.2234, joint 6.5225
+    step   50: midpoint test shk 6.6827, book 6.1696, joint 6.4262
+{'loss': 6.3723, 'grad_norm': 1.129343032836914, 'learning_rate': 0.00019480519480519478, 'epoch': 0.32679738562091504}
+{'eval_loss': 6.330323219299316, 'eval_runtime': 11.7453, 'eval_samples_per_second': 23.584, 'eval_steps_per_second': 2.98, 'epoch': 0.32679738562091504}
+    step   60: midpoint test shk 6.5506, book 6.1308, joint 6.3407
+    step   70: midpoint test shk 6.4155, book 6.1012, joint 6.2583
+{'loss': 6.1544, 'grad_norm': 0.531498908996582, 'learning_rate': 0.00029220779220779215, 'epoch': 0.49019607843137253}
+    step   80: midpoint test shk 6.2937, book 6.0650, joint 6.1794
+    step   90: midpoint test shk 6.1925, book 6.0208, joint 6.1067
+    step  100: midpoint test shk 6.1170, book 5.9757, joint 6.0464
+{'loss': 6.0437, 'grad_norm': 0.3540547788143158, 'learning_rate': 0.00029981456318922, 'epoch': 0.6535947712418301}
+{'eval_loss': 6.0675740242004395, 'eval_runtime': 11.4995, 'eval_samples_per_second': 24.088, 'eval_steps_per_second': 3.044, 'epoch': 0.6535947712418301}
+    step  125: midpoint test shk 5.9861, book 5.8654, joint 5.9258
+{'loss': 5.9127, 'grad_norm': 0.3405754268169403, 'learning_rate': 0.00029919290917743667, 'epoch': 0.8169934640522876}
+    step  150: midpoint test shk 5.9144, book 5.7765, joint 5.8455
+{'loss': 5.7903, 'grad_norm': 0.2709612548351288, 'learning_rate': 0.0002981354514074645, 'epoch': 0.9803921568627451}
+{'eval_loss': 5.766778945922852, 'eval_runtime': 11.3438, 'eval_samples_per_second': 24.419, 'eval_steps_per_second': 3.085, 'epoch': 0.9803921568627451}
+    step  175: midpoint test shk 5.8499, book 5.7378, joint 5.7939
+{'loss': 5.7621, 'grad_norm': 0.3155318796634674, 'learning_rate': 0.00029664527879333315, 'epoch': 1.1437908496732025}
+    step  200: midpoint test shk 5.8128, book 5.7049, joint 5.7588
+{'loss': 5.7144, 'grad_norm': 0.3497190475463867, 'learning_rate': 0.0002947267442418206, 'epoch': 1.3071895424836601}
+{'eval_loss': 5.776759147644043, 'eval_runtime': 11.5224, 'eval_samples_per_second': 24.04, 'eval_steps_per_second': 3.038, 'epoch': 1.3071895424836601}
+    step  225: midpoint test shk 5.7690, book 5.6874, joint 5.7282
+{'loss': 5.6859, 'grad_norm': 0.38894540071487427, 'learning_rate': 0.0002923854519372837, 'epoch': 1.4705882352941178}
+    step  250: midpoint test shk 5.7464, book 5.6662, joint 5.7063
+{'loss': 5.658, 'grad_norm': 0.25527939200401306, 'learning_rate': 0.0002896282409714123, 'epoch': 1.6339869281045751}
+{'eval_loss': 5.583226203918457, 'eval_runtime': 11.4595, 'eval_samples_per_second': 24.172, 'eval_steps_per_second': 3.054, 'epoch': 1.6339869281045751}
+    step  275: midpoint test shk 5.7366, book 5.6547, joint 5.6957
+{'loss': 5.6116, 'grad_norm': 0.2403102070093155, 'learning_rate': 0.0002864631653657257, 'epoch': 1.7973856209150327}
+    step  300: midpoint test shk 5.7131, book 5.6375, joint 5.6753
+{'loss': 5.6264, 'grad_norm': 0.2514701783657074, 'learning_rate': 0.0002828994705451675, 'epoch': 1.9607843137254903}
+{'eval_loss': 5.66576623916626, 'eval_runtime': 11.4206, 'eval_samples_per_second': 24.254, 'eval_steps_per_second': 3.065, 'epoch': 1.9607843137254903}
+    step  325: midpoint test shk 5.6951, book 5.6334, joint 5.6643
+{'loss': 5.6014, 'grad_norm': 0.24329379200935364, 'learning_rate': 0.00027894756633152067, 'epoch': 2.1241830065359477}
+    step  350: midpoint test shk 5.6919, book 5.6221, joint 5.6570
+{'loss': 5.5804, 'grad_norm': 0.4806743562221527, 'learning_rate': 0.0002746189965355321, 'epoch': 2.287581699346405}
+{'eval_loss': 5.528008937835693, 'eval_runtime': 11.3689, 'eval_samples_per_second': 24.365, 'eval_steps_per_second': 3.079, 'epoch': 2.287581699346405}
+    step  375: midpoint test shk 5.6776, book 5.6129, joint 5.6452
+{'loss': 5.571, 'grad_norm': 0.2213425487279892, 'learning_rate': 0.0002699264052365691, 'epoch': 2.450980392156863}
+    step  400: midpoint test shk 5.6698, book 5.6082, joint 5.6390
+{'loss': 5.5389, 'grad_norm': 0.29573768377304077, 'learning_rate': 0.00026488349984830835, 'epoch': 2.6143790849673203}
+{'eval_loss': 5.561724662780762, 'eval_runtime': 11.4888, 'eval_samples_per_second': 24.11, 'eval_steps_per_second': 3.046, 'epoch': 2.6143790849673203}
+{'loss': 5.5547, 'grad_norm': 0.461993932723999, 'learning_rate': 0.00025950501107834526, 'epoch': 2.7777777777777777}
+    step  450: midpoint test shk 5.6511, book 5.5995, joint 5.6253
+{'loss': 5.5817, 'grad_norm': 0.21609340608119965, 'learning_rate': 0.00025380664989868405, 'epoch': 2.9411764705882355}
+{'eval_loss': 5.4982099533081055, 'eval_runtime': 11.9246, 'eval_samples_per_second': 23.229, 'eval_steps_per_second': 2.935, 'epoch': 2.9411764705882355}
+{'loss': 5.5519, 'grad_norm': 0.1976398229598999, 'learning_rate': 0.000247805061652802, 'epoch': 3.104575163398693}
+    step  500: midpoint test shk 5.6467, book 5.5844, joint 5.6156
+{'loss': 5.5677, 'grad_norm': 0.1950521171092987, 'learning_rate': 0.00024151777743334316, 'epoch': 3.2679738562091503}
+{'eval_loss': 5.5404558181762695, 'eval_runtime': 11.434, 'eval_samples_per_second': 24.226, 'eval_steps_per_second': 3.061, 'epoch': 3.2679738562091503}
+{'loss': 5.4905, 'grad_norm': 0.17928610742092133, 'learning_rate': 0.00023496316287247322, 'epoch': 3.431372549019608}
+    step  550: midpoint test shk 5.6322, book 5.5792, joint 5.6057
+{'loss': 5.5346, 'grad_norm': 0.36982402205467224, 'learning_rate': 0.00022816036449447964, 'epoch': 3.5947712418300655}
+{'eval_loss': 5.490568161010742, 'eval_runtime': 11.5359, 'eval_samples_per_second': 24.012, 'eval_steps_per_second': 3.034, 'epoch': 3.5947712418300655}
+{'loss': 5.5167, 'grad_norm': 0.23050159215927124, 'learning_rate': 0.00022112925378732834, 'epoch': 3.758169934640523}
+    step  600: midpoint test shk 5.6203, book 5.5773, joint 5.5988
+{'loss': 5.5003, 'grad_norm': 0.4272966980934143, 'learning_rate': 0.0002138903691565464, 'epoch': 3.9215686274509802}
+{'eval_loss': 5.469885349273682, 'eval_runtime': 11.4212, 'eval_samples_per_second': 24.253, 'eval_steps_per_second': 3.064, 'epoch': 3.9215686274509802}
+{'loss': 5.5183, 'grad_norm': 0.3779432773590088, 'learning_rate': 0.00020646485593098728, 'epoch': 4.084967320261438}
+    step  650: midpoint test shk 5.6107, book 5.5711, joint 5.5909
+{'loss': 5.4843, 'grad_norm': 0.18964265286922455, 'learning_rate': 0.00019887440459572854, 'epoch': 4.248366013071895}
+{'eval_loss': 5.501490592956543, 'eval_runtime': 11.494, 'eval_samples_per_second': 24.1, 'eval_steps_per_second': 3.045, 'epoch': 4.248366013071895}
+{'loss': 5.5269, 'grad_norm': 0.18343061208724976, 'learning_rate': 0.00019114118743252602, 'epoch': 4.411764705882353}
+    step  700: midpoint test shk 5.6079, book 5.5640, joint 5.5860
+{'loss': 5.5202, 'grad_norm': 0.2426169514656067, 'learning_rate': 0.00018328779375290392, 'epoch': 4.57516339869281}
+{'eval_loss': 5.483133316040039, 'eval_runtime': 11.4816, 'eval_samples_per_second': 24.126, 'eval_steps_per_second': 3.048, 'epoch': 4.57516339869281}
+{'loss': 5.5096, 'grad_norm': 0.1734733283519745, 'learning_rate': 0.00017533716391306942, 'epoch': 4.738562091503268}
+    step  750: midpoint test shk 5.6008, book 5.5646, joint 5.5827
+{'loss': 5.4492, 'grad_norm': 0.19510218501091003, 'learning_rate': 0.00016731252230339926, 'epoch': 4.901960784313726}
+{'eval_loss': 5.481237411499023, 'eval_runtime': 11.8727, 'eval_samples_per_second': 23.331, 'eval_steps_per_second': 2.948, 'epoch': 4.901960784313726}
+{'loss': 5.4981, 'grad_norm': 0.3166070878505707, 'learning_rate': 0.00015923730950824074, 'epoch': 5.065359477124183}
+    step  800: midpoint test shk 5.6012, book 5.5564, joint 5.5788
+{'loss': 5.4746, 'grad_norm': 0.17913322150707245, 'learning_rate': 0.00015113511383419453, 'epoch': 5.228758169934641}
+{'eval_loss': 5.5010199546813965, 'eval_runtime': 11.744, 'eval_samples_per_second': 23.587, 'eval_steps_per_second': 2.98, 'epoch': 5.228758169934641}
+{'loss': 5.4703, 'grad_norm': 0.3584820032119751, 'learning_rate': 0.00014302960240688867, 'epoch': 5.392156862745098}
+    step  850: midpoint test shk 5.5941, book 5.5607, joint 5.5774
+{'loss': 5.5113, 'grad_norm': 0.21984271705150604, 'learning_rate': 0.00013494445203751713, 'epoch': 5.555555555555555}
+{'eval_loss': 5.445767402648926, 'eval_runtime': 11.4913, 'eval_samples_per_second': 24.105, 'eval_steps_per_second': 3.046, 'epoch': 5.555555555555555}
+{'loss': 5.4732, 'grad_norm': 0.21979200839996338, 'learning_rate': 0.00012690328006108545, 'epoch': 5.718954248366013}
+    step  900: midpoint test shk 5.5921, book 5.5549, joint 5.5735
+{'loss': 5.503, 'grad_norm': 0.18337851762771606, 'learning_rate': 0.00011892957534839108, 'epoch': 5.882352941176471}
+{'eval_loss': 5.428879261016846, 'eval_runtime': 11.5862, 'eval_samples_per_second': 23.908, 'eval_steps_per_second': 3.021, 'epoch': 5.882352941176471}
+{'loss': 5.5053, 'grad_norm': 0.3710082173347473, 'learning_rate': 0.00011104662969325746, 'epoch': 6.045751633986928}
+    step  950: midpoint test shk 5.5950, book 5.5513, joint 5.5731
+{'loss': 5.4896, 'grad_norm': 0.33621007204055786, 'learning_rate': 0.00010327746977544473, 'epoch': 6.209150326797386}
+{'eval_loss': 5.489748001098633, 'eval_runtime': 12.015, 'eval_samples_per_second': 23.054, 'eval_steps_per_second': 2.913, 'epoch': 6.209150326797386}
+{'loss': 5.4572, 'grad_norm': 0.18332475423812866, 'learning_rate': 9.564478989797852e-05, 'epoch': 6.372549019607844}
+    step 1000: midpoint test shk 5.5862, book 5.5505, joint 5.5684
+{'loss': 5.4647, 'grad_norm': 0.2262943983078003, 'learning_rate': 8.817088569537653e-05, 'epoch': 6.5359477124183005}
+{'eval_loss': 5.4702582359313965, 'eval_runtime': 12.0111, 'eval_samples_per_second': 23.062, 'eval_steps_per_second': 2.914, 'epoch': 6.5359477124183005}
+{'loss': 5.4808, 'grad_norm': 0.26016366481781006, 'learning_rate': 8.08775890064158e-05, 'epoch': 6.699346405228758}
+    step 1050: midpoint test shk 5.5838, book 5.5503, joint 5.5670
+{'loss': 5.4804, 'grad_norm': 0.19467799365520477, 'learning_rate': 7.378620410168236e-05, 'epoch': 6.862745098039216}
+{'eval_loss': 5.540064334869385, 'eval_runtime': 11.5081, 'eval_samples_per_second': 24.07, 'eval_steps_per_second': 3.041, 'epoch': 6.862745098039216}
+{'loss': 5.4679, 'grad_norm': 0.1928442418575287, 'learning_rate': 6.691744545218749e-05, 'epoch': 7.026143790849673}
+    step 1100: midpoint test shk 5.5822, book 5.5510, joint 5.5666
+{'loss': 5.5054, 'grad_norm': 0.2764182388782501, 'learning_rate': 6.029137722083308e-05, 'epoch': 7.189542483660131}
+{'eval_loss': 5.491494655609131, 'eval_runtime': 12.0026, 'eval_samples_per_second': 23.078, 'eval_steps_per_second': 2.916, 'epoch': 7.189542483660131}
+{'loss': 5.4583, 'grad_norm': 0.17700737714767456, 'learning_rate': 5.392735465347607e-05, 'epoch': 7.352941176470588}
+    step 1150: midpoint test shk 5.5811, book 5.5483, joint 5.5647
+{'loss': 5.481, 'grad_norm': 0.1796068400144577, 'learning_rate': 4.7843967540793126e-05, 'epoch': 7.516339869281046}
+{'eval_loss': 5.457862854003906, 'eval_runtime': 11.4152, 'eval_samples_per_second': 24.266, 'eval_steps_per_second': 3.066, 'epoch': 7.516339869281046}
+{'loss': 5.4803, 'grad_norm': 0.24659618735313416, 'learning_rate': 4.2058985916097775e-05, 'epoch': 7.6797385620915035}
+    step 1200: midpoint test shk 5.5799, book 5.5478, joint 5.5638
+{'loss': 5.459, 'grad_norm': 0.18397356569766998, 'learning_rate': 3.658930814773074e-05, 'epoch': 7.8431372549019605}
+{'eval_loss': 5.4374189376831055, 'eval_runtime': 11.4575, 'eval_samples_per_second': 24.176, 'eval_steps_per_second': 3.055, 'epoch': 7.8431372549019605}
+{'loss': 5.4736, 'grad_norm': 0.201583132147789, 'learning_rate': 3.145091157764918e-05, 'epoch': 8.006535947712418}
+    step 1250: midpoint test shk 5.5798, book 5.5470, joint 5.5634
+{'loss': 5.472, 'grad_norm': 0.25541073083877563, 'learning_rate': 2.665880585040442e-05, 'epoch': 8.169934640522875}
+{'eval_loss': 5.4661641120910645, 'eval_runtime': 11.6305, 'eval_samples_per_second': 23.817, 'eval_steps_per_second': 3.009, 'epoch': 8.169934640522875}
+{'loss': 5.4679, 'grad_norm': 0.2270990014076233, 'learning_rate': 2.222698906883577e-05, 'epoch': 8.333333333333334}
+    step 1300: midpoint test shk 5.5802, book 5.5463, joint 5.5633
+{'loss': 5.4529, 'grad_norm': 0.1865498125553131, 'learning_rate': 1.8168406904555016e-05, 'epoch': 8.49673202614379}
+{'eval_loss': 5.472420692443848, 'eval_runtime': 11.6267, 'eval_samples_per_second': 23.825, 'eval_steps_per_second': 3.01, 'epoch': 8.49673202614379}
+{'loss': 5.4658, 'grad_norm': 0.1949460804462433, 'learning_rate': 1.4494914782661465e-05, 'epoch': 8.660130718954248}
+    step 1350: midpoint test shk 5.5797, book 5.5464, joint 5.5631
+{'loss': 5.4873, 'grad_norm': 0.36083295941352844, 'learning_rate': 1.1217243251149866e-05, 'epoch': 8.823529411764707}
+{'eval_loss': 5.5215229988098145, 'eval_runtime': 12.0427, 'eval_samples_per_second': 23.002, 'eval_steps_per_second': 2.906, 'epoch': 8.823529411764707}
+{'loss': 5.4951, 'grad_norm': 0.23389489948749542, 'learning_rate': 8.344966636168916e-06, 'epoch': 8.986928104575163}
+    step 1400: midpoint test shk 5.5794, book 5.5462, joint 5.5628
+{'loss': 5.4507, 'grad_norm': 0.24447691440582275, 'learning_rate': 5.8864750746914265e-06, 'epoch': 9.15032679738562}
+{'eval_loss': 5.455911159515381, 'eval_runtime': 11.4963, 'eval_samples_per_second': 24.095, 'eval_steps_per_second': 3.044, 'epoch': 9.15032679738562}
+{'loss': 5.4833, 'grad_norm': 0.29552334547042847, 'learning_rate': 3.848950006290313e-06, 'epoch': 9.313725490196079}
+    step 1450: midpoint test shk 5.5794, book 5.5461, joint 5.5627
+{'loss': 5.4565, 'grad_norm': 0.19777138531208038, 'learning_rate': 2.2383431956111698e-06, 'epoch': 9.477124183006536}
+{'eval_loss': 5.5182366371154785, 'eval_runtime': 11.5734, 'eval_samples_per_second': 23.934, 'eval_steps_per_second': 3.024, 'epoch': 9.477124183006536}
+{'loss': 5.4671, 'grad_norm': 0.27779892086982727, 'learning_rate': 1.059359346818045e-06, 'epoch': 9.640522875816993}
+    step 1500: midpoint test shk 5.5793, book 5.5460, joint 5.5627
+{'loss': 5.4646, 'grad_norm': 0.16914620995521545, 'learning_rate': 3.154423607972911e-07, 'epoch': 9.803921568627452}
+{'eval_loss': 5.449376583099365, 'eval_runtime': 11.4705, 'eval_samples_per_second': 24.149, 'eval_steps_per_second': 3.051, 'epoch': 9.803921568627452}
+{'loss': 5.4774, 'grad_norm': 0.269375741481781, 'learning_rate': 8.765275262778703e-09, 'epoch': 9.967320261437909}
+    step 1530: midpoint test shk 5.5793, book 5.5460, joint 5.5626
+{'train_runtime': 2004.387, 'train_samples_per_second': 24.426, 'train_steps_per_second': 0.763, 'train_loss': 5.577537428164015, 'epoch': 10.0}
+  kept the alignment of step 900 of 1530 (validation loss 5.4289); 1.303 s per step
+learned matching, seed 44
+<home>/Masterthesis/lm_understand-logs/exp16_merge_data_needed/code/lm_paths.py:54: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return sum(torch.load(os.path.join(LM_SPLITS[d], "token_freqs.pt"), map_location="cpu").float()
+    step    0: midpoint test shk 7.1422, book 6.5244, joint 6.8333
+    step   10: midpoint test shk 7.1239, book 6.4988, joint 6.8113
+    step   20: midpoint test shk 7.0613, book 6.4213, joint 6.7413
+{'loss': 6.5818, 'grad_norm': 1.202394723892212, 'learning_rate': 9.740259740259739e-05, 'epoch': 0.16339869281045752}
+    step   30: midpoint test shk 6.9580, book 6.3191, joint 6.6385
+    step   40: midpoint test shk 6.8222, book 6.2288, joint 6.5255
+    step   50: midpoint test shk 6.6799, book 6.1673, joint 6.4236
+{'loss': 6.3811, 'grad_norm': 0.6130045056343079, 'learning_rate': 0.00019480519480519478, 'epoch': 0.32679738562091504}
+{'eval_loss': 6.297123908996582, 'eval_runtime': 11.5269, 'eval_samples_per_second': 24.031, 'eval_steps_per_second': 3.036, 'epoch': 0.32679738562091504}
+    step   60: midpoint test shk 6.5400, book 6.1308, joint 6.3354
+    step   70: midpoint test shk 6.4063, book 6.1000, joint 6.2532
+{'loss': 6.1515, 'grad_norm': 0.3434705138206482, 'learning_rate': 0.00029220779220779215, 'epoch': 0.49019607843137253}
+    step   80: midpoint test shk 6.2871, book 6.0603, joint 6.1737
+    step   90: midpoint test shk 6.1880, book 6.0117, joint 6.0999
+    step  100: midpoint test shk 6.1114, book 5.9637, joint 6.0376
+{'loss': 6.0056, 'grad_norm': 0.34942826628685, 'learning_rate': 0.00029981456318922, 'epoch': 0.6535947712418301}
+{'eval_loss': 5.978030681610107, 'eval_runtime': 11.8448, 'eval_samples_per_second': 23.386, 'eval_steps_per_second': 2.955, 'epoch': 0.6535947712418301}
+    step  125: midpoint test shk 5.9945, book 5.8541, joint 5.9243
+{'loss': 5.884, 'grad_norm': 0.35611438751220703, 'learning_rate': 0.00029919290917743667, 'epoch': 0.8169934640522876}
+    step  150: midpoint test shk 5.9009, book 5.7903, joint 5.8456
+{'loss': 5.8404, 'grad_norm': 0.2846486270427704, 'learning_rate': 0.0002981354514074645, 'epoch': 0.9803921568627451}
+{'eval_loss': 5.765731334686279, 'eval_runtime': 11.9289, 'eval_samples_per_second': 23.221, 'eval_steps_per_second': 2.934, 'epoch': 0.9803921568627451}
+    step  175: midpoint test shk 5.8488, book 5.7356, joint 5.7922
+{'loss': 5.7204, 'grad_norm': 0.2760312259197235, 'learning_rate': 0.00029664527879333315, 'epoch': 1.1437908496732025}
+    step  200: midpoint test shk 5.8024, book 5.7046, joint 5.7535
+{'loss': 5.7155, 'grad_norm': 0.27722659707069397, 'learning_rate': 0.0002947267442418206, 'epoch': 1.3071895424836601}
+{'eval_loss': 5.694535732269287, 'eval_runtime': 12.0073, 'eval_samples_per_second': 23.069, 'eval_steps_per_second': 2.915, 'epoch': 1.3071895424836601}
+    step  225: midpoint test shk 5.7722, book 5.6846, joint 5.7284
+{'loss': 5.698, 'grad_norm': 0.21626226603984833, 'learning_rate': 0.0002923854519372837, 'epoch': 1.4705882352941178}
+    step  250: midpoint test shk 5.7452, book 5.6679, joint 5.7066
+{'loss': 5.6267, 'grad_norm': 0.28030234575271606, 'learning_rate': 0.0002896282409714123, 'epoch': 1.6339869281045751}
+{'eval_loss': 5.567221641540527, 'eval_runtime': 11.8979, 'eval_samples_per_second': 23.281, 'eval_steps_per_second': 2.942, 'epoch': 1.6339869281045751}
+    step  275: midpoint test shk 5.7301, book 5.6480, joint 5.6890
+{'loss': 5.6236, 'grad_norm': 0.37305471301078796, 'learning_rate': 0.0002864631653657257, 'epoch': 1.7973856209150327}
+    step  300: midpoint test shk 5.7153, book 5.6372, joint 5.6762
+{'loss': 5.601, 'grad_norm': 0.29040277004241943, 'learning_rate': 0.0002828994705451675, 'epoch': 1.9607843137254903}
+{'eval_loss': 5.567132949829102, 'eval_runtime': 11.9903, 'eval_samples_per_second': 23.102, 'eval_steps_per_second': 2.919, 'epoch': 1.9607843137254903}
+    step  325: midpoint test shk 5.7099, book 5.6261, joint 5.6680
+{'loss': 5.6208, 'grad_norm': 0.29433193802833557, 'learning_rate': 0.00027894756633152067, 'epoch': 2.1241830065359477}
+    step  350: midpoint test shk 5.6971, book 5.6119, joint 5.6545
+{'loss': 5.5953, 'grad_norm': 0.2142685353755951, 'learning_rate': 0.0002746189965355321, 'epoch': 2.287581699346405}
+{'eval_loss': 5.534974575042725, 'eval_runtime': 11.9655, 'eval_samples_per_second': 23.15, 'eval_steps_per_second': 2.925, 'epoch': 2.287581699346405}
+    step  375: midpoint test shk 5.6765, book 5.6141, joint 5.6453
+{'loss': 5.572, 'grad_norm': 0.2699955701828003, 'learning_rate': 0.0002699264052365691, 'epoch': 2.450980392156863}
+    step  400: midpoint test shk 5.6713, book 5.6060, joint 5.6386
+{'loss': 5.5778, 'grad_norm': 0.23294831812381744, 'learning_rate': 0.00026488349984830835, 'epoch': 2.6143790849673203}
+{'eval_loss': 5.552941799163818, 'eval_runtime': 11.9407, 'eval_samples_per_second': 23.198, 'eval_steps_per_second': 2.931, 'epoch': 2.6143790849673203}
+{'loss': 5.5681, 'grad_norm': 0.33816367387771606, 'learning_rate': 0.00025950501107834526, 'epoch': 2.7777777777777777}
+    step  450: midpoint test shk 5.6477, book 5.6012, joint 5.6245
+{'loss': 5.5425, 'grad_norm': 0.23200790584087372, 'learning_rate': 0.00025380664989868405, 'epoch': 2.9411764705882355}
+{'eval_loss': 5.500642776489258, 'eval_runtime': 11.4638, 'eval_samples_per_second': 24.163, 'eval_steps_per_second': 3.053, 'epoch': 2.9411764705882355}
+{'loss': 5.5037, 'grad_norm': 0.22204600274562836, 'learning_rate': 0.000247805061652802, 'epoch': 3.104575163398693}
+    step  500: midpoint test shk 5.6384, book 5.5919, joint 5.6151
+{'loss': 5.508, 'grad_norm': 0.5025501847267151, 'learning_rate': 0.00024151777743334316, 'epoch': 3.2679738562091503}
+{'eval_loss': 5.448991775512695, 'eval_runtime': 11.5997, 'eval_samples_per_second': 23.88, 'eval_steps_per_second': 3.017, 'epoch': 3.2679738562091503}
+{'loss': 5.5619, 'grad_norm': 0.22705133259296417, 'learning_rate': 0.00023496316287247322, 'epoch': 3.431372549019608}
+    step  550: midpoint test shk 5.6320, book 5.5808, joint 5.6064
+{'loss': 5.5513, 'grad_norm': 0.2637048065662384, 'learning_rate': 0.00022816036449447964, 'epoch': 3.5947712418300655}
+{'eval_loss': 5.457304000854492, 'eval_runtime': 11.5219, 'eval_samples_per_second': 24.041, 'eval_steps_per_second': 3.038, 'epoch': 3.5947712418300655}
+{'loss': 5.4978, 'grad_norm': 0.19280770421028137, 'learning_rate': 0.00022112925378732834, 'epoch': 3.758169934640523}
+    step  600: midpoint test shk 5.6177, book 5.5761, joint 5.5969
+{'loss': 5.507, 'grad_norm': 0.4080190062522888, 'learning_rate': 0.0002138903691565464, 'epoch': 3.9215686274509802}
+{'eval_loss': 5.526967525482178, 'eval_runtime': 11.4081, 'eval_samples_per_second': 24.281, 'eval_steps_per_second': 3.068, 'epoch': 3.9215686274509802}
+{'loss': 5.4855, 'grad_norm': 0.23624707758426666, 'learning_rate': 0.00020646485593098728, 'epoch': 4.084967320261438}
+    step  650: midpoint test shk 5.6121, book 5.5683, joint 5.5902
+{'loss': 5.503, 'grad_norm': 0.2553137242794037, 'learning_rate': 0.00019887440459572854, 'epoch': 4.248366013071895}
+{'eval_loss': 5.487045764923096, 'eval_runtime': 11.5543, 'eval_samples_per_second': 23.974, 'eval_steps_per_second': 3.029, 'epoch': 4.248366013071895}
+{'loss': 5.5049, 'grad_norm': 0.27429088950157166, 'learning_rate': 0.00019114118743252602, 'epoch': 4.411764705882353}
+    step  700: midpoint test shk 5.6072, book 5.5726, joint 5.5899
+{'loss': 5.518, 'grad_norm': 0.21899642050266266, 'learning_rate': 0.00018328779375290392, 'epoch': 4.57516339869281}
+{'eval_loss': 5.47415018081665, 'eval_runtime': 11.9899, 'eval_samples_per_second': 23.103, 'eval_steps_per_second': 2.919, 'epoch': 4.57516339869281}
+{'loss': 5.5, 'grad_norm': 0.19097784161567688, 'learning_rate': 0.00017533716391306942, 'epoch': 4.738562091503268}
+    step  750: midpoint test shk 5.6042, book 5.5651, joint 5.5846
+{'loss': 5.5063, 'grad_norm': 0.22218264639377594, 'learning_rate': 0.00016731252230339926, 'epoch': 4.901960784313726}
+{'eval_loss': 5.476816177368164, 'eval_runtime': 13.5456, 'eval_samples_per_second': 20.449, 'eval_steps_per_second': 2.584, 'epoch': 4.901960784313726}
+{'loss': 5.5098, 'grad_norm': 0.22972479462623596, 'learning_rate': 0.00015923730950824074, 'epoch': 5.065359477124183}
+    step  800: midpoint test shk 5.6051, book 5.5570, joint 5.5810
+{'loss': 5.4927, 'grad_norm': 0.34440597891807556, 'learning_rate': 0.00015113511383419453, 'epoch': 5.228758169934641}
+{'eval_loss': 5.488389015197754, 'eval_runtime': 13.5601, 'eval_samples_per_second': 20.428, 'eval_steps_per_second': 2.581, 'epoch': 5.228758169934641}
+{'loss': 5.5026, 'grad_norm': 0.264595627784729, 'learning_rate': 0.00014302960240688867, 'epoch': 5.392156862745098}
+    step  850: midpoint test shk 5.5951, book 5.5581, joint 5.5766
+{'loss': 5.463, 'grad_norm': 0.20900467038154602, 'learning_rate': 0.00013494445203751713, 'epoch': 5.555555555555555}
+{'eval_loss': 5.479953289031982, 'eval_runtime': 13.5517, 'eval_samples_per_second': 20.44, 'eval_steps_per_second': 2.583, 'epoch': 5.555555555555555}
+{'loss': 5.4853, 'grad_norm': 0.2598850727081299, 'learning_rate': 0.00012690328006108545, 'epoch': 5.718954248366013}
+    step  900: midpoint test shk 5.5894, book 5.5551, joint 5.5722
+{'loss': 5.4748, 'grad_norm': 0.2620390057563782, 'learning_rate': 0.00011892957534839108, 'epoch': 5.882352941176471}
+{'eval_loss': 5.521337509155273, 'eval_runtime': 13.4865, 'eval_samples_per_second': 20.539, 'eval_steps_per_second': 2.595, 'epoch': 5.882352941176471}
+{'loss': 5.4973, 'grad_norm': 0.188580721616745, 'learning_rate': 0.00011104662969325746, 'epoch': 6.045751633986928}
+    step  950: midpoint test shk 5.5877, book 5.5572, joint 5.5725
+{'loss': 5.504, 'grad_norm': 0.25325044989585876, 'learning_rate': 0.00010327746977544473, 'epoch': 6.209150326797386}
+{'eval_loss': 5.555499076843262, 'eval_runtime': 13.5354, 'eval_samples_per_second': 20.465, 'eval_steps_per_second': 2.586, 'epoch': 6.209150326797386}
+{'loss': 5.4651, 'grad_norm': 0.18794049322605133, 'learning_rate': 9.564478989797852e-05, 'epoch': 6.372549019607844}
+    step 1000: midpoint test shk 5.5856, book 5.5522, joint 5.5689
+{'loss': 5.5058, 'grad_norm': 0.21124328672885895, 'learning_rate': 8.817088569537653e-05, 'epoch': 6.5359477124183005}
+{'eval_loss': 5.4745635986328125, 'eval_runtime': 13.4814, 'eval_samples_per_second': 20.547, 'eval_steps_per_second': 2.596, 'epoch': 6.5359477124183005}
+{'loss': 5.4654, 'grad_norm': 0.23469549417495728, 'learning_rate': 8.08775890064158e-05, 'epoch': 6.699346405228758}
+    step 1050: midpoint test shk 5.5828, book 5.5502, joint 5.5665
+{'loss': 5.4633, 'grad_norm': 0.17879188060760498, 'learning_rate': 7.378620410168236e-05, 'epoch': 6.862745098039216}
+{'eval_loss': 5.467344760894775, 'eval_runtime': 13.4771, 'eval_samples_per_second': 20.553, 'eval_steps_per_second': 2.597, 'epoch': 6.862745098039216}
+{'loss': 5.4572, 'grad_norm': 0.22092430293560028, 'learning_rate': 6.691744545218749e-05, 'epoch': 7.026143790849673}
+    step 1100: midpoint test shk 5.5837, book 5.5478, joint 5.5658
+{'loss': 5.47, 'grad_norm': 0.22634826600551605, 'learning_rate': 6.029137722083308e-05, 'epoch': 7.189542483660131}
+{'eval_loss': 5.527500629425049, 'eval_runtime': 13.4787, 'eval_samples_per_second': 20.551, 'eval_steps_per_second': 2.597, 'epoch': 7.189542483660131}
+{'loss': 5.4761, 'grad_norm': 0.18488360941410065, 'learning_rate': 5.392735465347607e-05, 'epoch': 7.352941176470588}
+    step 1150: midpoint test shk 5.5837, book 5.5465, joint 5.5651
+{'loss': 5.4782, 'grad_norm': 0.23856371641159058, 'learning_rate': 4.7843967540793126e-05, 'epoch': 7.516339869281046}
+{'eval_loss': 5.502721786499023, 'eval_runtime': 13.4922, 'eval_samples_per_second': 20.53, 'eval_steps_per_second': 2.594, 'epoch': 7.516339869281046}
+{'loss': 5.4861, 'grad_norm': 0.25897863507270813, 'learning_rate': 4.2058985916097775e-05, 'epoch': 7.6797385620915035}
+    step 1200: midpoint test shk 5.5809, book 5.5469, joint 5.5639
+{'loss': 5.4871, 'grad_norm': 0.19397437572479248, 'learning_rate': 3.658930814773074e-05, 'epoch': 7.8431372549019605}
+{'eval_loss': 5.5218186378479, 'eval_runtime': 13.5092, 'eval_samples_per_second': 20.505, 'eval_steps_per_second': 2.591, 'epoch': 7.8431372549019605}
+{'loss': 5.4718, 'grad_norm': 0.18975132703781128, 'learning_rate': 3.145091157764918e-05, 'epoch': 8.006535947712418}
+    step 1250: midpoint test shk 5.5797, book 5.5463, joint 5.5630
+{'loss': 5.4631, 'grad_norm': 0.16615687310695648, 'learning_rate': 2.665880585040442e-05, 'epoch': 8.169934640522875}
+{'eval_loss': 5.444148063659668, 'eval_runtime': 13.5611, 'eval_samples_per_second': 20.426, 'eval_steps_per_second': 2.581, 'epoch': 8.169934640522875}
+{'loss': 5.4859, 'grad_norm': 0.2540607452392578, 'learning_rate': 2.222698906883577e-05, 'epoch': 8.333333333333334}
+    step 1300: midpoint test shk 5.5803, book 5.5472, joint 5.5638
+{'loss': 5.4292, 'grad_norm': 0.17161864042282104, 'learning_rate': 1.8168406904555016e-05, 'epoch': 8.49673202614379}
+{'eval_loss': 5.4362053871154785, 'eval_runtime': 13.5076, 'eval_samples_per_second': 20.507, 'eval_steps_per_second': 2.591, 'epoch': 8.49673202614379}
+{'loss': 5.4477, 'grad_norm': 0.17287805676460266, 'learning_rate': 1.4494914782661465e-05, 'epoch': 8.660130718954248}
+    step 1350: midpoint test shk 5.5796, book 5.5459, joint 5.5627
+{'loss': 5.4781, 'grad_norm': 0.2205367535352707, 'learning_rate': 1.1217243251149866e-05, 'epoch': 8.823529411764707}
+{'eval_loss': 5.467226982116699, 'eval_runtime': 13.4983, 'eval_samples_per_second': 20.521, 'eval_steps_per_second': 2.593, 'epoch': 8.823529411764707}
+{'loss': 5.4844, 'grad_norm': 0.407622754573822, 'learning_rate': 8.344966636168916e-06, 'epoch': 8.986928104575163}
+    step 1400: midpoint test shk 5.5789, book 5.5455, joint 5.5622
+{'loss': 5.4669, 'grad_norm': 0.16924411058425903, 'learning_rate': 5.8864750746914265e-06, 'epoch': 9.15032679738562}
+{'eval_loss': 5.471581935882568, 'eval_runtime': 13.466, 'eval_samples_per_second': 20.57, 'eval_steps_per_second': 2.599, 'epoch': 9.15032679738562}
+{'loss': 5.4891, 'grad_norm': 0.20706352591514587, 'learning_rate': 3.848950006290313e-06, 'epoch': 9.313725490196079}
+    step 1450: midpoint test shk 5.5789, book 5.5456, joint 5.5623
+{'loss': 5.476, 'grad_norm': 0.2006106972694397, 'learning_rate': 2.2383431956111698e-06, 'epoch': 9.477124183006536}
+{'eval_loss': 5.417272567749023, 'eval_runtime': 13.47, 'eval_samples_per_second': 20.564, 'eval_steps_per_second': 2.598, 'epoch': 9.477124183006536}
+{'loss': 5.4897, 'grad_norm': 0.25616976618766785, 'learning_rate': 1.059359346818045e-06, 'epoch': 9.640522875816993}
+    step 1500: midpoint test shk 5.5789, book 5.5456, joint 5.5623
+{'loss': 5.4672, 'grad_norm': 0.20275820791721344, 'learning_rate': 3.154423607972911e-07, 'epoch': 9.803921568627452}
+{'eval_loss': 5.462376117706299, 'eval_runtime': 13.545, 'eval_samples_per_second': 20.45, 'eval_steps_per_second': 2.584, 'epoch': 9.803921568627452}
+{'loss': 5.4747, 'grad_norm': 0.28634899854660034, 'learning_rate': 8.765275262778703e-09, 'epoch': 9.967320261437909}
+    step 1530: midpoint test shk 5.5789, book 5.5456, joint 5.5623
+{'train_runtime': 2137.9608, 'train_samples_per_second': 22.9, 'train_steps_per_second': 0.716, 'train_loss': 5.577541518367194, 'epoch': 10.0}
+  kept the alignment of step 1450 of 1530 (validation loss 5.4173); 1.391 s per step

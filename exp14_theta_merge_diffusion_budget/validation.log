@@ -1,0 +1,4 @@
+Experiment 14: parents 160 -> 64 -> 64 -> 144, widths [80, 96, 112]
+width 80: 31,024 parameters, union of the supports 30,512, overlap 48 units; padded A vs A: max |difference| 0, padded B vs B: 0
+width 96: 38,736 parameters, union of the supports 36,688, overlap 32 units; padded A vs A: max |difference| 0, padded B vs B: 0
+width 112: 46,960 parameters, union of the supports 42,352, overlap 16 units; padded A vs A: max |difference| 0, padded B vs B: 0

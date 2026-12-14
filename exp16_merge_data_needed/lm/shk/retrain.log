@@ -1,0 +1,7 @@
+2026-12-12 01:06:10 shk: levels (no margin) {'shk': 5.122829104297969}
+2026-12-12 01:12:33 scratch_reparam recipe/seed0: start 10.849, parents' level (no margin) after 450 steps, ended at 650, lowest 5.119, 382 s
+2026-12-12 01:18:39 scratch_reparam recipe/seed1: start 10.861, parents' level (no margin) after 425 steps, ended at 625, lowest 5.105, 367 s
+2026-12-12 01:25:00 scratch_reparam recipe/seed2: start 10.906, parents' level (no margin) after 450 steps, ended at 650, lowest 5.096, 381 s
+2026-12-12 01:32:45 scratch_reparam finetune/seed0: start 10.849, parents' level (no margin) after None steps, ended at 800, lowest 5.158, 465 s
+2026-12-12 01:40:31 scratch_reparam finetune/seed1: start 10.861, parents' level (no margin) after None steps, ended at 800, lowest 5.166, 465 s
+2026-12-12 01:48:15 scratch_reparam finetune/seed2: start 10.906, parents' level (no margin) after None steps, ended at 800, lowest 5.172, 465 s

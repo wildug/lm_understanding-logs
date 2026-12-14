@@ -1,0 +1,137 @@
+2026-12-11 23:12:30 parents: {'A': {'loss': 2.6857135009765627, 'acc': 0.4657}, 'B': {'loss': 2.6792162841796876, 'acc': 0.4677}}
+2026-12-11 23:12:30 vanilla
+2026-12-11 23:13:07    0.0: 2.679/46.8  0.1: 2.847/44.0  0.2: 3.584/30.9  0.3: 4.944/7.9  0.4: 5.617/1.1  0.5: 5.716/0.5  0.6: 5.652/1.0  0.7: 4.881/9.3  0.8: 3.577/31.4  0.9: 2.876/43.6  1.0: 2.686/46.6
+2026-12-11 23:13:07 weight matching
+2026-12-11 23:13:17   canonical form and alignment keep the functions: max logit change {'A': 7.62939453125e-06, 'B_aligned': 9.059906005859375e-05}
+2026-12-11 23:14:00    0.0: 2.679/46.8  0.1: 2.644/46.0  0.2: 2.841/41.6  0.3: 3.166/34.8  0.4: 3.452/29.4  0.5: 3.548/27.5  0.6: 3.410/29.7  0.7: 3.108/35.5  0.8: 2.798/42.2  0.9: 2.636/45.9  1.0: 2.686/46.5
+2026-12-11 23:14:00   against their stored results (midpoint loss): {'vanilla': {'here_mid': 5.7164154296875, 'stored_mid': 5.716447757720947}, 'weight_matching': {'here_mid': 3.5484318359375, 'stored_mid': 3.5485466842651365}}
+2026-12-11 23:14:00 learned matching, seed 0
+2026-12-11 23:14:05     step     0: midpoint loss 3.5602, acc 27.32 %, 4 s
+2026-12-11 23:18:04 parents: {'A': {'loss': 2.6857135009765627, 'acc': 0.4657}, 'B': {'loss': 2.6792162841796876, 'acc': 0.4677}}
+2026-12-11 23:18:04 vanilla
+2026-12-11 23:18:41    0.0: 2.679/46.8  0.1: 2.847/44.0  0.2: 3.584/30.9  0.3: 4.944/7.9  0.4: 5.617/1.1  0.5: 5.716/0.5  0.6: 5.652/1.0  0.7: 4.881/9.3  0.8: 3.577/31.4  0.9: 2.876/43.6  1.0: 2.686/46.6
+2026-12-11 23:18:41 weight matching
+2026-12-11 23:18:52   canonical form and alignment keep the functions: max logit change {'A': 7.62939453125e-06, 'B_aligned': 9.059906005859375e-05}
+2026-12-11 23:19:33    0.0: 2.679/46.8  0.1: 2.644/46.0  0.2: 2.841/41.6  0.3: 3.166/34.8  0.4: 3.452/29.4  0.5: 3.548/27.5  0.6: 3.410/29.7  0.7: 3.108/35.5  0.8: 2.798/42.2  0.9: 2.636/45.9  1.0: 2.686/46.5
+2026-12-11 23:19:33   against their stored results (midpoint loss): {'vanilla': {'here_mid': 5.7164154296875, 'stored_mid': 5.716447757720947}, 'weight_matching': {'here_mid': 3.5484318359375, 'stored_mid': 3.5485466842651365}}
+2026-12-11 23:19:33 learned matching, seed 0
+2026-12-11 23:19:38     step     0: midpoint loss 3.5602, acc 27.32 %, 4 s
+2026-12-11 23:19:55     step    20: midpoint loss 2.9121, acc 37.32 %, 20 s
+2026-12-11 23:20:11     step    40: midpoint loss 2.8255, acc 39.25 %, 37 s
+2026-12-11 23:20:29     step    60: midpoint loss 2.7634, acc 40.70 %, 55 s
+2026-12-11 23:20:51     step    80: midpoint loss 2.7231, acc 41.18 %, 77 s
+2026-12-11 23:21:12     step   100: midpoint loss 2.7095, acc 41.38 %, 98 s
+2026-12-11 23:21:35     step   120: midpoint loss 2.6770, acc 41.94 %, 120 s
+2026-12-11 23:21:52     step   140: midpoint loss 2.6722, acc 42.16 %, 137 s
+2026-12-11 23:22:09     step   160: midpoint loss 2.6545, acc 42.48 %, 155 s
+2026-12-11 23:22:26     step   180: midpoint loss 2.6426, acc 42.50 %, 172 s
+2026-12-11 23:22:44     step   200: midpoint loss 2.6365, acc 42.79 %, 189 s
+2026-12-11 23:23:21     step   250: midpoint loss 2.6242, acc 42.72 %, 226 s
+2026-12-11 23:23:58     step   300: midpoint loss 2.5967, acc 43.06 %, 264 s
+2026-12-11 23:24:35     step   350: midpoint loss 2.5824, acc 43.61 %, 301 s
+2026-12-11 23:25:13     step   400: midpoint loss 2.5798, acc 43.49 %, 338 s
+2026-12-11 23:25:50     step   450: midpoint loss 2.5785, acc 43.83 %, 376 s
+2026-12-11 23:26:28     step   500: midpoint loss 2.5675, acc 43.87 %, 413 s
+2026-12-11 23:27:05     step   550: midpoint loss 2.5627, acc 43.92 %, 451 s
+2026-12-11 23:27:43     step   600: midpoint loss 2.5634, acc 44.12 %, 489 s
+2026-12-11 23:28:20     step   650: midpoint loss 2.5421, acc 43.96 %, 526 s
+2026-12-11 23:28:59     step   700: midpoint loss 2.5492, acc 44.17 %, 565 s
+2026-12-11 23:29:36     step   750: midpoint loss 2.5428, acc 44.37 %, 601 s
+2026-12-11 23:30:14     step   800: midpoint loss 2.5508, acc 44.34 %, 640 s
+2026-12-11 23:31:26     step   900: midpoint loss 2.5486, acc 44.26 %, 711 s
+2026-12-11 23:32:38     step  1000: midpoint loss 2.5457, acc 44.40 %, 783 s
+2026-12-11 23:33:49     step  1100: midpoint loss 2.5384, acc 44.25 %, 854 s
+2026-12-11 23:35:01     step  1200: midpoint loss 2.5424, acc 44.44 %, 927 s
+2026-12-11 23:36:15     step  1300: midpoint loss 2.5484, acc 44.62 %, 1000 s
+2026-12-11 23:37:27     step  1400: midpoint loss 2.5362, acc 44.56 %, 1073 s
+2026-12-11 23:38:39     step  1500: midpoint loss 2.5363, acc 44.81 %, 1145 s
+2026-12-11 23:39:50     step  1600: midpoint loss 2.5402, acc 44.75 %, 1216 s
+2026-12-11 23:41:02     step  1700: midpoint loss 2.5347, acc 44.61 %, 1288 s
+2026-12-11 23:42:15     step  1800: midpoint loss 2.5368, acc 44.68 %, 1361 s
+2026-12-11 23:43:28     step  1900: midpoint loss 2.5355, acc 44.65 %, 1433 s
+2026-12-11 23:44:40     step  2000: midpoint loss 2.5345, acc 44.75 %, 1505 s
+2026-12-11 23:45:51     step  2100: midpoint loss 2.5335, acc 44.73 %, 1576 s
+2026-12-11 23:47:03     step  2200: midpoint loss 2.5343, acc 44.68 %, 1648 s
+2026-12-11 23:48:16     step  2300: midpoint loss 2.5342, acc 44.73 %, 1721 s
+2026-12-11 23:48:50     step  2346: midpoint loss 2.5342, acc 44.75 %, 1756 s
+2026-12-11 23:49:34    0.0: 2.679/46.8  0.1: 2.515/47.4  0.2: 2.450/47.8  0.3: 2.456/46.7  0.4: 2.501/45.6  0.5: 2.534/44.8  0.6: 2.518/45.1  0.7: 2.482/46.8  0.8: 2.478/48.2  0.9: 2.537/48.1  1.0: 2.686/46.5
+2026-12-11 23:49:35 learned matching, seed 1
+2026-12-11 23:49:40     step     0: midpoint loss 3.5637, acc 27.32 %, 4 s
+2026-12-11 23:49:56     step    20: midpoint loss 2.9127, acc 37.49 %, 20 s
+2026-12-11 23:50:14     step    40: midpoint loss 2.8314, acc 39.32 %, 38 s
+2026-12-11 23:50:32     step    60: midpoint loss 2.7766, acc 40.50 %, 56 s
+2026-12-11 23:50:50     step    80: midpoint loss 2.7171, acc 41.13 %, 74 s
+2026-12-11 23:51:06     step   100: midpoint loss 2.7167, acc 41.25 %, 90 s
+2026-12-11 23:51:24     step   120: midpoint loss 2.6836, acc 41.86 %, 108 s
+2026-12-11 23:51:43     step   140: midpoint loss 2.6715, acc 42.33 %, 127 s
+2026-12-11 23:51:59     step   160: midpoint loss 2.6539, acc 42.43 %, 143 s
+2026-12-11 23:52:16     step   180: midpoint loss 2.6421, acc 42.89 %, 160 s
+2026-12-11 23:52:35     step   200: midpoint loss 2.6261, acc 43.10 %, 179 s
+2026-12-11 23:53:12     step   250: midpoint loss 2.6158, acc 42.96 %, 216 s
+2026-12-11 23:53:51     step   300: midpoint loss 2.5949, acc 43.43 %, 255 s
+2026-12-11 23:54:29     step   350: midpoint loss 2.5883, acc 43.26 %, 293 s
+2026-12-11 23:55:04     step   400: midpoint loss 2.5746, acc 43.46 %, 329 s
+2026-12-11 23:55:40     step   450: midpoint loss 2.5738, acc 43.78 %, 364 s
+2026-12-11 23:56:15     step   500: midpoint loss 2.5723, acc 44.03 %, 400 s
+2026-12-11 23:56:51     step   550: midpoint loss 2.5544, acc 43.89 %, 435 s
+2026-12-11 23:57:28     step   600: midpoint loss 2.5519, acc 44.08 %, 472 s
+2026-12-11 23:58:05     step   650: midpoint loss 2.5556, acc 43.97 %, 509 s
+2026-12-11 23:58:41     step   700: midpoint loss 2.5583, acc 43.88 %, 546 s
+2026-12-11 23:59:19     step   750: midpoint loss 2.5494, acc 44.18 %, 583 s
+2026-12-11 23:59:57     step   800: midpoint loss 2.5534, acc 44.30 %, 621 s
+2026-12-12 00:01:08     step   900: midpoint loss 2.5411, acc 44.62 %, 693 s
+2026-12-12 00:02:20     step  1000: midpoint loss 2.5389, acc 44.56 %, 764 s
+2026-12-12 00:03:31     step  1100: midpoint loss 2.5383, acc 44.30 %, 836 s
+2026-12-12 00:04:43     step  1200: midpoint loss 2.5409, acc 44.36 %, 907 s
+2026-12-12 00:05:54     step  1300: midpoint loss 2.5376, acc 44.50 %, 979 s
+2026-12-12 00:07:06     step  1400: midpoint loss 2.5351, acc 44.72 %, 1050 s
+2026-12-12 00:08:17     step  1500: midpoint loss 2.5303, acc 44.63 %, 1121 s
+2026-12-12 00:09:29     step  1600: midpoint loss 2.5318, acc 44.49 %, 1193 s
+2026-12-12 00:10:41     step  1700: midpoint loss 2.5379, acc 44.66 %, 1265 s
+2026-12-12 00:11:54     step  1800: midpoint loss 2.5359, acc 44.65 %, 1338 s
+2026-12-12 00:13:07     step  1900: midpoint loss 2.5353, acc 44.71 %, 1411 s
+2026-12-12 00:14:18     step  2000: midpoint loss 2.5361, acc 44.79 %, 1482 s
+2026-12-12 00:15:29     step  2100: midpoint loss 2.5347, acc 44.76 %, 1554 s
+2026-12-12 00:16:42     step  2200: midpoint loss 2.5342, acc 44.74 %, 1626 s
+2026-12-12 00:17:55     step  2300: midpoint loss 2.5346, acc 44.85 %, 1699 s
+2026-12-12 00:18:29     step  2346: midpoint loss 2.5346, acc 44.83 %, 1733 s
+2026-12-12 00:18:29 learned matching, seed 2
+2026-12-12 00:18:34     step     0: midpoint loss 3.5567, acc 27.34 %, 4 s
+2026-12-12 00:18:52     step    20: midpoint loss 2.9222, acc 37.51 %, 23 s
+2026-12-12 00:19:11     step    40: midpoint loss 2.8124, acc 39.46 %, 41 s
+2026-12-12 00:19:27     step    60: midpoint loss 2.7635, acc 40.13 %, 57 s
+2026-12-12 00:19:45     step    80: midpoint loss 2.7261, acc 40.93 %, 75 s
+2026-12-12 00:20:03     step   100: midpoint loss 2.7076, acc 41.55 %, 93 s
+2026-12-12 00:20:20     step   120: midpoint loss 2.6913, acc 41.76 %, 110 s
+2026-12-12 00:20:37     step   140: midpoint loss 2.6710, acc 41.91 %, 127 s
+2026-12-12 00:20:55     step   160: midpoint loss 2.6533, acc 42.18 %, 145 s
+2026-12-12 00:21:14     step   180: midpoint loss 2.6493, acc 42.41 %, 164 s
+2026-12-12 00:21:30     step   200: midpoint loss 2.6265, acc 42.84 %, 180 s
+2026-12-12 00:22:09     step   250: midpoint loss 2.6070, acc 43.36 %, 219 s
+2026-12-12 00:22:46     step   300: midpoint loss 2.5962, acc 43.12 %, 256 s
+2026-12-12 00:23:25     step   350: midpoint loss 2.5794, acc 43.66 %, 295 s
+2026-12-12 00:24:03     step   400: midpoint loss 2.5676, acc 43.78 %, 333 s
+2026-12-12 00:24:40     step   450: midpoint loss 2.5745, acc 43.70 %, 370 s
+2026-12-12 00:25:19     step   500: midpoint loss 2.5730, acc 43.46 %, 409 s
+2026-12-12 00:25:57     step   550: midpoint loss 2.5619, acc 43.99 %, 447 s
+2026-12-12 00:26:34     step   600: midpoint loss 2.5584, acc 43.89 %, 484 s
+2026-12-12 00:27:13     step   650: midpoint loss 2.5564, acc 43.81 %, 524 s
+2026-12-12 00:27:50     step   700: midpoint loss 2.5440, acc 44.25 %, 560 s
+2026-12-12 00:28:29     step   750: midpoint loss 2.5365, acc 44.31 %, 599 s
+2026-12-12 00:29:07     step   800: midpoint loss 2.5531, acc 44.12 %, 637 s
+2026-12-12 00:30:18     step   900: midpoint loss 2.5508, acc 44.38 %, 708 s
+2026-12-12 00:31:27     step  1000: midpoint loss 2.5386, acc 44.35 %, 777 s
+2026-12-12 00:32:37     step  1100: midpoint loss 2.5374, acc 44.74 %, 847 s
+2026-12-12 00:33:48     step  1200: midpoint loss 2.5369, acc 44.80 %, 918 s
+2026-12-12 00:34:59     step  1300: midpoint loss 2.5393, acc 44.56 %, 989 s
+2026-12-12 00:36:11     step  1400: midpoint loss 2.5306, acc 44.79 %, 1061 s
+2026-12-12 00:37:22     step  1500: midpoint loss 2.5322, acc 44.64 %, 1132 s
+2026-12-12 00:38:34     step  1600: midpoint loss 2.5359, acc 44.62 %, 1204 s
+2026-12-12 00:39:45     step  1700: midpoint loss 2.5328, acc 44.62 %, 1275 s
+2026-12-12 00:40:56     step  1800: midpoint loss 2.5327, acc 44.68 %, 1346 s
+2026-12-12 00:42:08     step  1900: midpoint loss 2.5304, acc 44.59 %, 1418 s
+2026-12-12 00:43:21     step  2000: midpoint loss 2.5309, acc 44.69 %, 1491 s
+2026-12-12 00:44:34     step  2100: midpoint loss 2.5298, acc 44.60 %, 1564 s
+2026-12-12 00:45:46     step  2200: midpoint loss 2.5303, acc 44.71 %, 1636 s
+2026-12-12 00:46:57     step  2300: midpoint loss 2.5303, acc 44.67 %, 1707 s
+2026-12-12 00:47:33     step  2346: midpoint loss 2.5303, acc 44.67 %, 1743 s

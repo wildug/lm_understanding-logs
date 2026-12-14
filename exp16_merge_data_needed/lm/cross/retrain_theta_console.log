@@ -1,0 +1,14 @@
+cross: levels (no margin) {'shk': 5.112910648634454, 'book': 5.054152797837885}
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+theta_r0_mid recipe/seed0: start 10.715/10.525, parents' level (no margin) after 425 steps, ended at 625, lowest 5.050/4.982, 74 s
+theta_r0_mid recipe/seed1: start 10.715/10.525, parents' level (no margin) after 425 steps, ended at 625, lowest 5.063/4.970, 73 s
+theta_r0_mid recipe/seed2: start 10.715/10.525, parents' level (no margin) after 450 steps, ended at 650, lowest 5.042/4.983, 76 s
+theta_r0_mid finetune/seed0: start 10.715/10.525, parents' level (no margin) after 950 steps, ended at 1150, lowest 5.042/5.013, 129 s
+theta_r0_mid finetune/seed1: start 10.715/10.525, parents' level (no margin) after 950 steps, ended at 1150, lowest 5.052/5.010, 129 s
+theta_r0_mid finetune/seed2: start 10.715/10.525, parents' level (no margin) after 950 steps, ended at 1150, lowest 5.052/5.020, 129 s
+theta_r100_mid recipe/seed0: start 10.471/10.003, parents' level (no margin) after 400 steps, ended at 600, lowest 5.067/4.967, 71 s
+theta_r100_mid recipe/seed1: start 10.471/10.003, parents' level (no margin) after 425 steps, ended at 625, lowest 5.054/4.950, 73 s
+theta_r100_mid recipe/seed2: start 10.471/10.003, parents' level (no margin) after 400 steps, ended at 600, lowest 5.049/4.972, 71 s
+theta_r100_mid finetune/seed0: start 10.471/10.003, parents' level (no margin) after 800 steps, ended at 1000, lowest 5.070/5.011, 113 s
+theta_r100_mid finetune/seed1: start 10.471/10.003, parents' level (no margin) after 775 steps, ended at 1000, lowest 5.064/5.012, 113 s
+theta_r100_mid finetune/seed2: start 10.471/10.003, parents' level (no margin) after 775 steps, ended at 1000, lowest 5.063/5.012, 113 s

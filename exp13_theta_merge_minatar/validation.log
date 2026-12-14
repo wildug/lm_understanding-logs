@@ -1,0 +1,7 @@
+Experiment 13: parents 600 -> 32 -> 32 -> 6, widths [32, 64]
+width 32: 20,486 parameters, union of the supports 20,486, overlap 32 units; padded A vs A: max |difference| 0, padded B vs B: 0
+width 32: permuted B vs B: max |difference| 5.68e-14
+width 32: w_mean vs the earlier baseline `average`: max |difference| 0
+width 32: w_matched_mean vs the earlier baseline `matched_average`: max |difference| 0
+width 64: 43,014 parameters, union of the supports 40,966, overlap 0 units; padded A vs A: max |difference| 0, padded B vs B: 0
+width 64: w_sum vs the earlier baseline `stack_sum`: max |difference| 0

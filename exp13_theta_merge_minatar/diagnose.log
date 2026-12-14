@@ -1,0 +1,60 @@
+width_32/w_parent_A {'cosine_A': 1.0, 'cosine_B': -0.014}
+width_32/w_parent_B {'cosine_A': -0.014, 'cosine_B': 1.0}
+width_32/w_mean {'cosine_A': 0.897, 'cosine_B': 0.43}
+width_32/w_sum {'cosine_A': 0.897, 'cosine_B': 0.43}
+width_32/w_matched_mean {'cosine_A': 0.899, 'cosine_B': 0.411}
+width_32/rt_A_r0 {'cosine_A': 0.681, 'cosine_B': -0.018, 'norm_ratio': 0.245, 'cosine_counterpart': 0.681}
+width_32/rt_B_r0 {'cosine_A': -0.004, 'cosine_B': 0.67, 'norm_ratio': 0.211, 'cosine_counterpart': 0.67}
+width_32/lat_mean_r0 {'cosine_A': 0.556, 'cosine_B': 0.41, 'norm_ratio': 0.165, 'cosine_counterpart': 0.684}
+width_32/lat_slerp_r0 {'cosine_A': 0.448, 'cosine_B': 0.301, 'norm_ratio': 0.185, 'cosine_counterpart': 0.538}
+width_32/lat_sum_r0 {'cosine_A': 0.506, 'cosine_B': 0.273, 'norm_ratio': 0.215, 'cosine_counterpart': 0.578}
+width_32/lat_matched_mean_r0 {'cosine_A': 0.581, 'cosine_B': 0.363, 'norm_ratio': 0.168, 'cosine_counterpart': 0.702}
+width_32/lat_matched_slerp_r0 {'cosine_A': 0.539, 'cosine_B': 0.293, 'norm_ratio': 0.169, 'cosine_counterpart': 0.629}
+width_32/rt_A_r10 {'cosine_A': 0.745, 'cosine_B': -0.03, 'norm_ratio': 0.247, 'cosine_counterpart': 0.745}
+width_32/rt_B_r10 {'cosine_A': -0.003, 'cosine_B': 0.736, 'norm_ratio': 0.255, 'cosine_counterpart': 0.736}
+width_32/lat_mean_r10 {'cosine_A': 0.509, 'cosine_B': 0.422, 'norm_ratio': 0.18, 'cosine_counterpart': 0.646}
+width_32/lat_slerp_r10 {'cosine_A': 0.403, 'cosine_B': 0.3, 'norm_ratio': 0.237, 'cosine_counterpart': 0.497}
+width_32/lat_sum_r10 {'cosine_A': 0.407, 'cosine_B': 0.25, 'norm_ratio': 0.25, 'cosine_counterpart': 0.479}
+width_32/lat_matched_mean_r10 {'cosine_A': 0.508, 'cosine_B': 0.333, 'norm_ratio': 0.207, 'cosine_counterpart': 0.618}
+width_32/lat_matched_slerp_r10 {'cosine_A': 0.489, 'cosine_B': 0.303, 'norm_ratio': 0.203, 'cosine_counterpart': 0.585}
+width_32/rt_A_r100 {'cosine_A': 0.761, 'cosine_B': -0.033, 'norm_ratio': 0.267, 'cosine_counterpart': 0.761}
+width_32/rt_B_r100 {'cosine_A': 0.002, 'cosine_B': 0.764, 'norm_ratio': 0.389, 'cosine_counterpart': 0.764}
+width_32/lat_mean_r100 {'cosine_A': 0.422, 'cosine_B': 0.37, 'norm_ratio': 0.15, 'cosine_counterpart': 0.545}
+width_32/lat_slerp_r100 {'cosine_A': 0.389, 'cosine_B': 0.267, 'norm_ratio': 0.26, 'cosine_counterpart': 0.47}
+width_32/lat_sum_r100 {'cosine_A': 0.331, 'cosine_B': 0.225, 'norm_ratio': 0.269, 'cosine_counterpart': 0.399}
+width_32/lat_matched_mean_r100 {'cosine_A': 0.611, 'cosine_B': 0.229, 'norm_ratio': 0.209, 'cosine_counterpart': 0.664}
+width_32/lat_matched_slerp_r100 {'cosine_A': 0.598, 'cosine_B': 0.249, 'norm_ratio': 0.227, 'cosine_counterpart': 0.662}
+width_64/w_parent_A {'cosine_A': 1.0, 'cosine_B': -0.013, 'share_A': 0.996, 'share_B': 0.0}
+width_64/w_parent_B {'cosine_A': -0.013, 'cosine_B': 1.0, 'share_A': 0.0, 'share_B': 0.031}
+width_64/w_mean {'cosine_A': 0.897, 'cosine_B': 0.431, 'share_A': 0.811, 'share_B': 0.006}
+width_64/w_sum {'cosine_A': 0.897, 'cosine_B': 0.431, 'share_A': 0.811, 'share_B': 0.006}
+width_64/rt_A_r0 {'cosine_A': 0.579, 'cosine_B': -0.015, 'norm_ratio': 0.289, 'cosine_counterpart': 0.579, 'share_A': 0.698, 'share_B': 0.081}
+width_64/rt_B_r0 {'cosine_A': 0.001, 'cosine_B': 0.663, 'norm_ratio': 0.211, 'cosine_counterpart': 0.663, 'share_A': 0.002, 'share_B': 0.629}
+width_64/lat_mean_r0 {'cosine_A': 0.358, 'cosine_B': 0.467, 'norm_ratio': 0.143, 'cosine_counterpart': 0.529, 'share_A': 0.545, 'share_B': 0.146}
+width_64/lat_mean_masked_r0 {'cosine_A': 0.365, 'cosine_B': 0.476, 'norm_ratio': 0.141, 'cosine_counterpart': 0.539, 'share_A': 0.566, 'share_B': 0.151}
+width_64/lat_slerp_r0 {'cosine_A': 0.323, 'cosine_B': 0.348, 'norm_ratio': 0.16, 'cosine_counterpart': 0.445, 'share_A': 0.487, 'share_B': 0.103}
+width_64/lat_slerp_masked_r0 {'cosine_A': 0.355, 'cosine_B': 0.382, 'norm_ratio': 0.145, 'cosine_counterpart': 0.489, 'share_A': 0.589, 'share_B': 0.125}
+width_64/lat_sum_r0 {'cosine_A': 0.506, 'cosine_B': 0.208, 'norm_ratio': 0.279, 'cosine_counterpart': 0.549, 'share_A': 0.605, 'share_B': 0.115}
+width_64/lat_sum_masked_r0 {'cosine_A': 0.578, 'cosine_B': 0.238, 'norm_ratio': 0.244, 'cosine_counterpart': 0.627, 'share_A': 0.79, 'share_B': 0.151}
+width_64/lat_stitch_r0 {'cosine_A': 0.558, 'cosine_B': 0.222, 'norm_ratio': 0.261, 'cosine_counterpart': 0.602, 'share_A': 0.633, 'share_B': 0.126}
+width_64/lat_stitch_masked_r0 {'cosine_A': 0.62, 'cosine_B': 0.246, 'norm_ratio': 0.235, 'cosine_counterpart': 0.668, 'share_A': 0.781, 'share_B': 0.155}
+width_64/rt_A_r10 {'cosine_A': 0.808, 'cosine_B': -0.038, 'norm_ratio': 0.206, 'cosine_counterpart': 0.808, 'share_A': 0.841, 'share_B': 0.075}
+width_64/rt_B_r10 {'cosine_A': -0.001, 'cosine_B': 0.738, 'norm_ratio': 0.255, 'cosine_counterpart': 0.738, 'share_A': 0.004, 'share_B': 0.406}
+width_64/lat_mean_r10 {'cosine_A': 0.249, 'cosine_B': 0.558, 'norm_ratio': 0.126, 'cosine_counterpart': 0.472, 'share_A': 0.384, 'share_B': 0.153}
+width_64/lat_mean_masked_r10 {'cosine_A': 0.249, 'cosine_B': 0.559, 'norm_ratio': 0.126, 'cosine_counterpart': 0.472, 'share_A': 0.385, 'share_B': 0.153}
+width_64/lat_slerp_r10 {'cosine_A': 0.289, 'cosine_B': 0.397, 'norm_ratio': 0.169, 'cosine_counterpart': 0.437, 'share_A': 0.405, 'share_B': 0.163}
+width_64/lat_slerp_masked_r10 {'cosine_A': 0.308, 'cosine_B': 0.423, 'norm_ratio': 0.159, 'cosine_counterpart': 0.465, 'share_A': 0.459, 'share_B': 0.184}
+width_64/lat_sum_r10 {'cosine_A': 0.538, 'cosine_B': 0.259, 'norm_ratio': 0.23, 'cosine_counterpart': 0.6, 'share_A': 0.624, 'share_B': 0.195}
+width_64/lat_sum_masked_r10 {'cosine_A': 0.564, 'cosine_B': 0.271, 'norm_ratio': 0.219, 'cosine_counterpart': 0.629, 'share_A': 0.685, 'share_B': 0.214}
+width_64/lat_stitch_r10 {'cosine_A': 0.608, 'cosine_B': 0.267, 'norm_ratio': 0.241, 'cosine_counterpart': 0.667, 'share_A': 0.646, 'share_B': 0.21}
+width_64/lat_stitch_masked_r10 {'cosine_A': 0.625, 'cosine_B': 0.275, 'norm_ratio': 0.234, 'cosine_counterpart': 0.685, 'share_A': 0.682, 'share_B': 0.222}
+width_64/rt_A_r100 {'cosine_A': 0.806, 'cosine_B': -0.036, 'norm_ratio': 0.23, 'cosine_counterpart': 0.806, 'share_A': 0.819, 'share_B': 0.08}
+width_64/rt_B_r100 {'cosine_A': 0.007, 'cosine_B': 0.765, 'norm_ratio': 0.386, 'cosine_counterpart': 0.765, 'share_A': 0.001, 'share_B': 0.184}
+width_64/lat_mean_r100 {'cosine_A': 0.201, 'cosine_B': 0.421, 'norm_ratio': 0.133, 'cosine_counterpart': 0.368, 'share_A': 0.371, 'share_B': 0.164}
+width_64/lat_mean_masked_r100 {'cosine_A': 0.202, 'cosine_B': 0.423, 'norm_ratio': 0.133, 'cosine_counterpart': 0.369, 'share_A': 0.373, 'share_B': 0.165}
+width_64/lat_slerp_r100 {'cosine_A': 0.286, 'cosine_B': 0.351, 'norm_ratio': 0.188, 'cosine_counterpart': 0.414, 'share_A': 0.416, 'share_B': 0.181}
+width_64/lat_slerp_masked_r100 {'cosine_A': 0.296, 'cosine_B': 0.364, 'norm_ratio': 0.182, 'cosine_counterpart': 0.428, 'share_A': 0.446, 'share_B': 0.194}
+width_64/lat_sum_r100 {'cosine_A': 0.429, 'cosine_B': 0.234, 'norm_ratio': 0.251, 'cosine_counterpart': 0.491, 'share_A': 0.564, 'share_B': 0.184}
+width_64/lat_sum_masked_r100 {'cosine_A': 0.466, 'cosine_B': 0.254, 'norm_ratio': 0.231, 'cosine_counterpart': 0.533, 'share_A': 0.665, 'share_B': 0.217}
+width_64/lat_stitch_r100 {'cosine_A': 0.596, 'cosine_B': 0.26, 'norm_ratio': 0.261, 'cosine_counterpart': 0.653, 'share_A': 0.627, 'share_B': 0.192}
+width_64/lat_stitch_masked_r100 {'cosine_A': 0.62, 'cosine_B': 0.271, 'norm_ratio': 0.251, 'cosine_counterpart': 0.679, 'share_A': 0.679, 'share_B': 0.208}

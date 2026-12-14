@@ -1,0 +1,7 @@
+2026-12-13 01:16:08 vit: A = vitA, B = vitB; parents (scored later) and (scored later)
+2026-12-13 01:16:59 theta_r0: 0.0: (scored later)  0.1: (scored later)  0.2: (scored later)  0.3: (scored later)  0.4: (scored later)  0.5: (scored later)  0.6: (scored later)  0.7: (scored later)  0.8: (scored later)  0.9: (scored later)  1.0: (scored later)
+2026-12-13 01:16:59   round-trip error A 0.09509, B 0.09545; latents {'rms_z_A': 0.9764895439147949, 'rms_z_B': 0.976701557636261, 'cosine_z_A_z_B': 0.015153265558183193}
+2026-12-13 01:17:51 theta_r100: 0.0: (scored later)  0.1: (scored later)  0.2: (scored later)  0.3: (scored later)  0.4: (scored later)  0.5: (scored later)  0.6: (scored later)  0.7: (scored later)  0.8: (scored later)  0.9: (scored later)  1.0: (scored later)
+2026-12-13 01:17:51   round-trip error A 0.06193, B 0.06237; latents {'rms_z_A': 0.9942710995674133, 'rms_z_B': 0.9938077926635742, 'cosine_z_A_z_B': 0.020473714917898178}
+2026-12-13 01:18:05 theta_r0: 0.0: 4.525/14.6  0.1: 5.071/5.7  0.2: 5.896/0.9  0.3: 5.953/0.5  0.4: 6.527/0.6  0.5: 7.197/0.5  0.6: 6.394/0.3  0.7: 5.920/0.5  0.8: 5.525/0.8  0.9: 4.728/9.6  1.0: 4.221/17.9
+2026-12-13 01:18:14 theta_r100: 0.0: 3.309/35.8  0.1: 4.638/15.2  0.2: 18.838/0.5  0.3: 18.235/0.4  0.4: 19.525/0.5  0.5: 16.744/0.6  0.6: 15.611/0.5  0.7: 17.542/0.3  0.8: 20.252/0.5  0.9: 4.326/19.4  1.0: 3.132/38.5

@@ -1,0 +1,25 @@
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+scratch constant_3e-4/seed0: start 10.849/10.892, parents' level (no margin) after 575 steps, ended at 775, lowest 5.031/4.988, 183 s
+scratch constant_3e-4/seed1: start 10.861/10.876, parents' level (no margin) after 600 steps, ended at 800, lowest 5.028/4.973, 189 s
+scratch constant_3e-4/seed2: start 10.906/10.880, parents' level (no margin) after 575 steps, ended at 775, lowest 5.045/4.977, 183 s
+parent_A constant_3e-4/seed0: start 5.113/8.687, parents' level (no margin) after None steps, ended at 2400, lowest 5.113/4.890, 518 s
+parent_A constant_3e-4/seed1: start 5.113/8.687, parents' level (no margin) after None steps, ended at 2400, lowest 5.113/4.887, 517 s
+parent_A constant_3e-4/seed2: start 5.113/8.687, parents' level (no margin) after None steps, ended at 2400, lowest 5.113/4.877, 518 s
+parent_B constant_3e-4/seed0: start 10.282/5.054, parents' level (no margin) after 325 steps, ended at 525, lowest 5.046/4.925, 126 s
+parent_B constant_3e-4/seed1: start 10.282/5.054, parents' level (no margin) after 350 steps, ended at 550, lowest 5.041/4.929, 132 s
+parent_B constant_3e-4/seed2: start 10.282/5.054, parents' level (no margin) after 350 steps, ended at 550, lowest 5.044/4.922, 132 s
+vanilla_mid constant_3e-4/seed0: start 7.700/7.535, parents' level (no margin) after 250 steps, ended at 450, lowest 5.037/4.955, 109 s
+vanilla_mid constant_3e-4/seed1: start 7.700/7.535, parents' level (no margin) after 250 steps, ended at 450, lowest 5.059/4.955, 110 s
+vanilla_mid constant_3e-4/seed2: start 7.700/7.535, parents' level (no margin) after 250 steps, ended at 450, lowest 5.051/4.959, 109 s
+weight_matching_mid constant_3e-4/seed0: start 7.145/6.529, parents' level (no margin) after 400 steps, ended at 600, lowest 5.037/4.957, 201 s
+weight_matching_mid constant_3e-4/seed1: start 7.145/6.529, parents' level (no margin) after 400 steps, ended at 600, lowest 5.035/4.963, 201 s
+weight_matching_mid constant_3e-4/seed2: start 7.145/6.529, parents' level (no margin) after 400 steps, ended at 600, lowest 5.020/4.969, 201 s
+learned_matching_mid constant_3e-4/seed0: start 5.580/5.548, parents' level (no margin) after 400 steps, ended at 600, lowest 5.044/4.961, 201 s
+learned_matching_mid constant_3e-4/seed1: start 5.580/5.548, parents' level (no margin) after 375 steps, ended at 575, lowest 5.030/4.962, 193 s
+learned_matching_mid constant_3e-4/seed2: start 5.580/5.548, parents' level (no margin) after 400 steps, ended at 600, lowest 5.019/4.946, 201 s
+theta_r0_mid constant_3e-4/seed0: start 10.715/10.525, parents' level (no margin) after 475 steps, ended at 675, lowest 5.087/4.995, 160 s
+theta_r0_mid constant_3e-4/seed1: start 10.715/10.525, parents' level (no margin) after 475 steps, ended at 675, lowest 5.090/4.983, 160 s
+theta_r0_mid constant_3e-4/seed2: start 10.715/10.525, parents' level (no margin) after 500 steps, ended at 700, lowest 5.079/4.985, 166 s
+theta_r100_mid constant_3e-4/seed0: start 10.471/10.003, parents' level (no margin) after 400 steps, ended at 600, lowest 5.071/4.968, 144 s
+theta_r100_mid constant_3e-4/seed1: start 10.471/10.003, parents' level (no margin) after 400 steps, ended at 600, lowest 5.051/4.960, 143 s
+theta_r100_mid constant_3e-4/seed2: start 10.471/10.003, parents' level (no margin) after 400 steps, ended at 600, lowest 5.068/4.970, 143 s

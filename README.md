@@ -28,10 +28,12 @@ number comes from.
 | [`exp12_theta_merge_diffusion/`](exp12_theta_merge_diffusion) | Not in the post (new, no language model): Experiment 9's merge done in the latent space of the weight autoencoder Theta-3B | hidden width 64 and 128; 39 latent merges, none succeeds | Theta-3B, no data |
 | [`exp13_theta_merge_minatar/`](exp13_theta_merge_minatar) | Not in the post (new, no language model): Experiment 10's merge done in Theta's latent space | hidden width 32 and 64; Theta does not reproduce the hand-written parents, 39 latent merges fail | Theta-3B, no data |
 | [`exp14_theta_merge_diffusion_budget/`](exp14_theta_merge_diffusion_budget) | Not in the post (new, no language model): Experiment 11's merge done in Theta's latent space | hidden width 80, 96, 112; 72 latent merges, none succeeds | Theta-3B, no data |
+| [`exp15_theta_loss_barrier/`](exp15_theta_loss_barrier) | Not in the post (new, no language model): the loss barrier on the path between two networks in Theta's latent space, and the retraining its midpoint needs, against weight matching and learned matching (Theus et al. 2025) | two TinyShakespeare GPT-2s; the circle and square diffusion models | Theta-3B; data only for scoring and retraining |
+| [`exp16_merge_data_needed/`](exp16_merge_data_needed) | Not in the post (new, no language model): how much training data a merged network needs to be as good as its parents, for weight averaging, weight matching, learned matching and Theta's latent midpoint | two TinyShakespeare GPT-2s, a TinyShakespeare with a BookCorpus GPT-2, two TinyImageNet ViTs (Theus et al.'s checkpoints) | Theta-3B, Theus et al.'s code, training data |
 
 Only the runs the post reports are here. Trial runs of earlier prompt versions are left out.
 
-## Merging in Theta's latent space (Experiments 12-14)
+## Merging in Theta's latent space and in weight space (Experiments 12-16)
 
 Experiments 12, 13 and 14 repeat the merging tasks of Experiments 9, 10 and 11 without a language model: the two
 parents are encoded with [Theta](https://huggingface.co/weightspacelabs/theta-3B) (Weight Space Labs' autoencoder of
@@ -40,6 +42,29 @@ and the result is decoded once. No data, no training. The earlier experiments' e
 unchanged, next to the same arithmetic done directly on the weights. No latent merge succeeds; the shared method and
 the independent review are in [`exp12_theta_merge_diffusion/README.md`](exp12_theta_merge_diffusion/README.md). The
 Theta checkpoint (14 GB) and its embedder (15 GB) are public and not part of this repository.
+
+Experiment 15 measures the whole path between two parents instead of one merge: the loss at 11 points between them
+in Theta's latent space and in weight space, and the training steps the midpoint needs to get back to the parents'
+level. For the two GPT-2s of Theus et al. 2025 the barrier is +6.1 nats on Theta's path, +1.5 for plain weight
+averaging, +0.1 with their weight matching and none with their learned matching; the midpoints need more than 800,
+70, 10 and 0 steps of retraining (training from scratch: 550). Learned matching's alignment itself takes 60
+training steps before its midpoint is at the parents' level. Figures: [`figures/barrier_gpt2.png`](figures/barrier_gpt2.png),
+[`figures/barrier_diffusion.png`](figures/barrier_diffusion.png).
+
+Experiment 16 turns this into a comparison of training data: how many training examples a merged network consumes
+until its test loss is within 1 % of its parents', with the data that a method's own training consumes charged to
+it. Three pairs of Theus et al.'s checkpoints, no diffusion models. For two networks trained on the same data,
+weight matching with retraining is the cheapest route (at most 320 sequences for the GPT-2s and 12,800 images for
+the TinyImageNet ViTs, at least 40 and 105 times less than training from scratch); learned matching needs no
+retraining but its alignment training consumes at least 960 sequences and 30,720 images; the plain average needs
+13 and 7 times less than scratch. For the ViTs this holds for the loss only: the parents are overfit and their
+test loss is met well below their accuracy. For a GPT-2 trained on TinyShakespeare merged with one trained on
+BookCorpus, every weight-space midpoint needs about half of what training from scratch on both corpora needs, with
+no consistent benefit from the alignment, and learned matching's alignment training levels off half a nat above
+the specialists. Theta's latent midpoint saves at most a factor of 1.7. Figures: [`figures/data_needed_summary.png`](figures/data_needed_summary.png),
+[`figures/data_needed_cross_paths.png`](figures/data_needed_cross_paths.png),
+[`figures/data_needed.png`](figures/data_needed.png); [`figures/README.md`](figures/README.md) says how to redraw them
+from the stored records.
 
 ## Reruns with Claude models
 

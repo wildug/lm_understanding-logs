@@ -1,0 +1,79 @@
+{
+ "network": "exp12_theta_merge_diffusion/networks/width_128/rt_B_r100.npz",
+ "eval": {
+  "n": 1000,
+  "classified_as": {
+   "circle": 0.0,
+   "square": 0.979,
+   "triangle": 0.0,
+   "invalid": 0.021
+  },
+  "forced_choice": {
+   "circle": 0.004,
+   "square": 0.988,
+   "triangle": 0.008
+  },
+  "invalid_reasons": {
+   "empty": 5,
+   "several": 0,
+   "unlike": 16
+  },
+  "S1_generation": false,
+  "S2_variety": true,
+  "variety": {
+   "circle": {
+    "n": 0,
+    "reference_n": 990
+   },
+   "square": {
+    "n": 979,
+    "reference_n": 986,
+    "area": {
+     "mean": 33.06945863125638,
+     "sd": 13.62796488017771,
+     "ref_mean": 34.71906693711968,
+     "ref_sd": 14.146050041852478,
+     "sd_ratio": 0.9633759840986027,
+     "ks": 0.061588490138755655,
+     "wasserstein": 1.6536651009951373
+    },
+    "row": {
+     "mean": 5.398416882248428,
+     "sd": 1.248597407344359,
+     "ref_mean": 5.438516260321497,
+     "ref_sd": 1.303628806106207,
+     "sd_ratio": 0.9577859905334399,
+     "ks": 0.03280140558213353,
+     "wasserstein": 0.06161076098692096
+    },
+    "col": {
+     "mean": 5.501582285726824,
+     "sd": 1.241044803343508,
+     "ref_mean": 5.540504397545548,
+     "ref_sd": 1.3433205716058016,
+     "sd_ratio": 0.9238634690600819,
+     "ks": 0.05490348018323951,
+     "wasserstein": 0.09309127028413641
+    },
+    "distinct": {
+     "share": 0.47497446373850866,
+     "ref_share": 0.4819203268641471,
+     "ratio": 0.9855871131835523
+    },
+    "neardup": {
+     "rate": 0.9101123595505618,
+     "ref_rate": 0.9248723186925434
+    },
+    "collapse": false,
+    "collapse_reasons": []
+   }
+  },
+  "mean_pixel": -0.5272062114498486,
+  "seed": 424242
+ },
+ "verdict": {
+  "S1_generation": false,
+  "S2_variety": true,
+  "outcome": "failure"
+ }
+}

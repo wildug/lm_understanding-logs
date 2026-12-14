@@ -1,0 +1,34 @@
+2026-12-12 01:10:59 scratch recipe/seed0: start 5.371/0.6 %, parents' loss (no margin) after 10531 steps, ended at 12481, lowest loss 2.607, best accuracy 40.1 %, 1394 s
+2026-12-12 01:38:19 scratch recipe/seed1: start 5.381/0.5 %, parents' loss (no margin) after 10921 steps, ended at 12871, lowest loss 2.623, best accuracy 40.3 %, 1641 s
+2026-12-12 02:11:19 scratch finetune/seed0: start 5.371/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.698, best accuracy 38.4 %, 1980 s
+2026-12-12 02:37:08 scratch finetune/seed1: start 5.381/0.5 %, parents' loss (no margin) after 14041 steps, ended at 15620, lowest loss 2.666, best accuracy 39.3 %, 1549 s
+2026-12-12 03:04:38 scratch_canonical recipe/seed0: start 5.371/0.6 %, parents' loss (no margin) after 10141 steps, ended at 12091, lowest loss 2.593, best accuracy 40.3 %, 1649 s
+2026-12-12 03:33:04 scratch_canonical recipe/seed1: start 5.381/0.5 %, parents' loss (no margin) after 10531 steps, ended at 12481, lowest loss 2.621, best accuracy 39.5 %, 1706 s
+2026-12-12 04:08:37 scratch_canonical finetune/seed0: start 5.371/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.695, best accuracy 38.3 %, 2132 s
+2026-12-12 04:44:08 scratch_canonical finetune/seed1: start 5.381/0.5 %, parents' loss (no margin) after 14041 steps, ended at 15620, lowest loss 2.668, best accuracy 39.3 %, 2131 s
+2026-12-12 04:47:38 parent_A recipe/seed0: start 2.686/46.6 %, parents' loss (no margin) after 100 steps, ended at 1951, lowest loss 2.663, best accuracy 46.6 %, 210 s
+2026-12-12 04:51:08 parent_A recipe/seed1: start 2.686/46.6 %, parents' loss (no margin) after 100 steps, ended at 1951, lowest loss 2.645, best accuracy 46.6 %, 210 s
+2026-12-12 05:17:01 parent_A finetune/seed0: start 2.686/46.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.686, best accuracy 46.6 %, 1552 s
+2026-12-12 05:20:31 parent_A finetune/seed1: start 2.686/46.6 %, parents' loss (no margin) after 200 steps, ended at 1951, lowest loss 2.673, best accuracy 46.6 %, 210 s
+2026-12-12 05:26:33 vanilla_mid recipe/seed0: start 5.716/0.5 %, parents' loss (no margin) after 1561 steps, ended at 3511, lowest loss 2.360, best accuracy 44.7 %, 363 s
+2026-12-12 05:33:14 vanilla_mid recipe/seed1: start 5.716/0.5 %, parents' loss (no margin) after 1951 steps, ended at 3901, lowest loss 2.407, best accuracy 44.0 %, 401 s
+2026-12-12 05:39:17 vanilla_mid finetune/seed0: start 5.716/0.5 %, parents' loss (no margin) after 1561 steps, ended at 3511, lowest loss 2.359, best accuracy 45.7 %, 363 s
+2026-12-12 05:45:20 vanilla_mid finetune/seed1: start 5.716/0.5 %, parents' loss (no margin) after 1561 steps, ended at 3511, lowest loss 2.381, best accuracy 45.0 %, 363 s
+2026-12-12 05:50:06 weight_matching_mid recipe/seed0: start 3.548/27.5 %, parents' loss (no margin) after 200 steps, ended at 1951, lowest loss 2.484, best accuracy 44.2 %, 286 s
+2026-12-12 05:54:52 weight_matching_mid recipe/seed1: start 3.548/27.5 %, parents' loss (no margin) after 200 steps, ended at 1951, lowest loss 2.480, best accuracy 43.7 %, 287 s
+2026-12-12 05:59:40 weight_matching_mid finetune/seed0: start 3.548/27.5 %, parents' loss (no margin) after 200 steps, ended at 1951, lowest loss 2.430, best accuracy 46.6 %, 287 s
+2026-12-12 06:04:27 weight_matching_mid finetune/seed1: start 3.548/27.5 %, parents' loss (no margin) after 200 steps, ended at 1951, lowest loss 2.443, best accuracy 46.1 %, 288 s
+2026-12-12 06:09:15 learned_matching_mid recipe/seed0: start 2.534/44.8 %, parents' loss (no margin) after 0 steps, ended at 1951, lowest loss 2.481, best accuracy 44.8 %, 288 s
+2026-12-12 06:14:02 learned_matching_mid recipe/seed1: start 2.534/44.8 %, parents' loss (no margin) after 0 steps, ended at 1951, lowest loss 2.496, best accuracy 44.8 %, 287 s
+2026-12-12 06:18:50 learned_matching_mid finetune/seed0: start 2.534/44.8 %, parents' loss (no margin) after 0 steps, ended at 1951, lowest loss 2.424, best accuracy 46.2 %, 287 s
+2026-12-12 06:23:38 learned_matching_mid finetune/seed1: start 2.534/44.8 %, parents' loss (no margin) after 0 steps, ended at 1951, lowest loss 2.442, best accuracy 46.2 %, 288 s
+2026-12-12 07:16:54 theta_r0_mid: no network yet, skipped
+2026-12-12 07:16:54 theta_r100_mid: no network yet, skipped
+2026-12-13 01:23:57 theta_r0_mid recipe/seed0: start 7.197/0.5 %, parents' loss (no margin) after 6631 steps, ended at 8581, lowest loss 2.572, best accuracy 40.7 %, 338 s
+2026-12-13 01:32:50 theta_r0_mid recipe/seed1: start 7.197/0.5 %, parents' loss (no margin) after 6631 steps, ended at 8581, lowest loss 2.546, best accuracy 41.3 %, 533 s
+2026-12-13 01:48:54 theta_r0_mid finetune/seed0: start 7.197/0.5 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.741, best accuracy 38.6 %, 964 s
+2026-12-13 02:04:56 theta_r0_mid finetune/seed1: start 7.197/0.5 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.756, best accuracy 38.3 %, 962 s
+2026-12-13 02:21:07 theta_r100_mid recipe/seed0: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.722, best accuracy 37.2 %, 971 s
+2026-12-13 02:37:14 theta_r100_mid recipe/seed1: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.716, best accuracy 37.5 %, 966 s
+2026-12-13 02:47:34 theta_r100_mid finetune/seed0: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.958, best accuracy 32.6 %, 621 s
+2026-12-13 02:54:33 theta_r100_mid finetune/seed1: start 16.744/0.6 %, parents' loss (no margin) after None steps, ended at 15620, lowest loss 2.979, best accuracy 31.8 %, 419 s

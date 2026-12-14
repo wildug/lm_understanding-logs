@@ -1,0 +1,77 @@
+{
+ "network": "exp13_theta_merge_minatar/networks/width_32/rt_A_r100.npz",
+ "eval": {
+  "games": {
+   "breakout": {
+    "mean": 0.0,
+    "se": 0.0,
+    "episodes": 1000,
+    "max": 0.0,
+    "mean_length": 6.0,
+    "cut_at_max_steps": 0,
+    "evaluator": "exp5 evaluate.py",
+    "ratio_to_parent": 0.0
+   },
+   "asterix": {
+    "mean": 0.516,
+    "se": 0.026915951933165365,
+    "episodes": 1000,
+    "max": 6.0,
+    "mean_length": 95.096,
+    "cut_at_max_steps": 0,
+    "evaluator": "exp5 evaluate.py",
+    "ratio_to_parent": 0.00948302795287891
+   }
+  },
+  "input_use": {
+   "breakout": {
+    "states": 1502,
+    "tv_mean": 0.34443010390411294,
+    "p_bar": [
+     0.0843,
+     0.1223,
+     0.0,
+     0.7934,
+     0.0,
+     0.0
+    ],
+    "argmax": [
+     0.0806,
+     0.1258,
+     0.0,
+     0.7936,
+     0.0,
+     0.0
+    ]
+   },
+   "asterix": {
+    "states": 1967,
+    "tv_mean": 0.6549512538831753,
+    "p_bar": [
+     0.3642,
+     0.2806,
+     0.0,
+     0.3552,
+     0.0,
+     0.0
+    ],
+    "argmax": [
+     0.3564,
+     0.2883,
+     0.0,
+     0.3554,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "S1_play": false,
+  "S2_input_use": true,
+  "min_ratio": 0.0
+ },
+ "verdict": {
+  "S1_play": false,
+  "S2_input_use": true,
+  "outcome": "failure"
+ }
+}
