@@ -21,7 +21,10 @@ and at 38 % by training from scratch, against the parents' 46.7 %. For the two G
 every weight-space midpoint needs the same 7,200 sequences to be as good as both specialists at once, 2.2 times less
 than scratch, and the alignment brings no consistent benefit (which midpoint is ahead depends on the learning-rate
 schedule); learned matching's alignment training, with Theus et al.'s settings, levels off 0.5 nats short on both
-corpora and makes it the most expensive route. Theta's latent midpoint is never better than the plain average;
+corpora and makes it the most expensive route. A later sweep over the hyper-parameters (see the follow-up under
+`cross`) shows that the size of that cost depends on the settings (an alignment stopped after 25 to 100 steps at a
+ten times higher learning rate, then retraining, is cheaper than training from scratch) but not its direction: the
+alignment never shortens the retraining, so learned matching is never cheaper than weight matching for this pair. Theta's latent midpoint is never better than the plain average;
 without refinement it is 1.4 to 1.7 times cheaper than training from scratch, although it starts at the loss of a
 uniform guess, and with 100 refinement steps it does not reach the parents at all in two of the three pairs.
 
@@ -233,6 +236,58 @@ schedules the order of the three midpoints is: tie; learned matching ahead; plai
 schedule the TinyShakespeare parent gets there too, and Theta's refined midpoint ties with learned matching's.
 What no schedule changes for this pair: a merge saves a factor of two to three, not of ten to a hundred.
 
+#### Follow-up: is learned matching's cost an artefact of the hyper-parameters?
+
+Asked after the runs, and tested with a sweep whose grid and rules were written down before it started
+([`code/lm_sweep.py`](code/lm_sweep.py); all tables in [`lm/cross/sweep/RESULTS.md`](lm/cross/sweep/RESULTS.md)).
+The measure is unchanged. Three things could have made the charge of 56,160 sequences too high.
+
+**The retraining schedule.** Eight more schedules (peak learning rate 3e-4, 6e-4 or 1e-3; 0, 30 or 120 warm-up
+steps; constant afterwards) for training from scratch and for the three weight-space midpoints, the same grid for
+all; the two schedules fastest at seed 0 got all three seeds.
+
+| Start | Frozen runs (better of two schedules) | Best of all eleven schedules | Sequences | Against scratch |
+|---|---|---|---|---|
+| Training from scratch | 500 steps | 300 steps (1e-3, 120 warm-up steps) | 9,600 | |
+| Weight averaging | 225 | 150 (6e-4, no warm-up) | 4,800 | 2.0 times less |
+| Weight matching | 225 | 150 (6e-4, 30 warm-up steps) | 4,800 | 2.0 times less |
+| Learned matching, final midpoint | 225 | 150 (6e-4, 30 warm-up steps) | 4,800 (retraining only) | |
+
+Every start gains from a tuned schedule, scratch included, so the factor of about 2 between the midpoints and
+scratch stays. The three midpoints still tie, on every seed. The curves show why: under the best schedule every
+midpoint is at about 5.26 / 5.28 after 50 steps, whether it started at 7.70 / 7.54 (plain average) or at
+5.53 / 5.52 (200 alignment steps), and they are indistinguishable from there on. The head start that the
+alignment buys is used up within the first 50 steps of retraining.
+
+**The alignment's learning rate and its decay.** Theus et al.'s 3e-4 is far from the fastest: at 3e-3 the midpoint
+is at 5.59 / 5.56 after 100 alignment steps, which the frozen run reached only at its end (5.58 / 5.55 after 1,530
+steps). Run for the full 1,530 steps at 3e-3 without decay, the alignment gets lower than before, 5.40 / 5.43 at
+best, and is then flat: still 0.3 nats above the specialists (5.11 / 5.05). The alignment alone does not reach
+them with these settings either.
+
+**Charging the whole alignment run.** The cheapest way to use learned matching is to stop the alignment early and
+retrain. With the alignment at 3e-3 and the best retraining schedule:
+
+| Alignment | Midpoint loss | Alignment + retraining (steps) | Sequences | Against scratch (9,600) | Against weight matching (4,800) |
+|---|---|---|---|---|---|
+| none: weight matching | 7.145 / 6.529 | 0 + 150 | 4,800 | 2.0 times less | |
+| 25 steps | 5.887 / 5.797 | 25 + 150 | 5,600 | 1.7 times less | 1.2 times more |
+| 50 steps | 5.716 / 5.612 | 50 + 150 | 6,400 | 1.5 times less | 1.3 times more |
+| 100 steps | 5.593 / 5.564 | 100 + 150 | 8,000 | 1.2 times less | 1.7 times more |
+| 200 steps | 5.528 / 5.522 | 200 + 150 | 11,200 | 1.2 times more | 2.3 times more |
+| frozen run, as Theus et al. run it | 5.580 / 5.548 | 1,530 + 150 | 53,760 | 5.6 times more | 11 times more |
+
+So the size of the factor was an artefact, its direction was not. "3.5 times more than scratch" follows from
+charging the alignment run at its published length and learning rate; an alignment of 25 to 100 steps at a higher
+rate, followed by retraining, is cheaper than training from scratch. But no amount of alignment shortens the
+retraining (150 steps after 0, 25, 50, 100 and 1,530 alignment steps), so every sequence spent on the alignment
+is added on top, and learned matching is never cheaper than weight matching for this pair.
+
+Limits of the sweep: one alignment seed and one alignment learning rate per stopping point (the one with the
+lowest midpoint loss there, 3e-3 throughout, which is the edge of the grid); the retraining grid was selected on
+seed 0; evaluations are 25 steps apart, so differences below 800 sequences are not resolved; batch size, weight
+decay and the range the interpolation weight is drawn from were not varied.
+
 ### Two TinyImageNet ViTs (`vit`)
 
 Level to reach: test loss 2.682 (mean of the parents), with the 1 % margin 2.709.
@@ -293,6 +348,10 @@ Level to reach: test loss 2.682 (mean of the parents), with the 1 % margin 2.709
 - **A third schedule for `cross`** (constant 3e-4, no warm-up; [`code/lm_retrain_posthoc.py`](code/lm_retrain_posthoc.py)),
   run after the tie of the three weight-space midpoints had been seen. It is reported separately and does not
   enter the main table.
+- **A hyper-parameter sweep for `cross`** ([`code/lm_sweep.py`](code/lm_sweep.py)), run at the user's request
+  after the results were known: learning rate and decay of the alignment training, eight more retraining
+  schedules, and alignment stopped early. Its grid and selection rules are in the script's header and were written
+  before it ran. It is reported in its own section and does not enter the main table or the figures.
 - **Passes over the training set** and the tables and figures as such were written after the runs.
 - **Conventions set after the runs:** what learned matching is charged when its midpoint never meets the criterion
   (the whole alignment run); the median of two seeds (the slower one); which schedule is shown when neither
@@ -364,6 +423,7 @@ step 800, and the items now listed under "After the plan".
 | `code/lm_paths.py`, `vit_paths.py` | Weight-space paths and learned matching's alignment training (Theus et al.'s code), midpoints |
 | `code/theta_latents.py`, `theta_paths.py`, `vit_theta_eval.py` | Theta latents, latent paths, scoring of the decoded ViTs |
 | `code/lm_retrain.py`, `vit_retrain.py`, `vit_scratch.py`, `lm_retrain_posthoc.py` | The retraining runs |
+| `code/lm_sweep.py`, `lm/cross/sweep/` | The hyper-parameter sweep for `cross`: script, records, logs and its `RESULTS.md` |
 | `code/summary.py`, `freeze.py` | Tables; hashes |
 | `lm/cross/`, `lm/cross_same_seed/`, `lm/shk/` | `curves_weights.json`, `curves_theta.json`, `learned_steps.json`, `retrain/*.json`, `retrain_posthoc/*.json`, logs |
 | [`../figures/data_needed_summary.png`](../figures/data_needed_summary.png), [`../figures/data_needed.png`](../figures/data_needed.png), [`../figures/data_needed_cross_paths.png`](../figures/data_needed_cross_paths.png) | The figures (also as PDF) |

@@ -1,0 +1,13 @@
+2026-12-14 23:12:06 weight_matching_mid lr0.0003_wu30/seed0: start 7.145/6.529, within 1 % after 200 steps, ended at 300, lowest 5.060/5.013, 245 s
+2026-12-14 23:16:50 weight_matching_mid lr0.0003_wu120/seed0: start 7.145/6.529, within 1 % after 225 steps, ended at 350, lowest 5.053/5.007, 284 s
+2026-12-14 23:23:46 weight_matching_mid lr0.0006_wu0/seed0: start 7.145/6.529, within 1 % after 375 steps, ended at 525, lowest 5.062/4.994, 415 s
+2026-12-14 23:27:14 weight_matching_mid lr0.0006_wu30/seed0: start 7.145/6.529, within 1 % after 150 steps, ended at 250, lowest 5.087/5.003, 208 s
+2026-12-14 23:31:02 weight_matching_mid lr0.0006_wu120/seed0: start 7.145/6.529, within 1 % after 200 steps, ended at 275, lowest 5.079/5.010, 228 s
+2026-12-14 23:41:22 weight_matching_mid lr0.001_wu0/seed0: start 7.145/6.529, within 1 % after None steps, ended at 800, lowest 5.262/4.984, 620 s
+2026-12-14 23:46:03 weight_matching_mid lr0.001_wu30/seed0: start 7.145/6.529, within 1 % after 200 steps, ended at 350, lowest 5.105/4.942, 281 s
+2026-12-14 23:50:49 weight_matching_mid lr0.001_wu120/seed0: start 7.145/6.529, within 1 % after 200 steps, ended at 350, lowest 5.099/4.928, 287 s
+2026-12-14 23:50:49 weight_matching_mid: fastest at seed 0: ['lr0.0006_wu30', 'lr0.0003_wu30']; they get seeds 1 and 2
+2026-12-14 23:53:58 weight_matching_mid lr0.0006_wu30/seed1: start 7.145/6.529, within 1 % after 150 steps, ended at 250, lowest 5.088/5.015, 176 s
+2026-12-14 23:56:51 weight_matching_mid lr0.0006_wu30/seed2: start 7.145/6.529, within 1 % after 150 steps, ended at 275, lowest 5.073/4.988, 173 s
+2026-12-15 00:00:13 weight_matching_mid lr0.0003_wu30/seed1: start 7.145/6.529, within 1 % after 200 steps, ended at 325, lowest 5.052/5.009, 202 s
+2026-12-15 00:03:18 weight_matching_mid lr0.0003_wu30/seed2: start 7.145/6.529, within 1 % after 200 steps, ended at 300, lowest 5.046/5.019, 185 s

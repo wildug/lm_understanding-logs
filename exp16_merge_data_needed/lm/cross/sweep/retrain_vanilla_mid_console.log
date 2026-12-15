@@ -1,0 +1,14 @@
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+vanilla_mid lr0.0003_wu30/seed0: start 7.700/7.535, within 1 % after 175 steps, ended at 300, lowest 5.051/5.012, 177 s
+vanilla_mid lr0.0003_wu120/seed0: start 7.700/7.535, within 1 % after 225 steps, ended at 350, lowest 5.037/5.024, 206 s
+vanilla_mid lr0.0006_wu0/seed0: start 7.700/7.535, within 1 % after 150 steps, ended at 325, lowest 5.082/4.969, 191 s
+vanilla_mid lr0.0006_wu30/seed0: start 7.700/7.535, within 1 % after 150 steps, ended at 250, lowest 5.093/4.992, 152 s
+vanilla_mid lr0.0006_wu120/seed0: start 7.700/7.535, within 1 % after 200 steps, ended at 275, lowest 5.073/5.006, 166 s
+vanilla_mid lr0.001_wu0/seed0: start 7.700/7.535, within 1 % after 300 steps, ended at 800, lowest 5.134/4.960, 444 s
+vanilla_mid lr0.001_wu30/seed0: start 7.700/7.535, within 1 % after 150 steps, ended at 800, lowest 5.126/4.910, 445 s
+vanilla_mid lr0.001_wu120/seed0: start 7.700/7.535, within 1 % after 175 steps, ended at 350, lowest 5.096/4.952, 207 s
+vanilla_mid: fastest at seed 0: ['lr0.0006_wu0', 'lr0.0006_wu30']; they get seeds 1 and 2
+vanilla_mid lr0.0006_wu0/seed1: start 7.700/7.535, within 1 % after 150 steps, ended at 275, lowest 5.065/4.984, 163 s
+vanilla_mid lr0.0006_wu0/seed2: start 7.700/7.535, within 1 % after 150 steps, ended at 275, lowest 5.081/4.998, 164 s
+vanilla_mid lr0.0006_wu30/seed1: start 7.700/7.535, within 1 % after 150 steps, ended at 250, lowest 5.090/5.015, 154 s
+vanilla_mid lr0.0006_wu30/seed2: start 7.700/7.535, within 1 % after 150 steps, ended at 250, lowest 5.098/4.988, 153 s

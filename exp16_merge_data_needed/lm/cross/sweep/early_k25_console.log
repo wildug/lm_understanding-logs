@@ -1,0 +1,8 @@
+k = 25: alignment learning rate 0.003 (midpoint losses at this step: lr0.0001 6.6155, lr0.0003 6.3913, lr0.001 6.1049, lr0.003 5.8418); schedules ['lr0.0006_wu30', 'recipe']
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+learned_lr0.003_k25_mid lr0.0006_wu30/seed0: start 5.887/5.797, within 1 % after 150 steps, ended at 275, lowest 5.075/4.995, 209 s
+learned_lr0.003_k25_mid lr0.0006_wu30/seed1: start 5.887/5.797, within 1 % after 150 steps, ended at 250, lowest 5.070/5.019, 192 s
+learned_lr0.003_k25_mid lr0.0006_wu30/seed2: start 5.887/5.797, within 1 % after 150 steps, ended at 275, lowest 5.060/5.001, 209 s
+learned_lr0.003_k25_mid recipe/seed0: start 5.887/5.797, within 1 % after 225 steps, ended at 350, lowest 5.032/5.008, 260 s
+learned_lr0.003_k25_mid recipe/seed1: start 5.887/5.797, within 1 % after 225 steps, ended at 325, lowest 5.033/5.024, 243 s
+learned_lr0.003_k25_mid recipe/seed2: start 5.887/5.797, within 1 % after 225 steps, ended at 350, lowest 5.035/5.005, 260 s

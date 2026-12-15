@@ -1,0 +1,7 @@
+2026-12-15 00:23:49 k = 100: alignment learning rate 0.003 (midpoint losses at this step: lr0.0001 6.2525, lr0.0003 5.8960, lr0.001 5.6699, lr0.003 5.5786); schedules ['lr0.0006_wu30', 'recipe']
+2026-12-15 00:27:28 learned_lr0.003_k100_mid lr0.0006_wu30/seed0: start 5.593/5.564, within 1 % after 150 steps, ended at 275, lowest 5.073/5.007, 209 s
+2026-12-15 00:30:40 learned_lr0.003_k100_mid lr0.0006_wu30/seed1: start 5.593/5.564, within 1 % after 150 steps, ended at 250, lowest 5.076/5.020, 192 s
+2026-12-15 00:34:09 learned_lr0.003_k100_mid lr0.0006_wu30/seed2: start 5.593/5.564, within 1 % after 150 steps, ended at 275, lowest 5.070/5.010, 209 s
+2026-12-15 00:38:29 learned_lr0.003_k100_mid recipe/seed0: start 5.593/5.564, within 1 % after 225 steps, ended at 350, lowest 5.042/5.010, 260 s
+2026-12-15 00:42:32 learned_lr0.003_k100_mid recipe/seed1: start 5.593/5.564, within 1 % after 225 steps, ended at 325, lowest 5.033/5.024, 243 s
+2026-12-15 00:46:51 learned_lr0.003_k100_mid recipe/seed2: start 5.593/5.564, within 1 % after 225 steps, ended at 350, lowest 5.040/5.004, 260 s

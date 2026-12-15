@@ -1,0 +1,14 @@
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+scratch lr0.0003_wu30/seed0: start 10.849/10.892, within 1 % after 500 steps, ended at 700, lowest 5.081/5.006, 390 s
+scratch lr0.0003_wu120/seed0: start 10.849/10.892, within 1 % after 500 steps, ended at 625, lowest 5.109/5.026, 351 s
+scratch lr0.0006_wu0/seed0: start 10.849/10.892, within 1 % after 400 steps, ended at 625, lowest 5.103/4.974, 352 s
+scratch lr0.0006_wu30/seed0: start 10.849/10.892, within 1 % after 375 steps, ended at 525, lowest 5.091/4.999, 298 s
+scratch lr0.0006_wu120/seed0: start 10.849/10.892, within 1 % after 350 steps, ended at 450, lowest 5.102/5.010, 259 s
+scratch lr0.001_wu0/seed0: start 10.849/10.892, within 1 % after None steps, ended at 800, lowest 5.219/4.958, 444 s
+scratch lr0.001_wu30/seed0: start 10.849/10.892, within 1 % after 450 steps, ended at 800, lowest 5.131/4.948, 447 s
+scratch lr0.001_wu120/seed0: start 10.849/10.892, within 1 % after 300 steps, ended at 450, lowest 5.103/4.978, 222 s
+scratch: fastest at seed 0: ['lr0.001_wu120', 'lr0.0006_wu120']; they get seeds 1 and 2
+scratch lr0.001_wu120/seed1: start 10.861/10.876, within 1 % after 275 steps, ended at 800, lowest 5.116/4.912, 339 s
+scratch lr0.001_wu120/seed2: start 10.906/10.880, within 1 % after 350 steps, ended at 625, lowest 5.082/4.935, 245 s
+scratch lr0.0006_wu120/seed1: start 10.861/10.876, within 1 % after 350 steps, ended at 550, lowest 5.102/4.994, 119 s
+scratch lr0.0006_wu120/seed2: start 10.906/10.880, within 1 % after 325 steps, ended at 600, lowest 5.056/4.957, 82 s

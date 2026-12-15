@@ -1,0 +1,14 @@
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+learned_matching_mid lr0.0003_wu30/seed0: start 5.580/5.548, within 1 % after 200 steps, ended at 300, lowest 5.054/5.015, 245 s
+learned_matching_mid lr0.0003_wu120/seed0: start 5.580/5.548, within 1 % after 225 steps, ended at 350, lowest 5.032/5.012, 284 s
+learned_matching_mid lr0.0006_wu0/seed0: start 5.580/5.548, within 1 % after 375 steps, ended at 450, lowest 5.081/5.007, 359 s
+learned_matching_mid lr0.0006_wu30/seed0: start 5.580/5.548, within 1 % after 150 steps, ended at 275, lowest 5.075/5.005, 227 s
+learned_matching_mid lr0.0006_wu120/seed0: start 5.580/5.548, within 1 % after 200 steps, ended at 275, lowest 5.088/5.007, 227 s
+learned_matching_mid lr0.001_wu0/seed0: start 5.580/5.548, within 1 % after 575 steps, ended at 800, lowest 5.159/4.934, 621 s
+learned_matching_mid lr0.001_wu30/seed0: start 5.580/5.548, within 1 % after 175 steps, ended at 800, lowest 5.116/4.909, 617 s
+learned_matching_mid lr0.001_wu120/seed0: start 5.580/5.548, within 1 % after 200 steps, ended at 275, lowest 5.107/4.994, 189 s
+learned_matching_mid: fastest at seed 0: ['lr0.0006_wu30', 'lr0.001_wu30']; they get seeds 1 and 2
+learned_matching_mid lr0.0006_wu30/seed1: start 5.580/5.548, within 1 % after 150 steps, ended at 250, lowest 5.079/5.027, 160 s
+learned_matching_mid lr0.0006_wu30/seed2: start 5.580/5.548, within 1 % after 150 steps, ended at 275, lowest 5.078/4.997, 173 s
+learned_matching_mid lr0.001_wu30/seed1: start 5.580/5.548, within 1 % after 200 steps, ended at 300, lowest 5.070/4.957, 186 s
+learned_matching_mid lr0.001_wu30/seed2: start 5.580/5.548, within 1 % after 175 steps, ended at 325, lowest 5.095/4.967, 140 s
